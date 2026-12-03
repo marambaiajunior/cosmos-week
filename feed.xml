@@ -5,9 +5,29 @@
     <link>https://www.cosmosweek.com/</link>
     <description>Portal de jornalismo científico com foco em astronomia, astrofísica, cosmologia e ciência de fronteira.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 02 Dec 2026 13:19:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:33:05 +0000</lastBuildDate>
     <generator>CosmosWeekBot 5.0</generator>
     <item>
+              <title>Declaração da NSF sobre o avanço do Telescópio de Trinta Metros para a Fase Final de Projeto</title>
+              <link>https://www.cosmosweek.com/noticia/nsf-statement-on-advancing-the-thirty-meter-telescope-to-the-final-design-phase/</link>
+              <guid>https://www.cosmosweek.com/noticia/nsf-statement-on-advancing-the-thirty-meter-telescope-to-the-final-design-phase/</guid>
+              <pubDate>Wed, 02 Dec 2026 22:00:06 +0000</pubDate>
+              <author>contato@cosmosweek.com (Cosmos Week)</author>
+              <description>A Fundação Nacional de Ciência dos EUA informou à Organização Internacional do Telescópio de Trinta Metros que o projeto do Telescópio de Trinta Metros avançará para a Fase Final de Design do processo de Estágio de Design de Instalações Principais da NSF.</description>
+              <category>Cosmologia</category><category>NSF News</category><category>Cosmos Week</category><category>Declaração da NSF sobre o avanço do Telescópio de Trinta Metros para a Fase Final de Projeto</category>
+              <source url="https://www.nsf.gov/news/nsf-statement-advancing-thirty-meter-telescope-final-design">NSF News</source>
+              <content:encoded>A Fundação Nacional de Ciência dos EUA informou à Organização Internacional do Telescópio de Trinta Metros que o projeto do Telescópio de Trinta Metros avançará para a Fase Final de Design do processo de Estágio de Design de Instalações Principais da NSF. A National Science Foundation (NSF) informou à Organização Internacional do Telescópio de Trinta Metros (TIO) que o projeto do Telescópio de Trinta Metros (TMT) avançará para a Fase Final de Design do processo de Estágio de Design de Instalações Principais da NSF. Esta decisão reflecte o progresso que o projecto TMT fez durante o ano passado no sentido de satisfazer as expectativas técnicas, financeiras, de governação e de preparação do local da NSF. A TIO não está solicitando nenhum financiamento da NSF neste momento. Os objetivos da Fase de Projeto Final são desenvolver o plano de execução do projeto pronto para construção e confirmar</content:encoded>
+            </item><item>
+              <title>Espectroscopia ringdown multicanal com fatores de corpo cinza</title>
+              <link>https://www.cosmosweek.com/noticia/multichannel-ringdown-spectroscopy-with-greybody-factors/</link>
+              <guid>https://www.cosmosweek.com/noticia/multichannel-ringdown-spectroscopy-with-greybody-factors/</guid>
+              <pubDate>Wed, 02 Dec 2026 13:41:00 +0000</pubDate>
+              <author>contato@cosmosweek.com (Cosmos Week)</author>
+              <description>Os fatores de corpo cinza dos buracos negros de Kerr descrevem com precisão a amplitude de ringdown no domínio da frequência das fusões binárias de buracos negros, formando a base do modelo GreyRing recentemente proposto para análises de ringdown.</description>
+              <category>Astrofísica</category><category>arXiv High Energy Astrophysics</category><category>Cosmos Week</category><category>Espectroscopia ringdown multicanal com fatores de corpo cinza</category>
+              <source url="https://arxiv.org/abs/2612.03836v1">arXiv High Energy Astrophysics</source>
+              <content:encoded>Os fatores de corpo cinza dos buracos negros de Kerr descrevem com precisão a amplitude de ringdown no domínio da frequência das fusões binárias de buracos negros, formando a base do modelo GreyRing recentemente proposto para análises de ringdown. Tanto indivíduos como organizações que trabalham com arXivLabs abraçaram e aceitaram nossos valores de abertura, comunidade, excelência e privacidade dos dados do usuário. ArXiv está comprometido com esses valores e só trabalha com parceiros que os aderem. Tem uma ideia de um projeto que agregue valor à comunidade arXiv? . Saiba mais sobre o arXivLabs. Resumo: Os fatores de corpo cinza dos buracos negros de Kerr descrevem com precisão a amplitude de ringdown no domínio da frequência de fusões binárias de buracos negros, formando a base do modelo GreyRing recentemente proposto para análises de ringdown. Aqui estendemos esta estrutura para vários</content:encoded>
+            </item><item>
               <title>Tons de outono e inverno no Japão</title>
               <link>https://www.cosmosweek.com/noticia/shades-of-autumn-and-winter-in-japan/</link>
               <guid>https://www.cosmosweek.com/noticia/shades-of-autumn-and-winter-in-japan/</guid>
@@ -57,16 +77,6 @@
               <category>Cosmologia</category><category>arXiv Cosmology</category><category>Cosmos Week</category><category>astrodatapy</category>
               <source url="https://arxiv.org/abs/2611.40236v1">arXiv Cosmology</source>
               <content:encoded>Models of galaxy formation and cosmic reionization are calibrated and tested against statistical measurements of galaxies, quasars and the intergalactic medium. Astrodatapy is a Python package that collects these measurements in one place. Models of galaxy formation and cosmic reionization are calibrated and tested against statistical measurements of galaxies, quasars and the intergalactic medium (IGM). Version 2.4.0 holds 307 datasets from 187 papers in 29 quantities: stellar mass, star formation rate, ultraviolet (UV) and [O III] luminosity functions of galaxies. Quasar luminosity functions and black hole mass functions. Scaling relations such as the black hole-bulge, Tully-Fisher, size-mass, gas fraction-mass and stellar-to-halo mass relations. And the evolution of the IGM ionizing emissivity, photoionization rate, mean free path of ionizing photons, temperature and neutral fraction. </content:encoded>
-            </item><item>
-              <title>Can model-agnostic signal reconstruction unmask eccentricity disguised as precession in IMBH mergers?</title>
-              <link>https://www.cosmosweek.com/noticia/can-model-agnostic-signal-reconstruction-unmask-eccentricity-disguised-as-precession-in-imbh-mer/</link>
-              <guid>https://www.cosmosweek.com/noticia/can-model-agnostic-signal-reconstruction-unmask-eccentricity-disguised-as-precession-in-imbh-mer/</guid>
-              <pubDate>Sun, 29 Nov 2026 18:45:10 +0000</pubDate>
-              <author>contato@cosmosweek.com (Cosmos Week)</author>
-              <description>Orbital eccentricity in compact binary mergers serves as a smoking gun for dynamical formation. Massive binary black holes, especially with remnant/component as an intermediate-mass black hole provide a suitable testbed for probing these.</description>
-              <category>Astrofísica</category><category>arXiv High Energy Astrophysics</category><category>Cosmos Week</category><category>Can model</category>
-              <source url="https://arxiv.org/abs/2611.39966v1">arXiv High Energy Astrophysics</source>
-              <content:encoded>Orbital eccentricity in compact binary mergers serves as a smoking gun for dynamical formation. Massive binary black holes, especially with remnant/component as an intermediate-mass black hole provide a suitable testbed for probing these. Massive binary black holes (BBHs), especially with remnant/component as an intermediate-mass black hole provide a suitable testbed for probing these signatures. One such candidate event was GW190521, whose merger produced a remnant intermediate-mass black hole (IMBH). However, analysing high-mass eccentric BBHs in the ground-based interferometric detector network with quasi-circular precessing waveform models poses challenges, as it can introduce severe biases in the inferred binary parameters, especially due to their short duration in the. 90^\circ\}$ under both real O4a noise ($\text{SNR} = 14.5$) and projected O5 noise ($\text{SNR} \approx 35$). To b</content:encoded>
             </item><item>
               <title>As primeiras imagens em close de Didymos e Dimorphos de Hera</title>
               <link>https://www.cosmosweek.com/noticia/hera-s-first-close-up-images-of-didymos-and-dimorphos/</link>
@@ -197,16 +207,6 @@
               <category>Astronomia</category><category>Pesquisa FAPESP Ciência</category><category>Cosmos Week</category><category>Ameaça de um ‘super El Niño’ desafia cidades brasileiras a se preparar para eventos extremos</category>
               <source url="https://revistapesquisa.fapesp.br/ameaca-de-um-super-el-nino-desafia-cidades-brasileiras-a-se-preparar-para-eventos-extremos/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=ameaca-de-um-super-el-nino-desafia-cidades-brasileiras-a-se-preparar-para-eventos-extremos">Pesquisa FAPESP Ciência</source>
               <content:encoded>A chegada do fenômeno e sua intensificação pelo aquecimento do planeta poderão produzir secas e chuvas intensas em diversas regiões do país. O primeiro alerta veio no início de junho, quando a Administração Nacional Oceânica e Atmosférica dos Estados Unidos (Noaa, sigla em inglês) anunciou que um El Niño havia se formado. Isso acontece quando a temperatura da água na faixa equatorial do oceano Pací­fico permanece pelo menos 0, 5 °C acima da média por vários meses consecutivos, acompanhada de mudanças no padrão de circulação dos ventos alísios, que normal­mente empurram essa água quente na direção. Em julho, a anoma­lia térmica já havia ultrapassado 2 °C em grande parte da região leste do Pacífico, que banha a América do Sul. Em 13 de agosto, a Noaa anunciou que havia 90% de proba­bilidade de esse El Niño se tornar “muito forte”, com um aumento persistente acima de 2 °C na temperatura méd</content:encoded>
-            </item><item>
-              <title>Lago Powell cai para níveis recordes</title>
-              <link>https://www.cosmosweek.com/noticia/lake-powell-drops-to-record-low-levels/</link>
-              <guid>https://www.cosmosweek.com/noticia/lake-powell-drops-to-record-low-levels/</guid>
-              <pubDate>Fri, 18 Sep 2026 04:01:00 +0000</pubDate>
-              <author>contato@cosmosweek.com (Cosmos Week)</author>
-              <description>A seca de neve e as temperaturas excepcionalmente altas na Bacia do Colorado em 2026 ajudaram a reduzir o armazenamento de água dos reservatórios no oeste dos EUA.</description>
-              <category>Ciências da Terra</category><category>NASA Earth Observatory</category><category>Cosmos Week</category><category>Lago Powell cai para níveis recordes</category>
-              <source url="https://science.nasa.gov/earth/earth-observatory/lake-powell-drops-to-record-low-levels/">NASA Earth Observatory</source>
-              <content:encoded>A seca de neve e as temperaturas excepcionalmente altas na Bacia do Colorado em 2026 ajudaram a reduzir o armazenamento de água dos reservatórios no oeste dos EUA. A postagem Lago Powell cai para níveis recordes baixos apareceu pela primeira vez na NASA Science. NASA Earth Observatory / Lauren Dauphin 1 de setembro de 2017 10 de setembro de 2026 A água azul escura no Lago Powell preenche várias baías e desfiladeiros ramificados em meio a uma paisagem desértica laranja claro. NASA Earth Observatory / Lauren Dauphin 1 de setembro de 2017 10 de setembro de 2026 Curtain Toggle 2-Up Image Details O Lago Powell atingiu um de seus níveis mais altos da última década em 1 de setembro de 2017 (esquerda), e em um nível recorde em 10 de setembro de 2026, nessas. O sudoeste no século 21 se reflete no nível da água do Lago Powell, medido pelos EUA. Downloads 1º de setembro de 2017 JPEG (9, 55 MB) 10 d</content:encoded>
             </item>
   </channel>
 </rss>
