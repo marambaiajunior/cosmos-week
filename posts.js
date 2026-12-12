@@ -3,6 +3,294 @@
 window.postsData = [
   {
     "id": 1,
+    "slug": "nsf-and-doe-mark-inauguration-of-vera-c-rubin-observatory-in-chile",
+    "cat": "Astronomia",
+    "catCls": "astronomia",
+    "img": "https://nsf-gov-resources.nsf.gov/styles/_inline_image_full_width/s3/media_hub/noirlab2521i-cropped.jpg?itok=-TYWgdjZ",
+    "inline_images": [
+      {
+        "src": "https://nsf-gov-resources.nsf.gov/styles/featured_news/s3/media_hub/noirlab2521i-cropped.jpg?itok=UYaQaVal",
+        "alt": "",
+        "alt_pt": "",
+        "alt_en": "",
+        "caption": "",
+        "caption_pt": "",
+        "caption_en": ""
+      },
+      {
+        "src": "https://nsf-gov-resources.nsf.gov/styles/news_sidebar_teaser/s3/media_hub/NextGen_NOFO_Press_Release_Hero_Image7.jpg?itok=b6ihy0-o",
+        "alt": "NextGen NOFO Press Release Hero Image",
+        "alt_pt": "NextGen NOFO Press Release Hero Image",
+        "alt_en": "NextGen NOFO Press Release Hero Image",
+        "caption": "NextGen NOFO Press Release Hero Image",
+        "caption_pt": "NextGen NOFO Press Release Hero Image",
+        "caption_en": "NextGen NOFO Press Release Hero Image"
+      },
+      {
+        "src": "https://nsf-gov-resources.nsf.gov/styles/_inline_image_full_width/s3/media_hub/NextGen_NOFO_Press_Release_Hero_Image7.jpg?itok=nFQ7EInw",
+        "alt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+        "alt_pt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+        "alt_en": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+        "caption": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+        "caption_pt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+        "caption_en": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent"
+      },
+      {
+        "src": "https://nsf-gov-resources.nsf.gov/styles/featured_news/s3/media_hub/NextGen_NOFO_Press_Release_Hero_Image7.jpg?itok=AsWMUrjA",
+        "alt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+        "alt_pt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+        "alt_en": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+        "caption": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+        "caption_pt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+        "caption_en": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent"
+      },
+      {
+        "src": "https://www.nsf.gov/themes/custom/nsf_theme/plugins/uswds/dist/img/us_flag_small.png",
+        "alt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+        "alt_pt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+        "alt_en": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+        "caption": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+        "caption_pt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+        "caption_en": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent"
+      }
+    ],
+    "video": null,
+    "audio": null,
+    "title": "NSF and DOE mark inauguration of Vera C. Rubin Observatory in Chile",
+    "title_pt": "NSF and DOE mark inauguration of Vera C. Rubin Observatory in Chile",
+    "title_en": "NSF and DOE mark inauguration of Vera C. Rubin Observatory in Chile",
+    "sub": "The U. S. Department of Energy and the U. S. National Science Foundation today announced the official inauguration of the NSF, DOE Vera C.",
+    "sub_pt": "The U. S. Department of Energy and the U. S. National Science Foundation today announced the official inauguration of the NSF, DOE Vera C.",
+    "sub_en": "The U. S. Department of Energy and the U. S. National Science Foundation today announced the official inauguration of the NSF, DOE Vera C.",
+    "excerpt": "Rubin Observatory at its mountaintop site.",
+    "excerpt_pt": "Rubin Observatory at its mountaintop site.",
+    "excerpt_en": "It is relevant because astronomy does not advance on single detections. The field builds confidence by accumulating independent observations across different wavelengths, instruments and epochs until isolated signals.",
+    "body": "<p>Rubin Observatory at its mountaintop site. The survey is now in full swing, repeatedly imaging the Southern Sky and building a deep, dynamic time-lapse record of the cosmos.</p><p>Over 10 years, it will document astronomical phenomena ranging from moving objects in the solar system to distant supernovae and send out millions of astronomical alerts nightly to the global scientific community. Rubin Observatory, from the development of the world’s largest digital camera at SLAC to our partnership with the National Science Foundation and Chile, is a remarkable example of that.</p><p>The inauguration marks the beginning of an extraordinary scientific endeavor, one that promises to advance our understanding of the universe and inspire generations of scientific discovery. Researchers are using Rubin&#x27;s observations to study newly identified solar system objects and other changes in the sky.</p><p>Working alongside NASA’s Nancy Grace Roman Space Telescope and other surveys, the Rubin will help scientists investigate dark matter and dark energy, the evolution of the solar system and the Milky Way, and the ever-changing universe.</p><p class=\"art-source\"><a href=\"https://www.nsf.gov/news/nsf-doe-mark-inauguration-vera-c-rubin-observatory-chile\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
+    "body_pt": "<p>Rubin Observatory at its mountaintop site. The survey is now in full swing, repeatedly imaging the Southern Sky and building a deep, dynamic time-lapse record of the cosmos.</p><p>Over 10 years, it will document astronomical phenomena ranging from moving objects in the solar system to distant supernovae and send out millions of astronomical alerts nightly to the global scientific community. Rubin Observatory, from the development of the world’s largest digital camera at SLAC to our partnership with the National Science Foundation and Chile, is a remarkable example of that.</p><p>The inauguration marks the beginning of an extraordinary scientific endeavor, one that promises to advance our understanding of the universe and inspire generations of scientific discovery. Researchers are using Rubin&#x27;s observations to study newly identified solar system objects and other changes in the sky.</p><p>Working alongside NASA’s Nancy Grace Roman Space Telescope and other surveys, the Rubin will help scientists investigate dark matter and dark energy, the evolution of the solar system and the Milky Way, and the ever-changing universe.</p><p class=\"art-source\"><a href=\"https://www.nsf.gov/news/nsf-doe-mark-inauguration-vera-c-rubin-observatory-chile\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
+    "body_en": "<p>The U. S. Department of Energy and the U. S. National Science Foundation today announced the official inauguration of the NSF, DOE Vera C. Rubin Observatory at its mountaintop site. The institutional report frames the development in practical terms and ties it to the broader mission or observing effort.</p><p>It is relevant because astronomy does not advance on single detections. The field builds confidence by accumulating independent observations across different wavelengths, instruments and epochs until isolated signals become defensible conclusions. What looks convincing in one dataset can dissolve when a second instrument looks at the same target, and what looks marginal can solidify when follow-up campaigns confirm the original reading. The current standard requires that a result survive this triangulation before the community treats it as settled. The survey is now in full swing, repeatedly imaging the Southern Sky and building a deep, dynamic time-lapse record of the cosmos. Over 10 years, it will document astronomical phenomena ranging from moving objects in the solar system to distant supernovae and send out millions of astronomical alerts nightly.</p><p>Rubin Observatory, from the development of the world’s largest digital camera at SLAC to our partnership with the National Science Foundation and Chile, is a remarkable example of. The inauguration marks the beginning of an extraordinary scientific endeavor, one that promises to advance our understanding of the universe and inspire generations of scientific.</p><p>Researchers are using Rubin&#x27;s observations to study newly identified solar system objects and other changes in the sky. Working alongside NASA’s Nancy Grace Roman Space Telescope and other surveys, the Rubin will help scientists investigate dark matter and dark energy, the evolution of the solar.</p><p>To learn more about Rubin Observatory, download educational resources for teachers and students, and find out how you can get involved as a citizen scientist, visit the NSF-DOE. Rubin Observatory at its mountaintop site in Chile, marking a major milestone in international scientific collaboration and the observatory’s decade-long survey of the Southern.</p><p>What gives the story weight is not just the object itself, but the way the measurement trims the range of plausible physical explanations. Astronomy has accumulated enough cases to know that the most interesting results are rarely the ones that confirm expectations cleanly; they are the ones that confirm some expectations while complicating others, or that open a parameter space that previous instruments could not reach. The scientific community evaluates these contributions by asking whether the new data constrain a model in a way that older data could not, and whether those constraints survive systematic review.</p><p>NSF, DOE Rubin Observatory is jointly funded by NSF and DOE’s Office of Science.</p><p>Because the account originates with NSF News, it functions best as a primary institutional report that is close to the data and operations, not as independent scientific validation. Institutional communications are produced by organizations with legitimate interests in presenting their work in a favorable light, which does not make them unreliable but does make them partial. Details that complicate the narrative, including instrument limitations, unexpected failures and results below projections, tend to be minimized relative to progress messages. Technical documentation and peer-reviewed publications, where they exist, provide the complementary layer that institutional releases cannot substitute.</p><p>The next step is to see whether other instruments and other wavelengths tell the same story. Campaigns with JWST, the VLT, the forthcoming Extremely Large Telescopes and radio arrays will provide the spectral coverage and spatial resolution needed to move from detection to physical characterization. The timeline for that kind of confirmation is typically measured in years, not months, which is worth keeping in mind when reading the current result.</p><p class=\"art-source\"><a href=\"https://www.nsf.gov/news/nsf-doe-mark-inauguration-vera-c-rubin-observatory-chile\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
+    "highlights": [
+      "Em foco: The U. S. Department of Energy and the U. S. National Science Foundation today announced the official inauguration of the NSF, DOE Vera C",
+      "Detalhe: Ponto central: The U. S. Department of Energy and the U. S",
+      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+    ],
+    "highlights_pt": [
+      "Em foco: The U. S. Department of Energy and the U. S. National Science Foundation today announced the official inauguration of the NSF, DOE Vera C",
+      "Detalhe: Ponto central: The U. S. Department of Energy and the U. S",
+      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+    ],
+    "highlights_en": [
+      "Focus: The U. S. Department of Energy and the U. S. National Science Foundation today announced the official inauguration of the NSF, DOE Vera C",
+      "Detail: Core point: The U. S. Department of Energy and the U. S",
+      "Editorial reading: institutional release, useful as a primary source but not independent validation."
+    ],
+    "date": "11 dez 2026",
+    "date_pt": "11 dez 2026",
+    "date_en": "11 Dec 2026",
+    "time": "19h01",
+    "time_pt": "19h01",
+    "time_en": "19: 01 UTC",
+    "read": "4 min de leitura",
+    "read_pt": "4 min de leitura",
+    "read_en": "4 min read",
+    "publishedIso": "2026-12-11T19:01:11+00:00",
+    "lastModifiedIso": "2026-12-12T08:00:46+00:00",
+    "source": "NSF News",
+    "sourceDomain": "www. nsf. gov",
+    "sourceType": "agency",
+    "sourceTypeLabel": "Fonte institucional",
+    "sourceTypeLabel_pt": "Fonte institucional",
+    "sourceTypeLabel_en": "Institutional source",
+    "sourceNote": "Fonte primária institucional. Boa para anúncio inicial e contexto operacional, mas não substitui validação independente.",
+    "sourceNote_pt": "Fonte primária institucional. Boa para anúncio inicial e contexto operacional, mas não substitui validação independente.",
+    "sourceNote_en": "Primary institutional source. Useful for first disclosure and operational context, but not a substitute for independent validation.",
+    "evidenceKey": "institutional_update",
+    "evidenceLabel": "Atualização institucional",
+    "evidenceLabel_pt": "Atualização institucional",
+    "evidenceLabel_en": "Institutional update",
+    "editorialBand": "flagship",
+    "editorialBandLabel": "Prioridade máxima",
+    "editorialBandLabel_pt": "Prioridade máxima",
+    "editorialBandLabel_en": "Top priority",
+    "keywords": [
+      "Astronomia",
+      "NSF News",
+      "Cosmos Week",
+      "NSF and DOE mark inauguration of Vera C. Rubin Observatory in Chile"
+    ],
+    "keywords_pt": [
+      "Astronomia",
+      "NSF News",
+      "Cosmos Week",
+      "NSF and DOE mark inauguration of Vera C. Rubin Observatory in Chile"
+    ],
+    "keywords_en": [
+      "Astronomia",
+      "NSF News",
+      "Cosmos Week",
+      "NSF and DOE mark inauguration of Vera C. Rubin Observatory in Chile"
+    ],
+    "srcUrl": "https://www.nsf.gov/news/nsf-doe-mark-inauguration-vera-c-rubin-observatory-chile",
+    "realUrl": "https://www.cosmosweek.com/?article=nsf-and-doe-mark-inauguration-of-vera-c-rubin-observatory-in-chile",
+    "realUrl_pt": "https://www.cosmosweek.com/?article=nsf-and-doe-mark-inauguration-of-vera-c-rubin-observatory-in-chile",
+    "realUrl_en": "https://www.cosmosweek.com/?article=nsf-and-doe-mark-inauguration-of-vera-c-rubin-observatory-in-chile&lang=en",
+    "shareUrl": "https://www.cosmosweek.com/noticia/nsf-and-doe-mark-inauguration-of-vera-c-rubin-observatory-in-chile/",
+    "shareUrl_pt": "https://www.cosmosweek.com/noticia/nsf-and-doe-mark-inauguration-of-vera-c-rubin-observatory-in-chile/",
+    "shareUrl_en": "https://www.cosmosweek.com/en/news/nsf-and-doe-mark-inauguration-of-vera-c-rubin-observatory-in-chile/",
+    "canonicalUrl": "https://www.cosmosweek.com/noticia/nsf-and-doe-mark-inauguration-of-vera-c-rubin-observatory-in-chile/",
+    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/nsf-and-doe-mark-inauguration-of-vera-c-rubin-observatory-in-chile/",
+    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/nsf-and-doe-mark-inauguration-of-vera-c-rubin-observatory-in-chile/",
+    "defaultLanguage": "pt-BR",
+    "availableLanguages": [
+      "pt-BR",
+      "en-US"
+    ],
+    "featured": false,
+    "trending": true,
+    "isPreprint": false,
+    "geminiReviewed": false,
+    "geminiModel": "gemini-2.5-flash",
+    "reviewStatus": "fallback",
+    "reviewProvider": "gemini",
+    "score": 96,
+    "scoreBreakdown": {
+      "source": 91,
+      "evidence": 92,
+      "relevance": 84,
+      "accessibility": 60,
+      "novelty": 55
+    },
+    "imageAlt": "NSF and DOE mark inauguration of Vera C. Rubin Observatory in Chile",
+    "imageAlt_pt": "NSF and DOE mark inauguration of Vera C. Rubin Observatory in Chile",
+    "imageAlt_en": "NSF and DOE mark inauguration of Vera C. Rubin Observatory in Chile",
+    "coverageKind": "agency",
+    "coverageKindLabel": "Fonte institucional",
+    "coverageKindLabel_pt": "Fonte institucional",
+    "coverageKindLabel_en": "Institutional source",
+    "storyKind": "science"
+  },
+  {
+    "id": 2,
+    "slug": "a-huge-week-for-space",
+    "cat": "Astronomia",
+    "catCls": "astronomia",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/PIA12233-LROC-ShackletonCrater-SouthPoleMoon.jpg/1280px-PIA12233-LROC-ShackletonCrater-SouthPoleMoon.jpg",
+    "inline_images": [],
+    "video": null,
+    "audio": null,
+    "title": "A huge week for space",
+    "title_pt": "A huge week for space",
+    "title_en": "A huge week for space",
+    "sub": "Roman’s first images, a NASA Authorization Act, the end of Mars Odyssey, and Tianwen-2 samples a quasi-moon.",
+    "sub_pt": "Roman’s first images, a NASA Authorization Act, the end of Mars Odyssey, and Tianwen-2 samples a quasi-moon.",
+    "sub_en": "Roman’s first images, a NASA Authorization Act, the end of Mars Odyssey, and Tianwen-2 samples a quasi-moon.",
+    "excerpt": "Roman’s first images, a NASA Authorization Act, the end of Mars Odyssey, and Tianwen-2 samples a quasi-moon.",
+    "excerpt_pt": "Roman’s first images, a NASA Authorization Act, the end of Mars Odyssey, and Tianwen-2 samples a quasi-moon.",
+    "excerpt_en": "Roman’s first images, a NASA Authorization Act, the end of Mars Odyssey, and Tianwen-2 samples a quasi-moon.",
+    "body": "<p>Roman’s first images, a NASA Authorization Act, the end of Mars Odyssey, and Tianwen-2 samples a quasi-moon. At certain wavelengths, Roman can take images just as sharp as Hubble’s but capture 100 times more of the sky in a single shot.</p><p>A storied Mars orbiter has ended its mission. NASA sent its 2001 Mars Odyssey spacecraft an end-of-mission command sequence on Dec.</p><p>It spent 25 years exploring Mars, including creating the first global map of chemical elements and minerals, and helped confirm Mars has ice beneath its surface. A new bill would raise NASA’s recommended budget, keep flagship science moving forward, and provide a clear, bipartisan direction for NASA that protects its workforce.</p><p>It’s called the NASA Authorization Act of 2026, and though leaders in the House and Senate have agreed on its text, the bill needs to be presented on the floor of Congress before Dec. On last week’s Planetary Radio: Space Policy Edition, former NASA Administrator Jim Bridenstine joins host Casey Dreier to talk about building support for the Artemis program.</p><p>This week on Planetary Radio, join host Sara Al-Ahmed for a conversation with Paul Sutter, a cosmologist and science communicator, on the human side of sharing science with others. In January, over 100 people will become legislators in Congress for the first time.</p><p>By signing our new petition to them, you can help make it clear just how important it is that we keep exploring by protecting, restoring, and expanding space science in the United States.</p><p class=\"art-source\"><a href=\"https://www.planetary.org/the-downlink/a-huge-week-for-space\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
+    "body_pt": "<p>Roman’s first images, a NASA Authorization Act, the end of Mars Odyssey, and Tianwen-2 samples a quasi-moon. At certain wavelengths, Roman can take images just as sharp as Hubble’s but capture 100 times more of the sky in a single shot.</p><p>A storied Mars orbiter has ended its mission. NASA sent its 2001 Mars Odyssey spacecraft an end-of-mission command sequence on Dec.</p><p>It spent 25 years exploring Mars, including creating the first global map of chemical elements and minerals, and helped confirm Mars has ice beneath its surface. A new bill would raise NASA’s recommended budget, keep flagship science moving forward, and provide a clear, bipartisan direction for NASA that protects its workforce.</p><p>It’s called the NASA Authorization Act of 2026, and though leaders in the House and Senate have agreed on its text, the bill needs to be presented on the floor of Congress before Dec. On last week’s Planetary Radio: Space Policy Edition, former NASA Administrator Jim Bridenstine joins host Casey Dreier to talk about building support for the Artemis program.</p><p>This week on Planetary Radio, join host Sara Al-Ahmed for a conversation with Paul Sutter, a cosmologist and science communicator, on the human side of sharing science with others. In January, over 100 people will become legislators in Congress for the first time.</p><p>By signing our new petition to them, you can help make it clear just how important it is that we keep exploring by protecting, restoring, and expanding space science in the United States.</p><p class=\"art-source\"><a href=\"https://www.planetary.org/the-downlink/a-huge-week-for-space\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
+    "body_en": "<p>Roman’s first images, a NASA Authorization Act, the end of Mars Odyssey, and Tianwen-2 samples a quasi-moon. The science-journalism coverage adds useful context, while the strongest evidential footing still comes from the underlying data, papers or institutional documentation.</p><p>It matters because astronomy does not advance on single detections. The field builds confidence by accumulating independent observations across different wavelengths, instruments and epochs until isolated signals become defensible conclusions. What looks convincing in one dataset can dissolve when a second instrument looks at the same target, and what looks marginal can solidify when follow-up campaigns confirm the original reading. The current standard requires that a result survive this triangulation before the community treats it as settled. At certain wavelengths, Roman can take images just as sharp as Hubble’s but capture 100 times more of the sky in a single shot. A storied Mars orbiter has ended its mission.</p><p>NASA sent its 2001 Mars Odyssey spacecraft an end-of-mission command sequence on Dec. It spent 25 years exploring Mars, including creating the first global map of chemical elements and minerals, and helped confirm Mars has ice beneath its surface.</p><p>A new bill would raise NASA’s recommended budget, keep flagship science moving forward, and provide a clear, bipartisan direction for NASA that protects its workforce. It’s called the NASA Authorization Act of 2026, and though leaders in the House and Senate have agreed on its text, the bill needs to be presented on the floor of Congress before.</p><p>On last week’s Planetary Radio: Space Policy Edition, former NASA Administrator Jim Bridenstine joins host Casey Dreier to talk about building support for the Artemis program. This week on Planetary Radio, join host Sara Al-Ahmed for a conversation with Paul Sutter, a cosmologist and science communicator, on the human side of sharing science with others.</p><p>What gives the story weight is not just the object itself, but the way the measurement trims the range of plausible physical explanations. Astronomy has accumulated enough cases to know that the most interesting results are rarely the ones that confirm expectations cleanly; they are the ones that confirm some expectations while complicating others, or that open a parameter space that previous instruments could not reach. The scientific community evaluates these contributions by asking whether the new data constrain a model in a way that older data could not, and whether those constraints survive systematic review.</p><p>In January, over 100 people will become legislators in Congress for the first time. By signing our new petition to them, you can help make it clear just how important it is that we keep exploring by protecting, restoring, and expanding space science in the United.</p><p>Because this item comes through The Planetary Society as science journalism, it should be treated as contextual reporting rather than primary evidence. Good science reporting can identify why a result matters, connect it to the wider literature and make technical work readable, but the decisive evidence remains in the original paper, dataset, mission release or technical record. That distinction is especially important when a story is later repeated by aggregators, because repetition increases visibility, not evidential strength.</p><p>The next step is to see whether other instruments and other wavelengths tell the same story. Campaigns with JWST, the VLT, the forthcoming Extremely Large Telescopes and radio arrays will provide the spectral coverage and spatial resolution needed to move from detection to physical characterization. The timeline for that kind of confirmation is typically measured in years, not months, which is worth keeping in mind when reading the current result.</p><p class=\"art-source\"><a href=\"https://www.planetary.org/the-downlink/a-huge-week-for-space\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
+    "highlights": [
+      "Em foco: Roman’s first images, a NASA Authorization Act, the end of Mars Odyssey, and Tianwen-2 samples a quasi-moon",
+      "Detalhe: Cobertura jornalística: verificar documentação técnica primária",
+      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+    ],
+    "highlights_pt": [
+      "Em foco: Roman’s first images, a NASA Authorization Act, the end of Mars Odyssey, and Tianwen-2 samples a quasi-moon",
+      "Detalhe: Cobertura jornalística: verificar documentação técnica primária",
+      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+    ],
+    "highlights_en": [
+      "Focus: Roman’s first images, a NASA Authorization Act, the end of Mars Odyssey, and Tianwen-2 samples a quasi-moon",
+      "Detail: Science reporting: verify primary technical documentation",
+      "Editorial reading: science reporting; whenever possible, verify the cited primary source."
+    ],
+    "date": "11 dez 2026",
+    "date_pt": "11 dez 2026",
+    "date_en": "11 Dec 2026",
+    "time": "15h30",
+    "time_pt": "15h30",
+    "time_en": "15: 30 UTC",
+    "read": "4 min de leitura",
+    "read_pt": "4 min de leitura",
+    "read_en": "4 min read",
+    "publishedIso": "2026-12-11T15:30:00+00:00",
+    "lastModifiedIso": "2026-12-12T08:00:46+00:00",
+    "source": "The Planetary Society",
+    "sourceDomain": "www. planetary. org",
+    "sourceType": "news",
+    "sourceTypeLabel": "Jornalismo científico",
+    "sourceTypeLabel_pt": "Jornalismo científico",
+    "sourceTypeLabel_en": "Science journalism",
+    "sourceNote": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
+    "sourceNote_pt": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
+    "sourceNote_en": "Science journalism coverage. When possible, verify the cited paper, technical release or primary source.",
+    "evidenceKey": "journalistic",
+    "evidenceLabel": "Cobertura jornalística",
+    "evidenceLabel_pt": "Cobertura jornalística",
+    "evidenceLabel_en": "Journalistic coverage",
+    "editorialBand": "high",
+    "editorialBandLabel": "Alta prioridade",
+    "editorialBandLabel_pt": "Alta prioridade",
+    "editorialBandLabel_en": "High priority",
+    "keywords": [
+      "Astronomia",
+      "The Planetary Society",
+      "Cosmos Week",
+      "A huge week for space"
+    ],
+    "keywords_pt": [
+      "Astronomia",
+      "The Planetary Society",
+      "Cosmos Week",
+      "A huge week for space"
+    ],
+    "keywords_en": [
+      "Astronomia",
+      "The Planetary Society",
+      "Cosmos Week",
+      "A huge week for space"
+    ],
+    "srcUrl": "https://www.planetary.org/the-downlink/a-huge-week-for-space",
+    "realUrl": "https://www.cosmosweek.com/?article=a-huge-week-for-space",
+    "realUrl_pt": "https://www.cosmosweek.com/?article=a-huge-week-for-space",
+    "realUrl_en": "https://www.cosmosweek.com/?article=a-huge-week-for-space&lang=en",
+    "shareUrl": "https://www.cosmosweek.com/noticia/a-huge-week-for-space/",
+    "shareUrl_pt": "https://www.cosmosweek.com/noticia/a-huge-week-for-space/",
+    "shareUrl_en": "https://www.cosmosweek.com/en/news/a-huge-week-for-space/",
+    "canonicalUrl": "https://www.cosmosweek.com/noticia/a-huge-week-for-space/",
+    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/a-huge-week-for-space/",
+    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/a-huge-week-for-space/",
+    "defaultLanguage": "pt-BR",
+    "availableLanguages": [
+      "pt-BR",
+      "en-US"
+    ],
+    "featured": false,
+    "trending": false,
+    "isPreprint": false,
+    "geminiReviewed": false,
+    "geminiModel": "gemini-2.5-flash",
+    "reviewStatus": "fallback",
+    "reviewProvider": "gemini",
+    "score": 90,
+    "scoreBreakdown": {
+      "source": 83,
+      "evidence": 54,
+      "relevance": 88,
+      "accessibility": 60,
+      "novelty": 55
+    },
+    "imageAlt": "A huge week for space",
+    "imageAlt_pt": "A huge week for space",
+    "imageAlt_en": "A huge week for space",
+    "coverageKind": "news",
+    "coverageKindLabel": "Jornalismo científico",
+    "coverageKindLabel_pt": "Jornalismo científico",
+    "coverageKindLabel_en": "Science journalism",
+    "storyKind": "science"
+  },
+  {
+    "id": 3,
     "slug": "novel-constraints-on-dark-matter-decays-using-comap-line-intensity-mapping",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -125,7 +413,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 2,
+    "id": 4,
     "slug": "the-86-ghz-ring-like-structure-in-m87-across-six-years-of-global-millimeter-vlbi-observations",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -248,7 +536,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 3,
+    "id": 5,
     "slug": "gas-found-in-youngest-dead-galaxy-deepens-cosmic-mystery",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -428,7 +716,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 4,
+    "id": 6,
     "slug": "a-wet-turnaround-for-the-four-corners",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -522,19 +810,19 @@ window.postsData = [
     "body_pt": "<p>Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest. NASA Earthdata (2024, October 22) Mapping Water Availability over North America.</p><p>NASA Earth Observatory (2026, November 11) Water Surges into Navajo Reservoir. NASA Earth Observatory (2012, September 12) The Gravity of Water.</p><p>About 30% of the area of those four Southwestern states (Arizona, Utah, Colorado, and New Mexico) faced extreme or exceptional drought at the time, the two most intense categories on the Drought Monitor scale. The maps above depict wetness percentile, how the amount of shallow groundwater compares with the long-term record (1948, 2014)—in early September (left) and early December (right).</p><p>The maps are based on a land surface model and data assimilation system developed by scientists at NASA’s Goddard Space Flight Center. The model incorporates water storage observations from the GRACE (Gravity Recovery and Climate Experiment) mission, which operated from 2002 to 2017, and its successor, GRACE-FO (GRACE Follow-On), which has collected data since 2018.</p><p>It combines these observations with long-term meteorological data, precipitation, temperature, and solar radiation from ground- and space-based sources, to produce a continuous record of soil moisture and groundwater dating back to 1948. What we’re seeing depicted in these maps is the model’s estimate of how much of all that September, October, and November rain filtered down below 2 meters,” explained Benjamin Zaitchik, a hydrologist at Johns Hopkins University and one of the scientists who helped develop the.</p><p>NASA Earth Observatory images by Michala Garrison, using GRACE-FO data from The National Drought Mitigation Center at the University of Nebraska-Lincoln.</p><p class=\"art-source\"><a href=\"https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
     "body_en": "<p>Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest. The institutional report frames the development in practical terms and ties it to the broader mission or observing effort.</p><p>It is relevant because astronomy does not advance on single detections. The field builds confidence by accumulating independent observations across different wavelengths, instruments and epochs until isolated signals become defensible conclusions. What looks convincing in one dataset can dissolve when a second instrument looks at the same target, and what looks marginal can solidify when follow-up campaigns confirm the original reading. The current standard requires that a result survive this triangulation before the community treats it as settled. NASA Earthdata (2024, October 22) Mapping Water Availability over North America. NASA Earth Observatory (2026, November 11) Water Surges into Navajo Reservoir.</p><p>NASA Earth Observatory (2012, September 12) The Gravity of Water. About 30% of the area of those four Southwestern states (Arizona, Utah, Colorado, and New Mexico) faced extreme or exceptional drought at the time, the two most intense categories.</p><p>The maps above depict wetness percentile, how the amount of shallow groundwater compares with the long-term record (1948, 2014)—in early September (left) and early December. The maps are based on a land surface model and data assimilation system developed by scientists at NASA’s Goddard Space Flight Center.</p><p>The model incorporates water storage observations from the GRACE (Gravity Recovery and Climate Experiment) mission, which operated from 2002 to 2017, and its successor, GRACE-FO. It combines these observations with long-term meteorological data, precipitation, temperature, and solar radiation from ground- and space-based sources, to produce a continuous.</p><p>What gives the story weight is not just the object itself, but the way the measurement trims the range of plausible physical explanations. Astronomy has accumulated enough cases to know that the most interesting results are rarely the ones that confirm expectations cleanly; they are the ones that confirm some expectations while complicating others, or that open a parameter space that previous instruments could not reach. The scientific community evaluates these contributions by asking whether the new data constrain a model in a way that older data could not, and whether those constraints survive systematic review.</p><p>What we’re seeing depicted in these maps is the model’s estimate of how much of all that September, October, and November rain filtered down below 2 meters,” explained Benjamin. NASA Earth Observatory images by Michala Garrison, using GRACE-FO data from The National Drought Mitigation Center at the University of Nebraska-Lincoln.</p><p>Because the account originates with NASA News Releases, it functions best as a primary institutional report that is close to the data and operations, not as independent scientific validation. Institutional communications are produced by organizations with legitimate interests in presenting their work in a favorable light, which does not make them unreliable but does make them partial. Details that complicate the narrative, including instrument limitations, unexpected failures and results below projections, tend to be minimized relative to progress messages. Technical documentation and peer-reviewed publications, where they exist, provide the complementary layer that institutional releases cannot substitute.</p><p>The next step is to see whether other instruments and other wavelengths tell the same story. Campaigns with JWST, the VLT, the forthcoming Extremely Large Telescopes and radio arrays will provide the spectral coverage and spatial resolution needed to move from detection to physical characterization. The timeline for that kind of confirmation is typically measured in years, not months, which is worth keeping in mind when reading the current result.</p><p class=\"art-source\"><a href=\"https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest",
-      "Detalhe: Origem institucional: distinguir anúncio de evidência",
-      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+      "Ponto central: Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
+      "Dado-chave: Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest",
+      "Origem institucional: distinguir anúncio de evidência."
     ],
     "highlights_pt": [
-      "Em foco: Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest",
-      "Detalhe: Origem institucional: distinguir anúncio de evidência",
-      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+      "Ponto central: Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
+      "Dado-chave: Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest",
+      "Origem institucional: distinguir anúncio de evidência."
     ],
     "highlights_en": [
-      "Focus: Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest",
-      "Detail: Institutional origin: separate announcement from evidence",
-      "Editorial reading: institutional release, useful as a primary source but not independent validation."
+      "Core point: Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
+      "Key detail: Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest",
+      "Institutional origin: separate announcement from evidence."
     ],
     "date": "10 dez 2026",
     "date_pt": "10 dez 2026",
@@ -622,7 +910,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 5,
+    "id": 7,
     "slug": "nasa-upgrades-weather-models-for-weeks-months-ahead",
     "cat": "Ciências da Terra",
     "catCls": "terra",
@@ -718,7 +1006,7 @@ window.postsData = [
     ],
     "highlights_en": [
       "Core point: NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather.",
-      "Key detail: NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather",
+      "Key detail: NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather.",
       "Institutional origin: separate announcement from evidence."
     ],
     "date": "09 dez 2026",
@@ -807,7 +1095,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 6,
+    "id": 8,
     "slug": "nasa-s-chandra-confirms-record-breaking-black-hole-pair",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -894,7 +1182,7 @@ window.postsData = [
     ],
     "highlights_en": [
       "Core point: Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray.",
-      "Key detail: Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray",
+      "Key detail: Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray.",
       "Institutional origin: separate announcement from evidence."
     ],
     "date": "09 dez 2026",
@@ -983,7 +1271,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 7,
+    "id": 9,
     "slug": "nasa-s-europa-clipper-snaps-earth-images-on-way-to-jupiter-s-icy-moon",
     "cat": "Ciências da Terra",
     "catCls": "terra",
@@ -1042,17 +1330,17 @@ window.postsData = [
     "body_en": "<p>NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec. 3, using our home planet’s gravity for a boost on its way to the Jupiter system. The institutional report frames the development in practical terms and ties it to the broader mission or observing effort.</p><p>The significance lies in Earth science becomes stronger when local observations can be placed inside a broader physical pattern that spans time and geography. The planet operates as a coupled system in which atmospheric, oceanic, cryospheric and solid-Earth processes interact across timescales from days to millions of years. A measurement that captures one variable at one location and one moment has limited interpretive value until it is embedded in the longer series and wider spatial coverage that allow natural variability to be separated from forced change. The spacecraft will conduct dozens of flybys of Jupiter’s moon Europa after entering orbit around the giant planet in April 2030, using its suite of. 5 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) During Europa Clipper’s Earth gravity assist on Dec.</p><p>818-354-8307 matthew. j. segal@jpl. nasa. gov Written by Kristy Hutchings 2026-094 Share Details Last Updated Dec 09, 2026 Related Terms Europa Clipper Europa Jet Propulsion. 3, using our home planet’s gravity for a boost on its way to the Jupiter Article Contents Taking Earth&#x27;s temperature Crescent Earth More about Europa Clipper During Europa.</p><p>The spacecraft will conduct dozens of flybys of Jupiter’s moon Europa after entering orbit around the giant planet in April 2030, using its suite of science instruments to. The instrument took overlapping images during each slow scan, and the team combined individual results from the final highest-resolution scan to produce this infrared image of.</p><p>The continents aren’t visible at this wavelength because the atmosphere blocks the radiation from Earth’s surface. The resulting view from Europa Clipper reveals crescent Earth’s limb lit up by the Sun.</p><p>The broader interest lies in linking the observation to climatic, geophysical or environmental dynamics that extend well beyond the immediate event or location. Earth science is unusual in that its most important questions operate on timescales that no single research career can observe directly, making the archival record, whether in ice, sediment, rock or satellite data, as important as any new measurement. Results that can be embedded in that record, and that either confirm or challenge the patterns it reveals, carry disproportionate scientific weight.</p><p>Europa Clipper was also spotted by its own mission team, who captured images of the spacecraft about 36 hours after it flew past Earth using the Wafer-Scale camera for Prime. This sequence showing NASA’s Europa Clipper streak across the night sky about 36 hours after its Dec.</p><p>Because the account originates with NASA News Releases, it functions best as a primary institutional report that is close to the data and operations, not as independent scientific validation. Institutional communications are produced by organizations with legitimate interests in presenting their work in a favorable light, which does not make them unreliable but does make them partial. Details that complicate the narrative, including instrument limitations, unexpected failures and results below projections, tend to be minimized relative to progress messages. Technical documentation and peer-reviewed publications, where they exist, provide the complementary layer that institutional releases cannot substitute.</p><p>The next step is to place the result inside longer time series and to compare it with independent instruments and independent sites. Earth system observations gain most of their interpretive power from network density and temporal depth, not from any single measurement however precise. Model simulations that assimilate the new data will help clarify whether the observation fits comfortably within known natural variability or represents a shift that existing models do not reproduce.</p><p class=\"art-source\"><a href=\"https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Ponto central: O Europa Clipper da NASA capturou imagens da Terra enquanto a espaçonave passava em 3 de dezembro, usando a gravidade do nosso planeta natal para.",
-      "Dado-chave: O Europa Clipper da NASA capturou imagens da Terra enquanto a espaçonave passava em 3 de dezembro, usando a gravidade do nosso planeta natal para",
+      "Dado-chave: O Europa Clipper da NASA capturou imagens da Terra enquanto a espaçonave passava em 3 de dezembro, usando a gravidade do nosso planeta natal.",
       "Origem institucional: distinguir anúncio de evidência."
     ],
     "highlights_pt": [
       "Ponto central: O Europa Clipper da NASA capturou imagens da Terra enquanto a espaçonave passava em 3 de dezembro, usando a gravidade do nosso planeta natal para.",
-      "Dado-chave: O Europa Clipper da NASA capturou imagens da Terra enquanto a espaçonave passava em 3 de dezembro, usando a gravidade do nosso planeta natal para",
+      "Dado-chave: O Europa Clipper da NASA capturou imagens da Terra enquanto a espaçonave passava em 3 de dezembro, usando a gravidade do nosso planeta natal.",
       "Origem institucional: distinguir anúncio de evidência."
     ],
     "highlights_en": [
       "Core point: NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec.",
-      "Key detail: NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec",
+      "Key detail: NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec.",
       "Institutional origin: separate announcement from evidence."
     ],
     "date": "09 dez 2026",
@@ -1141,7 +1429,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 8,
+    "id": 10,
     "slug": "cora-a-solar-system-shadow-tracker",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1329,7 +1617,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 9,
+    "id": 11,
     "slug": "nuclear-x-ray-balmer-coupling-and-parsec-scale-radio-decoupling-in-local-little-red-dot-analogs",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -1351,12 +1639,12 @@ window.postsData = [
     "body_en": "<p>Little red dots discovered by the James Webb Space Telescope may trace early black hole growth shrouded by dense gas, yet most remain undetected in X-rays and radio. The new analysis still awaits peer review, but it already lays out the central claim clearly.</p><p>The significance lies in cosmology operates at the edge of what current instruments can measure, where systematic errors and model assumptions are never trivial. Small discrepancies between independent measurements have historically pointed toward missing physics rather than simple calibration errors, and the ongoing tension in the Hubble constant is a live example of how a persistent disagreement between methods can reshape the theoretical landscape. Each new dataset that approaches this territory with independent systematics adds real information to a problem that has resisted easy resolution for more than a decade. Little red dots (LRDs) discovered by the James Webb Space Telescope may trace early black hole growth shrouded by dense gas, yet most remain undetected in X-rays and radio. Using 44 local analogs, nine with pointed X-ray observations, we probe nuclear gas and outflows from the $10^{-5}$ pc corona and $10^{-2}$ pc broad-line region (BLR) to $&gt;1$ pc.</p><p>Radio efficiency shows no monotonic trend with Balmer diagnostics or X-ray weakness. Instead, the moderately obscured, X-ray-weak J0923+4157 and J1200+3312 are the most radio-efficient of eight detections, consistent with compact free--free absorption.</p><p>Their rest-frame 190 MHz emitters exceed 1 pc in radius, persist for decades in J0923+4157, and carry minimum leptonic energies of $(1\\text{--}7)\\times 10^{51}$ erg, comparable to. These sizes, lifetimes, and energies require either non-spherical or patchy covering (leaving an escape path away from the X-ray sight line), or continual rebuilding of a closed.</p><p>Radio-undetected analogs remain compatible with envelope confinement. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy.</p><p>The relevance goes beyond one dataset because even small shifts in measured parameters can matter when the field is testing the limits of the standard cosmological model. The Lambda-CDM framework describes the observable universe with remarkable economy, but its success rests on two components, dark matter and dark energy, whose physical nature remains entirely unknown. Any credible measurement that tightens or loosens the constraints on those components moves the entire theoretical enterprise forward, regardless of whether the immediate result looks dramatic on its own terms.</p><p>ArXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv&#x27;s community.</p><p>Because this is still a preprint, the result should be read with genuine interest and proportionate caution. Peer review is not a guarantee of correctness, but it is a process that forces authors to respond to technical criticism from specialists who have no stake in a particular outcome. Preprints that survive that process, often with substantive revisions, emerge with a stronger evidential base than the version that first appeared. Until that stage is complete, the responsible reading keeps uncertainty explicitly visible rather than treating the claims as established findings.</p><p>The next step is to see whether the effect survives when independent surveys, different calibration strategies and tighter control of systematic uncertainties enter the picture. Programmes such as Euclid, DESI and the Rubin Observatory will deliver datasets over the next several years that cover the same parameter space with largely independent methods. If the current signal persists through those tests, its theoretical implications will become impossible to set aside. Until peer review and independent follow-up address those open questions, skepticism is not a failure of appreciation for the work; it is part of how science decides what to keep.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.15003v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Ponto central: Pequenos pontos vermelhos descobertos pelo Telescópio Espacial James Webb podem traçar o crescimento inicial de um buraco negro envolto por gás.",
-      "Dado-chave: Pequenos pontos vermelhos descobertos pelo Telescópio Espacial James Webb podem traçar o crescimento inicial de um buraco negro envolto por gás",
+      "Dado-chave: Pequenos pontos vermelhos descobertos pelo Telescópio Espacial James Webb podem traçar o crescimento inicial de um buraco negro envolto por gás.",
       "Resultado ainda sem revisão por pares."
     ],
     "highlights_pt": [
       "Ponto central: Pequenos pontos vermelhos descobertos pelo Telescópio Espacial James Webb podem traçar o crescimento inicial de um buraco negro envolto por gás.",
-      "Dado-chave: Pequenos pontos vermelhos descobertos pelo Telescópio Espacial James Webb podem traçar o crescimento inicial de um buraco negro envolto por gás",
+      "Dado-chave: Pequenos pontos vermelhos descobertos pelo Telescópio Espacial James Webb podem traçar o crescimento inicial de um buraco negro envolto por gás.",
       "Resultado ainda sem revisão por pares."
     ],
     "highlights_en": [
@@ -1456,7 +1744,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 10,
+    "id": 12,
     "slug": "nsf-statement-on-advancing-the-thirty-meter-telescope-to-the-final-design-phase",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -1605,7 +1893,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 11,
+    "id": 13,
     "slug": "gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -1628,6 +1916,15 @@ window.postsData = [
         "caption": "",
         "caption_pt": "",
         "caption_en": ""
+      },
+      {
+        "src": "https://media.esa.int/global/public/common/misc/2026/12/403063/image-thumb__403063__frame_card/b@2x.e233539c.webp",
+        "caption": "",
+        "caption_pt": "",
+        "caption_en": "",
+        "alt": "",
+        "alt_pt": "",
+        "alt_en": ""
       }
     ],
     "video": null,
@@ -1751,201 +2048,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 12,
-    "slug": "hera-s-first-close-up-images-of-didymos-and-dimorphos",
-    "cat": "Astronomia",
-    "catCls": "astronomia",
-    "img": "https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x630_crop_center-center_82_none/didymos-and-dimorphos-with-crater.jpeg?mtime=1795631921",
-    "inline_images": [
-      {
-        "src": "https://planetary.s3.amazonaws.com/web/assets/pictures/_768x431_crop_center-center_82_line/868771/dimorphos-before-and-after-impact.jpg.webp",
-        "alt": "",
-        "alt_pt": "",
-        "alt_en": "",
-        "caption": "",
-        "caption_pt": "",
-        "caption_en": ""
-      },
-      {
-        "src": "https://planetary.s3.amazonaws.com/web/assets/pictures/_768x431_crop_center-center_82_line/868771/dimorphos-before-and-after-impact.jpg",
-        "alt": "Dimorphos antes e depois do impacto",
-        "alt_pt": "Dimorphos antes e depois do impacto",
-        "alt_en": "Dimorphos before and after impact",
-        "caption": "Dimorphos antes e depois do impacto",
-        "caption_pt": "Dimorphos antes e depois do impacto",
-        "caption_en": "Dimorphos before and after impact"
-      },
-      {
-        "src": "https://planetary.s3.amazonaws.com/web/assets/pictures/_360x417_crop_center-center_line/dimorphos-eclipsing-didymos.jpeg.webp",
-        "alt": "",
-        "alt_pt": "",
-        "alt_en": "",
-        "caption": "",
-        "caption_pt": "",
-        "caption_en": ""
-      },
-      {
-        "src": "https://planetary.s3.amazonaws.com/web/assets/pictures/_360x417_crop_center-center_line/dimorphos-eclipsing-didymos.jpeg",
-        "alt": "Dimorphos eclipsando Didymos",
-        "alt_pt": "Dimorphos eclipsando Didymos",
-        "alt_en": "Dimorphos eclipsing Didymos",
-        "caption": "Dimorphos eclipsando Didymos",
-        "caption_pt": "Dimorphos eclipsando Didymos",
-        "caption_en": "Dimorphos eclipsing Didymos"
-      },
-      {
-        "src": "https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x637_crop_center-center_82_line/868803/boulders-around-didymos.jpg.webp",
-        "alt": "",
-        "alt_pt": "",
-        "alt_en": "",
-        "caption": "",
-        "caption_pt": "",
-        "caption_en": ""
-      },
-      {
-        "src": "https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x637_crop_center-center_82_line/868803/boulders-around-didymos.jpg",
-        "alt": "Pedregulhos ao redor de Didymos",
-        "alt_pt": "Pedregulhos ao redor de Didymos",
-        "alt_en": "Boulders around Didymos",
-        "caption": "Pedregulhos ao redor de Didymos",
-        "caption_pt": "Pedregulhos ao redor de Didymos",
-        "caption_en": "Boulders around Didymos"
-      },
-      {
-        "src": "https://planetary.s3.amazonaws.com/web/assets/pictures/_768x768_crop_center-center_82_line/868774/didymos-and-dimorphos-with-crater.jpg",
-        "alt": "Didymos e Dimorphos com cratera",
-        "alt_pt": "Didymos e Dimorphos com cratera",
-        "alt_en": "Didymos and Dimorphos with crater",
-        "caption": "Didymos e Dimorphos com cratera",
-        "caption_pt": "Didymos e Dimorphos com cratera",
-        "caption_en": "Didymos and Dimorphos with crater"
-      },
-      {
-        "src": "https://planetary.s3.amazonaws.com/web/assets/pictures/_576x576_crop_center-center_82_line/863542/yardangs-from-curiosity.jpg",
-        "alt": "Yardangs de curiosidade",
-        "alt_pt": "Yardangs de curiosidade",
-        "alt_en": "Yardangs from curiosity",
-        "caption": "Yardangs de curiosidade",
-        "caption_pt": "Yardangs de curiosidade",
-        "caption_en": "Yardangs from curiosity"
-      }
-    ],
-    "video": null,
-    "audio": null,
-    "title": "As primeiras imagens em close de Didymos e Dimorphos de Hera",
-    "title_pt": "As primeiras imagens em close de Didymos e Dimorphos de Hera",
-    "title_en": "Hera's first close-up images of Didymos and Dimorphos",
-    "sub": "A Agência Espacial Europeia acaba de divulgar as primeiras imagens em close dos alvos da missão Double Asteroid Redirection Test da NASA.",
-    "sub_pt": "A Agência Espacial Europeia acaba de divulgar as primeiras imagens em close dos alvos da missão Double Asteroid Redirection Test da NASA.",
-    "sub_en": "The European Space Agency just released the first close-up images of the targets of NASA's Double Asteroid Redirection Test mission.",
-    "excerpt": "A Agência Espacial Europeia acaba de divulgar as primeiras imagens em close dos alvos da missão Double Asteroid Redirection Test da NASA.",
-    "excerpt_pt": "A Agência Espacial Europeia acaba de divulgar as primeiras imagens em close dos alvos da missão Double Asteroid Redirection Test da NASA.",
-    "excerpt_en": "The European Space Agency just released the first close-up images of the targets of NASA's Double Asteroid Redirection Test mission.",
-    "body": "<p>A Agência Espacial Europeia acaba de divulgar as primeiras imagens em close dos alvos da missão Double Asteroid Redirection Test da NASA. A Planetary Society é a maior e mais eficaz organização sem fins lucrativos que promove a exploração do espaço através da educação, defesa de direitos e projetos inovadores.</p><p>Escrito por Asa Stahl, PhD Public Outreach Astronomer, The Planetary Society 25 de novembro de 2026 A Agência Espacial Europeia acaba de lançar as primeiras imagens em close do asteróide Didymos e sua lua Dimorphos da espaçonave Hera, os alvos da missão Double Asteroid. Estas imagens em close mostram as consequências do impacto intencional do DART em Dimorphos, que foi um teste da técnica de deflexão do impactor cinético de asteroides.</p><p>Os resultados do Hera podem ajudar os cientistas a defender a Terra dos impactos de asteróides no futuro. Juntos, tornamos possíveis a exploração e as descobertas espaciais.</p><p>Por favor, faça sua doação hoje para manter esse trabalho forte em 2027 e além. Asa Stahl Astrônomo de divulgação pública da Sociedade Planetária Leia mais artigos de Asa Stahl.</p><p class=\"art-source\"><a href=\"https://www.planetary.org/articles/heras-first-close-up-images-of-didymos-and-dimorphos\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
-    "body_pt": "<p>A Agência Espacial Europeia acaba de divulgar as primeiras imagens em close dos alvos da missão Double Asteroid Redirection Test da NASA. A Planetary Society é a maior e mais eficaz organização sem fins lucrativos que promove a exploração do espaço através da educação, defesa de direitos e projetos inovadores.</p><p>Escrito por Asa Stahl, PhD Public Outreach Astronomer, The Planetary Society 25 de novembro de 2026 A Agência Espacial Europeia acaba de lançar as primeiras imagens em close do asteróide Didymos e sua lua Dimorphos da espaçonave Hera, os alvos da missão Double Asteroid. Estas imagens em close mostram as consequências do impacto intencional do DART em Dimorphos, que foi um teste da técnica de deflexão do impactor cinético de asteroides.</p><p>Os resultados do Hera podem ajudar os cientistas a defender a Terra dos impactos de asteróides no futuro. Juntos, tornamos possíveis a exploração e as descobertas espaciais.</p><p>Por favor, faça sua doação hoje para manter esse trabalho forte em 2027 e além. Asa Stahl Astrônomo de divulgação pública da Sociedade Planetária Leia mais artigos de Asa Stahl.</p><p class=\"art-source\"><a href=\"https://www.planetary.org/articles/heras-first-close-up-images-of-didymos-and-dimorphos\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
-    "body_en": "<p>The European Space Agency just released the first close-up images of the targets of NASA&#x27;s Double Asteroid Redirection Test mission. The science-journalism coverage adds useful context, while the strongest evidential footing still comes from the underlying data, papers or institutional documentation.</p><p>It is relevant because astronomy does not advance on single detections. The field builds confidence by accumulating independent observations across different wavelengths, instruments and epochs until isolated signals become defensible conclusions. What looks convincing in one dataset can dissolve when a second instrument looks at the same target, and what looks marginal can solidify when follow-up campaigns confirm the original reading. The current standard requires that a result survive this triangulation before the community treats it as settled. The Planetary Society is the largest and most effective nonprofit organization that promotes the exploration of space through education, advocacy, and innovative projects. Written by Asa Stahl, PhD Public Outreach Astronomer, The Planetary Society November 25, 2026 The European Space Agency has just released the Hera spacecraft&#x27;s first close-up.</p><p>These close-up views show the aftermath of DART&#x27;s intentional impact into Dimorphos, which was a test of the kinetic impactor asteroid deflection technique. The results from Hera could help scientists defend Earth from asteroid impacts in the future.</p><p>Together, we make space exploration and discoveries possible. Please make your gift today to keep that work going strong into 2027 and beyond.</p><p>Asa Stahl Public Outreach Astronomer for The Planetary Society Read more articles by Asa Stahl.</p><p>What gives the story weight is not just the object itself, but the way the measurement trims the range of plausible physical explanations. Astronomy has accumulated enough cases to know that the most interesting results are rarely the ones that confirm expectations cleanly; they are the ones that confirm some expectations while complicating others, or that open a parameter space that previous instruments could not reach. The scientific community evaluates these contributions by asking whether the new data constrain a model in a way that older data could not, and whether those constraints survive systematic review.</p><p>Because this item comes through The Planetary Society as science journalism, it should be treated as contextual reporting rather than primary evidence. Good science reporting can identify why a result matters, connect it to the wider literature and make technical work readable, but the decisive evidence remains in the original paper, dataset, mission release or technical record. That distinction is especially important when a story is later repeated by aggregators, because repetition increases visibility, not evidential strength.</p><p>The next step is to see whether other instruments and other wavelengths tell the same story. Campaigns with JWST, the VLT, the forthcoming Extremely Large Telescopes and radio arrays will provide the spectral coverage and spatial resolution needed to move from detection to physical characterization. The timeline for that kind of confirmation is typically measured in years, not months, which is worth keeping in mind when reading the current result.</p><p class=\"art-source\"><a href=\"https://www.planetary.org/articles/heras-first-close-up-images-of-didymos-and-dimorphos\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
-    "highlights": [
-      "Ponto central: A Agência Espacial Europeia acaba de divulgar as primeiras imagens em close dos alvos da missão Double Asteroid Redirection Test da NASA.",
-      "Dado-chave: A Agência Espacial Europeia acaba de divulgar as primeiras imagens em close dos alvos da missão Double Asteroid Redirection Test da NASA.",
-      "Cobertura jornalística: verificar documentação técnica primária."
-    ],
-    "highlights_pt": [
-      "Ponto central: A Agência Espacial Europeia acaba de divulgar as primeiras imagens em close dos alvos da missão Double Asteroid Redirection Test da NASA.",
-      "Dado-chave: A Agência Espacial Europeia acaba de divulgar as primeiras imagens em close dos alvos da missão Double Asteroid Redirection Test da NASA.",
-      "Cobertura jornalística: verificar documentação técnica primária."
-    ],
-    "highlights_en": [
-      "Core point: The European Space Agency just released the first close-up images of the targets of NASA's Double Asteroid Redirection Test mission.",
-      "Key detail: The European Space Agency just released the first close-up images of the targets of NASA's Double Asteroid Redirection Test mission.",
-      "Science reporting: verify primary technical documentation."
-    ],
-    "date": "25 nov 2026",
-    "date_pt": "25 nov 2026",
-    "date_en": "25 Nov 2026",
-    "time": "19h38",
-    "time_pt": "19h38",
-    "time_en": "19: 38 UTC",
-    "read": "4 min de leitura",
-    "read_pt": "4 min de leitura",
-    "read_en": "4 min read",
-    "publishedIso": "2026-11-25T19:38:00+00:00",
-    "lastModifiedIso": "2026-11-26T00:03:27+00:00",
-    "source": "The Planetary Society",
-    "sourceDomain": "www. planetary. org",
-    "sourceType": "news",
-    "sourceTypeLabel": "Jornalismo científico",
-    "sourceTypeLabel_pt": "Jornalismo científico",
-    "sourceTypeLabel_en": "Science journalism",
-    "sourceNote": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
-    "sourceNote_pt": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
-    "sourceNote_en": "Science journalism coverage. When possible, verify the cited paper, technical release or primary source.",
-    "evidenceKey": "journalistic",
-    "evidenceLabel": "Cobertura jornalística",
-    "evidenceLabel_pt": "Cobertura jornalística",
-    "evidenceLabel_en": "Journalistic coverage",
-    "editorialBand": "high",
-    "editorialBandLabel": "Alta prioridade",
-    "editorialBandLabel_pt": "Alta prioridade",
-    "editorialBandLabel_en": "High priority",
-    "keywords": [
-      "Astronomia",
-      "The Planetary Society",
-      "Cosmos Week",
-      "As primeiras imagens em close de Didymos e Dimorphos de Hera"
-    ],
-    "keywords_pt": [
-      "Astronomia",
-      "The Planetary Society",
-      "Cosmos Week",
-      "As primeiras imagens em close de Didymos e Dimorphos de Hera"
-    ],
-    "keywords_en": [
-      "Astronomy",
-      "The Planetary Society",
-      "Cosmos Week",
-      "The first close-up images of Hera's Didymos and Dimorphos"
-    ],
-    "srcUrl": "https://www.planetary.org/articles/heras-first-close-up-images-of-didymos-and-dimorphos",
-    "realUrl": "https://www.cosmosweek.com/?article=hera-s-first-close-up-images-of-didymos-and-dimorphos",
-    "realUrl_pt": "https://www.cosmosweek.com/?article=hera-s-first-close-up-images-of-didymos-and-dimorphos",
-    "realUrl_en": "https://www.cosmosweek.com/?article=hera-s-first-close-up-images-of-didymos-and-dimorphos&lang=en",
-    "shareUrl": "https://www.cosmosweek.com/noticia/hera-s-first-close-up-images-of-didymos-and-dimorphos/",
-    "shareUrl_pt": "https://www.cosmosweek.com/noticia/hera-s-first-close-up-images-of-didymos-and-dimorphos/",
-    "shareUrl_en": "https://www.cosmosweek.com/en/news/hera-s-first-close-up-images-of-didymos-and-dimorphos/",
-    "canonicalUrl": "https://www.cosmosweek.com/noticia/hera-s-first-close-up-images-of-didymos-and-dimorphos/",
-    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/hera-s-first-close-up-images-of-didymos-and-dimorphos/",
-    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/hera-s-first-close-up-images-of-didymos-and-dimorphos/",
-    "defaultLanguage": "pt-BR",
-    "availableLanguages": [
-      "pt-BR",
-      "en-US"
-    ],
-    "featured": false,
-    "trending": false,
-    "isPreprint": false,
-    "geminiReviewed": false,
-    "geminiModel": "gemini-2.5-flash",
-    "reviewStatus": "fallback",
-    "reviewProvider": "gemini",
-    "score": 90,
-    "scoreBreakdown": {
-      "source": 83,
-      "evidence": 54,
-      "relevance": 88,
-      "accessibility": 60,
-      "novelty": 55
-    },
-    "imageAlt": "As primeiras imagens em close de Didymos e Dimorphos de Hera",
-    "imageAlt_pt": "As primeiras imagens em close de Didymos e Dimorphos de Hera",
-    "imageAlt_en": "Hera's first close-up images of Didymos and Dimorphos",
-    "coverageKind": "news",
-    "coverageKindLabel": "Jornalismo científico",
-    "coverageKindLabel_pt": "Jornalismo científico",
-    "coverageKindLabel_en": "Science journalism",
-    "storyKind": "science"
-  },
-  {
-    "id": 13,
+    "id": 14,
     "slug": "new-dwarf-planet-candidate-discovered-by-nsf-doe-rubin-observatory",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1962,39 +2065,39 @@ window.postsData = [
       },
       {
         "src": "https://nsf-gov-resources.nsf.gov/styles/news_sidebar_teaser/s3/media_hub/NextGen_NOFO_Press_Release_Hero_Image7.jpg?itok=b6ihy0-o",
-        "caption": "NextGen NOFO Press Release Hero Image",
-        "caption_pt": "NextGen NOFO Press Release Hero Image",
-        "caption_en": "NextGen NOFO Press Release Hero Image",
         "alt": "NextGen NOFO Press Release Hero Image",
         "alt_pt": "NextGen NOFO Press Release Hero Image",
-        "alt_en": "NextGen NOFO Press Release Hero Image"
+        "alt_en": "NextGen NOFO Press Release Hero Image",
+        "caption": "NextGen NOFO Press Release Hero Image",
+        "caption_pt": "NextGen NOFO Press Release Hero Image",
+        "caption_en": "NextGen NOFO Press Release Hero Image"
       },
       {
         "src": "https://nsf-gov-resources.nsf.gov/styles/_inline_image_full_width/s3/media_hub/NextGen_NOFO_Press_Release_Hero_Image7.jpg?itok=nFQ7EInw",
-        "caption": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
-        "caption_pt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
-        "caption_en": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
         "alt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
         "alt_pt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
-        "alt_en": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent"
+        "alt_en": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+        "caption": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+        "caption_pt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+        "caption_en": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent"
       },
       {
         "src": "https://nsf-gov-resources.nsf.gov/styles/featured_news/s3/media_hub/NextGen_NOFO_Press_Release_Hero_Image7.jpg?itok=AsWMUrjA",
-        "caption": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
-        "caption_pt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
-        "caption_en": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
         "alt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
         "alt_pt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
-        "alt_en": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent"
+        "alt_en": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+        "caption": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+        "caption_pt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+        "caption_en": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent"
       },
       {
         "src": "https://www.nsf.gov/themes/custom/nsf_theme/plugins/uswds/dist/img/us_flag_small.png",
-        "caption": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
-        "caption_pt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
-        "caption_en": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
         "alt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
         "alt_pt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
-        "alt_en": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent"
+        "alt_en": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+        "caption": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+        "caption_pt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+        "caption_en": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent"
       }
     ],
     "video": {
@@ -2025,19 +2128,19 @@ window.postsData = [
     "body_pt": "<p>Rubin encontrou um grande objeto que os cientistas identificaram como um possível planeta anão. O Observatório Rubin é financiado conjuntamente pelos EUA.</p><p>Fundação Nacional de Ciência e EUA. Escritório de Ciência do Departamento de Energia.</p><p>A descoberta foi possibilitada pela velocidade incomparável de Rubin e pela sua enorme câmara, a maior alguma vez criada, que lhe permitiu captar com precisão todas as mudanças visíveis no céu do hemisfério sul. O Centro de Planetas Menores da União Astronômica Internacional deu ao objeto recém-descoberto a designação provisória ED138.</p><p>O ED138 foi encontrado numa região do céu próxima ao plano da Via Láctea, uma região visualmente repleta de milhões de estrelas, razão pela qual não foi descoberto até agora. O monitoramento regular e os poderosos algoritmos de dados do Observatório Rubin permitiram aos cientistas detectar o ED138 se movendo dentro do campo lotado.</p><p>O superpoder do Observatório Rubin é a capacidade de capturar claramente o movimento e a mudança entre um vasto número de objetos e fenômenos que os humanos nunca viram antes&quot;, disse Edward Ajhar, Diretor do Programa NSF do Observatório Rubin. Esse poder amplia enormemente a nossa capacidade de revelar e compreender coisas novas sobre o nosso sistema solar, a Via Láctea e milhares de milhões de outras galáxias em todo o universo.</p><p>ED138 é um dos muitos objetos do sistema solar descobertos por Rubin este ano.</p><p class=\"art-source\"><a href=\"https://www.nsf.gov/news/new-dwarf-planet-candidate-discovered-nsf-doe-rubin\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
     "body_en": "<p>NSF, DOE Vera C. Rubin Observatory has found a large object that scientists have identified as a possible dwarf planet. A preliminary data analysis shows that the object is orbiting in the outer reaches of the solar system beyond Pluto and. The institutional report frames the development in practical terms and ties it to the broader mission or observing effort.</p><p>This matters because astronomy does not advance on single detections. The field builds confidence by accumulating independent observations across different wavelengths, instruments and epochs until isolated signals become defensible conclusions. What looks convincing in one dataset can dissolve when a second instrument looks at the same target, and what looks marginal can solidify when follow-up campaigns confirm the original reading. The current standard requires that a result survive this triangulation before the community treats it as settled. Department of Energy&#x27;s Office of Science. The discovery was enabled by Rubin&#x27;s unparalleled speed and its enormous camera, the largest ever created, allowing it to precisely capture every visible change in the southern.</p><p>The International Astronomical Union Minor Planet Center has given the newly discovered object the provisional designation ED138. ED138 was found in a region of sky close to the plane of the Milky Way, a region visually filled with millions of stars, which is likely why it was not discovered until now.</p><p>Rubin Observatory&#x27;s regular monitoring and powerful data algorithms allowed scientists to spot ED138 moving within the crowded field. Rubin Observatory&#x27;s superpower is the ability to clearly capture movement and change among a vast number of objects and phenomena that humans have never seen before,&quot; says Edward.</p><p>That power greatly extends our ability to reveal and understand new things about our solar system, the Milky Way, and billions of other galaxies across the universe. ED138 is one of many solar system objects discovered by Rubin this year.</p><p>What gives the story weight is not just the object itself, but the way the measurement trims the range of plausible physical explanations. Astronomy has accumulated enough cases to know that the most interesting results are rarely the ones that confirm expectations cleanly; they are the ones that confirm some expectations while complicating others, or that open a parameter space that previous instruments could not reach. The scientific community evaluates these contributions by asking whether the new data constrain a model in a way that older data could not, and whether those constraints survive systematic review.</p><p>In April, Rubin submitted observations of over 11, 000 new asteroids. Rubin Observatory’s unique strengths make it an incredible tool for investigating a wide range of astrophysical phenomena, from dark energy to the discovery of this dwarf planet.</p><p>Because the account originates with NSF News, it functions best as a primary institutional report that is close to the data and operations, not as independent scientific validation. Institutional communications are produced by organizations with legitimate interests in presenting their work in a favorable light, which does not make them unreliable but does make them partial. Details that complicate the narrative, including instrument limitations, unexpected failures and results below projections, tend to be minimized relative to progress messages. Technical documentation and peer-reviewed publications, where they exist, provide the complementary layer that institutional releases cannot substitute.</p><p>The next step is to see whether other instruments and other wavelengths tell the same story. Campaigns with JWST, the VLT, the forthcoming Extremely Large Telescopes and radio arrays will provide the spectral coverage and spatial resolution needed to move from detection to physical characterization. The timeline for that kind of confirmation is typically measured in years, not months, which is worth keeping in mind when reading the current result.</p><p class=\"art-source\"><a href=\"https://www.nsf.gov/news/new-dwarf-planet-candidate-discovered-nsf-doe-rubin\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: NSF, DOE Observatório Vera C. Rubin encontrou um grande objeto que os cientistas identificaram como um possível planeta anão",
-      "Detalhe: Origem institucional: distinguir anúncio de evidência",
-      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+      "Ponto central: NSF, DOE Observatório Vera C. Rubin encontrou um grande objeto que os cientistas identificaram como um possível planeta anão.",
+      "Dado-chave: NSF, DOE Observatório Vera C. Rubin encontrou um grande objeto que os cientistas identificaram como um possível planeta anão",
+      "Origem institucional: distinguir anúncio de evidência."
     ],
     "highlights_pt": [
-      "Em foco: NSF, DOE Observatório Vera C. Rubin encontrou um grande objeto que os cientistas identificaram como um possível planeta anão",
-      "Detalhe: Origem institucional: distinguir anúncio de evidência",
-      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+      "Ponto central: NSF, DOE Observatório Vera C. Rubin encontrou um grande objeto que os cientistas identificaram como um possível planeta anão.",
+      "Dado-chave: NSF, DOE Observatório Vera C. Rubin encontrou um grande objeto que os cientistas identificaram como um possível planeta anão",
+      "Origem institucional: distinguir anúncio de evidência."
     ],
     "highlights_en": [
-      "Focus: NSF, DOE Vera C. Rubin Observatory has found a large object that scientists have identified as a possible dwarf planet",
-      "Detail: Institutional origin: separate announcement from evidence",
-      "Editorial reading: institutional release, useful as a primary source but not independent validation."
+      "Core point: NSF, DOE Vera C. Rubin Observatory has found a large object that scientists have identified as a possible dwarf planet.",
+      "Key detail: NSF, DOE Vera C. Rubin Observatory has found a large object that scientists have identified as a possible dwarf planet",
+      "Institutional origin: separate announcement from evidence."
     ],
     "date": "27 out 2026",
     "date_pt": "27 out 2026",
@@ -2125,7 +2228,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 14,
+    "id": 15,
     "slug": "ice-mission-cristal-opens-its-wings",
     "cat": "Biologia",
     "catCls": "biologia",
@@ -2276,146 +2379,6 @@ window.postsData = [
     "imageAlt": "Missão de gelo CRISTAL abre suas asas",
     "imageAlt_pt": "Missão de gelo CRISTAL abre suas asas",
     "imageAlt_en": "Ice mission CRISTAL opens its wings",
-    "coverageKind": "agency",
-    "coverageKindLabel": "Fonte institucional",
-    "coverageKindLabel_pt": "Fonte institucional",
-    "coverageKindLabel_en": "Institutional source",
-    "storyKind": "science"
-  },
-  {
-    "id": 15,
-    "slug": "an-extra-year-of-secondary-school-lowered-dementia-diagnoses-later-in-life",
-    "cat": "Biologia",
-    "catCls": "biologia",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Fluorescent_cells.jpg/1280px-Fluorescent_cells.jpg",
-    "inline_images": [
-      {
-        "src": "https://www.nih.gov/sites/default/files/styles/max_650x650/public/2026-10/20271023-school.jpeg?itok=3MBsZ9p8",
-        "alt": "",
-        "alt_pt": "",
-        "alt_en": "",
-        "caption": "",
-        "caption_pt": "",
-        "caption_en": ""
-      },
-      {
-        "src": "https://www.nih.gov/sites/default/files/styles/max_650x650/public/2026-10/20271023-school.jpeg?itok=foiUUA4f",
-        "alt": "",
-        "alt_pt": "",
-        "alt_en": "",
-        "caption": "",
-        "caption_pt": "",
-        "caption_en": ""
-      }
-    ],
-    "video": null,
-    "audio": null,
-    "title": "Um ano extra de ensino secundário reduziu os diagnósticos de demência mais tarde na vida",
-    "title_pt": "Um ano extra de ensino secundário reduziu os diagnósticos de demência mais tarde na vida",
-    "title_en": "An extra year of secondary school lowered dementia diagnoses later in life",
-    "sub": "Um estudo financiado pelo NIH mostrou que o efeito foi profundo, especialmente entre aqueles com risco genético elevado.",
-    "sub_pt": "Um estudo financiado pelo NIH mostrou que o efeito foi profundo, especialmente entre aqueles com risco genético elevado.",
-    "sub_en": "NIH-funded study showed the effect was profound, especially among those at elevated genetic risk.",
-    "excerpt": "Um estudo financiado pelo NIH mostrou que o efeito foi profundo, especialmente entre aqueles com risco genético elevado.",
-    "excerpt_pt": "Um estudo financiado pelo NIH mostrou que o efeito foi profundo, especialmente entre aqueles com risco genético elevado.",
-    "excerpt_en": "NIH-funded study showed the effect was profound, especially among those at elevated genetic risk.",
-    "body": "<p>Um estudo financiado pelo NIH mostrou que o efeito foi profundo, especialmente entre aqueles com risco genético elevado.</p><p class=\"art-source\"><a href=\"https://www.nih.gov/news-events/news-releases/extra-year-secondary-school-lowered-dementia-diagnoses-later-life\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
-    "body_pt": "<p>Um estudo financiado pelo NIH mostrou que o efeito foi profundo, especialmente entre aqueles com risco genético elevado.</p><p class=\"art-source\"><a href=\"https://www.nih.gov/news-events/news-releases/extra-year-secondary-school-lowered-dementia-diagnoses-later-life\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
-    "body_en": "<p>NIH-funded study showed the effect was profound, especially among those at elevated genetic risk. The institutional report frames the development in practical terms and ties it to the broader mission or observing effort.</p><p>The broader interest lies in whether the reported effect points toward a real mechanism and not merely a reproducible but unexplained association. Biology has learned from decades of biomarker failures that correlation, even robust correlation, is not a substitute for mechanistic understanding. A pathway that can be traced from molecular interaction to cellular response to organismal phenotype provides a far stronger foundation for intervention than a statistical association discovered in a large dataset, however well the statistics are done.</p><p>Because the account originates with NIH News Releases, it functions best as a primary institutional report that is close to the data and operations, not as independent scientific validation. Institutional communications are produced by organizations with legitimate interests in presenting their work in a favorable light, which does not make them unreliable but does make them partial. Details that complicate the narrative, including instrument limitations, unexpected failures and results below projections, tend to be minimized relative to progress messages. Technical documentation and peer-reviewed publications, where they exist, provide the complementary layer that institutional releases cannot substitute.</p><p>The next step is to test whether the effect repeats across different methods, cell types, model organisms and experimental conditions. Reproducibility is the first test, but mechanistic dissection is the second, and a result that passes both has a substantially better chance of translating into something clinically or biotechnologically useful. The path from a laboratory finding to an applied outcome typically takes a decade or more, and most findings do not complete it; the current result sits at the beginning of that process.</p><p class=\"art-source\"><a href=\"https://www.nih.gov/news-events/news-releases/extra-year-secondary-school-lowered-dementia-diagnoses-later-life\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
-    "highlights": [
-      "Ponto central: Um estudo financiado pelo NIH mostrou que o efeito foi profundo, especialmente entre aqueles com risco genético elevado.",
-      "Dado-chave: Um estudo financiado pelo NIH mostrou que o efeito foi profundo, especialmente entre aqueles com risco genético elevado.",
-      "Origem institucional: distinguir anúncio de evidência."
-    ],
-    "highlights_pt": [
-      "Ponto central: Um estudo financiado pelo NIH mostrou que o efeito foi profundo, especialmente entre aqueles com risco genético elevado.",
-      "Dado-chave: Um estudo financiado pelo NIH mostrou que o efeito foi profundo, especialmente entre aqueles com risco genético elevado.",
-      "Origem institucional: distinguir anúncio de evidência."
-    ],
-    "highlights_en": [
-      "Core point: NIH-funded study showed the effect was profound, especially among those at elevated genetic risk.",
-      "Key detail: NIH-funded study showed the effect was profound, especially among those at elevated genetic risk.",
-      "Institutional origin: separate announcement from evidence."
-    ],
-    "date": "23 out 2026",
-    "date_pt": "23 out 2026",
-    "date_en": "23 Oct 2026",
-    "time": "19h30",
-    "time_pt": "19h30",
-    "time_en": "19: 30 UTC",
-    "read": "4 min de leitura",
-    "read_pt": "4 min de leitura",
-    "read_en": "4 min read",
-    "publishedIso": "2026-10-23T19:30:32.348584+00:00",
-    "lastModifiedIso": "2026-10-23T19:48:53+00:00",
-    "source": "NIH News Releases",
-    "sourceDomain": "www. nih. gov",
-    "sourceType": "agency",
-    "sourceTypeLabel": "Fonte institucional",
-    "sourceTypeLabel_pt": "Fonte institucional",
-    "sourceTypeLabel_en": "Institutional source",
-    "sourceNote": "Fonte primária institucional. Boa para anúncio inicial e contexto operacional, mas não substitui validação independente.",
-    "sourceNote_pt": "Fonte primária institucional. Boa para anúncio inicial e contexto operacional, mas não substitui validação independente.",
-    "sourceNote_en": "Primary institutional source. Useful for first disclosure and operational context, but not a substitute for independent validation.",
-    "evidenceKey": "institutional_update",
-    "evidenceLabel": "Atualização institucional",
-    "evidenceLabel_pt": "Atualização institucional",
-    "evidenceLabel_en": "Institutional update",
-    "editorialBand": "flagship",
-    "editorialBandLabel": "Prioridade máxima",
-    "editorialBandLabel_pt": "Prioridade máxima",
-    "editorialBandLabel_en": "Top priority",
-    "keywords": [
-      "Biologia",
-      "NIH News Releases",
-      "Cosmos Week",
-      "Um ano extra de ensino secundário reduziu os diagnósticos de demência mais tarde na vida"
-    ],
-    "keywords_pt": [
-      "Biologia",
-      "NIH News Releases",
-      "Cosmos Week",
-      "Um ano extra de ensino secundário reduziu os diagnósticos de demência mais tarde na vida"
-    ],
-    "keywords_en": [
-      "Biology",
-      "NIH News Releases",
-      "Cosmos Week",
-      "An extra year of secondary education reduced dementia diagnoses later in life"
-    ],
-    "srcUrl": "https://www.nih.gov/news-events/news-releases/extra-year-secondary-school-lowered-dementia-diagnoses-later-life",
-    "realUrl": "https://www.cosmosweek.com/?article=an-extra-year-of-secondary-school-lowered-dementia-diagnoses-later-in-life",
-    "realUrl_pt": "https://www.cosmosweek.com/?article=an-extra-year-of-secondary-school-lowered-dementia-diagnoses-later-in-life",
-    "realUrl_en": "https://www.cosmosweek.com/?article=an-extra-year-of-secondary-school-lowered-dementia-diagnoses-later-in-life&lang=en",
-    "shareUrl": "https://www.cosmosweek.com/noticia/an-extra-year-of-secondary-school-lowered-dementia-diagnoses-later-in-life/",
-    "shareUrl_pt": "https://www.cosmosweek.com/noticia/an-extra-year-of-secondary-school-lowered-dementia-diagnoses-later-in-life/",
-    "shareUrl_en": "https://www.cosmosweek.com/en/news/an-extra-year-of-secondary-school-lowered-dementia-diagnoses-later-in-life/",
-    "canonicalUrl": "https://www.cosmosweek.com/noticia/an-extra-year-of-secondary-school-lowered-dementia-diagnoses-later-in-life/",
-    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/an-extra-year-of-secondary-school-lowered-dementia-diagnoses-later-in-life/",
-    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/an-extra-year-of-secondary-school-lowered-dementia-diagnoses-later-in-life/",
-    "defaultLanguage": "pt-BR",
-    "availableLanguages": [
-      "pt-BR",
-      "en-US"
-    ],
-    "featured": false,
-    "trending": false,
-    "isPreprint": false,
-    "geminiReviewed": false,
-    "geminiModel": "gemini-2.5-flash",
-    "reviewStatus": "fallback",
-    "reviewProvider": "gemini",
-    "score": 96,
-    "scoreBreakdown": {
-      "source": 86,
-      "evidence": 86,
-      "relevance": 84,
-      "accessibility": 60,
-      "novelty": 55
-    },
-    "imageAlt": "Um ano extra de ensino secundário reduziu os diagnósticos de demência mais tarde na vida",
-    "imageAlt_pt": "Um ano extra de ensino secundário reduziu os diagnósticos de demência mais tarde na vida",
-    "imageAlt_en": "An extra year of secondary school lowered dementia diagnoses later in life",
     "coverageKind": "agency",
     "coverageKindLabel": "Fonte institucional",
     "coverageKindLabel_pt": "Fonte institucional",
@@ -3520,12 +3483,12 @@ window.postsData = [
       },
       {
         "src": "https://phys.b-cdn.net/tmpl/v6/img/medx308px.png",
-        "caption": "",
-        "caption_pt": "",
-        "caption_en": "",
         "alt": "",
         "alt_pt": "",
-        "alt_en": ""
+        "alt_en": "",
+        "caption": "",
+        "caption_pt": "",
+        "caption_en": ""
       }
     ],
     "video": null,
@@ -3544,12 +3507,12 @@ window.postsData = [
     "body_en": "<p>When the solar system first took up the task of building solid bodies, such as planets, moons and protoplanets, it basically had a choice between two ingredients: heat-forged chondrules, which were millimeter-sized bits of rock, and. The science-journalism coverage adds useful context, while the strongest evidential footing still comes from the underlying data, papers or institutional documentation.</p><p>It matters because chemistry gains force when a claimed structure or process can be described with enough precision to be reproduced by others. Synthetic routes, spectroscopic signatures, yield under defined conditions and stability under realistic operating parameters are the currency of credibility in chemistry, and a result that lacks these details cannot be evaluated independently. The distance between a discovery on a laboratory bench and a process that works reliably at scale is measured in years of optimization, and each step reveals constraints that were invisible at smaller scale. This article has been reviewed according to Science X&#x27;s editorial process and policies. In a new Yale-led study, researchers provide the first geochemical evidence that within the first million years after the solar system began to form, it was already preferentially.</p><p>Prior research had only been able to document this sorting process in objects that formed 2, 4 million years after the solar system&#x27;s origin. The study is published in the journal Nature Astronomy.</p><p>Our work shows that this assembly process was remarkably selective from the very beginning,&quot; said Damanveer Grewal, an assistant professor of Earth and planetary sciences in. The earliest bodies in the outer solar system were built from 83% to 92% chondrules, with very little of the icy, volatile-rich dust that dominates later-forming objects.</p><p>But no preserved undifferentiated bodies survive from that early epoch, the first million years of the solar system, to confirm the original chondrule-to-matrix ratio. The parent bodies sampled by these meteorites had accumulated so much radioactive aluminum-26 that they melted completely, destroying all physical traces of what they were.</p><p>The broader interest lies in whether the claimed property or reaction pathway can be characterized with enough precision to support replication by other groups. Chemistry has a replication problem that is less discussed than the one in psychology or medicine, but it is real: synthetic procedures that work reliably in one laboratory sometimes fail to transfer, for reasons ranging from impure starting materials to undocumented temperature sensitivities. A result that comes with full experimental detail and a clear characterization of the product is far more valuable than one that reports a discovery without the procedural backbone.</p><p>Using the tracers, the researchers calculated matrix levels of only 8% to 17% in the original bodies sampled by these iron meteorites, lower than what had been found in any known. And now we know they were already being sorted and incorporated into the first generation of solid bodies from the very start.</p><p>Because this item comes through Phys. org Space as science journalism, it should be treated as contextual reporting rather than primary evidence. Good science reporting can identify why a result matters, connect it to the wider literature and make technical work readable, but the decisive evidence remains in the original paper, dataset, mission release or technical record. That distinction is especially important when a story is later repeated by aggregators, because repetition increases visibility, not evidential strength.</p><p>The next step is to see whether independent groups working with orthogonal techniques reach compatible conclusions, and whether the result scales beyond the conditions used in the original study. Chemical discoveries that matter tend to be ones whose key properties can be measured by multiple spectroscopic, crystallographic or computational methods that are unlikely to share the same blind spots. Scalability, cost and long-term stability under realistic operating conditions are additional filters that come into play before any practical application becomes viable.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-09-solar-chose-ice-bodies.html\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Ponto central: Quando o sistema solar assumiu pela primeira vez a tarefa de construir corpos sólidos, como planetas, luas e protoplanetas, basicamente tinha uma.",
-      "Dado-chave: Quando o sistema solar assumiu pela primeira vez a tarefa de construir corpos sólidos, como planetas, luas e protoplanetas, basicamente tinha uma",
+      "Dado-chave: Quando o sistema solar assumiu pela primeira vez a tarefa de construir corpos sólidos, como planetas, luas e protoplanetas, basicamente tinha.",
       "Cobertura jornalística: verificar documentação técnica primária."
     ],
     "highlights_pt": [
       "Ponto central: Quando o sistema solar assumiu pela primeira vez a tarefa de construir corpos sólidos, como planetas, luas e protoplanetas, basicamente tinha uma.",
-      "Dado-chave: Quando o sistema solar assumiu pela primeira vez a tarefa de construir corpos sólidos, como planetas, luas e protoplanetas, basicamente tinha uma",
+      "Dado-chave: Quando o sistema solar assumiu pela primeira vez a tarefa de construir corpos sólidos, como planetas, luas e protoplanetas, basicamente tinha.",
       "Cobertura jornalística: verificar documentação técnica primária."
     ],
     "highlights_en": [
@@ -5567,12 +5530,12 @@ window.postsData = [
     "body_en": "<p>Developed a technique for detecting and measuring the concentration of many rare-earth elements in plants, without destroying the plant. The institutional report frames the development in practical terms and ties it to the broader mission or observing effort.</p><p>This matters because physics only takes a result seriously when the measurement chain remains robust under scrutiny. Experimental particle physics and precision metrology both operate in regimes where the signal sits far below the background noise, and where systematic uncertainties can mimic new physics if not controlled rigorously. The history of the field contains numerous anomalies that generated theoretical excitement before better data showed them to be artifacts, and it also contains genuine discoveries that were initially dismissed as noise. The difference is almost always resolved by independent replication with different instruments and different systematics. This article has been reviewed according to Science X&#x27;s editorial process and policies. Editors have highlighted the following attributes while ensuring the content&#x27;s credibility: Add as preferred source This photo shows Phytolacca americana plants growing in.</p><p>Rare-earth metals are essential for many technologies,&quot; says Colleen Doherty, co-corresponding author of a paper on the work. Obtains most of the rare-earth materials it needs from international sources, so there is a great deal of interest in identifying domestic sources of these critical materials.</p><p>However, while these toxic soils have relatively high concentrations of rare-earth elements compared to other soils, those concentrations are still too low to make this an. Some plant species are capable of taking rare-earth elements out of polluted soil and concentrating it in their tissue,&quot; says Doherty, who is an associate professor of molecular.</p><p>In order to maximize this &#x27;plant mining&#x27; technique, we wanted to find a way to detect and measure the concentration of rare-earth materials in these plants. This can inform not only which plants we want to use for these mining projects, but when the optimal time would be for harvesting those plants to maximize yield of rare-earth.</p><p>The broader interest lies as much in the method as in the headline number, because a durable measurement procedure can travel farther than a single result. When experimental physicists develop a technique that achieves new sensitivity or controls a previously uncharacterized systematic, that methodological contribution persists even if the specific measurement is later revised. This is one reason why precision physics experiments often generate long-term value that is not immediately visible in the original publication.</p><p>So one challenge has been distinguishing the autofluorescence of the plant itself from the fluorescence of rare-earth elements the plant has taken up. The researchers then triggered fluorescence using a deep ultraviolet laser and measured the wavelengths and intensity of light emitted by the plant samples.</p><p>Because the account originates with Phys. org Chemistry, it functions best as a primary institutional report that is close to the data and operations, not as independent scientific validation. Institutional communications are produced by organizations with legitimate interests in presenting their work in a favorable light, which does not make them unreliable but does make them partial. Details that complicate the narrative, including instrument limitations, unexpected failures and results below projections, tend to be minimized relative to progress messages. Technical documentation and peer-reviewed publications, where they exist, provide the complementary layer that institutional releases cannot substitute.</p><p>The next step is more measurement, tighter systematic control and scrutiny from groups whose experimental setups are genuinely independent. In experimental particle physics and precision metrology, the threshold for a discovery claim is a five-sigma excess surviving multiple analyses; an intriguing signal at lower significance is a reason to run more experiments, not a reason to revise the textbooks. Next-generation experiments currently under construction or commissioning will revisit several of the open questions that give the current result its context.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-04-technique-rare-earth-metals.html\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Ponto central: Os pesquisadores desenvolveram uma técnica para detectar e medir a concentração de muitos elementos de terras raras nas plantas, sem destruir a.",
-      "Dado-chave: Os pesquisadores desenvolveram uma técnica para detectar e medir a concentração de muitos elementos de terras raras nas plantas, sem destruir a",
+      "Dado-chave: Os pesquisadores desenvolveram uma técnica para detectar e medir a concentração de muitos elementos de terras raras nas plantas, sem destruir a.",
       "Cobertura jornalística: verificar documentação técnica primária."
     ],
     "highlights_pt": [
       "Ponto central: Os pesquisadores desenvolveram uma técnica para detectar e medir a concentração de muitos elementos de terras raras nas plantas, sem destruir a.",
-      "Dado-chave: Os pesquisadores desenvolveram uma técnica para detectar e medir a concentração de muitos elementos de terras raras nas plantas, sem destruir a",
+      "Dado-chave: Os pesquisadores desenvolveram uma técnica para detectar e medir a concentração de muitos elementos de terras raras nas plantas, sem destruir a.",
       "Cobertura jornalística: verificar documentação técnica primária."
     ],
     "highlights_en": [
