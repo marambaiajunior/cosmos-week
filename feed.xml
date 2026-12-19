@@ -5,9 +5,19 @@
     <link>https://www.cosmosweek.com/</link>
     <description>Portal de jornalismo científico com foco em astronomia, astrofísica, cosmologia e ciência de fronteira.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 19 Dec 2026 16:22:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 19:20:21 +0000</lastBuildDate>
     <generator>CosmosWeekBot 5.0</generator>
     <item>
+              <title>Campo magnético de dois teslas provoca deslocamento recorde em energias de éxcitons</title>
+              <link>https://www.cosmosweek.com/noticia/two-tesla-field-shifts-exciton-energies-by-a-record-amount-in-a-layered-semiconductor/</link>
+              <guid>https://www.cosmosweek.com/noticia/two-tesla-field-shifts-exciton-energies-by-a-record-amount-in-a-layered-semiconductor/</guid>
+              <pubDate>Sat, 19 Dec 2026 19:00:01 +0000</pubDate>
+              <author>contato@cosmosweek.com (Cosmos Week)</author>
+              <description>Pesquisadores da Universidade de Varsóvia e de outras instituições internacionais registraram um efeito magnético incomum em semicondutores.</description>
+              <category>Física</category><category>Phys. org Physics</category><category>Cosmos Week</category><category>tesla field shifts exciton energies by a record amount in a layered semiconductor</category>
+              <source url="https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html">Phys. org Physics</source>
+              <content:encoded>Um grupo de físicos da Universidade de Varsóvia, trabalhando em conjunto com colegas da Universidade de Ciência e Tecnologia de Wrocław e centros de pesquisa em Münster, Praga e Grenoble, registrou uma influência magnética sem precedentes sobre éxcitons em materiais semicondutores. O fenômeno demonstra como estruturas atômicas específicas podem responder de maneira drástica a estímulos externos de intensidade moderada. O estudo detalha o comportamento de um material que desenvolve ordem antiferromagnética abaixo de 132 kelvins. Nessa condição, as camadas individuais do composto apresentam magnetização própria, orientadas em direções opostas entre camadas vizinhas, lembrando um arranjo alternado de pequenos imãs. Ao investigarem a faixa de altas energias do semicondutor, os pesquisadores identificaram duas transições ópticas com sensibilidade atípica a campos magnéticos. Sob a ação de um </content:encoded>
+            </item><item>
               <title>Dados de desempenho do ensaio com rotor basculante da NASA</title>
               <link>https://www.cosmosweek.com/noticia/tilt-wing-test-rig-test-1-twtr1-performance-data/</link>
               <guid>https://www.cosmosweek.com/noticia/tilt-wing-test-rig-test-1-twtr1-performance-data/</guid>
@@ -197,16 +207,6 @@
               <category>Cosmologia</category><category>NASA News Releases</category><category>Cosmos Week</category><category>Telescópio Espacial Roman, da NASA, revela as primeiras imagens na próxima semana, e você pode reivindicar um pixel</category>
               <source url="https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/">NASA News Releases</source>
               <content:encoded>Com o seu amplo campo de visão, o Telescópio Espacial Roman, da NASA, está revelando o cosmos com detalhes panorâmicos de tirar o fôlego, nunca vistos antes. A NASA convida o público a reivindicar um canto do céu das imagens de estreia do Roman, adotando um pixel, onde cada pixel guarda uma fatia única do universo. A agência revelará as primeiras imagens com qualidade científica do Telescópio Espacial Nancy Grace Roman. Desde o lançamento, a equipe da missão quase concluiu a fase de comissionamento, ligando e calibrando o observatório para a missão que vem pela frente. O telescópio leva o nome da primeira chefe de astronomia da NASA. O observatório vai gerar impressionantes 1, 4 terabyte de dados por dia, todos acessíveis gratuitamente, e a NASA convida cientistas cidadãos de todos os lugares a participar do processo de descoberta. Da investigação da natureza da energia escura à descober</content:encoded>
-            </item><item>
-              <title>Uma nova janela para o amanhecer cósmico: galáxias brilhantes no ultravioleta nas primeiras observações do Roman</title>
-              <link>https://www.cosmosweek.com/noticia/a-new-window-on-cosmic-dawn-uv-bright-galaxies-in-the-first-roman-observations/</link>
-              <guid>https://www.cosmosweek.com/noticia/a-new-window-on-cosmic-dawn-uv-bright-galaxies-in-the-first-roman-observations/</guid>
-              <pubDate>Wed, 16 Dec 2026 18:57:43 +0000</pubDate>
-              <author>contato@cosmosweek.com (Cosmos Week)</author>
-              <description>As galáxias mais raras e luminosas do amanhecer cósmico oferecem uma janela única para os processos físicos que governam a formação inicial das galáxias e dos seus buracos negros supermassivos.</description>
-              <category>Astrofísica</category><category>arXiv Astrophysics</category><category>Cosmos Week</category><category>Uma nova janela para o amanhecer cósmico</category>
-              <source url="https://arxiv.org/abs/2612.27213v1">arXiv Astrophysics</source>
-              <content:encoded>As galáxias mais raras e luminosas do amanhecer cósmico oferecem uma janela única para os processos físicos que governam a formação inicial das galáxias e dos seus buracos negros supermassivos. A abundância inesperada de galáxias luminosas revelada pelo James Webb desafiou a nossa compreensão desses processos, mas estabelecer a natureza dessa população exige volumes cosmológicos muito maiores que os sondados pelos levantamentos existentes. Usando apenas 37 horas de imagens de comissionamento com o instrumento de campo amplo do Telescópio Espacial Nancy Grace Roman, os autores procuram galáxias luminosas em z entre 8 e 11 nos campos Draco e Abell 3128. Além da eficiência notável do levantamento, a cobertura estendida em comprimento de onda no infravermelho próximo do Roman, em comparação com o Hubble, dá uma vantagem crucial para distinguir galáxias em z entre 8 e 10 de contaminantes. For</content:encoded>
             </item>
   </channel>
 </rss>

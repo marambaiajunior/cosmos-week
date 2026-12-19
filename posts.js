@@ -3,6 +3,138 @@
 window.postsData = [
   {
     "id": 1,
+    "slug": "two-tesla-field-shifts-exciton-energies-by-a-record-amount-in-a-layered-semiconductor",
+    "cat": "Física",
+    "catCls": "fisica",
+    "img": "https://scx2.b-cdn.net/gfx/news/hires/2026/record-breaking-effect.jpg",
+    "inline_images": [
+      {
+        "src": "https://scx2.b-cdn.net/gfx/news/2026/record-breaking-effect.jpg",
+        "alt": "",
+        "alt_pt": "",
+        "alt_en": "",
+        "caption": "",
+        "caption_pt": "",
+        "caption_en": ""
+      }
+    ],
+    "video": null,
+    "audio": null,
+    "title": "Campo magnético de dois teslas provoca deslocamento recorde em energias de éxcitons",
+    "title_pt": "Campo magnético de dois teslas provoca deslocamento recorde em energias de éxcitons",
+    "title_en": "Two-tesla field shifts exciton energies by a record amount in a layered semiconductor",
+    "sub": "Pesquisadores da Universidade de Varsóvia e de outras instituições internacionais registraram um efeito magnético incomum em semicondutores.",
+    "sub_pt": "Pesquisadores da Universidade de Varsóvia e de outras instituições internacionais registraram um efeito magnético incomum em semicondutores.",
+    "sub_en": "A team from the Faculty of Physics at the University of Warsaw, in collaboration with scientists from Wrocław University of Science and Technology and from research centers in.",
+    "excerpt": "Pesquisadores da Universidade de Varsóvia e de outras instituições internacionais registraram um efeito magnético incomum em semicondutores.",
+    "excerpt_pt": "Pesquisadores da Universidade de Varsóvia e de outras instituições internacionais registraram um efeito magnético incomum em semicondutores.",
+    "excerpt_en": "A team from the Faculty of Physics at the University of Warsaw, in collaboration with scientists from Wrocław University of Science and Technology and from research centers in Münster, Prague and Grenoble, has observed a remarkably strong.",
+    "body": "<p>Um grupo de físicos da Universidade de Varsóvia, trabalhando em conjunto com colegas da Universidade de Ciência e Tecnologia de Wrocław e centros de pesquisa em Münster, Praga e Grenoble, registrou uma influência magnética sem precedentes sobre éxcitons em materiais semicondutores. O fenômeno demonstra como estruturas atômicas específicas podem responder de maneira drástica a estímulos externos de intensidade moderada.</p><p>O estudo detalha o comportamento de um material que desenvolve ordem antiferromagnética abaixo de 132 kelvins. Nessa condição, as camadas individuais do composto apresentam magnetização própria, orientadas em direções opostas entre camadas vizinhas, lembrando um arranjo alternado de pequenos imãs.</p><p>Ao investigarem a faixa de altas energias do semicondutor, os pesquisadores identificaram duas transições ópticas com sensibilidade atípica a campos magnéticos. Sob a ação de um campo externo, a magnetização das camadas adjacentes sofre uma rotação gradual até que todos os momentos magnéticos fiquem alinhados na mesma direção.</p><p>Esse alinhamento completo ocorre com a aplicação de um campo de cerca de dois teslas, considerado relativamente fraco para alterar de forma tão radical as propriedades eletrônicas do sistema. A consequência direta dessa reorganização magnética é um desvio expressivo nas energias das transições observadas.</p><p>Os dados mostram que uma das transições sofre uma queda superior a 100 miliequipevolts na energia, enquanto a segunda transição apresenta um aumento de aproximadamente 85 miliequipevolts no mesmo parâmetro. Essa divergência nos rumos energéticos evidencia a complexidade da interação entre o campo aplicado e a estrutura interna do semicondutor.</p><p>Os resultados obtidos abrem novas perspectivas para o controle de propriedades ópticas em materiais nanoestruturados por meio de campos magnéticos. O avanço instrumental e teórico detalhado na pesquisa reforça a compreensão sobre sistemas magnéticos bidimensionais e suas aplicações futuras na física da matéria condensada.</p>",
+    "body_pt": "<p>Um grupo de físicos da Universidade de Varsóvia, trabalhando em conjunto com colegas da Universidade de Ciência e Tecnologia de Wrocław e centros de pesquisa em Münster, Praga e Grenoble, registrou uma influência magnética sem precedentes sobre éxcitons em materiais semicondutores. O fenômeno demonstra como estruturas atômicas específicas podem responder de maneira drástica a estímulos externos de intensidade moderada.</p><p>O estudo detalha o comportamento de um material que desenvolve ordem antiferromagnética abaixo de 132 kelvins. Nessa condição, as camadas individuais do composto apresentam magnetização própria, orientadas em direções opostas entre camadas vizinhas, lembrando um arranjo alternado de pequenos imãs.</p><p>Ao investigarem a faixa de altas energias do semicondutor, os pesquisadores identificaram duas transições ópticas com sensibilidade atípica a campos magnéticos. Sob a ação de um campo externo, a magnetização das camadas adjacentes sofre uma rotação gradual até que todos os momentos magnéticos fiquem alinhados na mesma direção.</p><p>Esse alinhamento completo ocorre com a aplicação de um campo de cerca de dois teslas, considerado relativamente fraco para alterar de forma tão radical as propriedades eletrônicas do sistema. A consequência direta dessa reorganização magnética é um desvio expressivo nas energias das transições observadas.</p><p>Os dados mostram que uma das transições sofre uma queda superior a 100 miliequipevolts na energia, enquanto a segunda transição apresenta um aumento de aproximadamente 85 miliequipevolts no mesmo parâmetro. Essa divergência nos rumos energéticos evidencia a complexidade da interação entre o campo aplicado e a estrutura interna do semicondutor.</p><p>Os resultados obtidos abrem novas perspectivas para o controle de propriedades ópticas em materiais nanoestruturados por meio de campos magnéticos. O avanço instrumental e teórico detalhado na pesquisa reforça a compreensão sobre sistemas magnéticos bidimensionais e suas aplicações futuras na física da matéria condensada.</p>",
+    "body_en": "<p>A team from the Faculty of Physics at the University of Warsaw, in collaboration with scientists from Wrocław University of Science and Technology and from research centers in Münster, Prague and Grenoble, has observed a remarkably strong.</p><p>The results have been published in Nature Communications. This article has been reviewed according to Science X&#x27;s editorial process and policies.</p><p>Two higher-energy excitonic transitions shift in opposite directions: one decreases by more than 100 meV and the other increases by about 85 meV. Full disclaimer A team from the Faculty of Physics at the University of Warsaw, in collaboration with scientists from Wrocław University of Science and Technology and from.</p><p>A relatively modest field, on the order of 2 tesla, is enough to produce the effect. Below a temperature of 132 K, antiferromagnetic order sets in: each individual layer of the material is magnetized, with neighboring layers magnetized in opposite directions, like.</p><p>The team from the Faculty of Physics focused on a higher-energy range and found two optical transitions that respond to a magnetic field exceptionally strongly: one shifts toward. The other shifts in the opposite direction by about 85 meV.</p><p>An external magnetic field tilts the magnetization of neighboring layers until, at about 2 tesla, all the magnetic moments line up in the same direction. Rafał Komar et al, Colossal magnetic tunability of excitons in 2D van der Waals magnetic semiconductor CrSBr, Nature Communications (2026).</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
+    "highlights": [
+      "Em foco: Pesquisadores da Universidade de Varsóvia e de outras instituições internacionais registraram um efeito magnético incomum em semicondutores",
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
+      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+    ],
+    "highlights_pt": [
+      "Em foco: Pesquisadores da Universidade de Varsóvia e de outras instituições internacionais registraram um efeito magnético incomum em semicondutores",
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
+      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+    ],
+    "highlights_en": [
+      "Focus: A team from the Faculty of Physics at the University of Warsaw, in collaboration with scientists from Wrocław University of Science and Technology",
+      "Detail: science reporting. whenever possible, verify the cited primary source",
+      "Editorial reading: science reporting; whenever possible, verify the cited primary source."
+    ],
+    "date": "19 dez 2026",
+    "date_pt": "19 dez 2026",
+    "date_en": "19 Dec 2026",
+    "time": "19h00",
+    "time_pt": "19h00",
+    "time_en": "19: 00 UTC",
+    "read": "4 min de leitura",
+    "read_pt": "4 min de leitura",
+    "read_en": "4 min read",
+    "publishedIso": "2026-12-19T19:00:01+00:00",
+    "lastModifiedIso": "2026-12-19T19:19:46+00:00",
+    "source": "Phys. org Physics",
+    "sourceDomain": "phys. org",
+    "sourceType": "news",
+    "sourceTypeLabel": "Jornalismo científico",
+    "sourceTypeLabel_pt": "Jornalismo científico",
+    "sourceTypeLabel_en": "Science journalism",
+    "sourceNote": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
+    "sourceNote_pt": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
+    "sourceNote_en": "Science journalism coverage. When possible, verify the cited paper, technical release or primary source.",
+    "evidenceKey": "journalistic",
+    "evidenceLabel": "Cobertura jornalística",
+    "evidenceLabel_pt": "Cobertura jornalística",
+    "evidenceLabel_en": "Journalistic coverage",
+    "editorialBand": "standard",
+    "editorialBandLabel": "Prioridade editorial",
+    "editorialBandLabel_pt": "Prioridade editorial",
+    "editorialBandLabel_en": "Editorial priority",
+    "keywords": [
+      "Física",
+      "Phys. org Physics",
+      "Cosmos Week",
+      "tesla field shifts exciton energies by a record amount in a layered semiconductor"
+    ],
+    "keywords_pt": [
+      "Física",
+      "Phys. org Physics",
+      "Cosmos Week",
+      "tesla field shifts exciton energies by a record amount in a layered semiconductor"
+    ],
+    "keywords_en": [
+      "Física",
+      "Phys. org Physics",
+      "Cosmos Week",
+      "tesla field shifts exciton energies by a record amount in a layered semiconductor"
+    ],
+    "srcUrl": "https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html",
+    "realUrl": "https://www.cosmosweek.com/?article=two-tesla-field-shifts-exciton-energies-by-a-record-amount-in-a-layered-semiconductor",
+    "realUrl_pt": "https://www.cosmosweek.com/?article=two-tesla-field-shifts-exciton-energies-by-a-record-amount-in-a-layered-semiconductor",
+    "realUrl_en": "https://www.cosmosweek.com/?article=two-tesla-field-shifts-exciton-energies-by-a-record-amount-in-a-layered-semiconductor&lang=en",
+    "shareUrl": "https://www.cosmosweek.com/noticia/two-tesla-field-shifts-exciton-energies-by-a-record-amount-in-a-layered-semiconductor/",
+    "shareUrl_pt": "https://www.cosmosweek.com/noticia/two-tesla-field-shifts-exciton-energies-by-a-record-amount-in-a-layered-semiconductor/",
+    "shareUrl_en": "https://www.cosmosweek.com/en/news/two-tesla-field-shifts-exciton-energies-by-a-record-amount-in-a-layered-semiconductor/",
+    "canonicalUrl": "https://www.cosmosweek.com/noticia/two-tesla-field-shifts-exciton-energies-by-a-record-amount-in-a-layered-semiconductor/",
+    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/two-tesla-field-shifts-exciton-energies-by-a-record-amount-in-a-layered-semiconductor/",
+    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/two-tesla-field-shifts-exciton-energies-by-a-record-amount-in-a-layered-semiconductor/",
+    "defaultLanguage": "pt-BR",
+    "availableLanguages": [
+      "pt-BR",
+      "en-US"
+    ],
+    "featured": false,
+    "trending": true,
+    "isPreprint": false,
+    "geminiReviewed": false,
+    "geminiModel": "gemini-2.5-flash",
+    "reviewStatus": "success",
+    "reviewProvider": "gemini",
+    "score": 72,
+    "scoreBreakdown": {
+      "source": 62,
+      "evidence": 60,
+      "relevance": 84,
+      "accessibility": 60,
+      "novelty": 55
+    },
+    "ptLanguageStatus": "pt",
+    "imageAlt": "Campo magnético de dois teslas provoca deslocamento recorde em energias de éxcitons",
+    "imageAlt_pt": "Campo magnético de dois teslas provoca deslocamento recorde em energias de éxcitons",
+    "imageAlt_en": "Two-tesla field shifts exciton energies by a record amount in a layered semiconductor",
+    "coverageKind": "news",
+    "coverageKindLabel": "Jornalismo científico",
+    "coverageKindLabel_pt": "Jornalismo científico",
+    "coverageKindLabel_en": "Science journalism",
+    "storyKind": "science"
+  },
+  {
+    "id": 2,
     "slug": "tilt-wing-test-rig-test-1-twtr1-performance-data",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -23,12 +155,10 @@ window.postsData = [
     "body_pt": "<p>Como parte da política de transparência científica da agência, foram liberados os registros obtidos durante a primeira campanha de ensaios no túnel de vento, realizada em 2025. O documento técnico associado documenta detalhadamente a arquitetura do modelo, as condições operacionais aplicadas, os sistemas de medição empregados e amostras de dados coletados. Essa documentação serve como base de consulta para equipes que trabalham no projeto de aeronaves de decolagem e pouso vertical com asas basculantes.</p><p>O programa experimental avaliou o modelo em seis configurações distintas para isolar o impacto aerodinâmico de cada componente estrutural. Entre as variações testadas estão a asa com o flap defletido em sessenta graus, a inclusão das nacelles dos motores e a adição das pás dos rotores em funcionamento. Cada etapa registrou forças e momentos em diferentes ângulos de ataque e derrapagem, mapeando zonas de fluxo complexas ao redor da asa.</p><p>Os resultados detalhados estão disponíveis no relatório técnico identificado pelo código NASA/TM, 20260011439, publicado para acesso público. O material traz curvas de desempenho e análises comparativas que auxiliam na compreensão da interação entre o fluxo de ar e os sistemas de propulsão distribuída. Esses parâmetros são fundamentais para o dimensionamento de futuros veículos comerciais de transporte urbano de passageiros.</p><p>A divulgação dessas informações acelera o desenvolvimento tecnológico no setor aeroespacial, permitindo que pesquisadores independentes e indústria utilizem dados empíricos reais. Com o avanço das simulações computacionais, conjuntos de dados de túneis de vento em larga escala continuam sendo indispensáveis para garantir a segurança e a eficiência de aeronaves inovadoras.</p>",
     "body_en": "<p>Article The Tilt-Wing Test Rig (TWTR) installed in test section of the 14- by 22-Foot Subsonic Tunnel at NASA Langley Research Center. Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives.</p><p>2 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) The Tilt-Wing Test Rig (TWTR) installed in test section of the 14- by 22-Foot Subsonic Tunnel at. 2026 Editor Lillian Gipson Contact Norman Schaeffler Related Terms Revolutionary Vertical Lift Technology Advanced Air Vehicles Program Aeronautics Research Mission Directorate.</p><p>To address this need, a new test rig, the Tilt-Wing Test Rig (TWTR), was developed to provide insight into the tilt-wing configuration. This purpose of this site is to release some of the data that were acquired during the first wind tunnel entry (TWTR1) of the Tilt-Wing Test Rig, which was conducted at the 14- by.</p><p>Linked below is a data report, NASA/TM, 20260011439, which contains an overview of the model and its design, test conditions, instrumentation, and sample data from the six. Wing with flap deployed 60°.</p><p>Wing with flap deployed 60° and nacelles installed. And wing with flap deployed 60°, nacelles, and blades.</p><p class=\"art-source\"><a href=\"https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: Pesquisadores divulgam dados aerodinâmicos coletados durante o primeiro teste em túnel de vento do equipamento de asa basculante no Centro de",
-      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+      "Em foco: Pesquisadores divulgam dados aerodinâmicos coletados durante o primeiro teste em túnel de vento do equipamento de asa basculante no Centro de"
     ],
     "highlights_pt": [
-      "Em foco: Pesquisadores divulgam dados aerodinâmicos coletados durante o primeiro teste em túnel de vento do equipamento de asa basculante no Centro de",
-      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+      "Em foco: Pesquisadores divulgam dados aerodinâmicos coletados durante o primeiro teste em túnel de vento do equipamento de asa basculante no Centro de"
     ],
     "highlights_en": [
       "Focus: Tilt-Wing Test Rig Test 1 Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging",
@@ -125,7 +255,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 2,
+    "id": 3,
     "slug": "galaxy-groups-seem-to-hasten-the-end-of-star-formation",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -147,13 +277,11 @@ window.postsData = [
     "body_en": "<p>Observations show that quenched galaxies 12.5 billion years ago were found in galaxy groups. In new research, a team of astronomers focused on a galaxy that ceased star formation 12.5 billion years ago, named COSMOS-1047519.</p><p>The galaxy was discovered with the Hubble Space Telescope&#x27;s Cosmic Evolution Survey (COSMOS), the largest survey the Hubble ever completed. In COSMOS, the Hubble cooperated with numerous other telescopes, including the Very Large Array, XMM-Newton, the Subaru Telescope, and eventually the JWST.</p><p>COSMOS-1047519, which is at z = 4.53, ran out of hydrogen for some reason, and the new research in The Astrophysical Journal may have figured out why. Student in the Department of Astronomical Science at the Graduate University for Advanced Studies in Tokyo.</p><p>The understanding that COSMOS-1047519 is a QG evolved over the years. It was first identified as a galaxy with suppressed star formation in the COSMOS-2020 catalog.</p><p>Then, in 2024, Kakimoto led another study showing that it was close to four other massive galaxies that were still forming stars. However, our results did not show strong evidence that the quiescent galaxies are more common in galaxy group regions around 12.</p><p class=\"art-source\"><a href=\"https://www.universetoday.com/articles/galaxy-groups-seem-to-hasten-the-end-of-star-formation\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Em foco: Astrônomos descobriram que galáxias que pararam de formar estrelas há 12, 5 bilhões de anos habitavam grupos densos, indicando que interações",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
     ],
     "highlights_pt": [
       "Em foco: Astrônomos descobriram que galáxias que pararam de formar estrelas há 12, 5 bilhões de anos habitavam grupos densos, indicando que interações",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
     ],
     "highlights_en": [
       "Focus: Observations show that quenched galaxies 12.5 billion years ago were found in galaxy groups",
@@ -247,7 +375,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 3,
+    "id": 4,
     "slug": "venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -268,12 +396,10 @@ window.postsData = [
     "body_pt": "<p>Um estudo anterior de fase inicial financiado pelo programa NIAC estabeleceu a viabilidade fundamental de coletar amostras da atmosfera e das partículas das nuvens de Vênus para trazê-las de volta à Terra. Com o retorno do material, instrumentos laboratoriais de última geração poderiam realizar análises detalhadas com uma precisão muito superior à alcançada por medições feitas diretamente no local pelas sondas espaciais tradicionais.</p><p>Esta nova fase de pesquisa amplia e amadurece o conceito inicial para desenhar uma missão completa e viável, resolvendo as principais incógnitas tecnológicas remanescentes. Entre os desafios centrais superados estão os sistemas de inflação rápida de balões e a operação segura de plataformas aéreas na densa atmosfera do planeta vizinho.</p><p>O planejamento técnico abrange o projeto integrado de toda a missão espacial, incluindo a modelagem e os testes práticos dos balões atmosféricos. Os engenheiros também detalham o veículo de subida a partir de Vênus, a dinâmica de encontro orbital, as comunicações por satélite de retransmissão e o design da cápsula de retorno para a reentrada atmosférica terrestre.</p><p>O projeto também integra a comunidade científica especializada na curadoria de amostras extraterrestres e em protocolos de proteção planetária. O grupo define quais medições contextuais devem ser feitas in loco e aplica lições aprendidas com os programas de retorno de amostras de Marte para garantir a segurança biológica e o sucesso operacional.</p>",
     "body_en": "<p>Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets.</p><p>Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is known. A NIAC Phase I study established the basic feasibility of returning Venus atmosphere and cloud-particle samples to Earth, where state-of-the-art instruments can analyze them far.</p><p>Goals and Objectives This Phase II study extends and matures the Phase I concept toward a credible, end-to-end mission and resolves the key remaining unknowns: rapid balloon. The sample-return capsule and Earth reentry.</p><p>(2) balloon inflation modeling and test. (3) the Venus Ascent Vehicle.</p><p>(4) Venus orbit rendezvous and relay communications. (5) the sample-return capsule and Earth reentry.</p><p>And (6) engagement of the sample-curation and planetary-protection community, definition of in-situ context measurements, and application of Mars Sample Return lessons learned. Relevance and Significance The concept directly supports NASA’s vision of exploring the unknown for the benefit of all, advancing astrobiology and planetary-science priorities.</p><p class=\"art-source\"><a href=\"https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: Estudo financiado pela NASA detalha a viabilidade técnica de coletar material atmosférico e partículas das nuvens venusianas para análise",
-      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+      "Em foco: Estudo financiado pela NASA detalha a viabilidade técnica de coletar material atmosférico e partículas das nuvens venusianas para análise"
     ],
     "highlights_pt": [
-      "Em foco: Estudo financiado pela NASA detalha a viabilidade técnica de coletar material atmosférico e partículas das nuvens venusianas para análise",
-      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+      "Em foco: Estudo financiado pela NASA detalha a viabilidade técnica de coletar material atmosférico e partículas das nuvens venusianas para análise"
     ],
     "highlights_en": [
       "Focus: Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else",
@@ -367,7 +493,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 4,
+    "id": 5,
     "slug": "evidence-stacks-up-webb-details-some-of-first-stars-to-form",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -434,12 +560,10 @@ window.postsData = [
     "body_pt": "<p>As teorias astrofísicas de longa data sustentam que vastas nuvens de gás primordial, compostas basicamente por hidrogênio e hélio remanescentes do Big Bang, permaneceram isoladas e inalteradas por centenas de milhões de anos no início do cosmos. Essas formações nebulosas constituíam o reservatório fundamental para o surgimento da primeira geração de corpos celestes do universo. Durante décadas, a confirmação empírica dessa hipótese permaneceu fora do alcance dos instrumentos astronômicos disponíveis devido às limitações tecnológicas na detecção de sinais luminosos tão antigos e distantes.</p><p>Agora, dados recentes coletados pelo Telescópio Espacial James Webb forneceram evidências robustas que sustentam esse cenário teórico. Pesquisadores identificaram que a galáxia Hebe, existente quando o universo contava com apenas 440 milhões de anos, abriga uma proporção significativa de estrelas que compartilham características com os astros pioneiros do cosmo. Batizada em homenagem à deusa grega da juventude, a estrutura galáctica tem sido analisada em busca de vestígios da chamada População III, a hipotética classe de estrelas massivas formadas exclusivamente por elementos primordiais.</p><p>Os novos achados científicos ampliam descobertas anteriores realizadas em 2024 com o mesmo observatório espacial. Com base nos detalhes mais recentes capturados pelas lentes de infravermelho do James Webb, a equipe de pesquisadores propõe que Hebe pode orbitar uma galáxia consideravelmente mais massiva chamada GN-z11. Essa dinâmica se assemelha ao modo como pequenas galáxias anãs ultrafracas orbitam atualmente a Via Láctea. A força gravitacional exercida por galáxias gigantes como a GN-z11 tende a atrair gás circundante, provocando a compressão necessária para deflagrar novos episódios de formação estelar.</p><p>Durante o período em que Hebe existia, o universo atravessava a Era da Reionização, uma fase em que o espaço intergaláctico era preenchido predominantemente por gás neutro que bloqueava a passagem da luz visível. A radiação eletromagnética daquela época viajou pelo espaço em expansão e hoje chega até nós deslocada para o espectro infravermelho, faixa na qual os instrumentos do James Webb possuem máxima sensibilidade de detecção. Esse desempenho permitiu enxergar a galáxia Hebe, que permanecia completamente indetectável para os telescópios ópticos anteriores.</p><p>A equipe responsável pela investigação avaliou diversas explicações alternativas para o brilho intenso detectado na análise espectroscópica da galáxia Hebe antes de consolidar a conclusão sobre as estrelas primitivas. A exclusão de fontes secundárias de emissão fortalece a interpretação de que o telescópio registrou diretamente a assinatura estelar de um dos sistemas mais antigos já catalogados pela astronomia moderna.</p>",
     "body_en": "<p>2026 publication date Astronomers have long theorised that vast, &#x27;leftover&#x27; primordial gas clouds, made of hydrogen and helium, hung out, undisturbed, for hundreds of millions of. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe.</p><p>Now, Webb has provided compelling evidence of an &#x27;after party&#x27; with its observations of Hebe, a primordial galaxy that existed when the cosmos was 440 million years old, named for. New research has shown that Hebe is likely brimming with these Population III stars.</p><p>The new papers build on Roberto and Hannah&#x27;s discovery of Hebe in 2024 research with Webb. With more details from Webb’s latest observations, the researchers now think that Hebe may orbit the more massive galaxy, GN-z11, much like how some local galaxies of similar.</p><p>The gravitational pull of massive galaxies like GN-z11 is thought to attract nearby gas, like Hebe’s, causing it to compress and produce new stars. Hebe existed when the Universe was still cloaked in a dense fog during the Era of Reionisation, when the gas between stars and galaxies was mostly neutral, making it opaque when.</p><p>Light that could pass through these conditions freely can now be observed from space as infrared light, Webb&#x27;s specialty. Hebe was completely undetectable before Webb. ” GOODS-North field (clean) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views The team.</p><p class=\"art-source\"><a href=\"https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: Astrônomos obtiveram novas evidências de que nuvens de gás primordial conseguiram permanecer intactas por centenas de milhões de anos após o Big",
-      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+      "Em foco: Astrônomos obtiveram novas evidências de que nuvens de gás primordial conseguiram permanecer intactas por centenas de milhões de anos após o Big"
     ],
     "highlights_pt": [
-      "Em foco: Astrônomos obtiveram novas evidências de que nuvens de gás primordial conseguiram permanecer intactas por centenas de milhões de anos após o Big",
-      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+      "Em foco: Astrônomos obtiveram novas evidências de que nuvens de gás primordial conseguiram permanecer intactas por centenas de milhões de anos após o Big"
     ],
     "highlights_en": [
       "Focus: Astronomers have long theorised that vast, 'leftover' primordial gas clouds, made of hydrogen and helium, hung out, undisturbed, for hundreds of",
@@ -536,7 +660,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 5,
+    "id": 6,
     "slug": "ancient-star-with-unique-chemistry-gives-clues-about-first-stars-in-the-universe",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -598,12 +722,10 @@ window.postsData = [
     "body_pt": "<p>A descoberta ocorreu após a varredura inicial realizada pelo Dark Energy Spectroscopic Instrument, seguida por análises detalhadas conduzidas com o instrumento UVES, instalado no telescópio no deserto chileno do Atacama, e com o OSIRIS, no Gran Telescopio Canarias. Apenas um grupo muito restrito de estrelas apresenta níveis tão baixos de ferro, tornando cada espécime uma oportunidade única para compreender a transição entre o gás primordial e a formação das primeiras galáxias estruturadas no Universo.</p><p>A grande surpresa para a equipe liderada por David Aguado, pesquisador do Instituto de Astrofísica de Canarias, foi a proporção inesperada de elementos mais pesados na estrela. Embora seja extremamente pobre em ferro, a DESI 1917 exibe concentrações relativamente altas de bário e estrôncio, desafiando os modelos astrofísicos atuais. Os cenários teóricos convencionais para supernovas primordiais simplesmente não conseguem explicar como uma estrela com tão pouco ferro acumulou quantidades tão expressivas desses metais pesados específicos durante sua gênese.</p><p>Para Carlos Allende Prieto, coautor do estudo, a importância desses astros reside na preservação quase intacta de assinaturas químicas perdidas há bilhões de anos. As atmosferas dessas estrelas funcionam como fósseis cósmicos, registrando a morte violenta das primeiras gerações estelares que habitaram o espaço antes da formação do sistema solar. O mistério em torno da origem exata do padrão químico da DESI 1917 reforça a complexidade dos mecanismos que operavam nas etapas iniciais de evolução do cosmos.</p><p>Com o avanço contínuo de novas tecnologias de observação, como o instrumento 4MOST instalado no telescópio VISTA no Chile, a coleta de dados sobre centenas de estrelas de baixa metalicidade avança em ritmo acelerado todas as noites. A expansão desse escopo observacional permitirá aos cientistas determinar se a composição anômala da DESI 1917 é um caso isolado ou se representa uma classe inteira de corpos celestes até então desconhecidos pelos astrônomos contemporâneos.</p>",
     "body_en": "<p>Using a fleet of telescopes, including the European Southern Observatory’s Very Large Telescope, astronomers have identified an ancient star with a peculiar composition.</p><p>The star, named DESI 1917, contains less than one-millionth of the Sun’s iron, making it one of the most iron-poor stars ever observed. DESI 1917 is thought to be a direct descendant of the first stars in the Universe, but how it got its chemical pattern is a mystery.</p><p>We cannot yet determine exactly when DESI 1917 was born, but its extraordinary chemical composition suggests that it may be more than 13 billion years old,” says David Aguado. DESI 1917 likely formed from the remnants of one of those first stars.</p><p>DESI 1917 is puzzling because, despite being iron-poor, it has relatively high levels of heavier elements, especially strontium and barium. But current supernova models for stars with as little iron as DESI 1917 cannot explain the amounts of strontium and barium found in the star.</p><p>What makes stars like DESI 1917 so amazing is that their atmospheres may still preserve the chemical fingerprints of the first stars in the Universe,” says Carlos Allende Prieto. The team, led by Aguado, discovered DESI 1917 in data from the Dark Energy Spectroscopic Instrument (DESI) and analysed it in detail using the UVES instrument on ESO’s VLT in.</p><p>Only a handful of stars are known with as little iron as DESI 1917. ESO’s 4MOST instrument, mounted on the VISTA telescope in Chile, is now collecting data for hundreds of stars every single night.</p><p class=\"art-source\"><a href=\"https://www.eso.org/public/news/eso2616/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: Astrônomos usaram diversos telescópios para identificar uma estrela antiga com uma composição química peculiar que desafia os modelos atuais",
-      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+      "Em foco: Astrônomos usaram diversos telescópios para identificar uma estrela antiga com uma composição química peculiar que desafia os modelos atuais"
     ],
     "highlights_pt": [
-      "Em foco: Astrônomos usaram diversos telescópios para identificar uma estrela antiga com uma composição química peculiar que desafia os modelos atuais",
-      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+      "Em foco: Astrônomos usaram diversos telescópios para identificar uma estrela antiga com uma composição química peculiar que desafia os modelos atuais"
     ],
     "highlights_en": [
       "Focus: Using a fleet of telescopes, including the European Southern Observatory’s Very Large Telescope, astronomers have identified an ancient star with a",
@@ -697,7 +819,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 6,
+    "id": 7,
     "slug": "a-black-hole-with-a-smooth-center-can-still-be-unstable-inside-at-its-inner-horizon",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -738,13 +860,11 @@ window.postsData = [
     "body_en": "<p>Can a black hole have a smooth center and still fall apart inside? In Einstein&#x27;s general relativity, a black hole hides a singularity where curvature runs to infinity and the theory fails.</p><p>Many quantum-gravity proposals replace that point with a smooth core, forming a regular black hole. In our paper published in Annals of Physics, my colleague Davide Batic and I tested a string-inspired example from center to horizons.</p><p>A smooth center passes the curvature and path tests, yet the interior stays unstable unless physics beyond the static geometry changes how radiation acts inside.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-black-hole-smooth-center-unstable.html\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Em foco: Pesquisadores investigam se buracos negros com núcleos suaves, propostos pela gravidade quântica, conseguem manter a estabilidade em seu interior ou",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
     ],
     "highlights_pt": [
       "Em foco: Pesquisadores investigam se buracos negros com núcleos suaves, propostos pela gravidade quântica, conseguem manter a estabilidade em seu interior ou",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
     ],
     "highlights_en": [
       "Focus: Can a black hole have a smooth center and still fall apart inside",
@@ -838,7 +958,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 7,
+    "id": 8,
     "slug": "earth-s-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -860,13 +980,11 @@ window.postsData = [
     "body_en": "<p>When the Habitable Worlds Observatory begins its search for Earth-like worlds, it needs something to compare its observations to. NASA&#x27;s OSIRIS-APEX mission, an extension of its OSIRIS-REx asteroid sampling mission, stepped in to help.</p><p>NASA&#x27;s OSIRIS-APEX mission, an extension of its OSIRIS-REx asteroid sampling mission, stepped in to help. During a slingshot flyby, it captured observations of Earth and its ocean glint from 16 million km away.</p><p>The data can be used a reference in the HWO mission.</p><p class=\"art-source\"><a href=\"https://www.universetoday.com/articles/earths-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Em foco: Missão OSIRIS-APEX capturou o reflexo da luz solar nos oceanos terrestres para fornecer uma referência essencial aos futuros telescópios espaciais",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
     ],
     "highlights_pt": [
       "Em foco: Missão OSIRIS-APEX capturou o reflexo da luz solar nos oceanos terrestres para fornecer uma referência essencial aos futuros telescópios espaciais",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
     ],
     "highlights_en": [
       "Focus: When the Habitable Worlds Observatory begins its search for Earth-like worlds, it needs something to compare its observations to",
@@ -960,7 +1078,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 8,
+    "id": 9,
     "slug": "curso-de-verao-sobre-o-sistema-solar-para-professores-de-ensino-medio-da-america-latina",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1079,7 +1197,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 9,
+    "id": 10,
     "slug": "a-mineracao-do-futuro-e-o-futuro-da-mineracao",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1101,15 +1219,15 @@ window.postsData = [
     "body_en": "<p>Indústria 4.0 chega às minas, puxada também pela demanda da transição energética, enquanto cai o número de engenheiros formados no país.</p><p>Na foto de Isis Medeiros, garimpeiro segura minério de lítio no município de Araçuaí, no vale do Jequitinhonha, Minas Gerais, em registro feito em 2025. O procedimento é fruto de uma modernização da planta do IPT, ocorrida entre 2020 e 2022.</p><p>A iniciativa liderada por Machado é um exemplo de como as tecnologias da indústria 4.0 vêm sendo incorporadas ao setor de mineração. Murakami também coordena o Programa FAPESP de Pesquisa em Transição Energética (PFTE), criado em 2025 como atualização de um programa de 2008, centrado em biomassa e bioetanol.</p><p>Isis Medeiros Instalação operacional da mineradora Vale destruída após o rompimento da Barragem I, na mina do Córrego do Feijão, em Brumadinho (MG), em foto de 2019 Isis Medeiros. Contudo, a produção brasileira ficou abaixo de 0, 1% do total mundial em 2025, de acordo com o Sumário mineral brasileiro 2026, da Agência Nacional de Mineração (ANM).</p><p>Em agosto de 2026, a mineradora também elencou o que considera prioritário para impulsionar a mineração nacional. No estudo Destravando o potencial da mineração no Brasil, a Vale projeta crescimento da demanda mundial por minerais ligados à transição energética até 2035: 245% pela grafita.</p><p>O volume equivale a 78% e 97% das emissões brutas do Brasil em 2025, estimadas em 2, 06 bilhões de toneladas pelo Observatório do Clima.</p><p class=\"art-source\"><a href=\"https://revistapesquisa.fapesp.br/a-mineracao-do-futuro-e-o-futuro-da-mineracao/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Ponto central: A Indústria 4.0 chega às minas, puxada também pela demanda da transição energética, enquanto cai o número de engenheiros formados no país.",
-      "Dado-chave: A Indústria 4.0 chega às minas, puxada também pela demanda da transição energética, enquanto cai o número de engenheiros formados no país"
+      "Dado-chave: A Indústria 4.0 chega às minas, puxada também pela demanda da transição energética, enquanto cai o número de engenheiros formados no país."
     ],
     "highlights_pt": [
       "Ponto central: A Indústria 4.0 chega às minas, puxada também pela demanda da transição energética, enquanto cai o número de engenheiros formados no país.",
-      "Dado-chave: A Indústria 4.0 chega às minas, puxada também pela demanda da transição energética, enquanto cai o número de engenheiros formados no país"
+      "Dado-chave: A Indústria 4.0 chega às minas, puxada também pela demanda da transição energética, enquanto cai o número de engenheiros formados no país."
     ],
     "highlights_en": [
       "Core point: Indústria 4.0 chega às minas, puxada também pela demanda da transição energética, enquanto cai o número de engenheiros formados no país.",
-      "Key detail: Indústria 4.0 chega às minas, puxada também pela demanda da transição energética, enquanto cai o número de engenheiros formados no país"
+      "Key detail: Indústria 4.0 chega às minas, puxada também pela demanda da transição energética, enquanto cai o número de engenheiros formados no país."
     ],
     "date": "17 dez 2026",
     "date_pt": "17 dez 2026",
@@ -1198,7 +1316,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 10,
+    "id": 11,
     "slug": "rede-apoiada-pela-fapesp-vai-conectar-laboratorios-e-startups-para-converter-pesquisa-em-politic",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1345,7 +1463,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 11,
+    "id": 12,
     "slug": "a-century-of-quantum-spin-from-probing-protons-to-searching-for-dark-matter",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -1489,7 +1607,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 12,
+    "id": 13,
     "slug": "simulation-based-inference-of-the-galaxy-halo-connection-with-knn-statistics-in-deep-photometric",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -1511,13 +1629,11 @@ window.postsData = [
     "body_en": "<p>Given an assumed cosmology and structure formation model, the galaxy-halo connection can be inferred from galaxy clustering.</p><p>Modern analyses must increasingly incorporate beyond-two-point statistics, photometric-redshift uncertainties, complex survey masks and cosmic variance to achieve the required. We therefore develop a catalogue-level simulation-based inference framework.</p><p>We populate N-body lightcones with a halo occupation distribution (HOD), assign the mock galaxies redshift bins from the population scatter between true and photometric redshift. A neural posterior estimator then learns the posterior of the HOD parameters from the angular two-point function, projected k-nearest-neighbour (kNN) distributions and number.</p><p>We apply the framework to the deep COSMOS and XMM-LSS fields in four redshift bins over 0.25 &lt; z &lt; 1.5, fitting each field separately and then one HOD to both. Adding the kNN statistics shrinks the posterior volume in all fits, by a median factor of 3.6 in the joint survey fits, consistent with the gain in mocks.</p><p>The kNN statistics add information mainly on the satellite parameters: in the samples with the lowest stellar-mass thresholds they measure the halo mass below which no satellite. Because the galaxy-halo connection model and the summary statistics enter only through the simulator, either can be replaced without changing the inference method.</p><p>The framework can be applied directly to the deep fields of Euclid and LSST.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.29401v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Em foco: Pesquisadores desenvolveram uma técnica que utiliza estatísticas de vizinhos mais próximos para mapear com maior precisão a ligação entre galáxias e",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
     ],
     "highlights_pt": [
       "Em foco: Pesquisadores desenvolveram uma técnica que utiliza estatísticas de vizinhos mais próximos para mapear com maior precisão a ligação entre galáxias e",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
     ],
     "highlights_en": [
       "Focus: Given an assumed cosmology and structure formation model, the galaxy-halo connection can be inferred from galaxy clustering",
@@ -1616,7 +1732,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 13,
+    "id": 14,
     "slug": "seeding-the-first-galaxies-through-primordial-black-hole-clustering",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -1638,13 +1754,11 @@ window.postsData = [
     "body_en": "<p>We study an effective mechanism by which stellar-mass primordial black holes (PBHs) assemble into massive seeds for the first galaxies, which naturally avoids the cosmic microwave. Energy loss to the surrounding dark matter draws the PBHs towards the halo centre, where they form a dense cluster and can merge into a larger black hole.</p><p>Our model shows how gas cooling accelerates this process, allowing massive seeds to form within tens of millions of years under favourable conditions. Subsequent accretion can grow these seeds into the massive early black holes revealed by the James Webb Space Telescope, connecting a population of small primordial objects with.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.29289v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Em foco: Pesquisa demonstra como buracos negros primordiais de massa estelar se agrupam e formam sementes galácticas sem violar restrições cosmológicas",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
     ],
     "highlights_pt": [
       "Em foco: Pesquisa demonstra como buracos negros primordiais de massa estelar se agrupam e formam sementes galácticas sem violar restrições cosmológicas",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
     ],
     "highlights_en": [
       "Focus: We study an effective mechanism by which stellar-mass primordial black holes assemble into massive seeds for the first galaxies, which naturally",
@@ -1737,7 +1851,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 14,
+    "id": 15,
     "slug": "nasa-updates-exploration-architecture-to-align-with-space-policy",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1856,7 +1970,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 15,
+    "id": 16,
     "slug": "the-hubble-probes-a-dark-nebula-and-finds-freggs",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -2070,7 +2184,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 16,
+    "id": 17,
     "slug": "heaviest-known-sleeping-black-hole-may-be-a-relic-of-the-young-milky-way",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -2199,7 +2313,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 17,
+    "id": 18,
     "slug": "resonant-mode-excitations-in-subsolar-mass-neutron-star-binaries",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -2221,13 +2335,11 @@ window.postsData = [
     "body_en": "<p>Recent gravitational-wave observations have provided tentative evidence for binary mergers of subsolar-mass compact objects. Distinguishing the nature of these objects in future detections will require information beyond their masses.</p><p>Distinguishing the nature of these objects in future detections will require information beyond their masses. In this work, we propose resonant excitation of $g$-modes as a diagnostic of the neutron-star nature of subsolar-mass compact objects.</p><p>Using several realistic nuclear equations of state, we calculate the core $g$-mode spectra and the gravitational-wave phase shifts induced by their resonant excitation in. We find that resonant excitation of the quadrupolar, lowest-radial-order $g$-mode can produce order-unity phase shifts, offering promising prospects for detection with LIGO A+ and.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.28488v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Em foco: Para confirmar a verdadeira natureza desses corpos celestes em futuras observações, os cientistas precisam ir muito além da simples medição de suas",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
     ],
     "highlights_pt": [
       "Em foco: Para confirmar a verdadeira natureza desses corpos celestes em futuras observações, os cientistas precisam ir muito além da simples medição de suas",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
     ],
     "highlights_en": [
       "Focus: Recent gravitational-wave observations have provided tentative evidence for binary mergers of subsolar-mass compact objects",
@@ -2323,7 +2435,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 18,
+    "id": 19,
     "slug": "perseverance-update-thirty-scientists-two-maps-one-crater-rim",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -2508,7 +2620,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 19,
+    "id": 20,
     "slug": "nasa-s-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -2677,7 +2789,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 20,
+    "id": 21,
     "slug": "a-new-window-on-cosmic-dawn-uv-bright-galaxies-in-the-first-roman-observations",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -2801,7 +2913,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 21,
+    "id": 22,
     "slug": "from-seeds-to-supermassive-black-holes-observational-diagnostics-of-black-hole-seeding-at-high-r",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -2925,7 +3037,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 22,
+    "id": 23,
     "slug": "coronal-magnetic-field-measurements-of-solar-flare-loops",
     "cat": "Física",
     "catCls": "fisica",
@@ -3044,7 +3156,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 23,
+    "id": 24,
     "slug": "storms-are-brewing-in-orion-a-search-for-additional-transiting-companions-to-young-substellar-ho",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -3168,7 +3280,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 24,
+    "id": 25,
     "slug": "nsf-doe-vera-c-rubin-observatory-follow-up-of-the-sub-solar-mass-gravitational-wave-candidate-s2",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -3292,7 +3404,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 25,
+    "id": 26,
     "slug": "pressao-12-por-8-ja-e-hipertensao-conheca-novas-diretrizes",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -3430,7 +3542,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 26,
+    "id": 27,
     "slug": "u-s-teens-continue-to-abstain-from-drug-use-at-historically-high-levels-annual-survey-finds",
     "cat": "Biologia",
     "catCls": "biologia",
@@ -3547,7 +3659,7 @@ window.postsData = [
     "ptLanguageStatus": "pt"
   },
   {
-    "id": 27,
+    "id": 28,
     "slug": "biodiversity-as-europe-s-strategic-asset-toward-2050-127-research-priorities-for-a-resilient-fut",
     "cat": "Biologia",
     "catCls": "biologia",
@@ -3579,15 +3691,15 @@ window.postsData = [
     "body_en": "<p>Europe&#x27;s food, water, health, security and economy all depend on nature. As the EU works to strengthen its resilience, competitiveness and strategic autonomy while simultaneously delivering on the EU Strategy for Biodiversity 2030 and the.</p><p>It is relevant because biology becomes more informative when an observed effect begins to look like a mechanism rather than an isolated pattern. The gap between identifying a correlation in biological data and understanding the causal chain that produces it is routinely underestimated, and the history of biomedical research is populated with associations that collapsed when the mechanism was sought and not found. A result that comes with a proposed mechanism, even a partial one, is more useful than a purely descriptive finding because it generates testable predictions that can narrow the hypothesis space. Editors have highlighted the following attributes while ensuring the content&#x27;s credibility: Add to Preferred Sources Get Instant Summarized Text (GIST) Europe’s biodiversity. As the EU works to strengthen its resilience, competitiveness and strategic autonomy while simultaneously delivering on the EU Strategy for Biodiversity 2030 and the.</p><p>Building on the remarkable growth in biodiversity knowledge over recent decades, the report distills insights from key sources and experts across Europe into 127 priority research. DG RTD submitted the request to the EC Knowledge Center for Biodiversity (KCBD), which assigned it to the Science Service for Biodiversity, developed by the Horizon Europe project.</p><p>The report supports the EU&#x27;s commitments under the Biodiversity Strategy for 2030, the Nature Restoration Regulation and the Kunming-Montreal Global Biodiversity Framework. Most protected habitats and species in the EU remain in poor or bad condition, and most EU and global biodiversity targets for 2030 are off track.</p><p>At the same time, risks related to the degradation of nature are increasingly recognized as risks to Europe&#x27;s economy, financial stability and security. The report combines an AI-assisted analysis of 87 selected sources with expert judgment.</p><p>The broader interest lies in whether the reported effect points toward a real mechanism and not merely a reproducible but unexplained association. Biology has learned from decades of biomarker failures that correlation, even robust correlation, is not a substitute for mechanistic understanding. A pathway that can be traced from molecular interaction to cellular response to organismal phenotype provides a far stronger foundation for intervention than a statistical association discovered in a large dataset, however well the statistics are done.</p><p>The analysis identified 8, 021 research gaps, which were consolidated into 979 research needs, each traceable to its source. At a validation workshop, 19 external experts from 14 countries reviewed the results and added 62 needs.</p><p>org Biology as science journalism, it should be treated as contextual reporting rather than primary evidence.</p><p>The next step is to test whether the effect repeats across different methods, cell types, model organisms and experimental conditions. Reproducibility is the first test, but mechanistic dissection is the second, and a result that passes both has a substantially better chance of translating into something clinically or biotechnologically useful. The path from a laboratory finding to an applied outcome typically takes a decade or more, and most findings do not complete it; the current result sits at the beginning of that process.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-biodiversity-europe-strategic-asset-priorities.html\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Ponto central: Comida, água, saúde, segurança e economia na Europa dependem da natureza. A União Europeia quer reforçar resiliência, competitividade e autonomia.",
-      "Dado-chave: Comida, água, saúde, segurança e economia na Europa dependem da natureza"
+      "Dado-chave: Comida, água, saúde, segurança e economia na Europa dependem da natureza."
     ],
     "highlights_pt": [
       "Ponto central: Comida, água, saúde, segurança e economia na Europa dependem da natureza. A União Europeia quer reforçar resiliência, competitividade e autonomia.",
-      "Dado-chave: Comida, água, saúde, segurança e economia na Europa dependem da natureza"
+      "Dado-chave: Comida, água, saúde, segurança e economia na Europa dependem da natureza."
     ],
     "highlights_en": [
       "Core point: Europe's food, water, health, security and economy all depend on nature. As the EU works to strengthen its resilience, competitiveness and strategic.",
-      "Key detail: Europe's food, water, health, security and economy all depend on nature"
+      "Key detail: Europe's food, water, health, security and economy all depend on nature. As the EU works to strengthen its resilience, competitiveness and."
     ],
     "date": "12 dez 2026",
     "date_pt": "12 dez 2026",
@@ -3674,7 +3786,7 @@ window.postsData = [
     "ptLanguageStatus": "pt"
   },
   {
-    "id": 28,
+    "id": 29,
     "slug": "hello-earth-goodbye-earth-the-europa-clipper-s-parting-shots-of-our-planet",
     "cat": "Ciências da Terra",
     "catCls": "terra",
@@ -3808,7 +3920,7 @@ window.postsData = [
     "ptLanguageStatus": "pt"
   },
   {
-    "id": 29,
+    "id": 30,
     "slug": "nsf-and-doe-mark-inauguration-of-vera-c-rubin-observatory-in-chile",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -3974,7 +4086,7 @@ window.postsData = [
     "ptLanguageStatus": "pt"
   },
   {
-    "id": 30,
+    "id": 31,
     "slug": "a-huge-week-for-space",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -4093,7 +4205,7 @@ window.postsData = [
     "ptLanguageStatus": "pt"
   },
   {
-    "id": 31,
+    "id": 32,
     "slug": "scientists-identify-unfamiliar-seaweed-species-in-san-diego-waters",
     "cat": "Ciências da Terra",
     "catCls": "terra",
@@ -4115,15 +4227,15 @@ window.postsData = [
     "body_en": "<p>Seaweeds growing on the docks of San Diego Bay and Mission Bay may be more than meets the eye. A new study published Dec.</p><p>The significance lies in Earth science becomes stronger when local observations can be placed inside a broader physical pattern that spans time and geography. Seaweeds growing on the docks of San Diego Bay and Mission Bay may be more than meets the eye. By Hallie Jacobs, University of California - San Diego This article has been reviewed according to Science X&#x27;s editorial process and policies.</p><p>Editors have highlighted the following attributes while ensuring the content&#x27;s credibility: Add to Preferred Sources Get Instant Summarized Text (GIST) Morphological and DNA. Full disclaimer Seaweeds growing on the docks of San Diego Bay and Mission Bay may be more than meets the eye.</p><p>8 in Phycologia led by researchers at UC San Diego&#x27;s Scripps Institution of Oceanography documents 10 seaweed species that are either nonnative to the region or expanding their. Some of the species were documented for the first time in the United States, while others had not previously been reported in Southern California or had not been conclusively.</p><p>After spending so much time in the field working on different projects, we began noticing species in these habitats that looked unfamiliar, even after more than 15 years of. Researchers collected specimens primarily from docks and marinas, examined their physical structures and reproductive features under microscopes, and sequenced up to four genetic.</p><p>They compared the DNA results with genetic databases and verified specimens from around the world to identify the seaweeds and investigate their likely origins. Understanding where these species came from, how their distributions may shift and whether they affect local biodiversity will help scientists track changes in California&#x27;s.</p><p>org Biology as science journalism, it should be treated as contextual reporting rather than primary evidence.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-scientists-unfamiliar-seaweed-species-san.html\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Ponto central: As algas que crescem nos píeres das baías de San Diego e Mission podem ser mais do que aparentam. Um estudo novo, publicado em dezembro, mostra isso.",
-      "Dado-chave: As algas que crescem nos píeres das baías de San Diego e Mission podem ser mais do que aparentam"
+      "Dado-chave: As algas que crescem nos píeres das baías de San Diego e Mission podem ser mais do que aparentam."
     ],
     "highlights_pt": [
       "Ponto central: As algas que crescem nos píeres das baías de San Diego e Mission podem ser mais do que aparentam. Um estudo novo, publicado em dezembro, mostra isso.",
-      "Dado-chave: As algas que crescem nos píeres das baías de San Diego e Mission podem ser mais do que aparentam"
+      "Dado-chave: As algas que crescem nos píeres das baías de San Diego e Mission podem ser mais do que aparentam."
     ],
     "highlights_en": [
       "Core point: Seaweeds growing on the docks of San Diego Bay and Mission Bay may be more than meets the eye. A new study published Dec.",
-      "Key detail: Seaweeds growing on the docks of San Diego Bay and Mission Bay may be more than meets the eye"
+      "Key detail: Seaweeds growing on the docks of San Diego Bay and Mission Bay may be more than meets the eye. A new study published Dec."
     ],
     "date": "11 dez 2026",
     "date_pt": "11 dez 2026",
@@ -4204,120 +4316,6 @@ window.postsData = [
     "imageAlt": "Cientistas identificam espécies desconhecidas de algas marinhas nas águas de San Diego",
     "imageAlt_pt": "Cientistas identificam espécies desconhecidas de algas marinhas nas águas de San Diego",
     "imageAlt_en": "Scientists identify unfamiliar seaweed species in San Diego waters",
-    "ptLanguageStatus": "pt"
-  },
-  {
-    "id": 32,
-    "slug": "x-rays-reveal-how-a-protein-senses-light-by-slowly-unfolding",
-    "cat": "Física",
-    "catCls": "fisica",
-    "img": "https://scx2.b-cdn.net/gfx/news/2026/x-rays-reveal-how-a-pr-1.jpg",
-    "inline_images": [],
-    "video": null,
-    "audio": null,
-    "title": "Raios X mostram como uma proteína percebe a luz ao se abrir aos poucos",
-    "title_pt": "Raios X mostram como uma proteína percebe a luz ao se abrir aos poucos",
-    "title_en": "X-rays reveal how a protein senses light by slowly unfolding",
-    "sub": "Numa colaboração internacional, cientistas da National Taiwan University e da European Synchrotron Radiation Facility acompanharam, em intervalos bem curtos, como uma criptocromo.",
-    "sub_pt": "Numa colaboração internacional, cientistas da National Taiwan University e da European Synchrotron Radiation Facility acompanharam, em intervalos bem curtos, como uma criptocromo.",
-    "sub_en": "In an international collaboration, scientists from National Taiwan University and the European Synchrotron Radiation Facility have followed, in fine time steps, how a.",
-    "excerpt": "Numa colaboração internacional, cientistas da National Taiwan University e da European Synchrotron Radiation Facility acompanharam, em intervalos bem curtos, como uma criptocromo, um tipo de proteína sensível à luz, responde a ela.",
-    "excerpt_pt": "Numa colaboração internacional, cientistas da National Taiwan University e da European Synchrotron Radiation Facility acompanharam, em intervalos bem curtos, como uma criptocromo, um tipo de proteína sensível à luz, responde a ela.",
-    "excerpt_en": "In an international collaboration, scientists from National Taiwan University and the European Synchrotron Radiation Facility have followed, in fine time steps, how a cryptochrome, a type of light-sensitive protein, responds to.",
-    "body": "<p>Numa colaboração internacional, cientistas da National Taiwan University e da European Synchrotron Radiation Facility acompanharam, em intervalos bem curtos, como uma criptocromo, um tipo de proteína sensível à luz, responde a ela.</p><p>Como outros fotorreceptores, as criptocromos respondem à luz mudando de forma, e esse é o primeiro passo para a célula detectar a luz. O que elas têm de especial é a lentidão: levam vários segundos para repassar o sinal.</p><p>Antoine Royant, da European Synchrotron Radiation Facility (ESRF), mostra agora que a resposta está, ao menos em parte, no jeito como a onda de abertura se espalha pela estrutura tridimensional. Com um método especial chamado TR-SOX, criado na linha de luz ID30A-3 da ESRF, a equipe coletou 29 conjuntos de dados resolvidos no tempo ao longo dos primeiros seis segundos depois de.</p><p>Em vez disso, a onda procurou o caminho de menor resistência pela geografia complexa da dobra tridimensional da proteína. Isso só foi possível graças a uma análise nova, proposta pelos autores, que acompanha a abertura em cada posição de aminoácido medindo a perda de densidade eletrônica.</p><p>Nicolas Caramello e colaboradores, Mapping the Slow Propagation of Disorder across a Photoreceptor&#x27;s Tertiary Structure with Time-Resolved Crystallography, Journal of the American Chemical. Journal of the American Chemical Society. Graduação em história da arte, mestrado em cultura material.</p><p>Um sinal intrigante, mas com significância menor, é motivo para fazer mais experimentos, não para reescrever os livros. Experimentos da próxima geração, hoje em construção ou em fase de testes, vão revisitar várias das perguntas em aberto que dão contexto ao resultado atual.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-rays-reveal-protein-slowly-unfolding.html\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
-    "body_pt": "<p>Numa colaboração internacional, cientistas da National Taiwan University e da European Synchrotron Radiation Facility acompanharam, em intervalos bem curtos, como uma criptocromo, um tipo de proteína sensível à luz, responde a ela.</p><p>Como outros fotorreceptores, as criptocromos respondem à luz mudando de forma, e esse é o primeiro passo para a célula detectar a luz. O que elas têm de especial é a lentidão: levam vários segundos para repassar o sinal.</p><p>Antoine Royant, da European Synchrotron Radiation Facility (ESRF), mostra agora que a resposta está, ao menos em parte, no jeito como a onda de abertura se espalha pela estrutura tridimensional. Com um método especial chamado TR-SOX, criado na linha de luz ID30A-3 da ESRF, a equipe coletou 29 conjuntos de dados resolvidos no tempo ao longo dos primeiros seis segundos depois de.</p><p>Em vez disso, a onda procurou o caminho de menor resistência pela geografia complexa da dobra tridimensional da proteína. Isso só foi possível graças a uma análise nova, proposta pelos autores, que acompanha a abertura em cada posição de aminoácido medindo a perda de densidade eletrônica.</p><p>Nicolas Caramello e colaboradores, Mapping the Slow Propagation of Disorder across a Photoreceptor&#x27;s Tertiary Structure with Time-Resolved Crystallography, Journal of the American Chemical. Journal of the American Chemical Society. Graduação em história da arte, mestrado em cultura material.</p><p>Um sinal intrigante, mas com significância menor, é motivo para fazer mais experimentos, não para reescrever os livros. Experimentos da próxima geração, hoje em construção ou em fase de testes, vão revisitar várias das perguntas em aberto que dão contexto ao resultado atual.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-rays-reveal-protein-slowly-unfolding.html\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
-    "body_en": "<p>In an international collaboration, scientists from National Taiwan University and the European Synchrotron Radiation Facility have followed, in fine time steps, how a cryptochrome, a type of light-sensitive protein, responds to.</p><p>That matters because physics only takes a result seriously when the measurement chain remains robust under scrutiny. Experimental particle physics and precision metrology both operate in regimes where the signal sits far below the background noise, and where systematic uncertainties can mimic new physics if not controlled rigorously. The history of the field contains numerous anomalies that generated theoretical excitement before better data showed them to be artifacts, and it also contains genuine discoveries that were initially dismissed as noise. The difference is almost always resolved by independent replication with different instruments and different systematics. This article has been reviewed according to Science X&#x27;s editorial process and policies. Editors have highlighted the following attributes while ensuring the content&#x27;s credibility: Add to Preferred Sources Get Instant Summarized Text (GIST) Time-resolved X-ray.</p><p>Like other photoreceptors, they respond to light by changing their shape, which is the first step in light detection by the cell. What makes cryptochromes special is that they are very slow at doing so, taking several seconds to relay the signal.</p><p>Antoine Royant at the European Synchrotron Radiation Facility (ESRF), now shows that the answer lies, at least in part, in the way the unfolding &quot;wave&quot; spreads through the 3D. By utilizing a special method called TR-SOX, pioneered at the ESRF&#x27;s ID30A-3 beamline, the team was able to collect 29 time-resolved datasets over the first six seconds after.</p><p>Rather, it looked for the path of least resistance through the complex geography of the protein&#x27;s 3D fold. It only became possible thanks to a novel analysis proposed by the authors to track unfolding at each amino acid position by measuring the loss of electron density.</p><p>The broader interest lies as much in the method as in the headline number, because a durable measurement procedure can travel farther than a single result. When experimental physicists develop a technique that achieves new sensitivity or controls a previously uncharacterized systematic, that methodological contribution persists even if the specific measurement is later revised. This is one reason why precision physics experiments often generate long-term value that is not immediately visible in the original publication.</p><p>Nicolas Caramello et al, Mapping the Slow Propagation of Disorder across a Photoreceptor&#x27;s Tertiary Structure with Time-Resolved Crystallography, Journal of the American Chemical. Journal of the American Chemical Society BA art history, MA material culture.</p><p>org Physics as science journalism, it should be treated as contextual reporting rather than primary evidence.</p><p>The next step is more measurement, tighter systematic control and scrutiny from groups whose experimental setups are genuinely independent. In experimental particle physics and precision metrology, the threshold for a discovery claim is a five-sigma excess surviving multiple analyses; an intriguing signal at lower significance is a reason to run more experiments, not a reason to revise the textbooks. Next-generation experiments currently under construction or commissioning will revisit several of the open questions that give the current result its context.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-rays-reveal-protein-slowly-unfolding.html\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
-    "highlights": [
-      "Ponto central: Numa colaboração internacional, cientistas da National Taiwan University e da European Synchrotron Radiation Facility acompanharam, em intervalos bem.",
-      "Dado-chave: Numa colaboração internacional, cientistas da National Taiwan University e da European Synchrotron Radiation Facility acompanharam, em."
-    ],
-    "highlights_pt": [
-      "Ponto central: Numa colaboração internacional, cientistas da National Taiwan University e da European Synchrotron Radiation Facility acompanharam, em intervalos bem.",
-      "Dado-chave: Numa colaboração internacional, cientistas da National Taiwan University e da European Synchrotron Radiation Facility acompanharam, em."
-    ],
-    "highlights_en": [
-      "Core point: In an international collaboration, scientists from National Taiwan University and the European Synchrotron Radiation Facility have followed, in fine.",
-      "Key detail: In an international collaboration, scientists from National Taiwan University and the European Synchrotron Radiation Facility have followed, in."
-    ],
-    "date": "11 dez 2026",
-    "date_pt": "11 dez 2026",
-    "date_en": "11 Dec 2026",
-    "time": "00h40",
-    "time_pt": "00h40",
-    "time_en": "00: 40 UTC",
-    "read": "4 min de leitura",
-    "read_pt": "4 min de leitura",
-    "read_en": "4 min read",
-    "publishedIso": "2026-12-11T00:40:04+00:00",
-    "lastModifiedIso": "2026-12-11T00:40:04+00:00",
-    "source": "Phys. org Physics",
-    "sourceDomain": "phys. org",
-    "sourceType": "news",
-    "sourceTypeLabel": "Jornalismo científico",
-    "sourceTypeLabel_pt": "Jornalismo científico",
-    "sourceTypeLabel_en": "Science journalism",
-    "sourceNote": "Cobertura de jornalismo científico. Útil para contexto, mas recebe peso menor que fonte primária ou periódico.",
-    "sourceNote_pt": "Cobertura de jornalismo científico. Útil para contexto, mas recebe peso menor que fonte primária ou periódico.",
-    "sourceNote_en": "Science journalism coverage. Useful for context, but weighted below primary sources and journals.",
-    "evidenceKey": "journalistic",
-    "evidenceLabel": "Cobertura jornalística",
-    "evidenceLabel_pt": "Cobertura jornalística",
-    "evidenceLabel_en": "Journalistic coverage",
-    "editorialBand": "standard",
-    "editorialBandLabel": "Prioridade editorial",
-    "editorialBandLabel_pt": "Prioridade editorial",
-    "editorialBandLabel_en": "Editorial priority",
-    "keywords": [
-      "Física",
-      "Phys. org Physics",
-      "Cosmos Week",
-      "Raios X revelam como uma proteína detecta luz ao se desdobrar lentamente"
-    ],
-    "keywords_pt": [
-      "Física",
-      "Phys. org Physics",
-      "Cosmos Week",
-      "Raios X revelam como uma proteína detecta luz ao se desdobrar lentamente"
-    ],
-    "keywords_en": [
-      "Física",
-      "Phys. org Physics",
-      "Cosmos Week",
-      "rays reveal how a protein senses light by slowly unfolding"
-    ],
-    "srcUrl": "https://phys.org/news/2026-12-rays-reveal-protein-slowly-unfolding.html",
-    "realUrl": "https://www.cosmosweek.com/?article=x-rays-reveal-how-a-protein-senses-light-by-slowly-unfolding",
-    "realUrl_pt": "https://www.cosmosweek.com/?article=x-rays-reveal-how-a-protein-senses-light-by-slowly-unfolding",
-    "realUrl_en": "https://www.cosmosweek.com/?article=x-rays-reveal-how-a-protein-senses-light-by-slowly-unfolding&lang=en",
-    "shareUrl": "https://www.cosmosweek.com/noticia/x-rays-reveal-how-a-protein-senses-light-by-slowly-unfolding/",
-    "shareUrl_pt": "https://www.cosmosweek.com/noticia/x-rays-reveal-how-a-protein-senses-light-by-slowly-unfolding/",
-    "shareUrl_en": "https://www.cosmosweek.com/en/news/x-rays-reveal-how-a-protein-senses-light-by-slowly-unfolding/",
-    "canonicalUrl": "https://www.cosmosweek.com/noticia/x-rays-reveal-how-a-protein-senses-light-by-slowly-unfolding/",
-    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/x-rays-reveal-how-a-protein-senses-light-by-slowly-unfolding/",
-    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/x-rays-reveal-how-a-protein-senses-light-by-slowly-unfolding/",
-    "defaultLanguage": "pt-BR",
-    "availableLanguages": [
-      "pt-BR",
-      "en-US"
-    ],
-    "featured": false,
-    "trending": true,
-    "isPreprint": false,
-    "geminiReviewed": false,
-    "geminiModel": "gemini-2.5-flash",
-    "reviewStatus": "fallback",
-    "reviewProvider": "gemini",
-    "score": 70,
-    "scoreBreakdown": {
-      "source": 62,
-      "evidence": 78,
-      "relevance": 82,
-      "accessibility": 60,
-      "novelty": 55
-    },
-    "imageAlt": "Raios X revelam como uma proteína detecta luz ao se desdobrar lentamente",
-    "imageAlt_pt": "Raios X revelam como uma proteína detecta luz ao se desdobrar lentamente",
-    "imageAlt_en": "X-rays reveal how a protein senses light by slowly unfolding",
     "ptLanguageStatus": "pt"
   },
   {
