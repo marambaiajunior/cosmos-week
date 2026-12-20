@@ -34,11 +34,11 @@ window.postsData = [
     "body_en": "<p>A team from the Faculty of Physics at the University of Warsaw, in collaboration with scientists from Wrocław University of Science and Technology and from research centers in Münster, Prague and Grenoble, has observed a remarkably strong.</p><p>The results have been published in Nature Communications. This article has been reviewed according to Science X&#x27;s editorial process and policies.</p><p>Two higher-energy excitonic transitions shift in opposite directions: one decreases by more than 100 meV and the other increases by about 85 meV. Full disclaimer A team from the Faculty of Physics at the University of Warsaw, in collaboration with scientists from Wrocław University of Science and Technology and from.</p><p>A relatively modest field, on the order of 2 tesla, is enough to produce the effect. Below a temperature of 132 K, antiferromagnetic order sets in: each individual layer of the material is magnetized, with neighboring layers magnetized in opposite directions, like.</p><p>The team from the Faculty of Physics focused on a higher-energy range and found two optical transitions that respond to a magnetic field exceptionally strongly: one shifts toward. The other shifts in the opposite direction by about 85 meV.</p><p>An external magnetic field tilts the magnetization of neighboring layers until, at about 2 tesla, all the magnetic moments line up in the same direction. Rafał Komar et al, Colossal magnetic tunability of excitons in 2D van der Waals magnetic semiconductor CrSBr, Nature Communications (2026).</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Ponto central: Pesquisadores da Universidade de Varsóvia e de outras instituições internacionais registraram um efeito magnético incomum em semicondutores.",
-      "Dado-chave: Pesquisadores da Universidade de Varsóvia e de outras instituições internacionais registraram um efeito magnético incomum em semicondutores"
+      "Dado-chave: Pesquisadores da Universidade de Varsóvia e de outras instituições internacionais registraram um efeito magnético incomum em semicondutores."
     ],
     "highlights_pt": [
       "Ponto central: Pesquisadores da Universidade de Varsóvia e de outras instituições internacionais registraram um efeito magnético incomum em semicondutores.",
-      "Dado-chave: Pesquisadores da Universidade de Varsóvia e de outras instituições internacionais registraram um efeito magnético incomum em semicondutores"
+      "Dado-chave: Pesquisadores da Universidade de Varsóvia e de outras instituições internacionais registraram um efeito magnético incomum em semicondutores."
     ],
     "highlights_en": [
       "Core point: A team from the Faculty of Physics at the University of Warsaw, in collaboration with scientists from Wrocław University of Science and Technology.",
@@ -394,15 +394,15 @@ window.postsData = [
     "body_en": "<p>Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets.</p><p>Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is known. A NIAC Phase I study established the basic feasibility of returning Venus atmosphere and cloud-particle samples to Earth, where state-of-the-art instruments can analyze them far.</p><p>Goals and Objectives This Phase II study extends and matures the Phase I concept toward a credible, end-to-end mission and resolves the key remaining unknowns: rapid balloon. The sample-return capsule and Earth reentry.</p><p>(2) balloon inflation modeling and test. (3) the Venus Ascent Vehicle.</p><p>(4) Venus orbit rendezvous and relay communications. (5) the sample-return capsule and Earth reentry.</p><p>And (6) engagement of the sample-curation and planetary-protection community, definition of in-situ context measurements, and application of Mars Sample Return lessons learned. Relevance and Significance The concept directly supports NASA’s vision of exploring the unknown for the benefit of all, advancing astrobiology and planetary-science priorities.</p><p class=\"art-source\"><a href=\"https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Ponto central: Estudo financiado pela NASA detalha a viabilidade técnica de coletar material atmosférico e partículas das nuvens venusianas para análise.",
-      "Dado-chave: Estudo financiado pela NASA detalha a viabilidade técnica de coletar material atmosférico e partículas das nuvens venusianas para análise"
+      "Dado-chave: Estudo financiado pela NASA detalha a viabilidade técnica de coletar material atmosférico e partículas das nuvens venusianas para análise."
     ],
     "highlights_pt": [
       "Ponto central: Estudo financiado pela NASA detalha a viabilidade técnica de coletar material atmosférico e partículas das nuvens venusianas para análise.",
-      "Dado-chave: Estudo financiado pela NASA detalha a viabilidade técnica de coletar material atmosférico e partículas das nuvens venusianas para análise"
+      "Dado-chave: Estudo financiado pela NASA detalha a viabilidade técnica de coletar material atmosférico e partículas das nuvens venusianas para análise."
     ],
     "highlights_en": [
       "Core point: Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else.",
-      "Key detail: Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else"
+      "Key detail: Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere."
     ],
     "date": "18 dez 2026",
     "date_pt": "18 dez 2026",
