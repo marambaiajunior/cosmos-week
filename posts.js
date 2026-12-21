@@ -3,6 +3,291 @@
 window.postsData = [
   {
     "id": 1,
+    "slug": "nasa-s-hubble-data-helps-crack-egg-shaped-dwarf-planet-s-interior",
+    "cat": "Astronomia",
+    "catCls": "astronomia",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/8/89/243_ida_crop.jpg",
+    "inline_images": [
+      {
+        "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/general/images/2023/07/hubble-space-telescope-hst-6.jpg?w=2048&h=2048&fit=clip",
+        "alt": "",
+        "alt_pt": "",
+        "alt_en": "",
+        "caption": "",
+        "caption_pt": "",
+        "caption_en": ""
+      },
+      {
+        "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/astro/universe/internal_resources/462/Pillars_of_Creation-1.jpeg?w=539&h=565&fit=clip",
+        "alt": "",
+        "alt_pt": "",
+        "alt_en": "",
+        "caption": "",
+        "caption_pt": "",
+        "caption_en": ""
+      },
+      {
+        "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/general/images/2023/07/hubble-space-telescope-hst-6.jpg?w=4031&h=4095&fit=clip",
+        "alt": "Telescópio Espacial Hubble Desde o seu lançamento em 1990, o Telescópio Espacial Hubble mudou a nossa compreensão fundamental do universo.",
+        "alt_pt": "Telescópio Espacial Hubble Desde o seu lançamento em 1990, o Telescópio Espacial Hubble mudou a nossa compreensão fundamental do universo.",
+        "alt_en": "Hubble Space Telescope Since its 1990 launch, the Hubble Space Telescope has changed our fundamental understanding of the universe.",
+        "caption": "Telescópio Espacial Hubble Desde o seu lançamento em 1990, o Telescópio Espacial Hubble mudou a nossa compreensão fundamental do universo.",
+        "caption_pt": "Telescópio Espacial Hubble Desde o seu lançamento em 1990, o Telescópio Espacial Hubble mudou a nossa compreensão fundamental do universo.",
+        "caption_en": "Hubble Space Telescope Since its 1990 launch, the Hubble Space Telescope has changed our fundamental understanding of the universe."
+      },
+      {
+        "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/general/images/2023/07/hubble-space-telescope-hst-6.jpg?w=150&h=150&fit=clip",
+        "alt": "Telescópio Espacial Hubble Desde o seu lançamento em 1990, o Telescópio Espacial Hubble mudou a nossa compreensão fundamental do universo.",
+        "alt_pt": "Telescópio Espacial Hubble Desde o seu lançamento em 1990, o Telescópio Espacial Hubble mudou a nossa compreensão fundamental do universo.",
+        "alt_en": "Hubble Space Telescope Since its 1990 launch, the Hubble Space Telescope has changed our fundamental understanding of the universe.",
+        "caption": "Telescópio Espacial Hubble Desde o seu lançamento em 1990, o Telescópio Espacial Hubble mudou a nossa compreensão fundamental do universo.",
+        "caption_pt": "Telescópio Espacial Hubble Desde o seu lançamento em 1990, o Telescópio Espacial Hubble mudou a nossa compreensão fundamental do universo.",
+        "caption_en": "Hubble Space Telescope Since its 1990 launch, the Hubble Space Telescope has changed our fundamental understanding of the universe."
+      }
+    ],
+    "video": null,
+    "audio": null,
+    "title": "Astrônomos usam dados do telescópio Hubble para desvendar o interior do planeta anão Haumea",
+    "title_pt": "Astrônomos usam dados do telescópio Hubble para desvendar o interior do planeta anão Haumea",
+    "title_en": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+    "sub": "Observações acumuladas ao longo de duas décadas permitiram confirmar que o planeta anão em forma de ovo possui uma estrutura interna diferenciada.",
+    "sub_pt": "Observações acumuladas ao longo de duas décadas permitiram confirmar que o planeta anão em forma de ovo possui uma estrutura interna diferenciada.",
+    "sub_en": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
+    "excerpt": "Observações acumuladas ao longo de duas décadas permitiram confirmar que o planeta anão em forma de ovo possui uma estrutura interna diferenciada.",
+    "excerpt_pt": "Observações acumuladas ao longo de duas décadas permitiram confirmar que o planeta anão em forma de ovo possui uma estrutura interna diferenciada.",
+    "excerpt_en": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
+    "body": "<p>Investigar a composição interna de um objeto tão distante e peculiar sempre representou um desafio formidável para a comunidade astronômica. Para superar essa barreira técnica, uma equipe internacional de pesquisadores recorreu a um arquivo monumental de observações acumuladas ao longo de duas décadas pelo Telescópio Espacial Hubble. A estratégia consistiu em combinar medições históricas com dados recentes para monitorar com precisão cirúrgica as posições orbitais das duas pequenas luas que acompanham Haumea em sua jornada pelo espaço. O comportamento gravitacional dessas luas funciona como uma assinatura invisível, revelando detalhes cruciais sobre como a massa do planeta anão está distribuída sob a sua crosta gelada.</p><p>Os resultados obtidos a partir dessa análise rigorosa confirmaram que o interior de Haumea é estruturado de maneira diferenciada. Isso significa que o corpo celeste não é apenas uma mistura homogênea de rocha e gelo, mas apresenta camadas distintas formadas ao longo de sua evolução geológica e dinâmica. A confirmação de uma estrutura interna complexa abre novas portas para a compreensão de como planetas anões conseguem manter características tão peculiares mesmo nas regiões mais remotas e frias do sistema solar. Os dados fornecidos pelo observatório espacial da agência espacial americana consolidam um avanço significativo na astrofísica planetária.</p><p>A pesquisa também demonstra a relevância contínua de missões de longa duração e do reexame de dados de arquivo com novas ferramentas analíticas. O Telescópio Espacial Hubble, operado em parceria entre a NASA e a Agência Espacial Europeia, continua a produzir descobertas fundamentais mesmo décadas após o seu lançamento. O mapeamento preciso das luas de Haumea exigiu métodos sofisticados de cálculo orbital para isolar os sutis efeitos gravitacionais provocados pela distribuição interna de massa do planeta anão. Com essas informações, os cientistas conseguem refinar os modelos teóricos que descrevem a formação de corpos gelados no disco disperso.</p><p>O entendimento da geologia interna de Haumea traz implicações diretas para o estudo de outros objetos transnetunianos. Muitos corpos nessa região longínqua compartilham origens violentas marcadas por colisões no passado primordial do sistema solar, o que pode ter influenciado tanto a rotação rápida quanto a composição interna desses mundos. As investigações futuras devem concentrar esforços em expandir esses modelos para outros planetas anões que exibem propriedades semelhantes. A astronomia moderna dá assim mais um passo firme na decifração dos segredos guardados nas fronteiras mais distantes e misteriosas do nosso sistema planetário.</p>",
+    "body_pt": "<p>Investigar a composição interna de um objeto tão distante e peculiar sempre representou um desafio formidável para a comunidade astronômica. Para superar essa barreira técnica, uma equipe internacional de pesquisadores recorreu a um arquivo monumental de observações acumuladas ao longo de duas décadas pelo Telescópio Espacial Hubble. A estratégia consistiu em combinar medições históricas com dados recentes para monitorar com precisão cirúrgica as posições orbitais das duas pequenas luas que acompanham Haumea em sua jornada pelo espaço. O comportamento gravitacional dessas luas funciona como uma assinatura invisível, revelando detalhes cruciais sobre como a massa do planeta anão está distribuída sob a sua crosta gelada.</p><p>Os resultados obtidos a partir dessa análise rigorosa confirmaram que o interior de Haumea é estruturado de maneira diferenciada. Isso significa que o corpo celeste não é apenas uma mistura homogênea de rocha e gelo, mas apresenta camadas distintas formadas ao longo de sua evolução geológica e dinâmica. A confirmação de uma estrutura interna complexa abre novas portas para a compreensão de como planetas anões conseguem manter características tão peculiares mesmo nas regiões mais remotas e frias do sistema solar. Os dados fornecidos pelo observatório espacial da agência espacial americana consolidam um avanço significativo na astrofísica planetária.</p><p>A pesquisa também demonstra a relevância contínua de missões de longa duração e do reexame de dados de arquivo com novas ferramentas analíticas. O Telescópio Espacial Hubble, operado em parceria entre a NASA e a Agência Espacial Europeia, continua a produzir descobertas fundamentais mesmo décadas após o seu lançamento. O mapeamento preciso das luas de Haumea exigiu métodos sofisticados de cálculo orbital para isolar os sutis efeitos gravitacionais provocados pela distribuição interna de massa do planeta anão. Com essas informações, os cientistas conseguem refinar os modelos teóricos que descrevem a formação de corpos gelados no disco disperso.</p><p>O entendimento da geologia interna de Haumea traz implicações diretas para o estudo de outros objetos transnetunianos. Muitos corpos nessa região longínqua compartilham origens violentas marcadas por colisões no passado primordial do sistema solar, o que pode ter influenciado tanto a rotação rápida quanto a composição interna desses mundos. As investigações futuras devem concentrar esforços em expandir esses modelos para outros planetas anões que exibem propriedades semelhantes. A astronomia moderna dá assim mais um passo firme na decifração dos segredos guardados nas fronteiras mais distantes e misteriosas do nosso sistema planetário.</p>",
+    "body_en": "<p>Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.</p><p>5 Min Read NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior A team of astronomers has confirmed that the interior of the egg-shaped dwarf planet Haumea is. This kind of measurement was tried several years ago with Hubble data, but it’s only now with the most recent addition of data that we were able to get a clearer sense of what’s.</p><p>Article Contents Probing Haumea’s interior Multi-layered mystery Haumea is a tough egg to crack, but data collected by NASA’s Hubble Space Telescope over a span of 20 years is. The spin has flattened it, with its equator measuring 1, 250 miles (16% the width of Earth) but its height only half that.</p><p>This kind of measurement was tried several years ago with Hubble data, but it&#x27;s only now with the most recent addition of data that we were able to get a clearer sense of what&#x27;s. NASA, ESA, CSA, Ralf Crawford (STScI) Probing Haumea’s interior This new finding peels back a layer of Haumea’s mysterious and complex nature.</p><p>The team analyzed archival and new Hubble data to track the orbital positions of Haumea’s two known moons. NASA’s Goddard Space Flight Center in Greenbelt, Maryland, manages the telescope and mission operations.</p><p>Haumea Interior Illustration (Labeled) Data spanning across 20 years from NASA’s Hubble Space Telescope has helped a team of astronomers confirm that the interior of the. 2026 Editor Andrea Gianopoulos Location NASA Goddard Space Flight Center Contact Media Claire Andreoli NASA’s Goddard Space Flight Center Greenbelt.</p><p class=\"art-source\"><a href=\"https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
+    "highlights": [
+      "Em foco: Observações acumuladas ao longo de duas décadas permitiram confirmar que o planeta anão em forma de ovo possui uma estrutura interna diferenciada",
+      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+    ],
+    "highlights_pt": [
+      "Em foco: Observações acumuladas ao longo de duas décadas permitiram confirmar que o planeta anão em forma de ovo possui uma estrutura interna diferenciada",
+      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+    ],
+    "highlights_en": [
+      "Focus: Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature",
+      "Detail: institutional release, useful as a primary source but not independent validation",
+      "Editorial reading: institutional release, useful as a primary source but not independent validation."
+    ],
+    "date": "21 dez 2026",
+    "date_pt": "21 dez 2026",
+    "date_en": "21 Dec 2026",
+    "time": "15h00",
+    "time_pt": "15h00",
+    "time_en": "15: 00 UTC",
+    "read": "4 min de leitura",
+    "read_pt": "4 min de leitura",
+    "read_en": "4 min read",
+    "publishedIso": "2026-12-21T15:00:28+00:00",
+    "lastModifiedIso": "2026-12-21T17:37:39+00:00",
+    "source": "NASA News Releases",
+    "sourceDomain": "science. nasa. gov",
+    "sourceType": "agency",
+    "sourceTypeLabel": "Fonte institucional",
+    "sourceTypeLabel_pt": "Fonte institucional",
+    "sourceTypeLabel_en": "Institutional source",
+    "sourceNote": "Fonte primária institucional. Boa para anúncio inicial e contexto operacional, mas não substitui validação independente.",
+    "sourceNote_pt": "Fonte primária institucional. Boa para anúncio inicial e contexto operacional, mas não substitui validação independente.",
+    "sourceNote_en": "Primary institutional source. Useful for first disclosure and operational context, but not a substitute for independent validation.",
+    "evidenceKey": "institutional_update",
+    "evidenceLabel": "Atualização institucional",
+    "evidenceLabel_pt": "Atualização institucional",
+    "evidenceLabel_en": "Institutional update",
+    "editorialBand": "flagship",
+    "editorialBandLabel": "Prioridade máxima",
+    "editorialBandLabel_pt": "Prioridade máxima",
+    "editorialBandLabel_en": "Top priority",
+    "keywords": [
+      "Astronomia",
+      "NASA News Releases",
+      "Cosmos Week",
+      "Dados do Hubble da NASA ajudam a quebrar o interior do planeta anão em forma de ovo"
+    ],
+    "keywords_pt": [
+      "Astronomia",
+      "NASA News Releases",
+      "Cosmos Week",
+      "Dados do Hubble da NASA ajudam a quebrar o interior do planeta anão em forma de ovo"
+    ],
+    "keywords_en": [
+      "Astronomy",
+      "NASA News Releases",
+      "Cosmos Week",
+      "NASA's Hubble data helps break down egg-shaped dwarf planet's interior"
+    ],
+    "srcUrl": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+    "realUrl": "https://www.cosmosweek.com/?article=nasa-s-hubble-data-helps-crack-egg-shaped-dwarf-planet-s-interior",
+    "realUrl_pt": "https://www.cosmosweek.com/?article=nasa-s-hubble-data-helps-crack-egg-shaped-dwarf-planet-s-interior",
+    "realUrl_en": "https://www.cosmosweek.com/?article=nasa-s-hubble-data-helps-crack-egg-shaped-dwarf-planet-s-interior&lang=en",
+    "shareUrl": "https://www.cosmosweek.com/noticia/nasa-s-hubble-data-helps-crack-egg-shaped-dwarf-planet-s-interior/",
+    "shareUrl_pt": "https://www.cosmosweek.com/noticia/nasa-s-hubble-data-helps-crack-egg-shaped-dwarf-planet-s-interior/",
+    "shareUrl_en": "https://www.cosmosweek.com/en/news/nasa-s-hubble-data-helps-crack-egg-shaped-dwarf-planet-s-interior/",
+    "canonicalUrl": "https://www.cosmosweek.com/noticia/nasa-s-hubble-data-helps-crack-egg-shaped-dwarf-planet-s-interior/",
+    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/nasa-s-hubble-data-helps-crack-egg-shaped-dwarf-planet-s-interior/",
+    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/nasa-s-hubble-data-helps-crack-egg-shaped-dwarf-planet-s-interior/",
+    "defaultLanguage": "pt-BR",
+    "availableLanguages": [
+      "pt-BR",
+      "en-US"
+    ],
+    "featured": true,
+    "trending": true,
+    "isPreprint": false,
+    "geminiReviewed": false,
+    "geminiModel": "gemini-2.5-flash",
+    "reviewStatus": "success",
+    "reviewProvider": "gemini",
+    "score": 100,
+    "scoreBreakdown": {
+      "source": 98,
+      "evidence": 92,
+      "relevance": 100,
+      "accessibility": 60,
+      "novelty": 55
+    },
+    "ptLanguageStatus": "pt",
+    "imageAlt": "Astrônomos usam dados do telescópio Hubble para desvendar o interior do planeta anão Haumea",
+    "imageAlt_pt": "Astrônomos usam dados do telescópio Hubble para desvendar o interior do planeta anão Haumea",
+    "imageAlt_en": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+    "coverageKind": "agency",
+    "coverageKindLabel": "Fonte institucional",
+    "coverageKindLabel_pt": "Fonte institucional",
+    "coverageKindLabel_en": "Institutional source",
+    "storyKind": "science"
+  },
+  {
+    "id": 2,
+    "slug": "saturn-s-moon-titan-how-its-icy-clouds-could-form-complex-organic-molecules",
+    "cat": "Física",
+    "catCls": "fisica",
+    "img": "https://scx2.b-cdn.net/gfx/news/2026/saturns-moon-titan-icy.jpg",
+    "inline_images": [],
+    "video": null,
+    "audio": null,
+    "title": "A lua de Saturno, Titã: como suas nuvens geladas podem formar moléculas orgânicas complexas",
+    "title_pt": "A lua de Saturno, Titã: como suas nuvens geladas podem formar moléculas orgânicas complexas",
+    "title_en": "Saturn's moon Titan: How its icy clouds could form complex organic molecules",
+    "sub": "Partículas de gelo nas nuvens da maior lua de Saturno, Titã, podem ajudar a criar alguns dos blocos de construção químicos associados à vida, de acordo com uma nova pesquisa da.",
+    "sub_pt": "Partículas de gelo nas nuvens da maior lua de Saturno, Titã, podem ajudar a criar alguns dos blocos de construção químicos associados à vida, de acordo com uma nova pesquisa da.",
+    "sub_en": "Ice particles in the clouds of Saturn's largest moon, Titan, may help create some of the chemical building blocks associated with life, according to new research from the.",
+    "excerpt": "Partículas de gelo nas nuvens da maior lua de Saturno, Titã, podem ajudar a criar alguns dos blocos de construção químicos associados à vida, de acordo com uma nova pesquisa da Universidade do Havaí no Departamento de Química de Mānoa.",
+    "excerpt_pt": "Partículas de gelo nas nuvens da maior lua de Saturno, Titã, podem ajudar a criar alguns dos blocos de construção químicos associados à vida, de acordo com uma nova pesquisa da Universidade do Havaí no Departamento de Química de Mānoa.",
+    "excerpt_en": "Ice particles in the clouds of Saturn's largest moon, Titan, may help create some of the chemical building blocks associated with life, according to new research from the University of Hawaiʻi at Mānoa Department of Chemistry.",
+    "body": "<p>Partículas de gelo nas nuvens da maior lua de Saturno, Titã, podem ajudar a criar alguns dos blocos de construção químicos associados à vida, de acordo com uma nova pesquisa da Universidade do Havaí no Departamento de Química de Mānoa. Isenção de responsabilidade total Partículas de gelo nas nuvens da maior lua de Saturno, Titã, podem ajudar a criar alguns dos blocos de construção químicos associados à vida, de acordo com uma nova pesquisa da Universidade do Havaí no Departamento de Química de Mānoa.</p><p>A descoberta fornece uma nova visão sobre como moléculas orgânicas complexas, compostos à base de carbono que são essenciais para a vida como a conhecemos, podem se formar em mundos além da Terra. 18 em Science Advances, revela como a radiação ultravioleta (UV) do sol transforma cristais gelados de benzeno, um produto químico simples à base de carbono e hidrogênio, em compostos orgânicos maiores, liberando hidrocarbonetos menores na atmosfera circundante no processo.</p><p>As descobertas oferecem uma nova visão sobre a complexa química atmosférica de Titã e os processos que contribuem para a formação de material orgânico na atmosfera e, eventualmente, na superfície de Titã. Para entender o que acontece dentro das nuvens geladas de Titã, os pesquisadores do UH Mānoa recriaram as condições na atmosfera da lua usando uma câmara especializada para fazer flutuar cristais gelados de benzeno em uma atmosfera de nitrogênio.</p><p>Os pesquisadores expuseram cristais congelados de benzeno, um produto químico simples à base de carbono encontrado na atmosfera de Titã, à luz ultravioleta que imita a radiação do sol. À medida que os cristais absorviam a luz UV, produziam moléculas orgânicas maiores, incluindo um composto chamado naftaleno, uma molécula utilizada em naftalina terrestre, enquanto libertavam moléculas mais pequenas de volta para a atmosfera.</p><p>Observações da missão Cassini da NASA revelaram evidências de nuvens de gelo contendo benzeno na estratosfera polar sul de Titã, mas as reações químicas que ocorrem dentro destas partículas congeladas permanecem pouco compreendidas. Souvick Biswas, pesquisador de pós-doutorado da UH Mānoa e principal autor do estudo, acrescentou: “A pesquisa também fornece uma base para futuras investigações da química de Titã, incluindo a missão Dragonfly da NASA”.</p><p>Souvick Biswas et al, Fotoquímica de cristais de gelo de benzeno levitados individualmente e implicações para o ciclo de hidrocarbonetos atmosféricos de Titã, Science Advances (2026).</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-saturn-moon-titan-icy-clouds.html\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
+    "body_pt": "<p>Partículas de gelo nas nuvens da maior lua de Saturno, Titã, podem ajudar a criar alguns dos blocos de construção químicos associados à vida, de acordo com uma nova pesquisa da Universidade do Havaí no Departamento de Química de Mānoa. Isenção de responsabilidade total Partículas de gelo nas nuvens da maior lua de Saturno, Titã, podem ajudar a criar alguns dos blocos de construção químicos associados à vida, de acordo com uma nova pesquisa da Universidade do Havaí no Departamento de Química de Mānoa.</p><p>A descoberta fornece uma nova visão sobre como moléculas orgânicas complexas, compostos à base de carbono que são essenciais para a vida como a conhecemos, podem se formar em mundos além da Terra. 18 em Science Advances, revela como a radiação ultravioleta (UV) do sol transforma cristais gelados de benzeno, um produto químico simples à base de carbono e hidrogênio, em compostos orgânicos maiores, liberando hidrocarbonetos menores na atmosfera circundante no processo.</p><p>As descobertas oferecem uma nova visão sobre a complexa química atmosférica de Titã e os processos que contribuem para a formação de material orgânico na atmosfera e, eventualmente, na superfície de Titã. Para entender o que acontece dentro das nuvens geladas de Titã, os pesquisadores do UH Mānoa recriaram as condições na atmosfera da lua usando uma câmara especializada para fazer flutuar cristais gelados de benzeno em uma atmosfera de nitrogênio.</p><p>Os pesquisadores expuseram cristais congelados de benzeno, um produto químico simples à base de carbono encontrado na atmosfera de Titã, à luz ultravioleta que imita a radiação do sol. À medida que os cristais absorviam a luz UV, produziam moléculas orgânicas maiores, incluindo um composto chamado naftaleno, uma molécula utilizada em naftalina terrestre, enquanto libertavam moléculas mais pequenas de volta para a atmosfera.</p><p>Observações da missão Cassini da NASA revelaram evidências de nuvens de gelo contendo benzeno na estratosfera polar sul de Titã, mas as reações químicas que ocorrem dentro destas partículas congeladas permanecem pouco compreendidas. Souvick Biswas, pesquisador de pós-doutorado da UH Mānoa e principal autor do estudo, acrescentou: “A pesquisa também fornece uma base para futuras investigações da química de Titã, incluindo a missão Dragonfly da NASA”.</p><p>Souvick Biswas et al, Fotoquímica de cristais de gelo de benzeno levitados individualmente e implicações para o ciclo de hidrocarbonetos atmosféricos de Titã, Science Advances (2026).</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-saturn-moon-titan-icy-clouds.html\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
+    "body_en": "<p>Ice particles in the clouds of Saturn&#x27;s largest moon, Titan, may help create some of the chemical building blocks associated with life, according to new research from the University of Hawaiʻi at Mānoa Department of Chemistry.</p><p>This article has been reviewed according to Science X&#x27;s editorial process and policies. Full disclaimer Ice particles in the clouds of Saturn&#x27;s largest moon, Titan, may help create some of the chemical building blocks associated with life, according to new research.</p><p>The discovery provides new insight into how complex organic molecules, carbon-based compounds that are essential to life as we know it, can form on worlds beyond Earth. 18 in Science Advances, reveals how ultraviolet (UV) radiation from the sun transforms icy crystals of benzene, a simple carbon- and hydrogen-based chemical, into larger organic.</p><p>The findings offer new insight into Titan&#x27;s complex atmospheric chemistry and the processes that contribute to the formation of organic material in the atmosphere and eventually. To understand what happens inside Titan&#x27;s icy clouds, UH Mānoa researchers recreated conditions in the moon&#x27;s atmosphere using a specialized chamber to float icy benzene crystals.</p><p>Researchers exposed frozen crystals of benzene, a simple carbon-based chemical found in Titan&#x27;s atmosphere, to UV light that mimics radiation from the sun. As the crystals absorbed UV light, they produced larger organic molecules, including a compound called naphthalene, a molecule used in terrestrial mothballs, while releasing.</p><p>Observations from NASA&#x27;s Cassini mission revealed evidence of benzene-containing ice clouds in Titan&#x27;s southern polar stratosphere, but the chemical reactions occurring within. Souvick Biswas, a UH Mānoa postdoctoral researcher and lead author of the study, added, &quot;The research also provides a foundation for future investigations of Titan&#x27;s chemistry.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-saturn-moon-titan-icy-clouds.html\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
+    "highlights": [
+      "Em foco: Partículas de gelo nas nuvens da maior lua de Saturno, Titã, podem ajudar a criar alguns dos blocos de construção químicos associados à vida, de",
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
+      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+    ],
+    "highlights_pt": [
+      "Em foco: Partículas de gelo nas nuvens da maior lua de Saturno, Titã, podem ajudar a criar alguns dos blocos de construção químicos associados à vida, de",
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
+      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+    ],
+    "highlights_en": [
+      "Focus: Ice particles in the clouds of Saturn's largest moon, Titan, may help create some of the chemical building blocks associated with life, according to",
+      "Detail: science reporting. whenever possible, verify the cited primary source",
+      "Editorial reading: science reporting; whenever possible, verify the cited primary source."
+    ],
+    "date": "21 dez 2026",
+    "date_pt": "21 dez 2026",
+    "date_en": "21 Dec 2026",
+    "time": "13h20",
+    "time_pt": "13h20",
+    "time_en": "13: 20 UTC",
+    "read": "4 min de leitura",
+    "read_pt": "4 min de leitura",
+    "read_en": "4 min read",
+    "publishedIso": "2026-12-21T13:20:02+00:00",
+    "lastModifiedIso": "2026-12-21T17:37:39+00:00",
+    "source": "Phys. org Space",
+    "sourceDomain": "phys. org",
+    "sourceType": "news",
+    "sourceTypeLabel": "Jornalismo científico",
+    "sourceTypeLabel_pt": "Jornalismo científico",
+    "sourceTypeLabel_en": "Science journalism",
+    "sourceNote": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
+    "sourceNote_pt": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
+    "sourceNote_en": "Science journalism coverage. When possible, verify the cited paper, technical release or primary source.",
+    "evidenceKey": "journalistic",
+    "evidenceLabel": "Cobertura jornalística",
+    "evidenceLabel_pt": "Cobertura jornalística",
+    "evidenceLabel_en": "Journalistic coverage",
+    "editorialBand": "standard",
+    "editorialBandLabel": "Prioridade editorial",
+    "editorialBandLabel_pt": "Prioridade editorial",
+    "editorialBandLabel_en": "Editorial priority",
+    "keywords": [
+      "Física",
+      "Phys. org Space",
+      "Cosmos Week",
+      "A lua de Saturno",
+      "Titã",
+      "como suas nuvens geladas podem formar moléculas orgânicas complexas"
+    ],
+    "keywords_pt": [
+      "Física",
+      "Phys. org Space",
+      "Cosmos Week",
+      "A lua de Saturno",
+      "Titã",
+      "como suas nuvens geladas podem formar moléculas orgânicas complexas"
+    ],
+    "keywords_en": [
+      "Physical",
+      "Phys. org Space",
+      "Cosmos Week",
+      "Saturn’s moon",
+      "Titan",
+      "how its icy clouds can form complex organic molecules"
+    ],
+    "srcUrl": "https://phys.org/news/2026-12-saturn-moon-titan-icy-clouds.html",
+    "realUrl": "https://www.cosmosweek.com/?article=saturn-s-moon-titan-how-its-icy-clouds-could-form-complex-organic-molecules",
+    "realUrl_pt": "https://www.cosmosweek.com/?article=saturn-s-moon-titan-how-its-icy-clouds-could-form-complex-organic-molecules",
+    "realUrl_en": "https://www.cosmosweek.com/?article=saturn-s-moon-titan-how-its-icy-clouds-could-form-complex-organic-molecules&lang=en",
+    "shareUrl": "https://www.cosmosweek.com/noticia/saturn-s-moon-titan-how-its-icy-clouds-could-form-complex-organic-molecules/",
+    "shareUrl_pt": "https://www.cosmosweek.com/noticia/saturn-s-moon-titan-how-its-icy-clouds-could-form-complex-organic-molecules/",
+    "shareUrl_en": "https://www.cosmosweek.com/en/news/saturn-s-moon-titan-how-its-icy-clouds-could-form-complex-organic-molecules/",
+    "canonicalUrl": "https://www.cosmosweek.com/noticia/saturn-s-moon-titan-how-its-icy-clouds-could-form-complex-organic-molecules/",
+    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/saturn-s-moon-titan-how-its-icy-clouds-could-form-complex-organic-molecules/",
+    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/saturn-s-moon-titan-how-its-icy-clouds-could-form-complex-organic-molecules/",
+    "defaultLanguage": "pt-BR",
+    "availableLanguages": [
+      "pt-BR",
+      "en-US"
+    ],
+    "featured": false,
+    "trending": true,
+    "isPreprint": false,
+    "geminiReviewed": false,
+    "geminiModel": "gemini-2.5-flash",
+    "reviewStatus": "fallback",
+    "reviewProvider": "gemini",
+    "score": 78,
+    "scoreBreakdown": {
+      "source": 66,
+      "evidence": 54,
+      "relevance": 84,
+      "accessibility": 60,
+      "novelty": 55
+    },
+    "ptLanguageStatus": "pt",
+    "imageAlt": "A lua de Saturno, Titã: como suas nuvens geladas podem formar moléculas orgânicas complexas",
+    "imageAlt_pt": "A lua de Saturno, Titã: como suas nuvens geladas podem formar moléculas orgânicas complexas",
+    "imageAlt_en": "Saturn's moon Titan: How its icy clouds could form complex organic molecules",
+    "coverageKind": "news",
+    "coverageKindLabel": "Jornalismo científico",
+    "coverageKindLabel_pt": "Jornalismo científico",
+    "coverageKindLabel_en": "Science journalism",
+    "storyKind": "science"
+  },
+  {
+    "id": 3,
     "slug": "two-tesla-field-shifts-exciton-energies-by-a-record-amount-in-a-layered-semiconductor",
     "cat": "Física",
     "catCls": "fisica",
@@ -131,7 +416,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 2,
+    "id": 4,
     "slug": "tilt-wing-test-rig-test-1-twtr1-performance-data",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -252,7 +537,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 3,
+    "id": 5,
     "slug": "galaxy-groups-seem-to-hasten-the-end-of-star-formation",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -372,7 +657,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 4,
+    "id": 6,
     "slug": "venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -491,7 +776,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 5,
+    "id": 7,
     "slug": "evidence-stacks-up-webb-details-some-of-first-stars-to-form",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -658,7 +943,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 6,
+    "id": 8,
     "slug": "ancient-star-with-unique-chemistry-gives-clues-about-first-stars-in-the-universe",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -817,7 +1102,128 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 7,
+    "id": 9,
+    "slug": "how-lisa-can-guide-telescopes-before-massive-black-holes-merge",
+    "cat": "Astrofísica",
+    "catCls": "astrofisica",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Black_hole_-_Messier_87_crop_max_res.jpg/1280px-Black_hole_-_Messier_87_crop_max_res.jpg",
+    "inline_images": [],
+    "video": null,
+    "audio": null,
+    "title": "Como o LISA pode guiar telescópios antes da fusão de buracos negros massivos",
+    "title_pt": "Como o LISA pode guiar telescópios antes da fusão de buracos negros massivos",
+    "title_en": "How LISA can guide telescopes before massive black holes merge",
+    "sub": "As contrapartes eletromagnéticas mais brilhantes das fusões massivas de buracos negros podem estar entre as mais difíceis de localizar antes da coalescência.",
+    "sub_pt": "As contrapartes eletromagnéticas mais brilhantes das fusões massivas de buracos negros podem estar entre as mais difíceis de localizar antes da coalescência.",
+    "sub_en": "The brightest electromagnetic counterparts of massive black-hole mergers may be among the hardest to locate before coalescence.",
+    "excerpt": "As contrapartes eletromagnéticas mais brilhantes das fusões massivas de buracos negros podem estar entre as mais difíceis de localizar antes da coalescência.",
+    "excerpt_pt": "As contrapartes eletromagnéticas mais brilhantes das fusões massivas de buracos negros podem estar entre as mais difíceis de localizar antes da coalescência.",
+    "excerpt_en": "The brightest electromagnetic counterparts of massive black-hole mergers may be among the hardest to locate before coalescence.",
+    "body": "<p>As contrapartes eletromagnéticas mais brilhantes das fusões massivas de buracos negros podem estar entre as mais difíceis de localizar antes da coalescência. Resumo: As contrapartes eletromagnéticas mais brilhantes das fusões massivas de buracos negros podem estar entre as mais difíceis de localizar antes da coalescência.</p><p>Aqui investigamos como a Antena Espacial de Interferômetro Laser (LISA) pode guiar observações complementares com o Argus Optical Array, o Observatório Vera C. \\ Rubin e o NewAthena. Argus fornece fotometria de pré-alerta em todo o céu do norte, Rubin cobre rapidamente localizações do sul e equatorial, e NewAthena permite observações direcionadas de raios-X quando resta tempo suficiente antes da fusão.</p><p>Estendemos nosso pipeline \\heron{} baseado em aprendizado de máquina para seis harmônicos de ondas gravitacionais e analisamos quatro binários simulados na presença de primeiros planos galácticos. A análise leva apenas alguns minutos em uma única GPU.</p><p>Usando curvas de luz de quasar simuladas de $10^6$ e levando em consideração tempos de exposição finitos e lentes gravitacionais fracas, descobrimos que harmônicos mais altos aumentam o número esperado de candidatos que passam nos testes de chirp pré-fusão e desvanecimento.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.29942v1\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
+    "body_pt": "<p>As contrapartes eletromagnéticas mais brilhantes das fusões massivas de buracos negros podem estar entre as mais difíceis de localizar antes da coalescência. Resumo: As contrapartes eletromagnéticas mais brilhantes das fusões massivas de buracos negros podem estar entre as mais difíceis de localizar antes da coalescência.</p><p>Aqui investigamos como a Antena Espacial de Interferômetro Laser (LISA) pode guiar observações complementares com o Argus Optical Array, o Observatório Vera C. \\ Rubin e o NewAthena. Argus fornece fotometria de pré-alerta em todo o céu do norte, Rubin cobre rapidamente localizações do sul e equatorial, e NewAthena permite observações direcionadas de raios-X quando resta tempo suficiente antes da fusão.</p><p>Estendemos nosso pipeline \\heron{} baseado em aprendizado de máquina para seis harmônicos de ondas gravitacionais e analisamos quatro binários simulados na presença de primeiros planos galácticos. A análise leva apenas alguns minutos em uma única GPU.</p><p>Usando curvas de luz de quasar simuladas de $10^6$ e levando em consideração tempos de exposição finitos e lentes gravitacionais fracas, descobrimos que harmônicos mais altos aumentam o número esperado de candidatos que passam nos testes de chirp pré-fusão e desvanecimento.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.29942v1\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
+    "body_en": "<p>The brightest electromagnetic counterparts of massive black-hole mergers may be among the hardest to locate before coalescence.</p><p>Argus provides pre-alert photometry across the northern sky, Rubin rapidly covers southern and equatorial localizations, and NewAthena enables targeted X-ray observations when.</p><p>We extend our machine-learning-based \\heron{} pipeline to six gravitational-wave harmonics and analyse four simulated binaries in the presence of Galactic foregrounds. Six hours before the merger of a $3\\times10^6\\, \\Msun$ binary at $z=0.5$, including higher harmonics corrects a localization bias exceeding $20^\\circ$, reduces the $90\\%$ sky area.</p><p>The analysis takes only minutes on a single GPU. Using $10^6$ simulated quasar light curves and accounting for finite exposure times and weak gravitational lensing, we find that higher harmonics increase the expected number of.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.29942v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
+    "highlights": [
+      "Em foco: As contrapartes eletromagnéticas mais brilhantes das fusões massivas de buracos negros podem estar entre as mais difíceis de localizar antes da",
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
+      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+    ],
+    "highlights_pt": [
+      "Em foco: As contrapartes eletromagnéticas mais brilhantes das fusões massivas de buracos negros podem estar entre as mais difíceis de localizar antes da",
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
+      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+    ],
+    "highlights_en": [
+      "Focus: The brightest electromagnetic counterparts of massive black-hole mergers may be among the hardest to locate before coalescence",
+      "Editorial reading: provisional result, not yet formally peer reviewed."
+    ],
+    "date": "18 dez 2026",
+    "date_pt": "18 dez 2026",
+    "date_en": "18 Dec 2026",
+    "time": "03h10",
+    "time_pt": "03h10",
+    "time_en": "03: 10 UTC",
+    "read": "4 min de leitura",
+    "read_pt": "4 min de leitura",
+    "read_en": "4 min read",
+    "publishedIso": "2026-12-18T03:10:22+00:00",
+    "lastModifiedIso": "2026-12-21T17:37:39+00:00",
+    "source": "arXiv High Energy Astrophysics",
+    "sourceDomain": "arxiv. org",
+    "sourceType": "preprint",
+    "sourceTypeLabel": "Preprint",
+    "sourceTypeLabel_pt": "Preprint",
+    "sourceTypeLabel_en": "Preprint",
+    "sourceNote": "Preprint em circulação técnica. Resultado provisório, ainda sem revisão por pares formal.",
+    "sourceNote_pt": "Preprint em circulação técnica. Resultado provisório, ainda sem revisão por pares formal.",
+    "sourceNote_en": "Preprint in technical circulation. Preliminary result, not yet peer reviewed.",
+    "evidenceKey": "preprint",
+    "evidenceLabel": "Resultado provisório",
+    "evidenceLabel_pt": "Resultado provisório",
+    "evidenceLabel_en": "Preliminary result",
+    "editorialBand": "high",
+    "editorialBandLabel": "Alta prioridade",
+    "editorialBandLabel_pt": "Alta prioridade",
+    "editorialBandLabel_en": "High priority",
+    "keywords": [
+      "Astrofísica",
+      "arXiv High Energy Astrophysics",
+      "Cosmos Week",
+      "Como o LISA pode guiar telescópios antes da fusão de buracos negros massivos"
+    ],
+    "keywords_pt": [
+      "Astrofísica",
+      "arXiv High Energy Astrophysics",
+      "Cosmos Week",
+      "Como o LISA pode guiar telescópios antes da fusão de buracos negros massivos"
+    ],
+    "keywords_en": [
+      "Astrophysics",
+      "arXiv High Energy Astrophysics",
+      "Cosmos Week",
+      "How LISA can guide telescopes before massive black hole mergers"
+    ],
+    "srcUrl": "https://arxiv.org/abs/2612.29942v1",
+    "realUrl": "https://www.cosmosweek.com/?article=how-lisa-can-guide-telescopes-before-massive-black-holes-merge",
+    "realUrl_pt": "https://www.cosmosweek.com/?article=how-lisa-can-guide-telescopes-before-massive-black-holes-merge",
+    "realUrl_en": "https://www.cosmosweek.com/?article=how-lisa-can-guide-telescopes-before-massive-black-holes-merge&lang=en",
+    "shareUrl": "https://www.cosmosweek.com/noticia/how-lisa-can-guide-telescopes-before-massive-black-holes-merge/",
+    "shareUrl_pt": "https://www.cosmosweek.com/noticia/how-lisa-can-guide-telescopes-before-massive-black-holes-merge/",
+    "shareUrl_en": "https://www.cosmosweek.com/en/news/how-lisa-can-guide-telescopes-before-massive-black-holes-merge/",
+    "canonicalUrl": "https://www.cosmosweek.com/noticia/how-lisa-can-guide-telescopes-before-massive-black-holes-merge/",
+    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/how-lisa-can-guide-telescopes-before-massive-black-holes-merge/",
+    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/how-lisa-can-guide-telescopes-before-massive-black-holes-merge/",
+    "defaultLanguage": "pt-BR",
+    "availableLanguages": [
+      "pt-BR",
+      "en-US"
+    ],
+    "featured": false,
+    "trending": false,
+    "isPreprint": true,
+    "geminiReviewed": false,
+    "geminiModel": "gemini-2.5-flash",
+    "reviewStatus": "fallback",
+    "reviewProvider": "gemini",
+    "score": 82,
+    "scoreBreakdown": {
+      "source": 63,
+      "evidence": 39,
+      "relevance": 100,
+      "accessibility": 60,
+      "novelty": 49
+    },
+    "ptLanguageStatus": "pt",
+    "imageAlt": "Como o LISA pode guiar telescópios antes da fusão de buracos negros massivos",
+    "imageAlt_pt": "Como o LISA pode guiar telescópios antes da fusão de buracos negros massivos",
+    "imageAlt_en": "How LISA can guide telescopes before massive black holes merge",
+    "coverageKind": "preprint",
+    "coverageKindLabel": "Preprint",
+    "coverageKindLabel_pt": "Preprint",
+    "coverageKindLabel_en": "Preprint",
+    "storyKind": "science"
+  },
+  {
+    "id": 10,
     "slug": "a-black-hole-with-a-smooth-center-can-still-be-unstable-inside-at-its-inner-horizon",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -956,7 +1362,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 8,
+    "id": 11,
     "slug": "earth-s-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -1076,7 +1482,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 9,
+    "id": 12,
     "slug": "curso-de-verao-sobre-o-sistema-solar-para-professores-de-ensino-medio-da-america-latina",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1195,7 +1601,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 10,
+    "id": 13,
     "slug": "a-mineracao-do-futuro-e-o-futuro-da-mineracao",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1314,7 +1720,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 11,
+    "id": 14,
     "slug": "rede-apoiada-pela-fapesp-vai-conectar-laboratorios-e-startups-para-converter-pesquisa-em-politic",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1461,7 +1867,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 12,
+    "id": 15,
     "slug": "a-century-of-quantum-spin-from-probing-protons-to-searching-for-dark-matter",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -1501,17 +1907,16 @@ window.postsData = [
     "body_pt": "<p>Da estrutura das partículas que formam cada átomo do universo à busca pela matéria escura, a propriedade quântica conhecida como spin continua sendo uma das ferramentas mais poderosas da física moderna.</p><p>Dois físicos da Universidade de Indiana estão ajudando a traçar essa fronteira. Em uma edição especial da revista Science Advances, eles exploram como o spin vem ajudando a responder algumas das perguntas em aberto mais importantes da área.</p>",
     "body_en": "<p>From the structure of the particles that make up every atom in the universe to the search for dark matter, the quantum property known as spin remains one of the most powerful tools in modern physics.</p><p>Two physicists at Indiana University are helping chart that frontier. In a special issue of the journal Science Advances, they explore how spin is helping answer some of the field&#x27;s most important unanswered questions.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-century-quantum-probing-protons-dark.html\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: Da estrutura das partículas que formam cada átomo do universo à busca pela matéria escura, o spin continua sendo uma das ferramentas mais poderosas da física moderna",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
+      "Ponto central: Da estrutura das partículas que formam cada átomo do universo à busca pela matéria escura, o spin continua sendo uma das ferramentas mais poderosas.",
+      "Dado-chave: Da estrutura das partículas que formam cada átomo do universo à busca pela matéria escura, o spin continua sendo uma das ferramentas mais."
     ],
     "highlights_pt": [
-      "Em foco: Da estrutura das partículas que formam cada átomo do universo à busca pela matéria escura, o spin continua sendo uma das ferramentas mais poderosas da física moderna",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
+      "Ponto central: Da estrutura das partículas que formam cada átomo do universo à busca pela matéria escura, o spin continua sendo uma das ferramentas mais poderosas.",
+      "Dado-chave: Da estrutura das partículas que formam cada átomo do universo à busca pela matéria escura, o spin continua sendo uma das ferramentas mais."
     ],
     "highlights_en": [
-      "Focus: From the structure of the particles that make up every atom in the universe to the search for dark matter, the quantum property known as spin remains",
-      "Detail: science reporting. whenever possible, verify the cited primary source",
-      "Editorial reading: science reporting; whenever possible, verify the cited primary source."
+      "Core point: From the structure of the particles that make up every atom in the universe to the search for dark matter, the quantum property known as spin remains.",
+      "Key detail: From the structure of the particles that make up every atom in the universe to the search for dark matter, the quantum property known as spin."
     ],
     "date": "17 dez 2026",
     "date_pt": "17 dez 2026",
@@ -1605,7 +2010,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 13,
+    "id": 16,
     "slug": "simulation-based-inference-of-the-galaxy-halo-connection-with-knn-statistics-in-deep-photometric",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -1626,16 +2031,16 @@ window.postsData = [
     "body_pt": "<p>Para contornar essa barreira analítica, os cientistas desenvolveram uma estrutura de inferência baseada em simulações em nível de catálogo. O método consiste em popular halos de matéria escura em simulações de N-corpos utilizando modelos de distribuição de ocupação. Em seguida, os pesquisadores atribuem desvios para o vermelho simulados às galáxias artificiais, incorporando a dispersão estatística real observada entre dados verdadeiros e fotométricos. O conjunto passa então pelas mesmas máscaras de observação dos telescópios, permitindo comparações diretas e justas entre o universo virtual e o real.</p><p>A etapa seguinte emprega um estimador neural de posteriori para aprender os parâmetros físicos diretamente a partir de dados observacionais. Esse sistema analisa a função angular de dois pontos, distribuições projetadas de k-vizinhos mais próximos e a densidade numérica das galáxias. A aplicação dessa metodologia em campos astronômicos profundos, como o COSMOS e o XMM-LSS, abrangeu quatro faixas distintas de desvio para o vermelho, demonstrando a robustez do procedimento frente à complexidade dos dados reais coletados por instrumentos avançados.</p><p>O grande diferencial do trabalho reside na inclusão das estatísticas de vizinhos mais próximos, conhecidas como kNN. Essa ferramenta matemática reduziu drasticamente o volume posterior em todas as análises realizadas, alcançando um fator mediano de melhora de 3, 6 nas combinações dos levantamentos. Esse ganho de precisão nos dados reais confirma as previsões obtidas anteriormente em testes com catálogos simulados, validando a eficácia da abordagem estatística no mapeamento da estrutura cósmica em grande escala.</p><p>As estatísticas de kNN fornecem informações cruciais especialmente sobre os parâmetros das galáxias satélites. Nas amostras com os menores limites de massa estelar, a técnica consegue medir com precisão a massa do halo abaixo da qual nenhuma galáxia satélite consegue se hospedar. Essa restrição física específica dificilmente seria alcançada apenas com o uso da tradicional aglomeração angular e da contagem de densidade numérica, provando o valor complementar da nova métrica.</p><p>A arquitetura computacional desenvolvida apresenta alta flexibilidade operacional. Como o modelo físico da conexão galáxia-halo e as estatísticas resumidas entram apenas na etapa de simulação, qualquer um desses componentes pode ser substituído sem a necessidade de reescrever o método de inferência. Essa versatilidade garante que a ferramenta esteja pronta para ser aplicada diretamente nos vastos conjuntos de dados que serão gerados pelos futuros levantamentos do observatório Vera C. Rubin e do telescópio espacial Euclid.</p>",
     "body_en": "<p>Given an assumed cosmology and structure formation model, the galaxy-halo connection can be inferred from galaxy clustering.</p><p>Modern analyses must increasingly incorporate beyond-two-point statistics, photometric-redshift uncertainties, complex survey masks and cosmic variance to achieve the required. We therefore develop a catalogue-level simulation-based inference framework.</p><p>We populate N-body lightcones with a halo occupation distribution (HOD), assign the mock galaxies redshift bins from the population scatter between true and photometric redshift. A neural posterior estimator then learns the posterior of the HOD parameters from the angular two-point function, projected k-nearest-neighbour (kNN) distributions and number.</p><p>We apply the framework to the deep COSMOS and XMM-LSS fields in four redshift bins over 0.25 &lt; z &lt; 1.5, fitting each field separately and then one HOD to both. Adding the kNN statistics shrinks the posterior volume in all fits, by a median factor of 3.6 in the joint survey fits, consistent with the gain in mocks.</p><p>The kNN statistics add information mainly on the satellite parameters: in the samples with the lowest stellar-mass thresholds they measure the halo mass below which no satellite. Because the galaxy-halo connection model and the summary statistics enter only through the simulator, either can be replaced without changing the inference method.</p><p>The framework can be applied directly to the deep fields of Euclid and LSST.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.29401v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: Pesquisadores desenvolveram uma técnica que utiliza estatísticas de vizinhos mais próximos para mapear com maior precisão a ligação entre galáxias e",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
+      "Ponto central: Pesquisadores desenvolveram uma técnica que utiliza estatísticas de vizinhos mais próximos para mapear com maior precisão a ligação entre galáxias e.",
+      "Dado-chave: Pesquisadores desenvolveram uma técnica que utiliza estatísticas de vizinhos mais próximos para mapear com maior precisão a ligação entre."
     ],
     "highlights_pt": [
-      "Em foco: Pesquisadores desenvolveram uma técnica que utiliza estatísticas de vizinhos mais próximos para mapear com maior precisão a ligação entre galáxias e",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
+      "Ponto central: Pesquisadores desenvolveram uma técnica que utiliza estatísticas de vizinhos mais próximos para mapear com maior precisão a ligação entre galáxias e.",
+      "Dado-chave: Pesquisadores desenvolveram uma técnica que utiliza estatísticas de vizinhos mais próximos para mapear com maior precisão a ligação entre."
     ],
     "highlights_en": [
-      "Focus: Given an assumed cosmology and structure formation model, the galaxy-halo connection can be inferred from galaxy clustering",
-      "Editorial reading: provisional result, not yet formally peer reviewed."
+      "Core point: Given an assumed cosmology and structure formation model, the galaxy-halo connection can be inferred from galaxy clustering.",
+      "Key detail: Given an assumed cosmology and structure formation model, the galaxy-halo connection can be inferred from galaxy clustering"
     ],
     "date": "17 dez 2026",
     "date_pt": "17 dez 2026",
@@ -1730,7 +2135,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 14,
+    "id": 17,
     "slug": "seeding-the-first-galaxies-through-primordial-black-hole-clustering",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -1751,16 +2156,16 @@ window.postsData = [
     "body_pt": "<p>A formação das primeiras estruturas do universo constitui um dos maiores enigmas da astrofísica moderna, especialmente após a descoberta de buracos negros supermassivos no início do cosmos. Para solucionar essa questão, pesquisadores investigaram um mecanismo eficiente no qual buracos negros primordiais de massa estelar se agrupam para constituir as sementes das galáxias primitivas. Essa dinâmica natural evita as restrições impostas pelas distorções do tipo miu no fundo cósmico de micro-ondas, problemas habitualmente associados à geração direta de buracos negros primordiais massivos.</p><p>A interação gravitacional com a matéria escura circundante desempenha um papel determinante na evolução desse sistema. Conforme perdem energia para o ambiente de matéria escura, os buracos negros primordiais migram gradualmente em direção ao centro do halo galáctico. Nesse ambiente denso, eles formam um aglomerado compacto com altas taxas de interação, viabilizando fusões sucessivas que dão origem a um objeto central mais massivo.</p><p>O modelo matemático desenvolvido pela equipe demonstra que o resfriamento do gás hidrogênio e hélio acelera significativamente esse processo de compactação. Sob condições favoráveis, o sistema consegue produzir sementes massivas em apenas dezenas de milhões de anos após o Big Bang. Essa linha de tempo curta resolve impasses anteriores sobre a rapidez com que os primeiros núcleos galácticos conseguiram se estabelecer no universo primordial.</p><p>O crescimento posterior desses objetos ocorre por meio da acreção contínua de gás e matéria ao redor da semente recém-formada. Esse suprimento constante de material alimenta o buraco negro central, permitindo que ele atinja massas colossais em escalas temporais compatíveis com as observações astronômicas atuais. O mecanismo conecta uma população teórica de pequenos objetos primordiais com a realidade observada dos quasares primitivos.</p><p>Os resultados obtidos fornecem uma base sólida para interpretar os dados revolucionários enviados pelo Telescópio Espacial James Webb. Ao revelar galáxias e buracos negros surpreendentemente massivos em eras muito recuadas, o observatório espacial exigia explicações teóricas que fugissem dos modelos tradicionais de formação estelar. A aglomeração primordial surge como uma resposta viável para unir a cosmologia teórica com a astronomia observacional contemporânea.</p>",
     "body_en": "<p>We study an effective mechanism by which stellar-mass primordial black holes (PBHs) assemble into massive seeds for the first galaxies, which naturally avoids the cosmic microwave. Energy loss to the surrounding dark matter draws the PBHs towards the halo centre, where they form a dense cluster and can merge into a larger black hole.</p><p>Our model shows how gas cooling accelerates this process, allowing massive seeds to form within tens of millions of years under favourable conditions. Subsequent accretion can grow these seeds into the massive early black holes revealed by the James Webb Space Telescope, connecting a population of small primordial objects with.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.29289v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: Pesquisa demonstra como buracos negros primordiais de massa estelar se agrupam e formam sementes galácticas sem violar restrições cosmológicas",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
+      "Ponto central: Pesquisa demonstra como buracos negros primordiais de massa estelar se agrupam e formam sementes galácticas sem violar restrições cosmológicas.",
+      "Dado-chave: Pesquisa demonstra como buracos negros primordiais de massa estelar se agrupam e formam sementes galácticas sem violar restrições cosmológicas"
     ],
     "highlights_pt": [
-      "Em foco: Pesquisa demonstra como buracos negros primordiais de massa estelar se agrupam e formam sementes galácticas sem violar restrições cosmológicas",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
+      "Ponto central: Pesquisa demonstra como buracos negros primordiais de massa estelar se agrupam e formam sementes galácticas sem violar restrições cosmológicas.",
+      "Dado-chave: Pesquisa demonstra como buracos negros primordiais de massa estelar se agrupam e formam sementes galácticas sem violar restrições cosmológicas"
     ],
     "highlights_en": [
-      "Focus: We study an effective mechanism by which stellar-mass primordial black holes assemble into massive seeds for the first galaxies, which naturally",
-      "Editorial reading: provisional result, not yet formally peer reviewed."
+      "Core point: We study an effective mechanism by which stellar-mass primordial black holes assemble into massive seeds for the first galaxies, which naturally.",
+      "Key detail: We study an effective mechanism by which stellar-mass primordial black holes assemble into massive seeds for the first galaxies, which naturally"
     ],
     "date": "17 dez 2026",
     "date_pt": "17 dez 2026",
@@ -1849,7 +2254,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 15,
+    "id": 18,
     "slug": "nasa-updates-exploration-architecture-to-align-with-space-policy",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1968,7 +2373,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 16,
+    "id": 19,
     "slug": "the-hubble-probes-a-dark-nebula-and-finds-freggs",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -2182,258 +2587,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 17,
-    "slug": "heaviest-known-sleeping-black-hole-may-be-a-relic-of-the-young-milky-way",
-    "cat": "Astrofísica",
-    "catCls": "astrofisica",
-    "img": "https://scx1.b-cdn.net/csz/news/tmb/2026/heaviest-known-sleepin.jpg",
-    "inline_images": [
-      {
-        "src": "https://scx2.b-cdn.net/gfx/news/2026/heaviest-known-sleepin.jpg",
-        "alt": "",
-        "alt_pt": "",
-        "alt_en": "",
-        "caption": "",
-        "caption_pt": "",
-        "caption_en": ""
-      }
-    ],
-    "video": null,
-    "audio": null,
-    "title": "Buraco negro adormecido mais pesado conhecido pode ser relíquia da jovem Via Láctea",
-    "title_pt": "Buraco negro adormecido mais pesado conhecido pode ser relíquia da jovem Via Láctea",
-    "title_en": "Heaviest known 'sleeping' black hole may be a relic of the young Milky Way",
-    "sub": "A maioria dos buracos negros de massa estelar detectados na Via Láctea até hoje está arrancando material das suas estrelas companheiras em sistemas binários.",
-    "sub_pt": "A maioria dos buracos negros de massa estelar detectados na Via Láctea até hoje está arrancando material das suas estrelas companheiras em sistemas binários.",
-    "sub_en": "Most stellar-mass black holes detected in the Milky Way so far are pulling material from their companion stars in binary systems.",
-    "excerpt": "A maioria dos buracos negros de massa estelar detectados na Via Láctea até hoje está arrancando material das suas estrelas companheiras em sistemas binários.",
-    "excerpt_pt": "A maioria dos buracos negros de massa estelar detectados na Via Láctea até hoje está arrancando material das suas estrelas companheiras em sistemas binários.",
-    "excerpt_en": "Most stellar-mass black holes detected in the Milky Way so far are pulling material from their companion stars in binary systems. They are primarily spotted because of their X-ray emission.",
-    "body": "<p>A maioria dos buracos negros de massa estelar detectados na Via Láctea até hoje está arrancando material das suas estrelas companheiras em sistemas binários, e é principalmente pela emissão em raios-X que eles são percebidos.</p><p>Mas também existem buracos negros inativos, que não acrecem material, os chamados adormecidos. Espera-se que eles sejam mais numerosos que os buracos negros binários de raios-X, mas muito poucos foram encontrados, porque emitem pouca ou nenhuma luz. A presença deles só pode ser inferida pela atração gravitacional que exercem sobre as companheiras.</p>",
-    "body_pt": "<p>A maioria dos buracos negros de massa estelar detectados na Via Láctea até hoje está arrancando material das suas estrelas companheiras em sistemas binários, e é principalmente pela emissão em raios-X que eles são percebidos.</p><p>Mas também existem buracos negros inativos, que não acrecem material, os chamados adormecidos. Espera-se que eles sejam mais numerosos que os buracos negros binários de raios-X, mas muito poucos foram encontrados, porque emitem pouca ou nenhuma luz. A presença deles só pode ser inferida pela atração gravitacional que exercem sobre as companheiras.</p>",
-    "body_en": "<p>Most stellar-mass black holes detected in the Milky Way so far are pulling material from their companion stars in binary systems. They are primarily spotted because of their X-ray emission.</p><p>They are primarily spotted because of their X-ray emission. But there are also inactive, nonaccreting or &quot;dormant&quot; black holes.</p><p>These black holes are expected to outnumber the X-ray binary black holes, but far fewer have been found because they emit little to no light. Their presence can be inferred only from the gravitational tug they exert on their companions.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-heaviest-black-hole-relic-young.html\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
-    "highlights": [
-      "Ponto central: A maioria dos buracos negros de massa estelar detectados na Via Láctea até hoje está arrancando material das suas estrelas companheiras em sistemas.",
-      "Dado-chave: A maioria dos buracos negros de massa estelar detectados na Via Láctea até hoje está arrancando material das suas estrelas companheiras em."
-    ],
-    "highlights_pt": [
-      "Ponto central: A maioria dos buracos negros de massa estelar detectados na Via Láctea até hoje está arrancando material das suas estrelas companheiras em sistemas.",
-      "Dado-chave: A maioria dos buracos negros de massa estelar detectados na Via Láctea até hoje está arrancando material das suas estrelas companheiras em."
-    ],
-    "highlights_en": [
-      "Core point: Most stellar-mass black holes detected in the Milky Way so far are pulling material from their companion stars in binary systems.",
-      "Key detail: Most stellar-mass black holes detected in the Milky Way so far are pulling material from their companion stars in binary systems."
-    ],
-    "date": "17 dez 2026",
-    "date_pt": "17 dez 2026",
-    "date_en": "17 Dec 2026",
-    "time": "12h40",
-    "time_pt": "12h40",
-    "time_en": "12: 40 UTC",
-    "read": "4 min de leitura",
-    "read_pt": "4 min de leitura",
-    "read_en": "4 min read",
-    "publishedIso": "2026-12-17T12:40:04+00:00",
-    "lastModifiedIso": "2026-12-17T21:58:51+00:00",
-    "source": "Phys. org Space",
-    "sourceDomain": "phys. org",
-    "sourceType": "news",
-    "sourceTypeLabel": "Jornalismo científico",
-    "sourceTypeLabel_pt": "Jornalismo científico",
-    "sourceTypeLabel_en": "Science journalism",
-    "sourceNote": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
-    "sourceNote_pt": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
-    "sourceNote_en": "Science journalism coverage. When possible, verify the cited paper, technical release or primary source.",
-    "evidenceKey": "journalistic",
-    "evidenceLabel": "Cobertura jornalística",
-    "evidenceLabel_pt": "Cobertura jornalística",
-    "evidenceLabel_en": "Journalistic coverage",
-    "editorialBand": "high",
-    "editorialBandLabel": "Alta prioridade",
-    "editorialBandLabel_pt": "Alta prioridade",
-    "editorialBandLabel_en": "High priority",
-    "keywords": [
-      "Astrofísica",
-      "Phys. org Space",
-      "Cosmos Week",
-      "Buraco negro adormecido mais pesado conhecido pode ser relíquia da jovem Via Láctea"
-    ],
-    "keywords_pt": [
-      "Astrofísica",
-      "Phys. org Space",
-      "Cosmos Week",
-      "Buraco negro adormecido mais pesado conhecido pode ser relíquia da jovem Via Láctea"
-    ],
-    "keywords_en": [
-      "Astrophysics",
-      "Phys. org Space",
-      "Cosmos Week",
-      "The heaviest known “sleeping” black hole could be a relic of the young Milky Way"
-    ],
-    "srcUrl": "https://phys.org/news/2026-12-heaviest-black-hole-relic-young.html",
-    "realUrl": "https://www.cosmosweek.com/?article=heaviest-known-sleeping-black-hole-may-be-a-relic-of-the-young-milky-way",
-    "realUrl_pt": "https://www.cosmosweek.com/?article=heaviest-known-sleeping-black-hole-may-be-a-relic-of-the-young-milky-way",
-    "realUrl_en": "https://www.cosmosweek.com/?article=heaviest-known-sleeping-black-hole-may-be-a-relic-of-the-young-milky-way&lang=en",
-    "shareUrl": "https://www.cosmosweek.com/noticia/heaviest-known-sleeping-black-hole-may-be-a-relic-of-the-young-milky-way/",
-    "shareUrl_pt": "https://www.cosmosweek.com/noticia/heaviest-known-sleeping-black-hole-may-be-a-relic-of-the-young-milky-way/",
-    "shareUrl_en": "https://www.cosmosweek.com/en/news/heaviest-known-sleeping-black-hole-may-be-a-relic-of-the-young-milky-way/",
-    "canonicalUrl": "https://www.cosmosweek.com/noticia/heaviest-known-sleeping-black-hole-may-be-a-relic-of-the-young-milky-way/",
-    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/heaviest-known-sleeping-black-hole-may-be-a-relic-of-the-young-milky-way/",
-    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/heaviest-known-sleeping-black-hole-may-be-a-relic-of-the-young-milky-way/",
-    "defaultLanguage": "pt-BR",
-    "availableLanguages": [
-      "pt-BR",
-      "en-US"
-    ],
-    "featured": false,
-    "trending": false,
-    "isPreprint": false,
-    "geminiReviewed": false,
-    "geminiModel": "gemini-2.5-flash",
-    "reviewStatus": "manual-pt-review-2026-12-17",
-    "reviewProvider": "gemini",
-    "score": 85,
-    "scoreBreakdown": {
-      "source": 66,
-      "evidence": 54,
-      "relevance": 100,
-      "accessibility": 60,
-      "novelty": 55
-    },
-    "ptLanguageStatus": "pt",
-    "imageAlt": "Buraco negro adormecido mais pesado conhecido pode ser relíquia da jovem Via Láctea",
-    "imageAlt_pt": "Buraco negro adormecido mais pesado conhecido pode ser relíquia da jovem Via Láctea",
-    "imageAlt_en": "Heaviest known 'sleeping' black hole may be a relic of the young Milky Way",
-    "coverageKind": "news",
-    "coverageKindLabel": "Jornalismo científico",
-    "coverageKindLabel_pt": "Jornalismo científico",
-    "coverageKindLabel_en": "Science journalism",
-    "storyKind": "science"
-  },
-  {
-    "id": 18,
-    "slug": "resonant-mode-excitations-in-subsolar-mass-neutron-star-binaries",
-    "cat": "Astrofísica",
-    "catCls": "astrofisica",
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg/1280px-The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg",
-    "inline_images": [],
-    "video": null,
-    "audio": null,
-    "title": "Modos de ressonância em estrelas de nêutrons subssolares",
-    "title_pt": "Modos de ressonância em estrelas de nêutrons subssolares",
-    "title_en": "Resonant mode excitations in subsolar-mass neutron star binaries",
-    "sub": "Para confirmar a verdadeira natureza desses corpos celestes em futuras observações, os cientistas precisam ir muito além da simples medição de suas massas.",
-    "sub_pt": "Para confirmar a verdadeira natureza desses corpos celestes em futuras observações, os cientistas precisam ir muito além da simples medição de suas massas.",
-    "sub_en": "Recent gravitational-wave observations have provided tentative evidence for binary mergers of subsolar-mass compact objects.",
-    "excerpt": "Para confirmar a verdadeira natureza desses corpos celestes em futuras observações, os cientistas precisam ir muito além da simples medição de suas massas.",
-    "excerpt_pt": "Para confirmar a verdadeira natureza desses corpos celestes em futuras observações, os cientistas precisam ir muito além da simples medição de suas massas.",
-    "excerpt_en": "Recent gravitational-wave observations have provided tentative evidence for binary mergers of subsolar-mass compact objects. Distinguishing the nature of these objects in future detections will require information beyond their masses.",
-    "body": "<p>Para confirmar a verdadeira natureza desses corpos celestes em futuras observações, os cientistas precisam ir muito além da simples medição de suas massas. A identificação precisa depende de assinaturas físicas específicas que diferenciam buracos negros primordiais de estrelas de nêutrons exóticas.</p><p>Neste estudo, os pesquisadores propõem a excitação ressonante de modos g no núcleo estelar como um método diagnóstico para comprovar a natureza de estrela de nêutrons nesses objetos subssolares. O uso de diferentes equações de estado nucleares realistas permitiu calcular os espectros desses modos internos e as alterações na fase das ondas gravitacionais provocadas pela ressonância durante a coalescência.</p><p>Os resultados demonstram que a excitação ressonante do modo g quadrupolar de menor ordem radial é capaz de gerar deslocamentos de fase da ordem de unidade. Essa magnitude de sinal traz perspectivas muito favoráveis para a detecção direta do fenômeno com o observatório LIGO A+ e com os futuros detectores de ondas gravitacionais de próxima geração.</p><p>A compreensão detalhada dessas interações maremótricas durante a fase inspiralar das estrelas binárias fornece uma ferramenta analítica indispensável para a astrofísica moderna. Com a melhoria contínua na sensibilidade dos instrumentos, a comunidade científica se aproxima da confirmação definitiva sobre a origem desses misteriosos corpos celestes de baixa massa.</p><p>O avanço na modelagem numérica e teórica fortalece a ponte entre a física nuclear de altas densidades e a observação astronômica em grande escala. Dessa forma, a análise dos modos ressonantes consolida-se como um pilar essencial para desvendar os segredos mais profundos do universo invisível e dos remanescentes estelares extremos.</p>",
-    "body_pt": "<p>Para confirmar a verdadeira natureza desses corpos celestes em futuras observações, os cientistas precisam ir muito além da simples medição de suas massas. A identificação precisa depende de assinaturas físicas específicas que diferenciam buracos negros primordiais de estrelas de nêutrons exóticas.</p><p>Neste estudo, os pesquisadores propõem a excitação ressonante de modos g no núcleo estelar como um método diagnóstico para comprovar a natureza de estrela de nêutrons nesses objetos subssolares. O uso de diferentes equações de estado nucleares realistas permitiu calcular os espectros desses modos internos e as alterações na fase das ondas gravitacionais provocadas pela ressonância durante a coalescência.</p><p>Os resultados demonstram que a excitação ressonante do modo g quadrupolar de menor ordem radial é capaz de gerar deslocamentos de fase da ordem de unidade. Essa magnitude de sinal traz perspectivas muito favoráveis para a detecção direta do fenômeno com o observatório LIGO A+ e com os futuros detectores de ondas gravitacionais de próxima geração.</p><p>A compreensão detalhada dessas interações maremótricas durante a fase inspiralar das estrelas binárias fornece uma ferramenta analítica indispensável para a astrofísica moderna. Com a melhoria contínua na sensibilidade dos instrumentos, a comunidade científica se aproxima da confirmação definitiva sobre a origem desses misteriosos corpos celestes de baixa massa.</p><p>O avanço na modelagem numérica e teórica fortalece a ponte entre a física nuclear de altas densidades e a observação astronômica em grande escala. Dessa forma, a análise dos modos ressonantes consolida-se como um pilar essencial para desvendar os segredos mais profundos do universo invisível e dos remanescentes estelares extremos.</p>",
-    "body_en": "<p>Recent gravitational-wave observations have provided tentative evidence for binary mergers of subsolar-mass compact objects. Distinguishing the nature of these objects in future detections will require information beyond their masses.</p><p>Distinguishing the nature of these objects in future detections will require information beyond their masses. In this work, we propose resonant excitation of $g$-modes as a diagnostic of the neutron-star nature of subsolar-mass compact objects.</p><p>Using several realistic nuclear equations of state, we calculate the core $g$-mode spectra and the gravitational-wave phase shifts induced by their resonant excitation in. We find that resonant excitation of the quadrupolar, lowest-radial-order $g$-mode can produce order-unity phase shifts, offering promising prospects for detection with LIGO A+ and.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.28488v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
-    "highlights": [
-      "Em foco: Para confirmar a verdadeira natureza desses corpos celestes em futuras observações, os cientistas precisam ir muito além da simples medição de suas",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
-    ],
-    "highlights_pt": [
-      "Em foco: Para confirmar a verdadeira natureza desses corpos celestes em futuras observações, os cientistas precisam ir muito além da simples medição de suas",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
-    ],
-    "highlights_en": [
-      "Focus: Recent gravitational-wave observations have provided tentative evidence for binary mergers of subsolar-mass compact objects",
-      "Editorial reading: provisional result, not yet formally peer reviewed."
-    ],
-    "date": "17 dez 2026",
-    "date_pt": "17 dez 2026",
-    "date_en": "17 Dec 2026",
-    "time": "12h07",
-    "time_pt": "12h07",
-    "time_en": "12: 07 UTC",
-    "read": "4 min de leitura",
-    "read_pt": "4 min de leitura",
-    "read_en": "4 min read",
-    "publishedIso": "2026-12-17T12:07:34+00:00",
-    "lastModifiedIso": "2026-12-19T16:22:16+00:00",
-    "source": "arXiv High Energy Astrophysics",
-    "sourceDomain": "arxiv. org",
-    "sourceType": "preprint",
-    "sourceTypeLabel": "Preprint",
-    "sourceTypeLabel_pt": "Preprint",
-    "sourceTypeLabel_en": "Preprint",
-    "sourceNote": "Preprint em circulação técnica. Resultado provisório, ainda sem revisão por pares formal.",
-    "sourceNote_pt": "Preprint em circulação técnica. Resultado provisório, ainda sem revisão por pares formal.",
-    "sourceNote_en": "Preprint in technical circulation. Preliminary result, not yet peer reviewed.",
-    "evidenceKey": "preprint",
-    "evidenceLabel": "Resultado provisório",
-    "evidenceLabel_pt": "Resultado provisório",
-    "evidenceLabel_en": "Preliminary result",
-    "editorialBand": "high",
-    "editorialBandLabel": "Alta prioridade",
-    "editorialBandLabel_pt": "Alta prioridade",
-    "editorialBandLabel_en": "High priority",
-    "keywords": [
-      "Astrofísica",
-      "arXiv High Energy Astrophysics",
-      "Cosmos Week",
-      "Resonant mode excitations in subsolar",
-      "mass neutron star binaries"
-    ],
-    "keywords_pt": [
-      "Astrofísica",
-      "arXiv High Energy Astrophysics",
-      "Cosmos Week",
-      "Resonant mode excitations in subsolar",
-      "mass neutron star binaries"
-    ],
-    "keywords_en": [
-      "Astrofísica",
-      "arXiv High Energy Astrophysics",
-      "Cosmos Week",
-      "Resonant mode excitations in subsolar",
-      "mass neutron star binaries"
-    ],
-    "srcUrl": "https://arxiv.org/abs/2612.28488v1",
-    "realUrl": "https://www.cosmosweek.com/?article=resonant-mode-excitations-in-subsolar-mass-neutron-star-binaries",
-    "realUrl_pt": "https://www.cosmosweek.com/?article=resonant-mode-excitations-in-subsolar-mass-neutron-star-binaries",
-    "realUrl_en": "https://www.cosmosweek.com/?article=resonant-mode-excitations-in-subsolar-mass-neutron-star-binaries&lang=en",
-    "shareUrl": "https://www.cosmosweek.com/noticia/resonant-mode-excitations-in-subsolar-mass-neutron-star-binaries/",
-    "shareUrl_pt": "https://www.cosmosweek.com/noticia/resonant-mode-excitations-in-subsolar-mass-neutron-star-binaries/",
-    "shareUrl_en": "https://www.cosmosweek.com/en/news/resonant-mode-excitations-in-subsolar-mass-neutron-star-binaries/",
-    "canonicalUrl": "https://www.cosmosweek.com/noticia/resonant-mode-excitations-in-subsolar-mass-neutron-star-binaries/",
-    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/resonant-mode-excitations-in-subsolar-mass-neutron-star-binaries/",
-    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/resonant-mode-excitations-in-subsolar-mass-neutron-star-binaries/",
-    "defaultLanguage": "pt-BR",
-    "availableLanguages": [
-      "pt-BR",
-      "en-US"
-    ],
-    "featured": false,
-    "trending": false,
-    "isPreprint": true,
-    "geminiReviewed": false,
-    "geminiModel": "gemini-2.5-flash",
-    "reviewStatus": "success",
-    "reviewProvider": "gemini",
-    "score": 82,
-    "scoreBreakdown": {
-      "source": 63,
-      "evidence": 39,
-      "relevance": 100,
-      "accessibility": 60,
-      "novelty": 49
-    },
-    "ptLanguageStatus": "pt",
-    "imageAlt": "Modos de ressonância em estrelas de nêutrons subssolares",
-    "imageAlt_pt": "Modos de ressonância em estrelas de nêutrons subssolares",
-    "imageAlt_en": "Resonant mode excitations in subsolar-mass neutron star binaries",
-    "coverageKind": "preprint",
-    "coverageKindLabel": "Preprint",
-    "coverageKindLabel_pt": "Preprint",
-    "coverageKindLabel_en": "Preprint",
-    "storyKind": "science"
-  },
-  {
-    "id": 19,
+    "id": 20,
     "slug": "perseverance-update-thirty-scientists-two-maps-one-crater-rim",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -2618,7 +2772,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 20,
+    "id": 21,
     "slug": "nasa-s-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -2787,7 +2941,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 21,
+    "id": 22,
     "slug": "a-new-window-on-cosmic-dawn-uv-bright-galaxies-in-the-first-roman-observations",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -2911,7 +3065,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 22,
+    "id": 23,
     "slug": "from-seeds-to-supermassive-black-holes-observational-diagnostics-of-black-hole-seeding-at-high-r",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -3035,7 +3189,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 23,
+    "id": 24,
     "slug": "coronal-magnetic-field-measurements-of-solar-flare-loops",
     "cat": "Física",
     "catCls": "fisica",
@@ -3154,7 +3308,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 24,
+    "id": 25,
     "slug": "storms-are-brewing-in-orion-a-search-for-additional-transiting-companions-to-young-substellar-ho",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -3278,7 +3432,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 25,
+    "id": 26,
     "slug": "nsf-doe-vera-c-rubin-observatory-follow-up-of-the-sub-solar-mass-gravitational-wave-candidate-s2",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -3402,7 +3556,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 26,
+    "id": 27,
     "slug": "pressao-12-por-8-ja-e-hipertensao-conheca-novas-diretrizes",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -3540,7 +3694,243 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 27,
+    "id": 28,
+    "slug": "alma-data-suggests-black-holes-may-not-supress-star-formation-after-all",
+    "cat": "Astrofísica",
+    "catCls": "astrofisica",
+    "img": "https://www.universetoday.com/article_images/STScI-01FMN264HYQDPA4QV6T8T17G98_20250910_182442_20261212_221748.jpg",
+    "inline_images": [],
+    "video": null,
+    "audio": null,
+    "title": "Dados do ALMA sugerem que os buracos negros podem não suprimir a formação de estrelas",
+    "title_pt": "Dados do ALMA sugerem que os buracos negros podem não suprimir a formação de estrelas",
+    "title_en": "ALMA Data Suggests Black Holes May Not Supress Star Formation After All",
+    "sub": "A reanálise de 13 anos de dados do arquivo ALMA mostra que os buracos negros ativos não drenam sistematicamente os ~6.",
+    "sub_pt": "A reanálise de 13 anos de dados do arquivo ALMA mostra que os buracos negros ativos não drenam sistematicamente os ~6.",
+    "sub_en": "Reanalysis of 13 years of ALMA archive data shows that active black holes do not systematically drain the central ~6, 500 light-years of their host galaxies, narrowing the search.",
+    "excerpt": "A reanálise de 13 anos de dados do arquivo ALMA mostra que os buracos negros ativos não drenam sistematicamente os ~6.500 anos-luz centrais das suas galáxias hospedeiras, restringindo a investigação sobre como as galáxias interrompem a formação estelar.",
+    "excerpt_pt": "A reanálise de 13 anos de dados do arquivo ALMA mostra que os buracos negros ativos não drenam sistematicamente os ~6.500 anos-luz centrais das suas galáxias hospedeiras, restringindo a investigação sobre como as galáxias interrompem a formação estelar.",
+    "excerpt_en": "Reanalysis of 13 years of ALMA archive data shows that active black holes do not systematically drain the central ~6, 500 light-years of their host galaxies, narrowing the search for how galaxies shut down star formation.",
+    "body": "<p>A reanálise de 13 anos de dados do arquivo ALMA mostra que os buracos negros ativos não drenam sistematicamente os ~6.500 anos-luz centrais das suas galáxias hospedeiras, restringindo a investigação sobre como as galáxias interrompem a formação estelar.</p><p class=\"art-source\"><a href=\"https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
+    "body_pt": "<p>A reanálise de 13 anos de dados do arquivo ALMA mostra que os buracos negros ativos não drenam sistematicamente os ~6.500 anos-luz centrais das suas galáxias hospedeiras, restringindo a investigação sobre como as galáxias interrompem a formação estelar.</p><p class=\"art-source\"><a href=\"https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
+    "body_en": "<p>Reanalysis of 13 years of ALMA archive data shows that active black holes do not systematically drain the central ~6, 500 light-years of their host galaxies, narrowing the search for how galaxies shut down star formation.</p><p class=\"art-source\"><a href=\"https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
+    "highlights": [
+      "Ponto central: A reanálise de 13 anos de dados do arquivo ALMA mostra que os buracos negros ativos não drenam sistematicamente os ~6.",
+      "Dado-chave: A reanálise de 13 anos de dados do arquivo ALMA mostra que os buracos negros ativos não drenam sistematicamente os ~6"
+    ],
+    "highlights_pt": [
+      "Ponto central: A reanálise de 13 anos de dados do arquivo ALMA mostra que os buracos negros ativos não drenam sistematicamente os ~6.",
+      "Dado-chave: A reanálise de 13 anos de dados do arquivo ALMA mostra que os buracos negros ativos não drenam sistematicamente os ~6"
+    ],
+    "highlights_en": [
+      "Core point: Reanalysis of 13 years of ALMA archive data shows that active black holes do not systematically drain the central ~6, 500 light-years of their host.",
+      "Key detail: Reanalysis of 13 years of ALMA archive data shows that active black holes do not systematically drain the central ~6, 500 light-years of their."
+    ],
+    "date": "12 dez 2026",
+    "date_pt": "12 dez 2026",
+    "date_en": "12 Dec 2026",
+    "time": "22h33",
+    "time_pt": "22h33",
+    "time_en": "22: 33 UTC",
+    "read": "4 min de leitura",
+    "read_pt": "4 min de leitura",
+    "read_en": "4 min read",
+    "publishedIso": "2026-12-12T22:33:34+00:00",
+    "lastModifiedIso": "2026-12-17T21:58:51+00:00",
+    "source": "Universe Today",
+    "sourceDomain": "www. universetoday. com",
+    "sourceType": "news",
+    "sourceTypeLabel": "Jornalismo científico",
+    "sourceTypeLabel_pt": "Jornalismo científico",
+    "sourceTypeLabel_en": "Science journalism",
+    "sourceNote": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
+    "sourceNote_pt": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
+    "sourceNote_en": "Science journalism coverage. When possible, verify the cited paper, technical release or primary source.",
+    "evidenceKey": "journalistic",
+    "evidenceLabel": "Cobertura jornalística",
+    "evidenceLabel_pt": "Cobertura jornalística",
+    "evidenceLabel_en": "Journalistic coverage",
+    "editorialBand": "flagship",
+    "editorialBandLabel": "Prioridade máxima",
+    "editorialBandLabel_pt": "Prioridade máxima",
+    "editorialBandLabel_en": "Top priority",
+    "keywords": [
+      "Astrofísica",
+      "Universe Today",
+      "Cosmos Week",
+      "Dados do ALMA sugerem que os buracos negros podem não suprimir a formação de estrelas"
+    ],
+    "keywords_pt": [
+      "Astrofísica",
+      "Universe Today",
+      "Cosmos Week",
+      "Dados do ALMA sugerem que os buracos negros podem não suprimir a formação de estrelas"
+    ],
+    "keywords_en": [
+      "Astrophysics",
+      "Universe Today",
+      "Cosmos Week",
+      "ALMA data suggests black holes may not suppress star formation"
+    ],
+    "srcUrl": "https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all",
+    "realUrl": "https://www.cosmosweek.com/?article=alma-data-suggests-black-holes-may-not-supress-star-formation-after-all",
+    "realUrl_pt": "https://www.cosmosweek.com/?article=alma-data-suggests-black-holes-may-not-supress-star-formation-after-all",
+    "realUrl_en": "https://www.cosmosweek.com/?article=alma-data-suggests-black-holes-may-not-supress-star-formation-after-all&lang=en",
+    "shareUrl": "https://www.cosmosweek.com/noticia/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all/",
+    "shareUrl_pt": "https://www.cosmosweek.com/noticia/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all/",
+    "shareUrl_en": "https://www.cosmosweek.com/en/news/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all/",
+    "canonicalUrl": "https://www.cosmosweek.com/noticia/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all/",
+    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all/",
+    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all/",
+    "defaultLanguage": "pt-BR",
+    "availableLanguages": [
+      "pt-BR",
+      "en-US"
+    ],
+    "featured": false,
+    "trending": false,
+    "isPreprint": false,
+    "geminiReviewed": false,
+    "geminiModel": "gemini-2.5-flash",
+    "reviewStatus": "fallback",
+    "reviewProvider": "gemini",
+    "score": 92,
+    "scoreBreakdown": {
+      "source": 78,
+      "evidence": 60,
+      "relevance": 100,
+      "accessibility": 60,
+      "novelty": 46
+    },
+    "ptLanguageStatus": "pt",
+    "imageAlt": "Dados do ALMA sugerem que os buracos negros podem não suprimir a formação de estrelas",
+    "imageAlt_pt": "Dados do ALMA sugerem que os buracos negros podem não suprimir a formação de estrelas",
+    "imageAlt_en": "ALMA Data Suggests Black Holes May Not Supress Star Formation After All",
+    "coverageKind": "news",
+    "coverageKindLabel": "Jornalismo científico",
+    "coverageKindLabel_pt": "Jornalismo científico",
+    "coverageKindLabel_en": "Science journalism",
+    "storyKind": "science"
+  },
+  {
+    "id": 29,
+    "slug": "for-the-first-time-researchers-map-out-the-brain-s-behavioral-gatekeeper",
+    "cat": "Biologia",
+    "catCls": "biologia",
+    "img": "https://www.nih.gov/sites/default/files/styles/max_650x650/public/2026-11/20261112-ganglia.jpeg?itok=60yhc168",
+    "inline_images": [],
+    "video": null,
+    "audio": null,
+    "title": "Pela primeira vez, pesquisadores mapeiam a região do cérebro que transforma pensamento em ação",
+    "title_pt": "Pela primeira vez, pesquisadores mapeiam a região do cérebro que transforma pensamento em ação",
+    "title_en": "For the first time, researchers map out the brain’s behavioral gatekeeper",
+    "sub": "Atlas apoiado pela BRAIN Initiative, dos NIH, abre caminho para entender os transtornos neurológicos célula a célula.",
+    "sub_pt": "Atlas apoiado pela BRAIN Initiative, dos NIH, abre caminho para entender os transtornos neurológicos célula a célula.",
+    "sub_en": "NIH BRAIN Initiative-supported atlas opens doors to a cellular understanding of neurological disorders.",
+    "excerpt": "Atlas apoiado pela BRAIN Initiative, dos NIH, abre caminho para entender os transtornos neurológicos célula a célula.",
+    "excerpt_pt": "Atlas apoiado pela BRAIN Initiative, dos NIH, abre caminho para entender os transtornos neurológicos célula a célula.",
+    "excerpt_en": "NIH BRAIN Initiative-supported atlas opens doors to a cellular understanding of neurological disorders.",
+    "body": "<p>Um atlas apoiado pela BRAIN Initiative, dos NIH, abre caminho para entender os transtornos neurológicos célula a célula.</p><p>Em biologia, um efeito observado ganha outro peso quando deixa de parecer um padrão isolado e passa a indicar como algo realmente acontece. Em um avanço financiado pelos National Institutes of Health (NIH), cientistas mapearam em detalhe uma região do cérebro decisiva para transformar pensamentos em ações. Fruto da Brain Research through Advancing Innovative Neurotechnologies® Initiative, a BRAIN Initiative®, o atlas cataloga as atividades e as identidades.</p><p>Representar o cérebro nesse nível de detalhe abre muitas portas para entender melhor o funcionamento básico do órgão e a base celular de doenças neurológicas devastadoras. Com técnicas avançadas de imagem, os pesquisadores ligaram essas características a coordenadas em 3D nos gânglios da base.</p><p>Um dos grupos usou o atlas de referência como mapa para organizar dados brutos de sequenciamento de pessoas com autismo e, a partir daí, criou novos mapas cerebrais do transtorno. “Esses atlas de várias espécies revelaram achados novos e importantes sobre como o cérebro se desenvolve e funciona no nível de cada célula”, disse Amy Bany Adams.</p><p>“Mas talvez seja igualmente notável a quantidade de infraestrutura computacional que esses pesquisadores criaram para sustentar e moldar o futuro da neurociência”, disse Andrea. Os 27 artigos da coleção saíram nas revistas Cell, Cell Reports Medicine, Cell Systems, Cell Genomics e Neuron.</p><p>No fundo, a pergunta é se o efeito descrito aponta para um mecanismo de verdade, e não só para uma associação que se repete sem ninguém saber por quê.</p><p>Os NIH apoiaram a pesquisa por meio da BRAIN Initiative, liderada em conjunto pelo NIMH e pelo National Institute of Neurological Disorders and Stroke (NINDS). A iniciativa reúne 10 institutos e centros dos NIH em uma colaboração multidisciplinar, posição privilegiada para descobertas que cruzam fronteiras dentro da neurociência.</p><p>Reproduzir é o primeiro teste, dissecar o mecanismo é o segundo, e quem passa nos dois tem chance bem maior de virar algo útil na clínica ou na biotecnologia.</p><p class=\"art-source\"><a href=\"https://www.nih.gov/news-events/news-releases/first-time-researchers-map-out-brains-behavioral-gatekeeper\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
+    "body_pt": "<p>Um atlas apoiado pela BRAIN Initiative, dos NIH, abre caminho para entender os transtornos neurológicos célula a célula.</p><p>Em biologia, um efeito observado ganha outro peso quando deixa de parecer um padrão isolado e passa a indicar como algo realmente acontece. Em um avanço financiado pelos National Institutes of Health (NIH), cientistas mapearam em detalhe uma região do cérebro decisiva para transformar pensamentos em ações. Fruto da Brain Research through Advancing Innovative Neurotechnologies® Initiative, a BRAIN Initiative®, o atlas cataloga as atividades e as identidades.</p><p>Representar o cérebro nesse nível de detalhe abre muitas portas para entender melhor o funcionamento básico do órgão e a base celular de doenças neurológicas devastadoras. Com técnicas avançadas de imagem, os pesquisadores ligaram essas características a coordenadas em 3D nos gânglios da base.</p><p>Um dos grupos usou o atlas de referência como mapa para organizar dados brutos de sequenciamento de pessoas com autismo e, a partir daí, criou novos mapas cerebrais do transtorno. “Esses atlas de várias espécies revelaram achados novos e importantes sobre como o cérebro se desenvolve e funciona no nível de cada célula”, disse Amy Bany Adams.</p><p>“Mas talvez seja igualmente notável a quantidade de infraestrutura computacional que esses pesquisadores criaram para sustentar e moldar o futuro da neurociência”, disse Andrea. Os 27 artigos da coleção saíram nas revistas Cell, Cell Reports Medicine, Cell Systems, Cell Genomics e Neuron.</p><p>No fundo, a pergunta é se o efeito descrito aponta para um mecanismo de verdade, e não só para uma associação que se repete sem ninguém saber por quê.</p><p>Os NIH apoiaram a pesquisa por meio da BRAIN Initiative, liderada em conjunto pelo NIMH e pelo National Institute of Neurological Disorders and Stroke (NINDS). A iniciativa reúne 10 institutos e centros dos NIH em uma colaboração multidisciplinar, posição privilegiada para descobertas que cruzam fronteiras dentro da neurociência.</p><p>Reproduzir é o primeiro teste, dissecar o mecanismo é o segundo, e quem passa nos dois tem chance bem maior de virar algo útil na clínica ou na biotecnologia.</p><p class=\"art-source\"><a href=\"https://www.nih.gov/news-events/news-releases/first-time-researchers-map-out-brains-behavioral-gatekeeper\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
+    "body_en": "<p>NIH BRAIN Initiative-supported atlas opens doors to a cellular understanding of neurological disorders.</p><p>The significance lies in biology becomes more informative when an observed effect begins to look like a mechanism rather than an isolated pattern. The gap between identifying a correlation in biological data and understanding the causal chain that produces it is routinely underestimated, and the history of biomedical research is populated with associations that collapsed when the mechanism was sought and not found. A result that comes with a proposed mechanism, even a partial one, is more useful than a purely descriptive finding because it generates testable predictions that can narrow the hypothesis space. In a National Institutes of Health (NIH)-funded breakthrough, scientists have comprehensively mapped out a brain region critically important for turning thoughts into actions. A product of the NIH Brain Research through Advancing Innovative Neurotechnologies® Initiative, or The BRAIN Initiative®, the atlas catalogues the activities, identities, and.</p><p>Representing the brain at this level of granularity opens so many opportunities to better understand basic brain function and the cellular underpinnings of devastating neurologic. Then, with advanced imaging techniques, they linked these characteristics to 3D coordinates in the basal ganglia.</p><p>Using the reference atlas as a blueprint to organize raw sequencing data from humans who had autism, one research group created new brain maps of the disorder. These multi-species atlases have unlocked important new findings about how the brain develops and functions at the single-cell level,” said Amy Bany Adams, Ph.</p><p>But what is perhaps just as notable is how much computational infrastructure these researchers have created to support and shape the future of neuroscience,” said Andrea. The collection’s 27 papers appear in the journals Cell, Cell Reports Medicine, Cell Systems, Cell Genomics, and Neuron.</p><p>The broader interest lies in whether the reported effect points toward a real mechanism and not merely a reproducible but unexplained association. Biology has learned from decades of biomarker failures that correlation, even robust correlation, is not a substitute for mechanistic understanding. A pathway that can be traced from molecular interaction to cellular response to organismal phenotype provides a far stronger foundation for intervention than a statistical association discovered in a large dataset, however well the statistics are done.</p><p>NIH supported this research through The BRAIN Initiative, which is co-led by NIMH and the National Institute of Neurological Disorders and Stroke (NINDS). The NIH BRAIN Initiative, a multidisciplinary collaboration across 10 NIH Institutes and Centers, is uniquely positioned for cross-cutting discoveries in neuroscience to.</p><p>Because the account originates with NIH News Releases, it functions best as a primary institutional report that is close to the data and operations, not as independent scientific validation.</p><p>The next step is to test whether the effect repeats across different methods, cell types, model organisms and experimental conditions. Reproducibility is the first test, but mechanistic dissection is the second, and a result that passes both has a substantially better chance of translating into something clinically or biotechnologically useful. The path from a laboratory finding to an applied outcome typically takes a decade or more, and most findings do not complete it; the current result sits at the beginning of that process.</p><p class=\"art-source\"><a href=\"https://www.nih.gov/news-events/news-releases/first-time-researchers-map-out-brains-behavioral-gatekeeper\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
+    "highlights": [
+      "Ponto central: Atlas apoiado pela BRAIN Initiative, dos NIH, abre caminho para entender os transtornos neurológicos célula a célula.",
+      "Dado-chave: Atlas apoiado pela BRAIN Initiative, dos NIH, abre caminho para entender os transtornos neurológicos célula a célula"
+    ],
+    "highlights_pt": [
+      "Ponto central: Atlas apoiado pela BRAIN Initiative, dos NIH, abre caminho para entender os transtornos neurológicos célula a célula.",
+      "Dado-chave: Atlas apoiado pela BRAIN Initiative, dos NIH, abre caminho para entender os transtornos neurológicos célula a célula"
+    ],
+    "highlights_en": [
+      "Core point: NIH BRAIN Initiative-supported atlas opens doors to a cellular understanding of neurological disorders.",
+      "Key detail: NIH BRAIN Initiative-supported atlas opens doors to a cellular understanding of neurological disorders"
+    ],
+    "date": "12 dez 2026",
+    "date_pt": "12 dez 2026",
+    "date_en": "12 Dec 2026",
+    "time": "07h48",
+    "time_pt": "07h48",
+    "time_en": "07: 48 UTC",
+    "read": "4 min de leitura",
+    "read_pt": "4 min de leitura",
+    "read_en": "4 min read",
+    "publishedIso": "2026-12-12T07:48:24.109043+00:00",
+    "lastModifiedIso": "2026-12-12T07:48:24.109043+00:00",
+    "source": "NIH News Releases",
+    "sourceDomain": "www. nih. gov",
+    "sourceType": "agency",
+    "sourceTypeLabel": "Fonte institucional",
+    "sourceTypeLabel_pt": "Fonte institucional",
+    "sourceTypeLabel_en": "Institutional source",
+    "sourceNote": "Fonte primária institucional. Preferida para missões, observatórios, agências e laboratórios oficiais.",
+    "sourceNote_pt": "Fonte primária institucional. Preferida para missões, observatórios, agências e laboratórios oficiais.",
+    "sourceNote_en": "Primary institutional source. Preferred for missions, observatories, agencies and official laboratories.",
+    "evidenceKey": "institutional_update",
+    "evidenceLabel": "Atualização institucional",
+    "evidenceLabel_pt": "Atualização institucional",
+    "evidenceLabel_en": "Institutional update",
+    "editorialBand": "standard",
+    "editorialBandLabel": "Prioridade editorial",
+    "editorialBandLabel_pt": "Prioridade editorial",
+    "editorialBandLabel_en": "Editorial priority",
+    "keywords": [
+      "Biologia",
+      "NIH News Releases",
+      "Cosmos Week",
+      "Pela primeira vez",
+      "pesquisadores mapeiam o guardião comportamental do cérebro"
+    ],
+    "keywords_pt": [
+      "Biologia",
+      "NIH News Releases",
+      "Cosmos Week",
+      "Pela primeira vez",
+      "pesquisadores mapeiam o guardião comportamental do cérebro"
+    ],
+    "keywords_en": [
+      "Biologia",
+      "NIH News Releases",
+      "Cosmos Week",
+      "For the first time",
+      "researchers map out the brain’s behavioral gatekeeper"
+    ],
+    "srcUrl": "https://www.nih.gov/news-events/news-releases/first-time-researchers-map-out-brains-behavioral-gatekeeper",
+    "realUrl": "https://www.cosmosweek.com/?article=for-the-first-time-researchers-map-out-the-brain-s-behavioral-gatekeeper",
+    "realUrl_pt": "https://www.cosmosweek.com/?article=for-the-first-time-researchers-map-out-the-brain-s-behavioral-gatekeeper",
+    "realUrl_en": "https://www.cosmosweek.com/?article=for-the-first-time-researchers-map-out-the-brain-s-behavioral-gatekeeper&lang=en",
+    "shareUrl": "https://www.cosmosweek.com/noticia/for-the-first-time-researchers-map-out-the-brain-s-behavioral-gatekeeper/",
+    "shareUrl_pt": "https://www.cosmosweek.com/noticia/for-the-first-time-researchers-map-out-the-brain-s-behavioral-gatekeeper/",
+    "shareUrl_en": "https://www.cosmosweek.com/en/news/for-the-first-time-researchers-map-out-the-brain-s-behavioral-gatekeeper/",
+    "canonicalUrl": "https://www.cosmosweek.com/noticia/for-the-first-time-researchers-map-out-the-brain-s-behavioral-gatekeeper/",
+    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/for-the-first-time-researchers-map-out-the-brain-s-behavioral-gatekeeper/",
+    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/for-the-first-time-researchers-map-out-the-brain-s-behavioral-gatekeeper/",
+    "defaultLanguage": "pt-BR",
+    "availableLanguages": [
+      "pt-BR",
+      "en-US"
+    ],
+    "featured": false,
+    "trending": true,
+    "isPreprint": false,
+    "geminiReviewed": false,
+    "geminiModel": "gemini-2.5-flash",
+    "reviewStatus": "fallback",
+    "reviewProvider": "gemini",
+    "score": 69,
+    "scoreBreakdown": {
+      "source": 86,
+      "evidence": 92,
+      "relevance": 48,
+      "accessibility": 52,
+      "novelty": 55
+    },
+    "imageAlt": "Pela primeira vez, pesquisadores mapeiam o guardião comportamental do cérebro",
+    "imageAlt_pt": "Pela primeira vez, pesquisadores mapeiam o guardião comportamental do cérebro",
+    "imageAlt_en": "For the first time, researchers map out the brain’s behavioral gatekeeper",
+    "ptLanguageStatus": "pt"
+  },
+  {
+    "id": 30,
     "slug": "u-s-teens-continue-to-abstain-from-drug-use-at-historically-high-levels-annual-survey-finds",
     "cat": "Biologia",
     "catCls": "biologia",
@@ -3657,7 +4047,7 @@ window.postsData = [
     "ptLanguageStatus": "pt"
   },
   {
-    "id": 28,
+    "id": 31,
     "slug": "biodiversity-as-europe-s-strategic-asset-toward-2050-127-research-priorities-for-a-resilient-fut",
     "cat": "Biologia",
     "catCls": "biologia",
@@ -3784,7 +4174,7 @@ window.postsData = [
     "ptLanguageStatus": "pt"
   },
   {
-    "id": 29,
+    "id": 32,
     "slug": "hello-earth-goodbye-earth-the-europa-clipper-s-parting-shots-of-our-planet",
     "cat": "Ciências da Terra",
     "catCls": "terra",
@@ -3918,7 +4308,7 @@ window.postsData = [
     "ptLanguageStatus": "pt"
   },
   {
-    "id": 30,
+    "id": 33,
     "slug": "nsf-and-doe-mark-inauguration-of-vera-c-rubin-observatory-in-chile",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -4084,7 +4474,7 @@ window.postsData = [
     "ptLanguageStatus": "pt"
   },
   {
-    "id": 31,
+    "id": 34,
     "slug": "a-huge-week-for-space",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -4203,7 +4593,7 @@ window.postsData = [
     "ptLanguageStatus": "pt"
   },
   {
-    "id": 32,
+    "id": 35,
     "slug": "scientists-identify-unfamiliar-seaweed-species-in-san-diego-waters",
     "cat": "Ciências da Terra",
     "catCls": "terra",
@@ -4317,7 +4707,7 @@ window.postsData = [
     "ptLanguageStatus": "pt"
   },
   {
-    "id": 33,
+    "id": 36,
     "slug": "signal-amplification-and-software-sharpen-results-for-more-sustainable-magnetic-resonance",
     "cat": "Química",
     "catCls": "quimica",
@@ -4441,7 +4831,7 @@ window.postsData = [
     "ptLanguageStatus": "pt"
   },
   {
-    "id": 34,
+    "id": 37,
     "slug": "pao-quentinho-ja-estava-na-dieta-amazonica-desde-antes-da-colonizacao-revela-estudo",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -4574,7 +4964,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 35,
+    "id": 38,
     "slug": "a-late-push-for-a-nasa-authorization-and-why-it-matters-for-science",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -4740,7 +5130,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 36,
+    "id": 39,
     "slug": "closest-rocky-exoplanets-might-have-life-protecting-magnetic-fields",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -4865,7 +5255,7 @@ window.postsData = [
     "ptLanguageStatus": "pt"
   },
   {
-    "id": 37,
+    "id": 40,
     "slug": "fotografias-de-borboletas-e-peixes-na-amazonia-sao-premiadas-pela-royal-society",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -4993,480 +5383,5 @@ window.postsData = [
     "coverageKindLabel_pt": "Jornalismo científico",
     "coverageKindLabel_en": "Science journalism",
     "storyKind": "science"
-  },
-  {
-    "id": 38,
-    "slug": "arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
-    "cat": "Astronomia",
-    "catCls": "astronomia",
-    "img": "https://media.esa.int/global/public/common/misc/2026/12/403033/image-thumb__403033__social_share/bepicolombo-mpo-simbio-sys-first-mercury-image-2026-10-18.77d36221.jpg",
-    "inline_images": [
-      {
-        "src": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/17405666-2-eng-GB/208298/image-thumb__208298__frame_card/Separation_of_Mercury_Magnetospheric_Orbiter@2x.77d4f915.webp",
-        "alt": "",
-        "alt_pt": "",
-        "alt_en": "",
-        "caption": "",
-        "caption_pt": "",
-        "caption_en": ""
-      },
-      {
-        "src": "https://media.esa.int/global/public/on-demand/image/2026/12/402970/image-thumb__402970__frame_card/carina-4k@2x.b859dfc4.webp",
-        "alt": "",
-        "alt_pt": "",
-        "alt_en": "",
-        "caption": "",
-        "caption_pt": "",
-        "caption_en": ""
-      },
-      {
-        "src": "https://media.esa.int/global/public/on-demand/video/2026/12/403040/image-thumb__403040__fit_large/bepicolombo-hl~-~time-61.1b3379e1.webp",
-        "alt": "",
-        "alt_pt": "",
-        "alt_en": "",
-        "caption": "",
-        "caption_pt": "",
-        "caption_en": ""
-      },
-      {
-        "src": "https://media.esa.int/global/public/on-demand/video/2026/12/403040/image-thumb__403040__fit_large/bepicolombo-hl~-~time-61@2x.1b3379e1.webp",
-        "alt": "",
-        "alt_pt": "",
-        "alt_en": "",
-        "caption": "",
-        "caption_pt": "",
-        "caption_en": ""
-      }
-    ],
-    "video": null,
-    "audio": null,
-    "title": "BepiColombo chega a Mercúrio e vira a primeira missão com duas naves no planeta",
-    "title_pt": "BepiColombo chega a Mercúrio e vira a primeira missão com duas naves no planeta",
-    "title_en": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
-    "sub": "Uma missão, duas naves independentes. Depois de oito anos viajando pelo Sistema Solar interno e de meses de manobras de chegada, a BepiColombo, da ESA e da JAXA, já está em.",
-    "sub_pt": "Uma missão, duas naves independentes. Depois de oito anos viajando pelo Sistema Solar interno e de meses de manobras de chegada, a BepiColombo, da ESA e da JAXA, já está em Mercúrio.",
-    "sub_en": "One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo.",
-    "excerpt": "Uma missão, duas naves independentes. Depois de oito anos viajando pelo Sistema Solar interno e de meses de manobras de chegada, a missão BepiColombo, da ESA e da JAXA, agora tem duas sondas orbitando Mercúrio.",
-    "excerpt_pt": "Uma missão, duas naves independentes. Depois de oito anos viajando pelo Sistema Solar interno e de meses de manobras de chegada, a missão BepiColombo, da ESA e da JAXA, agora tem duas sondas orbitando Mercúrio.",
-    "excerpt_en": "One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury.",
-    "body": "<p>Uma missão, duas naves independentes. Depois de oito anos viajando pelo Sistema Solar interno e de uma sequência de meses de manobras de chegada, a missão BepiColombo, da ESA e da JAXA, agora tem duas sondas orbitando Mercúrio.</p><p>Depois de oito anos viajando pelo Sistema Solar interno e de uma sequência de meses de manobras de chegada, a missão BepiColombo, da ESA e da JAXA, agora tem duas sondas orbitando Mercúrio. 03h07. Separação do MPO e da Mio, da BepiColombo, o resumo dos acontecimentos da noite. ESA e JAXA comemoram a separação das sondas da BepiColombo. Com o MPO e a Mio separados, a missão entra em uma nova fase.</p><p>A BepiColombo continua sendo uma missão só, com as equipes da ESA e da JAXA trabalhando juntas de perto. Integrantes das duas agências se reuniram com a equipe de controle de missão da ESA no Centro Europeu de Operações Espaciais, o ESOC, em Darmstadt, na Alemanha, para acompanhar esse marco decisivo.</p><p>Às 59, no horário da Europa Central, uma mudança no sinal Doppler indicou à equipe de controle de missão da ESA que tinha havido um tranco na velocidade da nave, muito provavelmente pela ejeção da Mio. Às 37, no mesmo horário, a JAXA confirmou ter recebido o primeiro sinal da Mio no seu Centro Espacial Profundo de Usuda.</p><p>E, depois de uma reinicialização planejada, os operadores da sala de controle principal do ESOC receberam o primeiro sinal do MPO pela estação terrestre de New Norcia, da ESA, a DSA-1, à 01h36, no horário da Europa Central. Quando o MPO alcançar a órbita científica, a 480 por 1500 km de altitude, o que se espera para março de 2027, cada imagem da câmera vai cobrir um pedaço da superfície do planeta em resolução bem maior.</p><p>Durante toda a fase científica da missão, o MPO vai usar o seu conjunto de câmeras e espectrômetros para mapear a superfície em detalhe, investigar do que ela é feita e como ela se comporta. As duas missões começam as operações científicas em abril de 2027.</p><p class=\"art-source\"><a href=\"https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
-    "body_pt": "<p>Uma missão, duas naves independentes. Depois de oito anos viajando pelo Sistema Solar interno e de uma sequência de meses de manobras de chegada, a missão BepiColombo, da ESA e da JAXA, agora tem duas sondas orbitando Mercúrio.</p><p>Depois de oito anos viajando pelo Sistema Solar interno e de uma sequência de meses de manobras de chegada, a missão BepiColombo, da ESA e da JAXA, agora tem duas sondas orbitando Mercúrio. 03h07. Separação do MPO e da Mio, da BepiColombo, o resumo dos acontecimentos da noite. ESA e JAXA comemoram a separação das sondas da BepiColombo. Com o MPO e a Mio separados, a missão entra em uma nova fase.</p><p>A BepiColombo continua sendo uma missão só, com as equipes da ESA e da JAXA trabalhando juntas de perto. Integrantes das duas agências se reuniram com a equipe de controle de missão da ESA no Centro Europeu de Operações Espaciais, o ESOC, em Darmstadt, na Alemanha, para acompanhar esse marco decisivo.</p><p>Às 59, no horário da Europa Central, uma mudança no sinal Doppler indicou à equipe de controle de missão da ESA que tinha havido um tranco na velocidade da nave, muito provavelmente pela ejeção da Mio. Às 37, no mesmo horário, a JAXA confirmou ter recebido o primeiro sinal da Mio no seu Centro Espacial Profundo de Usuda.</p><p>E, depois de uma reinicialização planejada, os operadores da sala de controle principal do ESOC receberam o primeiro sinal do MPO pela estação terrestre de New Norcia, da ESA, a DSA-1, à 01h36, no horário da Europa Central. Quando o MPO alcançar a órbita científica, a 480 por 1500 km de altitude, o que se espera para março de 2027, cada imagem da câmera vai cobrir um pedaço da superfície do planeta em resolução bem maior.</p><p>Durante toda a fase científica da missão, o MPO vai usar o seu conjunto de câmeras e espectrômetros para mapear a superfície em detalhe, investigar do que ela é feita e como ela se comporta. As duas missões começam as operações científicas em abril de 2027.</p><p class=\"art-source\"><a href=\"https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
-    "body_en": "<p>One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury.</p><p>BepiColombo remains one mission, with team members from ESA and JAXA continuing to closely work together. ESA and JAXA team members had gathered at ESA’s mission control team at the European Space Operations Centre (ESOC) in Darmstadt, Germany, to oversee this key mission milestone.</p><p>59 CET, a change in the ‘Doppler signal’ indicated to ESA’s mission control team that there had been a ‘bump’ in the spacecraft velocity, most likely due to the ejection of Mio. 37 CET, JAXA confirmed to have received a first signal from their Mio spacecraft at their Usuda Deep Space Center.</p><p>And, following a planned reboot, operators in the Main Control Room at ESOC received a first signal from MPO via ESA’s New Norcia ground station (DSA-1) at 01: 36 CET. Once MPO reaches its science orbit (480 x 1500 km altitude), expected in March 2027, each image taken by the camera will capture a patch of the planet’s surface at much higher.</p><p>Throughout the mission’s science phase, MPO will use its suite of cameras and spectrometers to make a detailed map of the surface, investigate what it is made of and how it. Both missions will begin science operations in April 2027.</p><p>Because the account originates with ESA Space Science, it functions best as a primary institutional report that is close to the data and operations, not as independent scientific validation.</p><p class=\"art-source\"><a href=\"https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
-    "highlights": [
-      "Ponto central: uma missão, duas naves independentes.",
-      "Detalhe: separar o anúncio da evidência."
-    ],
-    "highlights_pt": [
-      "Ponto central: uma missão, duas naves independentes.",
-      "Detalhe: separar o anúncio da evidência."
-    ],
-    "highlights_en": [
-      "Focus: One mission, two independent spacecraft",
-      "Detail: separate announcement from evidence",
-      "Editorial reading: institutional release, useful as a primary source but not independent validation."
-    ],
-    "date": "10 dez 2026",
-    "date_pt": "10 dez 2026",
-    "date_en": "10 Dec 2026",
-    "time": "09h40",
-    "time_pt": "09h40",
-    "time_en": "09: 40 UTC",
-    "read": "4 min de leitura",
-    "read_pt": "4 min de leitura",
-    "read_en": "4 min read",
-    "publishedIso": "2026-12-10T09:40:00+00:00",
-    "lastModifiedIso": "2026-12-10T09:40:00+00:00",
-    "source": "ESA Space Science",
-    "sourceDomain": "www. esa. int",
-    "sourceType": "agency",
-    "sourceTypeLabel": "Fonte institucional",
-    "sourceTypeLabel_pt": "Fonte institucional",
-    "sourceTypeLabel_en": "Institutional source",
-    "sourceNote": "Fonte primária institucional. Preferida para missões, observatórios, agências e laboratórios oficiais.",
-    "sourceNote_pt": "Fonte primária institucional. Preferida para missões, observatórios, agências e laboratórios oficiais.",
-    "sourceNote_en": "Primary institutional source. Preferred for missions, observatories, agencies and official laboratories.",
-    "evidenceKey": "institutional_update",
-    "evidenceLabel": "Atualização institucional",
-    "evidenceLabel_pt": "Atualização institucional",
-    "evidenceLabel_en": "Institutional update",
-    "editorialBand": "high",
-    "editorialBandLabel": "Alta prioridade",
-    "editorialBandLabel_pt": "Alta prioridade",
-    "editorialBandLabel_en": "High priority",
-    "keywords": [
-      "Astronomia",
-      "ESA Space Science",
-      "Cosmos Week",
-      "Chegada",
-      "BepiColombo se torna a primeira missão de duas naves em Mercúrio"
-    ],
-    "keywords_pt": [
-      "Astronomia",
-      "ESA Space Science",
-      "Cosmos Week",
-      "Chegada",
-      "BepiColombo se torna a primeira missão de duas naves em Mercúrio"
-    ],
-    "keywords_en": [
-      "Astronomia",
-      "ESA Space Science",
-      "Cosmos Week",
-      "Arrival",
-      "BepiColombo becomes first two",
-      "spacecraft mission at Mercury"
-    ],
-    "srcUrl": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
-    "realUrl": "https://www.cosmosweek.com/?article=arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
-    "realUrl_pt": "https://www.cosmosweek.com/?article=arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
-    "realUrl_en": "https://www.cosmosweek.com/?article=arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury&lang=en",
-    "shareUrl": "https://www.cosmosweek.com/noticia/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury/",
-    "shareUrl_pt": "https://www.cosmosweek.com/noticia/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury/",
-    "shareUrl_en": "https://www.cosmosweek.com/en/news/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury/",
-    "canonicalUrl": "https://www.cosmosweek.com/noticia/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury/",
-    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury/",
-    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury/",
-    "defaultLanguage": "pt-BR",
-    "availableLanguages": [
-      "pt-BR",
-      "en-US"
-    ],
-    "featured": false,
-    "trending": false,
-    "isPreprint": false,
-    "geminiReviewed": false,
-    "geminiModel": "gemini-2.5-flash",
-    "reviewStatus": "fallback",
-    "reviewProvider": "gemini",
-    "score": 82,
-    "scoreBreakdown": {
-      "source": 95,
-      "evidence": 92,
-      "relevance": 88,
-      "accessibility": 60,
-      "novelty": 52
-    },
-    "imageAlt": "Chegada: BepiColombo se torna a primeira missão de duas naves em Mercúrio",
-    "imageAlt_pt": "Chegada: BepiColombo se torna a primeira missão de duas naves em Mercúrio",
-    "imageAlt_en": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
-    "ptLanguageStatus": "pt"
-  },
-  {
-    "id": 39,
-    "slug": "latest-updates-bepicolombo-s-arrival-at-mercury",
-    "cat": "Astronomia",
-    "catCls": "astronomia",
-    "img": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/17405666-2-eng-GB/208298/image-thumb__208298__social_share/Separation_of_Mercury_Magnetospheric_Orbiter.fe01b98c.jpg",
-    "inline_images": [
-      {
-        "src": "https://media.esa.int/global/public/common/image/2026/11/402723/image-thumb__402723__fit_medium/bepicolombo-mercury-orbit-insertion-030@2x.15088151.webp",
-        "alt": "",
-        "alt_pt": "",
-        "alt_en": "",
-        "caption": "",
-        "caption_pt": "",
-        "caption_en": ""
-      }
-    ],
-    "video": {
-      "kind": "embed",
-      "platform": "youtube",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/oC7lQngNG3o?rel=0&modestbranding=1",
-      "fileUrl": "",
-      "poster": "",
-      "title": "",
-      "title_pt": "",
-      "title_en": "",
-      "caption": "",
-      "caption_pt": "",
-      "caption_en": "",
-      "sourcePage": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
-    },
-    "audio": null,
-    "title": "BepiColombo em Mercúrio, as atualizações da chegada",
-    "title_pt": "BepiColombo em Mercúrio, as atualizações da chegada",
-    "title_en": "Latest updates: BepiColombo's arrival at Mercury",
-    "sub": "Depois de oito anos viajando pelo Sistema Solar interno, a BepiColombo está chegando a Mercúrio. Esta página traz as atualizações mais recentes de toda a chegada da missão.",
-    "sub_pt": "Depois de oito anos viajando pelo Sistema Solar interno, a BepiColombo está chegando a Mercúrio. Esta página traz as atualizações mais recentes de toda a chegada da missão.",
-    "sub_en": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
-    "excerpt": "Depois de oito anos viajando pelo Sistema Solar interno, a BepiColombo está chegando a Mercúrio. Esta página traz as atualizações mais recentes de toda a chegada da missão.",
-    "excerpt_pt": "Depois de oito anos viajando pelo Sistema Solar interno, a BepiColombo está chegando a Mercúrio. Esta página traz as atualizações mais recentes de toda a chegada da missão.",
-    "excerpt_en": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
-    "body": "<p>Depois de oito anos viajando pelo Sistema Solar interno, a BepiColombo está chegando a Mercúrio. Esta página traz as atualizações mais recentes de toda a chegada da missão.</p><p>Vai ser a primeira missão a orbitar Mercúrio com duas naves, o Mercury Planetary Orbiter, o MPO, da ESA, e o Mercury Magnetospheric Orbiter, a Mio, da JAXA. A fase científica da missão deve começar em abril de 2027.</p><p>Os operadores da sala de controle principal do ESOC receberam o primeiro sinal do MPO, da ESA. Ele chegou à Terra pela antena de espaço profundo New Norcia 1, da ESA.</p><p>A equipe de controle de missão da BepiColombo, no Centro Europeu de Operações Espaciais, terminou a chamada de verificação e deu sinal verde para o Mercury Planetary Orbiter, da ESA, e para a sonda da JAXA. A missão está segura e no rumo para a separação das duas sondas científicas, nos dias 9 e 10 de dezembro.</p><p>Desde então, as equipes do Centro Europeu de Operações Espaciais, o ESOC, em Darmstadt, na Alemanha, vêm trabalhando sem parar, junto com a Airbus, fabricante principal da nave, e com colegas das agências. A nave entrou em uma órbita de 75 horas, e não na de 58 horas planejada originalmente, mas o restante da sequência de manobras já foi adaptado à nova órbita.</p><p>Essas mudanças não afetam a separação entre o MPO e a Mio, nos dias 9 e 10 de dezembro, nem a capacidade do MPO de alcançar a órbita científica planejada ao redor de Mercúrio. O ensaio se concentrou na separação da estrutura de blindagem solar e interface do Mercury Magnetospheric Orbiter, o MOSIF, do Mercury Planetary Orbiter, o MPO, da ESA.</p><p class=\"art-source\"><a href=\"https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
-    "body_pt": "<p>Depois de oito anos viajando pelo Sistema Solar interno, a BepiColombo está chegando a Mercúrio. Esta página traz as atualizações mais recentes de toda a chegada da missão.</p><p>Vai ser a primeira missão a orbitar Mercúrio com duas naves, o Mercury Planetary Orbiter, o MPO, da ESA, e o Mercury Magnetospheric Orbiter, a Mio, da JAXA. A fase científica da missão deve começar em abril de 2027.</p><p>Os operadores da sala de controle principal do ESOC receberam o primeiro sinal do MPO, da ESA. Ele chegou à Terra pela antena de espaço profundo New Norcia 1, da ESA.</p><p>A equipe de controle de missão da BepiColombo, no Centro Europeu de Operações Espaciais, terminou a chamada de verificação e deu sinal verde para o Mercury Planetary Orbiter, da ESA, e para a sonda da JAXA. A missão está segura e no rumo para a separação das duas sondas científicas, nos dias 9 e 10 de dezembro.</p><p>Desde então, as equipes do Centro Europeu de Operações Espaciais, o ESOC, em Darmstadt, na Alemanha, vêm trabalhando sem parar, junto com a Airbus, fabricante principal da nave, e com colegas das agências. A nave entrou em uma órbita de 75 horas, e não na de 58 horas planejada originalmente, mas o restante da sequência de manobras já foi adaptado à nova órbita.</p><p>Essas mudanças não afetam a separação entre o MPO e a Mio, nos dias 9 e 10 de dezembro, nem a capacidade do MPO de alcançar a órbita científica planejada ao redor de Mercúrio. O ensaio se concentrou na separação da estrutura de blindagem solar e interface do Mercury Magnetospheric Orbiter, o MOSIF, do Mercury Planetary Orbiter, o MPO, da ESA.</p><p class=\"art-source\"><a href=\"https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
-    "body_en": "<p>After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission&#x27;s arrival.</p><p>This matters because astronomy does not advance on single detections. It will be the first mission to orbit Mercury with two spacecraft, with ESA’s Mercury Planetary Orbiter (MPO) and JAXA’s Mercury Magnetospheric Orbiter (Mio) orbiting the. The mission’s science phase is set to begin in April 2027.</p><p>Operators in the Main Control Room at ESOC received a first signal from ESA’s MPO. It reached Earth via ESA’s New Norcia 1 deep space antenna.</p><p>The BepiColombo mission control team at the European Space Operations Centre has finished the roll call and given the green light for ESA&#x27;s Mercury Planetary Orbiter and JAXA&#x27;s. The mission is safe and on track for the separation of its two science orbiters on 9, 10 December.</p><p>Since then, teams at the European Space Operations Centre (ESOC) in Darmstadt, Germany, have been working around the clock with lead spacecraft manufacturer Airbus and colleagues. The spacecraft has entered a 75-hour orbit, rather than the originally planned 58-hour orbit, but the remaining sequence of manoeuvres has already been adapted to the new.</p><p>These changes do not affect MPO, Mio separation on 9 –10 December nor MPO’s ability to reach its planned science orbit around Mercury. The rehearsal focused on the separation of the Mercury Magnetospheric Orbiter’s Sunshield and Interface Structure (MOSIF) from ESA’s Mercury Planetary Orbiter (MPO), an.</p><p>Because the account originates with ESA Space Science, it functions best as a primary institutional report that is close to the data and operations, not as independent scientific validation.</p><p class=\"art-source\"><a href=\"https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
-    "highlights": [
-      "Ponto central: Depois de oito anos viajando pelo Sistema Solar interno, a BepiColombo está chegando a Mercúrio.",
-      "Dado-chave: Depois de oito anos viajando pelo Sistema Solar interno, a BepiColombo está chegando a Mercúrio."
-    ],
-    "highlights_pt": [
-      "Ponto central: Depois de oito anos viajando pelo Sistema Solar interno, a BepiColombo está chegando a Mercúrio.",
-      "Dado-chave: Depois de oito anos viajando pelo Sistema Solar interno, a BepiColombo está chegando a Mercúrio."
-    ],
-    "highlights_en": [
-      "Core point: After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury.",
-      "Key detail: After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury."
-    ],
-    "date": "10 dez 2026",
-    "date_pt": "10 dez 2026",
-    "date_en": "10 Dec 2026",
-    "time": "09h00",
-    "time_pt": "09h00",
-    "time_en": "09: 00 UTC",
-    "read": "4 min de leitura",
-    "read_pt": "4 min de leitura",
-    "read_en": "4 min read",
-    "publishedIso": "2026-12-10T09:00:00+00:00",
-    "lastModifiedIso": "2026-12-10T09:00:00+00:00",
-    "source": "ESA Space Science",
-    "sourceDomain": "www. esa. int",
-    "sourceType": "agency",
-    "sourceTypeLabel": "Fonte institucional",
-    "sourceTypeLabel_pt": "Fonte institucional",
-    "sourceTypeLabel_en": "Institutional source",
-    "sourceNote": "Fonte primária institucional. Preferida para missões, observatórios, agências e laboratórios oficiais.",
-    "sourceNote_pt": "Fonte primária institucional. Preferida para missões, observatórios, agências e laboratórios oficiais.",
-    "sourceNote_en": "Primary institutional source. Preferred for missions, observatories, agencies and official laboratories.",
-    "evidenceKey": "institutional_update",
-    "evidenceLabel": "Atualização institucional",
-    "evidenceLabel_pt": "Atualização institucional",
-    "evidenceLabel_en": "Institutional update",
-    "editorialBand": "high",
-    "editorialBandLabel": "Alta prioridade",
-    "editorialBandLabel_pt": "Alta prioridade",
-    "editorialBandLabel_en": "High priority",
-    "keywords": [
-      "Astronomia",
-      "ESA Space Science",
-      "Cosmos Week",
-      "Últimas atualizações",
-      "a chegada da BepiColombo a Mercúrio"
-    ],
-    "keywords_pt": [
-      "Astronomia",
-      "ESA Space Science",
-      "Cosmos Week",
-      "Últimas atualizações",
-      "a chegada da BepiColombo a Mercúrio"
-    ],
-    "keywords_en": [
-      "Astronomia",
-      "ESA Space Science",
-      "Cosmos Week",
-      "Latest updates",
-      "BepiColombo's arrival at Mercury"
-    ],
-    "srcUrl": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
-    "realUrl": "https://www.cosmosweek.com/?article=latest-updates-bepicolombo-s-arrival-at-mercury",
-    "realUrl_pt": "https://www.cosmosweek.com/?article=latest-updates-bepicolombo-s-arrival-at-mercury",
-    "realUrl_en": "https://www.cosmosweek.com/?article=latest-updates-bepicolombo-s-arrival-at-mercury&lang=en",
-    "shareUrl": "https://www.cosmosweek.com/noticia/latest-updates-bepicolombo-s-arrival-at-mercury/",
-    "shareUrl_pt": "https://www.cosmosweek.com/noticia/latest-updates-bepicolombo-s-arrival-at-mercury/",
-    "shareUrl_en": "https://www.cosmosweek.com/en/news/latest-updates-bepicolombo-s-arrival-at-mercury/",
-    "canonicalUrl": "https://www.cosmosweek.com/noticia/latest-updates-bepicolombo-s-arrival-at-mercury/",
-    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/latest-updates-bepicolombo-s-arrival-at-mercury/",
-    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/latest-updates-bepicolombo-s-arrival-at-mercury/",
-    "defaultLanguage": "pt-BR",
-    "availableLanguages": [
-      "pt-BR",
-      "en-US"
-    ],
-    "featured": false,
-    "trending": false,
-    "isPreprint": false,
-    "geminiReviewed": false,
-    "geminiModel": "gemini-2.5-flash",
-    "reviewStatus": "fallback",
-    "reviewProvider": "gemini",
-    "score": 82,
-    "scoreBreakdown": {
-      "source": 95,
-      "evidence": 92,
-      "relevance": 88,
-      "accessibility": 60,
-      "novelty": 52
-    },
-    "imageAlt": "Últimas atualizações: a chegada da BepiColombo a Mercúrio",
-    "imageAlt_pt": "Últimas atualizações: a chegada da BepiColombo a Mercúrio",
-    "imageAlt_en": "Latest updates: BepiColombo's arrival at Mercury",
-    "ptLanguageStatus": "pt"
-  },
-  {
-    "id": 40,
-    "slug": "gas-found-in-youngest-dead-galaxy-deepens-cosmic-mystery",
-    "cat": "Astronomia",
-    "catCls": "astronomia",
-    "img": "https://cdn.eso.org/images/screen/eso2615a.jpg",
-    "inline_images": [
-      {
-        "src": "https://cdn.eso.org/images/news/eso2615a.jpg",
-        "alt": "The RUBIES-UDS-QG-z7 galaxy and the region around it",
-        "alt_pt": "The RUBIES-UDS-QG-z7 galaxy and the region around it",
-        "alt_en": "The RUBIES-UDS-QG-z7 galaxy and the region around it",
-        "caption": "The RUBIES-UDS-QG-z7 galaxy and the region around it",
-        "caption_pt": "The RUBIES-UDS-QG-z7 galaxy and the region around it",
-        "caption_en": "The RUBIES-UDS-QG-z7 galaxy and the region around it"
-      },
-      {
-        "src": "https://cdn.eso.org/images/news/eso2615b.jpg",
-        "alt": "Closeup view of the RUBIES-UDS-QG-z7 galaxy",
-        "alt_pt": "Closeup view of the RUBIES-UDS-QG-z7 galaxy",
-        "alt_en": "Closeup view of the RUBIES-UDS-QG-z7 galaxy",
-        "caption": "Closeup view of the RUBIES-UDS-QG-z7 galaxy",
-        "caption_pt": "Closeup view of the RUBIES-UDS-QG-z7 galaxy",
-        "caption_en": "Closeup view of the RUBIES-UDS-QG-z7 galaxy"
-      },
-      {
-        "src": "https://cdn.eso.org/images/news/eso2615c.jpg",
-        "alt": "The area around the RUBIES-UDS-QG-z7 galaxy",
-        "alt_pt": "The area around the RUBIES-UDS-QG-z7 galaxy",
-        "alt_en": "The area around the RUBIES-UDS-QG-z7 galaxy",
-        "caption": "The area around the RUBIES-UDS-QG-z7 galaxy",
-        "caption_pt": "The area around the RUBIES-UDS-QG-z7 galaxy",
-        "caption_en": "The area around the RUBIES-UDS-QG-z7 galaxy"
-      },
-      {
-        "src": "https://cdn.eso.org/images/news/eso2615d.jpg",
-        "alt": "Large area around the RUBIES-UDS-QG-z7 galaxy",
-        "alt_pt": "Large area around the RUBIES-UDS-QG-z7 galaxy",
-        "alt_en": "Large area around the RUBIES-UDS-QG-z7 galaxy",
-        "caption": "Large area around the RUBIES-UDS-QG-z7 galaxy",
-        "caption_pt": "Large area around the RUBIES-UDS-QG-z7 galaxy",
-        "caption_en": "Large area around the RUBIES-UDS-QG-z7 galaxy"
-      },
-      {
-        "src": "https://cdn.eso.org/videos/news/eso2615a.jpg",
-        "alt": "Why did this galaxy stop forming stars? | ESO News",
-        "alt_pt": "Why did this galaxy stop forming stars? | ESO News",
-        "alt_en": "Why did this galaxy stop forming stars? | ESO News",
-        "caption": "Why did this galaxy stop forming stars? | ESO News",
-        "caption_pt": "Why did this galaxy stop forming stars? | ESO News",
-        "caption_en": "Why did this galaxy stop forming stars? | ESO News"
-      }
-    ],
-    "video": {
-      "kind": "file",
-      "platform": "html5",
-      "embedUrl": "",
-      "fileUrl": "https://cdn.eso.org/videos/medium_podcast/eso2615a.mp4",
-      "poster": "https://cdn.eso.org/videos/videoframe/eso2615a.jpg",
-      "title": "",
-      "title_pt": "",
-      "title_en": "",
-      "caption": "",
-      "caption_pt": "",
-      "caption_en": "",
-      "sourcePage": "https://www.eso.org/public/videos/eso2615a/"
-    },
-    "audio": null,
-    "title": "Gás achado na galáxia “morta” mais jovem aprofunda um mistério do cosmos",
-    "title_pt": "Gás achado na galáxia “morta” mais jovem aprofunda um mistério do cosmos",
-    "title_en": "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
-    "sub": "Astrônomos descobriram que uma galáxia que se apagou quando o Universo ainda era jovem tinha de sobra o combustível para continuar ativa.",
-    "sub_pt": "Astrônomos descobriram que uma galáxia que se apagou quando o Universo ainda era jovem tinha de sobra o combustível para continuar ativa.",
-    "sub_en": "Astronomers have discovered that a galaxy that shut down when the Universe was still young had plenty to keep it going.",
-    "excerpt": "Astrônomos descobriram que uma galáxia que se apagou quando o Universo ainda era jovem tinha de sobra o combustível para continuar ativa. Com o Atacama Large Millimeter/submillimeter Array, a equipe achou um grande reservatório de gás nessa galáxia.",
-    "excerpt_pt": "Astrônomos descobriram que uma galáxia que se apagou quando o Universo ainda era jovem tinha de sobra o combustível para continuar ativa. Com o Atacama Large Millimeter/submillimeter Array, a equipe achou um grande reservatório de gás nessa galáxia.",
-    "excerpt_en": "Astronomers have discovered that a galaxy that shut down when the Universe was still young had plenty to keep it going. Using the Atacama Large Millimeter/submillimeter Array, the team found a large reservoir of gas in this galaxy.",
-    "body": "<p>Descobriram que uma galáxia que se apagou quando o Universo ainda era jovem tinha de sobra o combustível para continuar ativa. Com o Atacama Large Millimeter/submillimeter Array, o ALMA, a equipe achou um grande reservatório de gás nessa galáxia.</p><p>Descoberta em 2024, a galáxia RUBIES-UDS-QG-z7 está extremamente longe, a gente a vê como ela era quando o Universo tinha só 700 milhões de anos, ou 5% da idade atual. Isso faz da RUBIES-UDS-QG-z7 a galáxia “morta” mais jovem já descoberta, ou, na linguagem dos astrônomos, a galáxia quiescente mais antiga já encontrada.</p><p>As observações novas com o ALMA, do qual o Observatório Europeu do Sul, o ESO, é parceiro, trazem algumas pistas. A maior parte do gás, porém, não está na galáxia em si, e sim em uma nuvem enorme ao redor dela, que se estende umas 40 vezes mais longe do que as estrelas da galáxia.</p><p>Observações anteriores com o Telescópio Espacial James Webb, missão conjunta da NASA, da Agência Espacial Europeia e da Agência Espacial Canadense, já tinham dado indícios disso. Grandes reservatórios de gás já foram achados em galáxias distantes, mas nunca em uma galáxia distante “morta” como a RUBIES-UDS-QG-z7.</p><p>National Science Foundation, a NSF, e os National Institutes of Natural Sciences, o NINS, do Japão, em cooperação com a República do Chile. O ALMA é financiado pelo ESO em nome dos seus Estados-membros, pela NSF em cooperação com o National Research Council do Canadá, o NRC, e pelo National Science and Technology Council.</p><p>+49 89 3200 6670. Celular: +49 151 241 664 00. E-mail: press@eso.org. Usamos cookies essenciais para o acesso aos nossos sites e o uso dos nossos serviços. A Organização Europeia para a Pesquisa Astronômica no Hemisfério Sul, o ESO, é a principal organização intergovernamental de ciência e tecnologia em astronomia.</p><p class=\"art-source\"><a href=\"https://www.eso.org/public/news/eso2615/\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
-    "body_pt": "<p>Descobriram que uma galáxia que se apagou quando o Universo ainda era jovem tinha de sobra o combustível para continuar ativa. Com o Atacama Large Millimeter/submillimeter Array, o ALMA, a equipe achou um grande reservatório de gás nessa galáxia.</p><p>Descoberta em 2024, a galáxia RUBIES-UDS-QG-z7 está extremamente longe, a gente a vê como ela era quando o Universo tinha só 700 milhões de anos, ou 5% da idade atual. Isso faz da RUBIES-UDS-QG-z7 a galáxia “morta” mais jovem já descoberta, ou, na linguagem dos astrônomos, a galáxia quiescente mais antiga já encontrada.</p><p>As observações novas com o ALMA, do qual o Observatório Europeu do Sul, o ESO, é parceiro, trazem algumas pistas. A maior parte do gás, porém, não está na galáxia em si, e sim em uma nuvem enorme ao redor dela, que se estende umas 40 vezes mais longe do que as estrelas da galáxia.</p><p>Observações anteriores com o Telescópio Espacial James Webb, missão conjunta da NASA, da Agência Espacial Europeia e da Agência Espacial Canadense, já tinham dado indícios disso. Grandes reservatórios de gás já foram achados em galáxias distantes, mas nunca em uma galáxia distante “morta” como a RUBIES-UDS-QG-z7.</p><p>National Science Foundation, a NSF, e os National Institutes of Natural Sciences, o NINS, do Japão, em cooperação com a República do Chile. O ALMA é financiado pelo ESO em nome dos seus Estados-membros, pela NSF em cooperação com o National Research Council do Canadá, o NRC, e pelo National Science and Technology Council.</p><p>+49 89 3200 6670. Celular: +49 151 241 664 00. E-mail: press@eso.org. Usamos cookies essenciais para o acesso aos nossos sites e o uso dos nossos serviços. A Organização Europeia para a Pesquisa Astronômica no Hemisfério Sul, o ESO, é a principal organização intergovernamental de ciência e tecnologia em astronomia.</p><p class=\"art-source\"><a href=\"https://www.eso.org/public/news/eso2615/\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
-    "body_en": "<p>Discovered that a galaxy that shut down when the Universe was still young had plenty to keep it going. Using the Atacama Large Millimeter/submillimeter Array, the team found a large reservoir of gas in this galaxy.</p><p>This matters because astronomy does not advance on single detections. Discovered in 2024, the RUBIES-UDS-QG-z7 galaxy is extremely far away: we see it as it was when the Universe was just 700 million years old, or 5% of its age. This makes RUBIES-UDS-QG-z7 the youngest &quot;dead&quot; galaxy ever discovered (or, for astronomers, the earliest quiescent galaxy ever found).</p><p>The new observations with ALMA, in which the European Southern Observatory (ESO) is a partner, provide some clues. However, most of the gas is not in the galaxy itself but in a huge cloud around it, extending some 40 times farther out than the galaxy’s stars.</p><p>Earlier observations with the James Webb Space Telescope, a joint mission of NASA, the European Space Agency and the Canadian Space Agency, had already hinted at this. Large reservoirs of gas have been found in far-away galaxies before, but never in a &quot;dead&quot; distant galaxy like RUBIES-UDS-QG-z7.</p><p>National Science Foundation (NSF) and the National Institutes of Natural Sciences (NINS) of Japan in cooperation with the Republic of Chile. ALMA is funded by ESO on behalf of its Member States, by NSF in cooperation with the National Research Council of Canada (NRC) and the National Science and Technology Council.</p><p>+49 89 3200 6670 Cell: +49 151 241 664 00 Email: press@eso. org We use cookies that are essential for accessing our websites and using our services. The European Organisation for Astronomical Research in the Southern Hemisphere (ESO) is the pre-eminent intergovernmental science and technology organisation in astronomy.</p><p>Because the account originates with ESO Press Releases, it functions best as a primary institutional report that is close to the data and operations, not as independent scientific validation.</p><p class=\"art-source\"><a href=\"https://www.eso.org/public/news/eso2615/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
-    "highlights": [
-      "Ponto central: astrônomos descobriram que uma galáxia que se apagou quando o Universo ainda era jovem tinha de sobra o combustível para continuar ativa.",
-      "Detalhe: origem institucional, separar o anúncio da evidência."
-    ],
-    "highlights_pt": [
-      "Ponto central: astrônomos descobriram que uma galáxia que se apagou quando o Universo ainda era jovem tinha de sobra o combustível para continuar ativa.",
-      "Detalhe: origem institucional, separar o anúncio da evidência."
-    ],
-    "highlights_en": [
-      "Focus: Astronomers have discovered that a galaxy that shut down when the Universe was still young had plenty to keep it going",
-      "Detail: Institutional origin: separate announcement from evidence",
-      "Editorial reading: institutional release, useful as a primary source but not independent validation."
-    ],
-    "date": "10 dez 2026",
-    "date_pt": "10 dez 2026",
-    "date_en": "10 Dec 2026",
-    "time": "08h00",
-    "time_pt": "08h00",
-    "time_en": "08: 00 UTC",
-    "read": "4 min de leitura",
-    "read_pt": "4 min de leitura",
-    "read_en": "4 min read",
-    "publishedIso": "2026-12-10T08:00:00+00:00",
-    "lastModifiedIso": "2026-12-11T08:01:51+00:00",
-    "source": "ESO Press Releases",
-    "sourceDomain": "www. eso. org",
-    "sourceType": "agency",
-    "sourceTypeLabel": "Fonte institucional",
-    "sourceTypeLabel_pt": "Fonte institucional",
-    "sourceTypeLabel_en": "Institutional source",
-    "sourceNote": "Fonte primária institucional. Boa para anúncio inicial e contexto operacional, mas não substitui validação independente.",
-    "sourceNote_pt": "Fonte primária institucional. Boa para anúncio inicial e contexto operacional, mas não substitui validação independente.",
-    "sourceNote_en": "Primary institutional source. Useful for first disclosure and operational context, but not a substitute for independent validation.",
-    "evidenceKey": "institutional_update",
-    "evidenceLabel": "Atualização institucional",
-    "evidenceLabel_pt": "Atualização institucional",
-    "evidenceLabel_en": "Institutional update",
-    "editorialBand": "flagship",
-    "editorialBandLabel": "Prioridade máxima",
-    "editorialBandLabel_pt": "Prioridade máxima",
-    "editorialBandLabel_en": "Top priority",
-    "keywords": [
-      "Astronomia",
-      "ESO Press Releases",
-      "Cosmos Week",
-      "Gás encontrado na galáxia “morta” mais jovem aprofunda mistério cósmico"
-    ],
-    "keywords_pt": [
-      "Astronomia",
-      "ESO Press Releases",
-      "Cosmos Week",
-      "Gás encontrado na galáxia “morta” mais jovem aprofunda mistério cósmico"
-    ],
-    "keywords_en": [
-      "Astronomia",
-      "ESO Press Releases",
-      "Cosmos Week",
-      "Gas found in youngest \"dead\" galaxy deepens cosmic mystery"
-    ],
-    "srcUrl": "https://www.eso.org/public/news/eso2615/",
-    "realUrl": "https://www.cosmosweek.com/?article=gas-found-in-youngest-dead-galaxy-deepens-cosmic-mystery",
-    "realUrl_pt": "https://www.cosmosweek.com/?article=gas-found-in-youngest-dead-galaxy-deepens-cosmic-mystery",
-    "realUrl_en": "https://www.cosmosweek.com/?article=gas-found-in-youngest-dead-galaxy-deepens-cosmic-mystery&lang=en",
-    "shareUrl": "https://www.cosmosweek.com/noticia/gas-found-in-youngest-dead-galaxy-deepens-cosmic-mystery/",
-    "shareUrl_pt": "https://www.cosmosweek.com/noticia/gas-found-in-youngest-dead-galaxy-deepens-cosmic-mystery/",
-    "shareUrl_en": "https://www.cosmosweek.com/en/news/gas-found-in-youngest-dead-galaxy-deepens-cosmic-mystery/",
-    "canonicalUrl": "https://www.cosmosweek.com/noticia/gas-found-in-youngest-dead-galaxy-deepens-cosmic-mystery/",
-    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/gas-found-in-youngest-dead-galaxy-deepens-cosmic-mystery/",
-    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/gas-found-in-youngest-dead-galaxy-deepens-cosmic-mystery/",
-    "defaultLanguage": "pt-BR",
-    "availableLanguages": [
-      "pt-BR",
-      "en-US"
-    ],
-    "featured": false,
-    "trending": false,
-    "isPreprint": false,
-    "geminiReviewed": false,
-    "geminiModel": "gemini-2.5-flash",
-    "reviewStatus": "fallback",
-    "reviewProvider": "gemini",
-    "score": 100,
-    "scoreBreakdown": {
-      "source": 96,
-      "evidence": 86,
-      "relevance": 88,
-      "accessibility": 60,
-      "novelty": 52
-    },
-    "imageAlt": "Gás encontrado na galáxia “morta” mais jovem aprofunda mistério cósmico",
-    "imageAlt_pt": "Gás encontrado na galáxia “morta” mais jovem aprofunda mistério cósmico",
-    "imageAlt_en": "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
-    "coverageKind": "agency",
-    "coverageKindLabel": "Fonte institucional",
-    "coverageKindLabel_pt": "Fonte institucional",
-    "coverageKindLabel_en": "Institutional source",
-    "storyKind": "science",
-    "ptLanguageStatus": "pt"
   }
 ];
