@@ -360,3 +360,56 @@ class AiVisibilityTests(unittest.TestCase):
         self.assertIn('FAQPage', page)
         self.assertIn('Perguntas frequentes', page)
         self.assertIn('/noticia/b/', page)
+
+
+class IndexableInventoryTests(unittest.TestCase):
+    """Correção AdSense 22/12/2026: inventário indexável enxuto."""
+
+    def post(self, slug, cat, source, day):
+        return {'slug': slug, 'cat': cat, 'source': source,
+                'publishedIso': f'2026-12-{day:02d}T00:00:00+00:00',
+                'title_pt': slug, 'excerpt_pt': 'Resumo.',
+                'title_en': slug, 'excerpt_en': 'Summary.',
+                'body_pt': '<p>Corpo.</p>', 'body_en': '<p>Body.</p>'}
+
+    def test_selection_requires_niche_category_and_space_source(self):
+        posts = [
+            self.post('pulsar', 'Astrofísica', 'Phys. org Space', 21),
+            self.post('proteina', 'Física', 'Phys. org Physics', 21),
+            self.post('exposicao', 'Astronomia', 'Agência FAPESP', 20),
+            self.post('droga', 'Biologia', 'NIH News Releases', 19),
+            self.post('galaxia', 'Cosmologia', 'arXiv Cosmology', 18),
+        ]
+        self.assertEqual(cw.indexable_post_slugs(posts), {'pulsar', 'galaxia'})
+
+    def test_selection_caps_at_40_most_recent(self):
+        posts = [self.post(f'p{i}', 'Astronomia', 'Universe Today', 1 + i % 28)
+                 for i in range(60)]
+        for i, post in enumerate(posts):
+            post['publishedIso'] = f'2026-11-{(i % 28) + 1:02d}T{i:02d}:00:00+00:00'
+        self.assertEqual(len(cw.indexable_post_slugs(posts)), 40)
+
+    def test_en_page_always_noindex_pt_follows_selection(self):
+        post = self.post('pulsar', 'Astrofísica', 'Phys. org Space', 21)
+        pt = cw.render_static_article_page(post, 'pt', [], indexable=True)
+        en = cw.render_static_article_page(post, 'en', [], indexable=True)
+        fora = cw.render_static_article_page(post, 'pt', [], indexable=False)
+        self.assertIn('<meta name="robots" content="index,follow', pt)
+        self.assertIn('<meta name="robots" content="noindex,follow">', en)
+        self.assertIn('<meta name="robots" content="noindex,follow">', fora)
+
+    def test_sitemap_only_indexable_pt_and_static(self):
+        posts = [
+            self.post('pulsar', 'Astrofísica', 'Phys. org Space', 21),
+            self.post('proteina', 'Física', 'Phys. org Physics', 21),
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            target = Path(tmp) / 'sitemap.xml'
+            with patch.object(cw, 'SITEMAP_XML', target):
+                cw.build_sitemap(posts, posts)
+            text = target.read_text(encoding='utf-8')
+        self.assertIn('/noticia/pulsar/', text)
+        self.assertNotIn('/noticia/proteina/', text)
+        self.assertNotIn('/en/news/', text)
+        self.assertNotIn('?lang=', text)
+        self.assertIn('/guias/', text)

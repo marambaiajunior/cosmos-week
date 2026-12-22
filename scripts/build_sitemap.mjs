@@ -45,6 +45,12 @@ for (const file of await findHtmlFiles(root)) {
 
   if (!canonicalTag) continue;
 
+  // Correção AdSense (22/12/2026): página com noindex fica fora do
+  // sitemap. Sem isto, este passo do workflow desfazia o sitemap enxuto
+  // do gerador e recolocava as 200 matérias PT/EN.
+  const robotsTag = html.match(/<meta\b[^>]*\bname=["']robots["'][^>]*>/i)?.[0] || '';
+  if (/noindex/i.test(attribute(robotsTag, 'content'))) continue;
+
   const canonical = attribute(canonicalTag, 'href');
   if (!/^https:\/\/(?:www\.)?cosmosweek\.com\//i.test(canonical) || canonical.includes('?')) continue;
 
