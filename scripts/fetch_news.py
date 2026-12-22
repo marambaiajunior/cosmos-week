@@ -58,7 +58,51 @@ GA_MEASUREMENT_ID = os.getenv('COSMOS_GA_MEASUREMENT_ID', 'G-MX20J1ZG06').strip(
 # Mesmo publisher já usado na home e nas páginas institucionais.
 # Só o script de carregamento: nenhum bloco de anúncio é ativado aqui.
 ADSENSE_PUBLISHER_ID = 'ca-pub-7289727408346815'
-STATIC_ARTICLE_TEMPLATE_VERSION = 'ai-visibility-v4-2026-12-17'
+STATIC_ARTICLE_TEMPLATE_VERSION = 'adsense-index-v5-2026-12-22'
+
+# Inventário indexável (correção AdSense, 22/12/2026): o Google recusou o
+# site de novo e o inventário tinha voltado ao padrão de abril, agregador
+# bilíngue em massa (100 PT + 100 EN indexáveis, sitemap de 232 URLs).
+# Sem apagar conteúdo: páginas seguem acessíveis para leitor e stories,
+# mas só uma seleção PT do nicho fica indexável. Duplicadas EN, fora do
+# nicho e excedentes levam noindex,follow e saem do sitemap.
+# Cosmologia e exoplanetas entram como subáreas da astrofísica.
+INDEXABLE_CATEGORIES = {'Física', 'Astrofísica', 'Astronomia', 'Cosmologia', 'Exoplanetas'}
+# Fontes gerais (NASA News, FAPESP, Phys.org Physics, NIH) trazem pauta
+# fora do nicho com categoria errada (proteína como Física, exposição de
+# arte como Astronomia), por isso a seleção exige fonte de espaço/física.
+INDEXABLE_SOURCES = {
+    'ESO Press Releases', 'ESA Space Science', 'ESA Hubble News',
+    'ESA Space News', 'APS Physics', 'The Planetary Society',
+    'Universe Today', 'EarthSky', 'Phys.org Space', 'Phys. org Space',
+    'arXiv Astrophysics', 'arXiv Cosmology',
+    'arXiv High Energy Astrophysics', 'arXiv Earth & Planetary',
+    'arXiv Physics Frontiers',
+}
+MAX_INDEXABLE_POSTS = 40
+
+
+def indexable_post_slugs(posts: list[dict]) -> set[str]:
+    """Slugs PT indexáveis: nicho, fonte de espaço/física, 40 mais recentes."""
+    selected: set[str] = set()
+    for post in sort_posts_desc(posts):
+        if len(selected) >= MAX_INDEXABLE_POSTS:
+            break
+        slug = collapse_ws(str(post.get('slug') or ''))
+        if not slug or slug in selected:
+            continue
+        if collapse_ws(str(post.get('cat') or '')) not in INDEXABLE_CATEGORIES:
+            continue
+        if collapse_ws(str(post.get('source') or '')) not in INDEXABLE_SOURCES:
+            continue
+        selected.add(slug)
+    return selected
+
+
+def robots_meta_content(indexable: bool) -> str:
+    if indexable:
+        return 'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1'
+    return 'noindex,follow'
 
 def analytics_head_snippet() -> str:
     """Return the single Analytics loader used by every static article page.
@@ -98,6 +142,21 @@ def static_article_needs_rebuild(path: Path) -> bool:
         or ADSENSE_PUBLISHER_ID not in text
         or STATIC_ARTICLE_TEMPLATE_VERSION not in text
     )
+
+
+def static_article_robots_mismatch(path: Path, indexable: bool) -> bool:
+    """True quando a página em disco tem indexação diferente da seleção atual.
+
+    A seleção de 40 gira com a coleta: matéria que sai da seleção precisa
+    ganhar noindex e a que entra precisa perder, mesmo sem ser nova.
+    """
+    if not path.exists():
+        return True
+    try:
+        text = path.read_text(encoding='utf-8', errors='ignore')
+    except Exception:
+        return True
+    return f'<meta name="robots" content="{robots_meta_content(indexable)}">' not in text
 
 
 MAX_POSTS = 40
@@ -4567,7 +4626,7 @@ def article_json_ld(
 
 
 
-def render_static_article_page(post: dict, lang: str = 'pt', related_posts: Optional[list] = None) -> str:
+def render_static_article_page(post: dict, lang: str = 'pt', related_posts: Optional[list] = None, indexable: bool = False) -> str:
     is_en = lang == 'en'
     labels = {
         'html_lang': 'en-US' if is_en else 'pt-BR',
@@ -4826,7 +4885,7 @@ def render_static_article_page(post: dict, lang: str = 'pt', related_posts: Opti
   <title>{html_escape_attr(title_raw)} | {SITE_NAME}</title>
   <meta name="description" content="{html_escape_attr(description_raw)}">
   <meta name="author" content="{html_escape_attr(labels['author'])}">
-  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="robots" content="{robots_meta_content(indexable and not is_en)}">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <link rel="canonical" href="{html_escape_attr(canonical_url)}">
   <link rel="alternate" hreflang="pt-BR" href="{html_escape_attr(article_static_url(slug, 'pt'))}">
@@ -5259,6 +5318,7 @@ def build_preview_pages(posts: list[dict], rebuild_slugs: Optional[set[str]] = N
     PREVIEW_EN_DIR.mkdir(parents=True, exist_ok=True)
 
     rebuild_all = rebuild_slugs is None
+    indexable_slugs = indexable_post_slugs(posts)
 
     for post in sort_posts_desc(posts):
         slug = collapse_ws(str(post.get('slug') or ''))
@@ -5269,21 +5329,24 @@ def build_preview_pages(posts: list[dict], rebuild_slugs: Optional[set[str]] = N
         article_dir_en = PREVIEW_EN_DIR / slug
         page_pt = article_dir_pt / 'index.html'
         page_en = article_dir_en / 'index.html'
+        indexable = slug in indexable_slugs
         should_rebuild = (
             rebuild_all
             or slug in rebuild_slugs
             or static_article_needs_rebuild(page_pt)
             or static_article_needs_rebuild(page_en)
+            or static_article_robots_mismatch(page_pt, indexable)
+            or static_article_robots_mismatch(page_en, False)
         )
         if not should_rebuild:
             continue
 
         related = related_posts_for(post, posts)
         article_dir_pt.mkdir(parents=True, exist_ok=True)
-        page_pt.write_text(render_static_article_page(post, 'pt', related), encoding='utf-8')
+        page_pt.write_text(render_static_article_page(post, 'pt', related, indexable=indexable), encoding='utf-8')
 
         article_dir_en.mkdir(parents=True, exist_ok=True)
-        page_en.write_text(render_static_article_page(post, 'en', related), encoding='utf-8')
+        page_en.write_text(render_static_article_page(post, 'en', related, indexable=False), encoding='utf-8')
 
 
 # ── Output generation ─────────────────────────────────────────────────────────
@@ -5329,50 +5392,49 @@ def build_feed(posts: list[dict]) -> None:
 
 def build_sitemap(posts: list[dict], archive_posts: Optional[list[dict]] = None) -> None:
     today = datetime.now(timezone.utc).date().isoformat()
+    # Sitemap enxuto (correção AdSense, 22/12/2026): institucionais, guias
+    # autorais e só a seleção PT indexável. Nada de URL com parâmetro,
+    # duplicada EN ou matéria fora do nicho, que seguem acessíveis com
+    # noindex,follow fora do sitemap.
+    static_paths = [
+        '', 'anuncie.html', 'arquivo/', 'contato/', 'dados/', 'en/',
+        'en/about/', 'en/advertise/', 'en/archive/', 'en/contact/',
+        'en/data/', 'en/media-kit/', 'en/privacy/', 'en/standards/',
+        'en/terms/', 'guias/',
+        'guias/como-a-ciencia-detecta-exoplanetas/',
+        'guias/como-distinguir-ciencia-de-pseudociencia/',
+        'guias/como-ler-um-paper-cientifico/',
+        'guias/materia-escura-o-que-sabemos/',
+        'guias/o-que-e-espectroscopia/',
+        'guias/o-que-e-uma-evidencia-cientifica/',
+        'guias/o-que-significa-sigma-na-ciencia/',
+        'guias/por-que-ciencia-muda-de-ideia/',
+        'guias/por-que-preprints-nao-sao-prova-final/',
+        'media-kit.html', 'padroes/', 'politica-de-privacidade.html',
+        'sobre/', 'termos-de-uso.html',
+    ]
     static_urls = [
-        (SITE_URL, today),
-        (f'{SITE_URL}?lang=en', today),
-        (f'{SITE_URL}?page=arquivo', today),
-        (f'{SITE_URL}?page=arquivo&lang=en', today),
-        (f'{SITE_URL}?page=sobre', today),
-        (f'{SITE_URL}?page=sobre&lang=en', today),
-        (f'{SITE_URL}?page=padroes', today),
-        (f'{SITE_URL}?page=padroes&lang=en', today),
-        (urllib.parse.urljoin(SITE_URL, 'anuncie.html'), today),
-        (urllib.parse.urljoin(SITE_URL, 'en/advertise/'), today),
-        (urllib.parse.urljoin(SITE_URL, 'media-kit.html'), today),
-        (urllib.parse.urljoin(SITE_URL, 'en/media-kit/'), today),
-        (urllib.parse.urljoin(SITE_URL, 'politica-de-privacidade.html'), today),
-        (urllib.parse.urljoin(SITE_URL, 'en/privacy/'), today),
-        (urllib.parse.urljoin(SITE_URL, 'termos-de-uso.html'), today),
-        (urllib.parse.urljoin(SITE_URL, 'en/terms/'), today),
-        # Páginas do livro: lastmod real da última revisão editorial.
-        # Sem estas linhas, a coleta diária sobrescrevia o sitemap sem o
-        # livro e o validate_vortice barrava a publicação do site.
+        (urllib.parse.urljoin(SITE_URL, path), today) for path in static_paths
+    ]
+    # Páginas do livro: lastmod real da última revisão editorial.
+    # Sem estas linhas, a coleta diária sobrescrevia o sitemap sem o
+    # livro e o validate_vortice barrava a publicação do site.
+    static_urls.extend([
         (urllib.parse.urljoin(SITE_URL, 'livro/vortice-maligno/'), '2026-08-27'),
         (urllib.parse.urljoin(SITE_URL, 'livro/vortice-maligno/checklist/'), '2026-08-27'),
-        (urllib.parse.urljoin(SITE_URL, 'dados/'), today),
-        (urllib.parse.urljoin(SITE_URL, 'en/data/'), today),
-    ]
+    ])
+    all_posts = list(archive_posts or posts)
+    indexable_slugs = indexable_post_slugs(all_posts)
     dynamic_urls = []
-    for post in posts:
+    for post in sort_posts_desc(all_posts):
+        slug = collapse_ws(str(post.get('slug') or ''))
+        if slug not in indexable_slugs:
+            continue
         published = str(post.get('publishedIso') or '')[:10] or today
-        pt_url = post.get('shareUrl_pt') or post.get('shareUrl') or post.get('canonicalUrl')
-        en_url = post.get('shareUrl_en') or article_static_url(post.get('slug', ''), 'en')
+        pt_url = post.get('shareUrl_pt') or post.get('shareUrl') or article_static_url(slug, 'pt')
         if pt_url:
             dynamic_urls.append((pt_url, published))
-        if en_url:
-            dynamic_urls.append((en_url, published))
-    archive_urls = []
-    for post in archive_posts or []:
-        published = str(post.get('publishedIso') or '')[:10] or today
-        pt_url = post.get('shareUrl_pt') or post.get('shareUrl') or article_static_url(post.get('slug', '').strip(), 'pt')
-        en_url = post.get('shareUrl_en') or article_static_url(post.get('slug', '').strip(), 'en')
-        if pt_url:
-            archive_urls.append((pt_url, published))
-        if en_url:
-            archive_urls.append((en_url, published))
-    all_urls = unique_keep_order(static_urls + dynamic_urls + archive_urls)
+    all_urls = unique_keep_order(static_urls + dynamic_urls)
     body = '\n'.join(
         f'  <url><loc>{xml_escape(url)}</loc><lastmod>{lastmod}</lastmod></url>'
         for url, lastmod in all_urls

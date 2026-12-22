@@ -3,6 +3,131 @@
 window.postsData = [
   {
     "id": 1,
+    "slug": "beach-tennis-e-pickleball-ciencia-revela-os-beneficios-da-pratica-e-os-riscos-do-excesso",
+    "cat": "Astronomia",
+    "catCls": "astronomia",
+    "img": "https://revistapesquisa.fapesp.br/wp-content/thumbs/7db3662f7038a0f6d7285106e5faf70690a6c45b_1200-630.jpg",
+    "inline_images": [],
+    "video": null,
+    "audio": null,
+    "title": "Beach tennis e pickleball: ciência revela os benefícios da prática e os riscos do excesso",
+    "title_pt": "Beach tennis e pickleball: ciência revela os benefícios da prática e os riscos do excesso",
+    "title_en": "Beach tennis e pickleball: ciência revela os benefícios da prática e os riscos do excesso",
+    "sub": "Estudos indicam que o beach tennis pode ajudar a controlar a pressão arterial e atrair quem foge de exercícios, mas a repetição sem pausa sobrecarrega ombros e cotovelos.",
+    "sub_pt": "Estudos indicam que o beach tennis pode ajudar a controlar a pressão arterial e atrair quem foge de exercícios, mas a repetição sem pausa sobrecarrega ombros e cotovelos.",
+    "sub_en": "Estudos indicam que o beach tennis pode ajudar a controlar a pressão arterial e atrair quem foge de exercícios, mas a repetição sem pausa sobrecarrega ombros e cotovelos.",
+    "excerpt": "Estudos indicam que o beach tennis pode ajudar a controlar a pressão arterial e atrair quem foge de exercícios, mas a repetição sem pausa sobrecarrega ombros e cotovelos.",
+    "excerpt_pt": "Estudos indicam que o beach tennis pode ajudar a controlar a pressão arterial e atrair quem foge de exercícios, mas a repetição sem pausa sobrecarrega ombros e cotovelos.",
+    "excerpt_en": "Estudos indicam que o beach tennis pode ajudar a controlar a pressão arterial e atrair quem foge de exercícios, mas a repetição sem pausa sobrecarrega ombros e cotovelos.",
+    "body": "<p>Estudos indicam que o beach tennis pode ajudar a controlar a pressão arterial e atrair quem foge de exercícios, mas a repetição sem pausa sobrecarrega ombros e cotovelos. No pickleball, as quedas preocupam.</p><p>Surgido nas praias da província de Ravena, na Itália, o beach tennis chegou ao Brasil em 2008, pelo Rio de Janeiro, segundo a Confederação Brasileira de Tênis (CBT). Mas a sua popularização pode ser vista no número de competições: em 2025, o país sediou mais de 230 torneios oficiais, em 22 estados.</p><p>O Campeonato Brasileiro também ultrapassou 2, 5 mil participantes em sua edição de 2026, realizada no Parque Villa-Lobos, na capital paulista (na edição de 2024, foram cerca de 600 inscrições). Uma das primeiras investigações da equipe, publicada em fevereiro de 2021 na revista European Journal of Applied Physiology, avaliou os efeitos de uma única sessão recreativa sobre a pressão arterial de 24 adultos hipertensos.</p><p>Nas 24 horas seguintes, a pressão sistólica ficou em média 6 milímetros de mercúrio (mmHg) mais baixa e a diastólica, 3 mmHg, em comparação com o dia em que os mesmos participantes ficaram sentados, em repouso. A pressão média das 24 horas completas, entretanto, não apresentou redução estatisticamente significativa na análise principal.</p><p>O Vigitel, inquérito telefônico que o ministério faz desde 2006 para monitorar fatores de risco de doenças crônicas, ouviu 27 mil adultos nas 26 capitais e no Distrito Federal em 2024. Entre os homens, 47, 7% fazem atividade física no tempo livre na quantidade recomendada, pelo menos 150 minutos semanais de exercício moderado.</p><p>A proporção cai de 54, 4% na faixa de 18 a 24 anos para 28, 5% entre os que têm 65 anos ou mais, com a queda mais acentuada justamente entre 35 e 54 anos.</p><p class=\"art-source\"><a href=\"https://revistapesquisa.fapesp.br/beach-tennis-e-pickleball-ciencia-revela-os-beneficios-da-pratica-e-os-riscos-do-excesso/\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
+    "body_pt": "<p>Estudos indicam que o beach tennis pode ajudar a controlar a pressão arterial e atrair quem foge de exercícios, mas a repetição sem pausa sobrecarrega ombros e cotovelos. No pickleball, as quedas preocupam.</p><p>Surgido nas praias da província de Ravena, na Itália, o beach tennis chegou ao Brasil em 2008, pelo Rio de Janeiro, segundo a Confederação Brasileira de Tênis (CBT). Mas a sua popularização pode ser vista no número de competições: em 2025, o país sediou mais de 230 torneios oficiais, em 22 estados.</p><p>O Campeonato Brasileiro também ultrapassou 2, 5 mil participantes em sua edição de 2026, realizada no Parque Villa-Lobos, na capital paulista (na edição de 2024, foram cerca de 600 inscrições). Uma das primeiras investigações da equipe, publicada em fevereiro de 2021 na revista European Journal of Applied Physiology, avaliou os efeitos de uma única sessão recreativa sobre a pressão arterial de 24 adultos hipertensos.</p><p>Nas 24 horas seguintes, a pressão sistólica ficou em média 6 milímetros de mercúrio (mmHg) mais baixa e a diastólica, 3 mmHg, em comparação com o dia em que os mesmos participantes ficaram sentados, em repouso. A pressão média das 24 horas completas, entretanto, não apresentou redução estatisticamente significativa na análise principal.</p><p>O Vigitel, inquérito telefônico que o ministério faz desde 2006 para monitorar fatores de risco de doenças crônicas, ouviu 27 mil adultos nas 26 capitais e no Distrito Federal em 2024. Entre os homens, 47, 7% fazem atividade física no tempo livre na quantidade recomendada, pelo menos 150 minutos semanais de exercício moderado.</p><p>A proporção cai de 54, 4% na faixa de 18 a 24 anos para 28, 5% entre os que têm 65 anos ou mais, com a queda mais acentuada justamente entre 35 e 54 anos.</p><p class=\"art-source\"><a href=\"https://revistapesquisa.fapesp.br/beach-tennis-e-pickleball-ciencia-revela-os-beneficios-da-pratica-e-os-riscos-do-excesso/\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
+    "body_en": "<p>Estudos indicam que o beach tennis pode ajudar a controlar a pressão arterial e atrair quem foge de exercícios, mas a repetição sem pausa sobrecarrega ombros e cotovelos. no pickleball, as quedas preocupam.</p><p>Surgido nas praias da província de Ravena, na Itália, o beach tennis chegou ao Brasil em 2008, pelo Rio de Janeiro, segundo a Confederação Brasileira de Tênis (CBT). Mas a sua popularização pode ser vista no número de competições: em 2025, o país sediou mais de 230 torneios oficiais, em 22 estados.</p><p>O Campeonato Brasileiro também ultrapassou 2, 5 mil participantes em sua edição de 2026, realizada no Parque Villa-Lobos, na capital paulista (na edição de 2024, foram cerca de 600. Uma das primeiras investigações da equipe, publicada em fevereiro de 2021 na revista European Journal of Applied Physiology, avaliou os efeitos de uma única sessão recreativa.</p><p>Nas 24 horas seguintes, a pressão sistólica ficou em média 6 milímetros de mercúrio (mmHg) mais baixa e a diastólica, 3 mmHg, em comparação com o dia em que os mesmos. A pressão média das 24 horas completas, entretanto, não apresentou redução estatisticamente significativa na análise principal.</p><p>Entre os homens, 47, 7% fazem atividade física no tempo livre na quantidade recomendada, pelo menos 150 minutos semanais de exercício moderado. A proporção cai de 54, 4% na faixa de 18 a 24 anos para 28, 5% entre os que têm 65 anos ou mais, com a queda mais acentuada justamente entre 35 e 54 anos.</p><p>Karime Xavier/Revista Pesquisa FAPESP Luís Cappelozzi, 28 anos, jogava tênis havia muito tempo quando o ombro, já lesionado, passou a cobrar o preço das partidas. Quase seis em cada dez (58, 8%) relataram ao menos uma lesão musculoesquelética nos 12 meses anteriores, somando 132 ocorrências.</p><p class=\"art-source\"><a href=\"https://revistapesquisa.fapesp.br/beach-tennis-e-pickleball-ciencia-revela-os-beneficios-da-pratica-e-os-riscos-do-excesso/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
+    "highlights": [
+      "Em foco: Estudos indicam que o beach tennis pode ajudar a controlar a pressão arterial e atrair quem foge de exercícios, mas a repetição sem pausa",
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
+      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+    ],
+    "highlights_pt": [
+      "Em foco: Estudos indicam que o beach tennis pode ajudar a controlar a pressão arterial e atrair quem foge de exercícios, mas a repetição sem pausa",
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
+      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+    ],
+    "highlights_en": [
+      "Focus: Estudos indicam que o beach tennis pode ajudar a controlar a pressão arterial e atrair quem foge de exercícios, mas a repetição sem pausa",
+      "Detail: science reporting. whenever possible, verify the cited primary source",
+      "Editorial reading: science reporting; whenever possible, verify the cited primary source."
+    ],
+    "date": "22 dez 2026",
+    "date_pt": "22 dez 2026",
+    "date_en": "22 Dec 2026",
+    "time": "12h03",
+    "time_pt": "12h03",
+    "time_en": "12: 03 UTC",
+    "read": "4 min de leitura",
+    "read_pt": "4 min de leitura",
+    "read_en": "4 min read",
+    "publishedIso": "2026-12-22T12:03:46+00:00",
+    "lastModifiedIso": "2026-12-22T16:08:09+00:00",
+    "source": "Pesquisa FAPESP Ciência",
+    "sourceDomain": "revistapesquisa. fapesp. br",
+    "sourceType": "news",
+    "sourceTypeLabel": "Jornalismo científico",
+    "sourceTypeLabel_pt": "Jornalismo científico",
+    "sourceTypeLabel_en": "Science journalism",
+    "sourceNote": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
+    "sourceNote_pt": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
+    "sourceNote_en": "Science journalism coverage. When possible, verify the cited paper, technical release or primary source.",
+    "evidenceKey": "journalistic",
+    "evidenceLabel": "Cobertura jornalística",
+    "evidenceLabel_pt": "Cobertura jornalística",
+    "evidenceLabel_en": "Journalistic coverage",
+    "editorialBand": "standard",
+    "editorialBandLabel": "Prioridade editorial",
+    "editorialBandLabel_pt": "Prioridade editorial",
+    "editorialBandLabel_en": "Editorial priority",
+    "keywords": [
+      "Astronomia",
+      "Pesquisa FAPESP Ciência",
+      "Cosmos Week",
+      "Beach tennis e pickleball",
+      "ciência revela os benefícios da prática e os riscos do excesso"
+    ],
+    "keywords_pt": [
+      "Astronomia",
+      "Pesquisa FAPESP Ciência",
+      "Cosmos Week",
+      "Beach tennis e pickleball",
+      "ciência revela os benefícios da prática e os riscos do excesso"
+    ],
+    "keywords_en": [
+      "Astronomia",
+      "Pesquisa FAPESP Ciência",
+      "Cosmos Week",
+      "Beach tennis e pickleball",
+      "ciência revela os benefícios da prática e os riscos do excesso"
+    ],
+    "srcUrl": "https://revistapesquisa.fapesp.br/beach-tennis-e-pickleball-ciencia-revela-os-beneficios-da-pratica-e-os-riscos-do-excesso/",
+    "realUrl": "https://www.cosmosweek.com/?article=beach-tennis-e-pickleball-ciencia-revela-os-beneficios-da-pratica-e-os-riscos-do-excesso",
+    "realUrl_pt": "https://www.cosmosweek.com/?article=beach-tennis-e-pickleball-ciencia-revela-os-beneficios-da-pratica-e-os-riscos-do-excesso",
+    "realUrl_en": "https://www.cosmosweek.com/?article=beach-tennis-e-pickleball-ciencia-revela-os-beneficios-da-pratica-e-os-riscos-do-excesso&lang=en",
+    "shareUrl": "https://www.cosmosweek.com/noticia/beach-tennis-e-pickleball-ciencia-revela-os-beneficios-da-pratica-e-os-riscos-do-excesso/",
+    "shareUrl_pt": "https://www.cosmosweek.com/noticia/beach-tennis-e-pickleball-ciencia-revela-os-beneficios-da-pratica-e-os-riscos-do-excesso/",
+    "shareUrl_en": "https://www.cosmosweek.com/en/news/beach-tennis-e-pickleball-ciencia-revela-os-beneficios-da-pratica-e-os-riscos-do-excesso/",
+    "canonicalUrl": "https://www.cosmosweek.com/noticia/beach-tennis-e-pickleball-ciencia-revela-os-beneficios-da-pratica-e-os-riscos-do-excesso/",
+    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/beach-tennis-e-pickleball-ciencia-revela-os-beneficios-da-pratica-e-os-riscos-do-excesso/",
+    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/beach-tennis-e-pickleball-ciencia-revela-os-beneficios-da-pratica-e-os-riscos-do-excesso/",
+    "defaultLanguage": "pt-BR",
+    "availableLanguages": [
+      "pt-BR",
+      "en-US"
+    ],
+    "featured": false,
+    "trending": true,
+    "isPreprint": false,
+    "geminiReviewed": false,
+    "geminiModel": "gemini-2.5-flash",
+    "reviewStatus": "fallback",
+    "reviewProvider": "gemini",
+    "score": 69,
+    "scoreBreakdown": {
+      "source": 80,
+      "evidence": 54,
+      "relevance": 68,
+      "accessibility": 52,
+      "novelty": 55
+    },
+    "ptLanguageStatus": "pt",
+    "imageAlt": "Beach tennis e pickleball: ciência revela os benefícios da prática e os riscos do excesso",
+    "imageAlt_pt": "Beach tennis e pickleball: ciência revela os benefícios da prática e os riscos do excesso",
+    "imageAlt_en": "Beach tennis e pickleball: ciência revela os benefícios da prática e os riscos do excesso",
+    "coverageKind": "news",
+    "coverageKindLabel": "Jornalismo científico",
+    "coverageKindLabel_pt": "Jornalismo científico",
+    "coverageKindLabel_en": "Science journalism",
+    "storyKind": "science"
+  },
+  {
+    "id": 2,
     "slug": "nasa-s-hubble-data-helps-crack-egg-shaped-dwarf-planet-s-interior",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -60,12 +185,10 @@ window.postsData = [
     "body_pt": "<p>Investigar a composição interna de um objeto tão distante e peculiar sempre representou um desafio formidável para a comunidade astronômica. Para superar essa barreira técnica, uma equipe internacional de pesquisadores recorreu a um arquivo monumental de observações acumuladas ao longo de duas décadas pelo Telescópio Espacial Hubble. A estratégia consistiu em combinar medições históricas com dados recentes para monitorar com precisão cirúrgica as posições orbitais das duas pequenas luas que acompanham Haumea em sua jornada pelo espaço. O comportamento gravitacional dessas luas funciona como uma assinatura invisível, revelando detalhes cruciais sobre como a massa do planeta anão está distribuída sob a sua crosta gelada.</p><p>Os resultados obtidos a partir dessa análise rigorosa confirmaram que o interior de Haumea é estruturado de maneira diferenciada. Isso significa que o corpo celeste não é apenas uma mistura homogênea de rocha e gelo, mas apresenta camadas distintas formadas ao longo de sua evolução geológica e dinâmica. A confirmação de uma estrutura interna complexa abre novas portas para a compreensão de como planetas anões conseguem manter características tão peculiares mesmo nas regiões mais remotas e frias do sistema solar. Os dados fornecidos pelo observatório espacial da agência espacial americana consolidam um avanço significativo na astrofísica planetária.</p><p>A pesquisa também demonstra a relevância contínua de missões de longa duração e do reexame de dados de arquivo com novas ferramentas analíticas. O Telescópio Espacial Hubble, operado em parceria entre a NASA e a Agência Espacial Europeia, continua a produzir descobertas fundamentais mesmo décadas após o seu lançamento. O mapeamento preciso das luas de Haumea exigiu métodos sofisticados de cálculo orbital para isolar os sutis efeitos gravitacionais provocados pela distribuição interna de massa do planeta anão. Com essas informações, os cientistas conseguem refinar os modelos teóricos que descrevem a formação de corpos gelados no disco disperso.</p><p>O entendimento da geologia interna de Haumea traz implicações diretas para o estudo de outros objetos transnetunianos. Muitos corpos nessa região longínqua compartilham origens violentas marcadas por colisões no passado primordial do sistema solar, o que pode ter influenciado tanto a rotação rápida quanto a composição interna desses mundos. As investigações futuras devem concentrar esforços em expandir esses modelos para outros planetas anões que exibem propriedades semelhantes. A astronomia moderna dá assim mais um passo firme na decifração dos segredos guardados nas fronteiras mais distantes e misteriosas do nosso sistema planetário.</p>",
     "body_en": "<p>Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.</p><p>5 Min Read NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior A team of astronomers has confirmed that the interior of the egg-shaped dwarf planet Haumea is. This kind of measurement was tried several years ago with Hubble data, but it’s only now with the most recent addition of data that we were able to get a clearer sense of what’s.</p><p>Article Contents Probing Haumea’s interior Multi-layered mystery Haumea is a tough egg to crack, but data collected by NASA’s Hubble Space Telescope over a span of 20 years is. The spin has flattened it, with its equator measuring 1, 250 miles (16% the width of Earth) but its height only half that.</p><p>This kind of measurement was tried several years ago with Hubble data, but it&#x27;s only now with the most recent addition of data that we were able to get a clearer sense of what&#x27;s. NASA, ESA, CSA, Ralf Crawford (STScI) Probing Haumea’s interior This new finding peels back a layer of Haumea’s mysterious and complex nature.</p><p>The team analyzed archival and new Hubble data to track the orbital positions of Haumea’s two known moons. NASA’s Goddard Space Flight Center in Greenbelt, Maryland, manages the telescope and mission operations.</p><p>Haumea Interior Illustration (Labeled) Data spanning across 20 years from NASA’s Hubble Space Telescope has helped a team of astronomers confirm that the interior of the. 2026 Editor Andrea Gianopoulos Location NASA Goddard Space Flight Center Contact Media Claire Andreoli NASA’s Goddard Space Flight Center Greenbelt.</p><p class=\"art-source\"><a href=\"https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: Observações acumuladas ao longo de duas décadas permitiram confirmar que o planeta anão em forma de ovo possui uma estrutura interna diferenciada",
-      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+      "Em foco: Observações acumuladas ao longo de duas décadas permitiram confirmar que o planeta anão em forma de ovo possui uma estrutura interna diferenciada"
     ],
     "highlights_pt": [
-      "Em foco: Observações acumuladas ao longo de duas décadas permitiram confirmar que o planeta anão em forma de ovo possui uma estrutura interna diferenciada",
-      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+      "Em foco: Observações acumuladas ao longo de duas décadas permitiram confirmar que o planeta anão em forma de ovo possui uma estrutura interna diferenciada"
     ],
     "highlights_en": [
       "Focus: Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature",
@@ -159,7 +282,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 2,
+    "id": 3,
     "slug": "saturn-s-moon-titan-how-its-icy-clouds-could-form-complex-organic-molecules",
     "cat": "Física",
     "catCls": "fisica",
@@ -180,19 +303,16 @@ window.postsData = [
     "body_pt": "<p>Partículas de gelo nas nuvens da maior lua de Saturno, Titã, podem ajudar a criar alguns dos blocos de construção químicos associados à vida, de acordo com uma nova pesquisa da Universidade do Havaí no Departamento de Química de Mānoa. Isenção de responsabilidade total Partículas de gelo nas nuvens da maior lua de Saturno, Titã, podem ajudar a criar alguns dos blocos de construção químicos associados à vida, de acordo com uma nova pesquisa da Universidade do Havaí no Departamento de Química de Mānoa.</p><p>A descoberta fornece uma nova visão sobre como moléculas orgânicas complexas, compostos à base de carbono que são essenciais para a vida como a conhecemos, podem se formar em mundos além da Terra. 18 em Science Advances, revela como a radiação ultravioleta (UV) do sol transforma cristais gelados de benzeno, um produto químico simples à base de carbono e hidrogênio, em compostos orgânicos maiores, liberando hidrocarbonetos menores na atmosfera circundante no processo.</p><p>As descobertas oferecem uma nova visão sobre a complexa química atmosférica de Titã e os processos que contribuem para a formação de material orgânico na atmosfera e, eventualmente, na superfície de Titã. Para entender o que acontece dentro das nuvens geladas de Titã, os pesquisadores do UH Mānoa recriaram as condições na atmosfera da lua usando uma câmara especializada para fazer flutuar cristais gelados de benzeno em uma atmosfera de nitrogênio.</p><p>Os pesquisadores expuseram cristais congelados de benzeno, um produto químico simples à base de carbono encontrado na atmosfera de Titã, à luz ultravioleta que imita a radiação do sol. À medida que os cristais absorviam a luz UV, produziam moléculas orgânicas maiores, incluindo um composto chamado naftaleno, uma molécula utilizada em naftalina terrestre, enquanto libertavam moléculas mais pequenas de volta para a atmosfera.</p><p>Observações da missão Cassini da NASA revelaram evidências de nuvens de gelo contendo benzeno na estratosfera polar sul de Titã, mas as reações químicas que ocorrem dentro destas partículas congeladas permanecem pouco compreendidas. Souvick Biswas, pesquisador de pós-doutorado da UH Mānoa e principal autor do estudo, acrescentou: “A pesquisa também fornece uma base para futuras investigações da química de Titã, incluindo a missão Dragonfly da NASA”.</p><p>Souvick Biswas et al, Fotoquímica de cristais de gelo de benzeno levitados individualmente e implicações para o ciclo de hidrocarbonetos atmosféricos de Titã, Science Advances (2026).</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-saturn-moon-titan-icy-clouds.html\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
     "body_en": "<p>Ice particles in the clouds of Saturn&#x27;s largest moon, Titan, may help create some of the chemical building blocks associated with life, according to new research from the University of Hawaiʻi at Mānoa Department of Chemistry.</p><p>This article has been reviewed according to Science X&#x27;s editorial process and policies. Full disclaimer Ice particles in the clouds of Saturn&#x27;s largest moon, Titan, may help create some of the chemical building blocks associated with life, according to new research.</p><p>The discovery provides new insight into how complex organic molecules, carbon-based compounds that are essential to life as we know it, can form on worlds beyond Earth. 18 in Science Advances, reveals how ultraviolet (UV) radiation from the sun transforms icy crystals of benzene, a simple carbon- and hydrogen-based chemical, into larger organic.</p><p>The findings offer new insight into Titan&#x27;s complex atmospheric chemistry and the processes that contribute to the formation of organic material in the atmosphere and eventually. To understand what happens inside Titan&#x27;s icy clouds, UH Mānoa researchers recreated conditions in the moon&#x27;s atmosphere using a specialized chamber to float icy benzene crystals.</p><p>Researchers exposed frozen crystals of benzene, a simple carbon-based chemical found in Titan&#x27;s atmosphere, to UV light that mimics radiation from the sun. As the crystals absorbed UV light, they produced larger organic molecules, including a compound called naphthalene, a molecule used in terrestrial mothballs, while releasing.</p><p>Observations from NASA&#x27;s Cassini mission revealed evidence of benzene-containing ice clouds in Titan&#x27;s southern polar stratosphere, but the chemical reactions occurring within. Souvick Biswas, a UH Mānoa postdoctoral researcher and lead author of the study, added, &quot;The research also provides a foundation for future investigations of Titan&#x27;s chemistry.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-saturn-moon-titan-icy-clouds.html\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: Partículas de gelo nas nuvens da maior lua de Saturno, Titã, podem ajudar a criar alguns dos blocos de construção químicos associados à vida, de",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Ponto central: Partículas de gelo nas nuvens da maior lua de Saturno, Titã, podem ajudar a criar alguns dos blocos de construção químicos associados à vida, de.",
+      "Dado-chave: Partículas de gelo nas nuvens da maior lua de Saturno, Titã, podem ajudar a criar alguns dos blocos de construção químicos associados à vida, de"
     ],
     "highlights_pt": [
-      "Em foco: Partículas de gelo nas nuvens da maior lua de Saturno, Titã, podem ajudar a criar alguns dos blocos de construção químicos associados à vida, de",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Ponto central: Partículas de gelo nas nuvens da maior lua de Saturno, Titã, podem ajudar a criar alguns dos blocos de construção químicos associados à vida, de.",
+      "Dado-chave: Partículas de gelo nas nuvens da maior lua de Saturno, Titã, podem ajudar a criar alguns dos blocos de construção químicos associados à vida, de"
     ],
     "highlights_en": [
-      "Focus: Ice particles in the clouds of Saturn's largest moon, Titan, may help create some of the chemical building blocks associated with life, according to",
-      "Detail: science reporting. whenever possible, verify the cited primary source",
-      "Editorial reading: science reporting; whenever possible, verify the cited primary source."
+      "Core point: Ice particles in the clouds of Saturn's largest moon, Titan, may help create some of the chemical building blocks associated with life, according to.",
+      "Key detail: Ice particles in the clouds of Saturn's largest moon, Titan, may help create some of the chemical building blocks associated with life."
     ],
     "date": "21 dez 2026",
     "date_pt": "21 dez 2026",
@@ -287,7 +407,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 3,
+    "id": 4,
     "slug": "two-tesla-field-shifts-exciton-energies-by-a-record-amount-in-a-layered-semiconductor",
     "cat": "Física",
     "catCls": "fisica",
@@ -416,7 +536,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 4,
+    "id": 5,
     "slug": "tilt-wing-test-rig-test-1-twtr1-performance-data",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -437,15 +557,16 @@ window.postsData = [
     "body_pt": "<p>Como parte da política de transparência científica da agência, foram liberados os registros obtidos durante a primeira campanha de ensaios no túnel de vento, realizada em 2025. O documento técnico associado documenta detalhadamente a arquitetura do modelo, as condições operacionais aplicadas, os sistemas de medição empregados e amostras de dados coletados. Essa documentação serve como base de consulta para equipes que trabalham no projeto de aeronaves de decolagem e pouso vertical com asas basculantes.</p><p>O programa experimental avaliou o modelo em seis configurações distintas para isolar o impacto aerodinâmico de cada componente estrutural. Entre as variações testadas estão a asa com o flap defletido em sessenta graus, a inclusão das nacelles dos motores e a adição das pás dos rotores em funcionamento. Cada etapa registrou forças e momentos em diferentes ângulos de ataque e derrapagem, mapeando zonas de fluxo complexas ao redor da asa.</p><p>Os resultados detalhados estão disponíveis no relatório técnico identificado pelo código NASA/TM, 20260011439, publicado para acesso público. O material traz curvas de desempenho e análises comparativas que auxiliam na compreensão da interação entre o fluxo de ar e os sistemas de propulsão distribuída. Esses parâmetros são fundamentais para o dimensionamento de futuros veículos comerciais de transporte urbano de passageiros.</p><p>A divulgação dessas informações acelera o desenvolvimento tecnológico no setor aeroespacial, permitindo que pesquisadores independentes e indústria utilizem dados empíricos reais. Com o avanço das simulações computacionais, conjuntos de dados de túneis de vento em larga escala continuam sendo indispensáveis para garantir a segurança e a eficiência de aeronaves inovadoras.</p>",
     "body_en": "<p>Article The Tilt-Wing Test Rig (TWTR) installed in test section of the 14- by 22-Foot Subsonic Tunnel at NASA Langley Research Center. Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives.</p><p>2 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) The Tilt-Wing Test Rig (TWTR) installed in test section of the 14- by 22-Foot Subsonic Tunnel at. 2026 Editor Lillian Gipson Contact Norman Schaeffler Related Terms Revolutionary Vertical Lift Technology Advanced Air Vehicles Program Aeronautics Research Mission Directorate.</p><p>To address this need, a new test rig, the Tilt-Wing Test Rig (TWTR), was developed to provide insight into the tilt-wing configuration. This purpose of this site is to release some of the data that were acquired during the first wind tunnel entry (TWTR1) of the Tilt-Wing Test Rig, which was conducted at the 14- by.</p><p>Linked below is a data report, NASA/TM, 20260011439, which contains an overview of the model and its design, test conditions, instrumentation, and sample data from the six. Wing with flap deployed 60°.</p><p>Wing with flap deployed 60° and nacelles installed. And wing with flap deployed 60°, nacelles, and blades.</p><p class=\"art-source\"><a href=\"https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: Pesquisadores divulgam dados aerodinâmicos coletados durante o primeiro teste em túnel de vento do equipamento de asa basculante no Centro de"
+      "Ponto central: Pesquisadores divulgam dados aerodinâmicos coletados durante o primeiro teste em túnel de vento do equipamento de asa basculante no Centro de.",
+      "Dado-chave: Pesquisadores divulgam dados aerodinâmicos coletados durante o primeiro teste em túnel de vento do equipamento de asa basculante no Centro de"
     ],
     "highlights_pt": [
-      "Em foco: Pesquisadores divulgam dados aerodinâmicos coletados durante o primeiro teste em túnel de vento do equipamento de asa basculante no Centro de"
+      "Ponto central: Pesquisadores divulgam dados aerodinâmicos coletados durante o primeiro teste em túnel de vento do equipamento de asa basculante no Centro de.",
+      "Dado-chave: Pesquisadores divulgam dados aerodinâmicos coletados durante o primeiro teste em túnel de vento do equipamento de asa basculante no Centro de"
     ],
     "highlights_en": [
-      "Focus: Tilt-Wing Test Rig Test 1 Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging",
-      "Detail: institutional release, useful as a primary source but not independent validation",
-      "Editorial reading: institutional release, useful as a primary source but not independent validation."
+      "Core point: Tilt-Wing Test Rig Test 1 Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging.",
+      "Key detail: Tilt-Wing Test Rig Test 1 Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging"
     ],
     "date": "19 dez 2026",
     "date_pt": "19 dez 2026",
@@ -537,7 +658,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 5,
+    "id": 6,
     "slug": "galaxy-groups-seem-to-hasten-the-end-of-star-formation",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -558,17 +679,16 @@ window.postsData = [
     "body_pt": "<p>A interrupção precoce da formação de estrelas no universo primordial encontra nova explicação nos ambientes galácticos compactos. Novas observações astronômicas revelam que galáxias que cessaram a atividade estelar há 12, 5 bilhões de anos já se concentravam em grupos densos naquela época remota. O fenômeno sugere que interações gravitacionais e colisões iniciais entre vizinhas cósmicas desempenharam um papel decisivo na exaustão das reservas de gás necessárias para a criação de novos sóis.</p><p>O foco da investigação recente recai sobre a galáxia COSMOS-1047519, um objeto celeste que parou de produzir estrelas quando o universo tinha apenas uma fração de sua idade atual. A identificação inicial ocorreu por meio do levantamento COSMOS, o maior projeto já concluído pelo Telescópio Espacial Hubble. Esse esforço monumental combinou dados ópticos, infravermelhos e de rádio obtidos por diversos observatórios terrestres e espaciais, formando uma base detalhada para o estudo da evolução galáctica em diferentes épocas.</p><p>Localizada a um desvio para o vermelho de z = 4.53, a galáxia COSMOS-1047519 intrigou a comunidade científica por ter esgotado seu suprimento de hidrogênio muito antes do esperado para objetos da mesma época. Para esclarecer o enigma, uma equipe liderada por Takumi Kakimoto, doutorando do Departamento de Ciência Astronômica da Universidade de Pós-Graduação para Estudos Avançados em Tóquio, conduziu um estudo aprofundado publicado no periódico científico The Astrophysical Journal.</p><p>A trajetória investigativa durou anos até consolidar a natureza exata da galáxia. Inicialmente, o catálogo COSMOS-2020 a classificou como um corpo celeste com formação estelar reprimida. Análises subsequentes lideradas por Kakimoto em 2024 demonstraram que a COSMOS-1047519 não estava isolada no cosmos, mas sim integrada a um grupo apertado de quatro outras galáxias massivas que ainda mantinham intensa atividade de nascimento estelar.</p><p>A proximidade com essas estruturas ativas sugere que o ambiente local moldou drasticamente o destino da COSMOS-1047519. Enquanto as vizinhas ainda alimentavam seus berçários estelares, a galáxia estudada sofreu os efeitos negativos da convivência densa, possivelmente tendo seu gás arrancado por forças gravitacionais ou aquecido por ventos galácticos. Os dados reforçam a teoria de que o ambiente em pequena escala atua como um acelerador implacável para o envelhecimento precoce das galáxias no início do universo.</p>",
     "body_en": "<p>Observations show that quenched galaxies 12.5 billion years ago were found in galaxy groups. In new research, a team of astronomers focused on a galaxy that ceased star formation 12.5 billion years ago, named COSMOS-1047519.</p><p>The galaxy was discovered with the Hubble Space Telescope&#x27;s Cosmic Evolution Survey (COSMOS), the largest survey the Hubble ever completed. In COSMOS, the Hubble cooperated with numerous other telescopes, including the Very Large Array, XMM-Newton, the Subaru Telescope, and eventually the JWST.</p><p>COSMOS-1047519, which is at z = 4.53, ran out of hydrogen for some reason, and the new research in The Astrophysical Journal may have figured out why. Student in the Department of Astronomical Science at the Graduate University for Advanced Studies in Tokyo.</p><p>The understanding that COSMOS-1047519 is a QG evolved over the years. It was first identified as a galaxy with suppressed star formation in the COSMOS-2020 catalog.</p><p>Then, in 2024, Kakimoto led another study showing that it was close to four other massive galaxies that were still forming stars. However, our results did not show strong evidence that the quiescent galaxies are more common in galaxy group regions around 12.</p><p class=\"art-source\"><a href=\"https://www.universetoday.com/articles/galaxy-groups-seem-to-hasten-the-end-of-star-formation\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: Astrônomos descobriram que galáxias que pararam de formar estrelas há 12, 5 bilhões de anos habitavam grupos densos, indicando que interações",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
+      "Ponto central: Astrônomos descobriram que galáxias que pararam de formar estrelas há 12, 5 bilhões de anos habitavam grupos densos, indicando que interações.",
+      "Dado-chave: Astrônomos descobriram que galáxias que pararam de formar estrelas há 12, 5 bilhões de anos habitavam grupos densos, indicando que interações"
     ],
     "highlights_pt": [
-      "Em foco: Astrônomos descobriram que galáxias que pararam de formar estrelas há 12, 5 bilhões de anos habitavam grupos densos, indicando que interações",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
+      "Ponto central: Astrônomos descobriram que galáxias que pararam de formar estrelas há 12, 5 bilhões de anos habitavam grupos densos, indicando que interações.",
+      "Dado-chave: Astrônomos descobriram que galáxias que pararam de formar estrelas há 12, 5 bilhões de anos habitavam grupos densos, indicando que interações"
     ],
     "highlights_en": [
-      "Focus: Observations show that quenched galaxies 12.5 billion years ago were found in galaxy groups",
-      "Detail: science reporting. whenever possible, verify the cited primary source",
-      "Editorial reading: science reporting; whenever possible, verify the cited primary source."
+      "Core point: Observations show that quenched galaxies 12.5 billion years ago were found in galaxy groups.",
+      "Key detail: Observations show that quenched galaxies 12.5 billion years ago were found in galaxy groups"
     ],
     "date": "18 dez 2026",
     "date_pt": "18 dez 2026",
@@ -657,7 +777,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 6,
+    "id": 7,
     "slug": "venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -776,7 +896,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 7,
+    "id": 8,
     "slug": "evidence-stacks-up-webb-details-some-of-first-stars-to-form",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -943,7 +1063,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 8,
+    "id": 9,
     "slug": "ancient-star-with-unique-chemistry-gives-clues-about-first-stars-in-the-universe",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -1102,7 +1222,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 9,
+    "id": 10,
     "slug": "how-lisa-can-guide-telescopes-before-massive-black-holes-merge",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -1123,18 +1243,16 @@ window.postsData = [
     "body_pt": "<p>As contrapartes eletromagnéticas mais brilhantes das fusões massivas de buracos negros podem estar entre as mais difíceis de localizar antes da coalescência. Resumo: As contrapartes eletromagnéticas mais brilhantes das fusões massivas de buracos negros podem estar entre as mais difíceis de localizar antes da coalescência.</p><p>Aqui investigamos como a Antena Espacial de Interferômetro Laser (LISA) pode guiar observações complementares com o Argus Optical Array, o Observatório Vera C. \\ Rubin e o NewAthena. Argus fornece fotometria de pré-alerta em todo o céu do norte, Rubin cobre rapidamente localizações do sul e equatorial, e NewAthena permite observações direcionadas de raios-X quando resta tempo suficiente antes da fusão.</p><p>Estendemos nosso pipeline \\heron{} baseado em aprendizado de máquina para seis harmônicos de ondas gravitacionais e analisamos quatro binários simulados na presença de primeiros planos galácticos. A análise leva apenas alguns minutos em uma única GPU.</p><p>Usando curvas de luz de quasar simuladas de $10^6$ e levando em consideração tempos de exposição finitos e lentes gravitacionais fracas, descobrimos que harmônicos mais altos aumentam o número esperado de candidatos que passam nos testes de chirp pré-fusão e desvanecimento.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.29942v1\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
     "body_en": "<p>The brightest electromagnetic counterparts of massive black-hole mergers may be among the hardest to locate before coalescence.</p><p>Argus provides pre-alert photometry across the northern sky, Rubin rapidly covers southern and equatorial localizations, and NewAthena enables targeted X-ray observations when.</p><p>We extend our machine-learning-based \\heron{} pipeline to six gravitational-wave harmonics and analyse four simulated binaries in the presence of Galactic foregrounds. Six hours before the merger of a $3\\times10^6\\, \\Msun$ binary at $z=0.5$, including higher harmonics corrects a localization bias exceeding $20^\\circ$, reduces the $90\\%$ sky area.</p><p>The analysis takes only minutes on a single GPU. Using $10^6$ simulated quasar light curves and accounting for finite exposure times and weak gravitational lensing, we find that higher harmonics increase the expected number of.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.29942v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: As contrapartes eletromagnéticas mais brilhantes das fusões massivas de buracos negros podem estar entre as mais difíceis de localizar antes da",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Ponto central: As contrapartes eletromagnéticas mais brilhantes das fusões massivas de buracos negros podem estar entre as mais difíceis de localizar antes da.",
+      "Dado-chave: As contrapartes eletromagnéticas mais brilhantes das fusões massivas de buracos negros podem estar entre as mais difíceis de localizar antes da"
     ],
     "highlights_pt": [
-      "Em foco: As contrapartes eletromagnéticas mais brilhantes das fusões massivas de buracos negros podem estar entre as mais difíceis de localizar antes da",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Ponto central: As contrapartes eletromagnéticas mais brilhantes das fusões massivas de buracos negros podem estar entre as mais difíceis de localizar antes da.",
+      "Dado-chave: As contrapartes eletromagnéticas mais brilhantes das fusões massivas de buracos negros podem estar entre as mais difíceis de localizar antes da"
     ],
     "highlights_en": [
-      "Focus: The brightest electromagnetic counterparts of massive black-hole mergers may be among the hardest to locate before coalescence",
-      "Editorial reading: provisional result, not yet formally peer reviewed."
+      "Core point: The brightest electromagnetic counterparts of massive black-hole mergers may be among the hardest to locate before coalescence.",
+      "Key detail: The brightest electromagnetic counterparts of massive black-hole mergers may be among the hardest to locate before coalescence"
     ],
     "date": "18 dez 2026",
     "date_pt": "18 dez 2026",
@@ -1223,7 +1341,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 10,
+    "id": 11,
     "slug": "a-black-hole-with-a-smooth-center-can-still-be-unstable-inside-at-its-inner-horizon",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -1263,17 +1381,16 @@ window.postsData = [
     "body_pt": "<p>Na teoria da relatividade geral de Albert Einstein, o centro de um buraco negro esconde uma singularidade onde a curvatura do espaço-tempo tende ao infinito e as equações matemáticas deixam de funcionar. Para contornar esse problema conceitual, diversas propostas no campo da gravidade quântica sugerem a substituição desse ponto infinito por um núcleo regular e suave, eliminando a singularidade geométrica tradicional.</p><p>Em um estudo publicado recentemente no periódico científico Annals of Physics, os pesquisadores examinaram detalhadamente um modelo específico inspirado na teoria de cordas, acompanhando a estrutura desde o centro até os horizontes externos. O objetivo principal foi verificar se a remoção da singularidade central seria suficiente para garantir a estabilidade completa de todo o sistema ao longo do tempo.</p><p>Os resultados revelaram um cenário complexo que desafia algumas expectativas preliminares da física teórica. Embora o centro suave consiga passar com sucesso em testes rigorosos relacionados ao comportamento da curvatura e à trajetória de partículas, a região interna do buraco negro continua vulnerável a instabilidades profundas.</p><p>O principal ponto de fragilidade concentra-se no horizonte interno, uma fronteira onde os efeitos gravitacionais e quânticos interagem de maneira extrema. Mesmo sem um centro infinitamente denso, a geometria do espaço-tempo nessa região acumulam perturbações que tendem a crescer de forma descontrolada sob certas condições físicas.</p><p>Essa instabilidade interna indica que a simples suavização do núcleo central não resolve todos os problemas patológicos associados aos modelos de buracos negros. Para que essas soluções alternativas sejam viáveis, os físicos precisam considerar fenômenos adicionais que vão além da geometria estática tradicional.</p><p>Entre os fatores determinantes estão os efeitos da radiação e as interações de campos quânticos dentro do horizonte. O comportamento dessas partículas pode alterar a dinâmica interna de forma a conter a instabilidade ou, pelo menos, modificar o destino final da matéria aprisionada no sistema.</p><p>O trabalho demonstra que a busca por uma descrição consistente dos buracos negros exige cautela matemática e testes rigorosos de estabilidade em todas as regiões do objeto. A resolução de uma singularidade central não garante, por si só, que o restante da estrutura permaneça fisicamente realizável na natureza.</p><p>Compreender essas nuances teóricas aproxima os físicos de uma teoria unificada que consiga descrever a gravidade e a mecânica quântica simultaneamente. O avanço depende de novas análises sobre como o espaço-tempo reage a perturbações extremas em escalas subatômicas.</p>",
     "body_en": "<p>Can a black hole have a smooth center and still fall apart inside? In Einstein&#x27;s general relativity, a black hole hides a singularity where curvature runs to infinity and the theory fails.</p><p>Many quantum-gravity proposals replace that point with a smooth core, forming a regular black hole. In our paper published in Annals of Physics, my colleague Davide Batic and I tested a string-inspired example from center to horizons.</p><p>A smooth center passes the curvature and path tests, yet the interior stays unstable unless physics beyond the static geometry changes how radiation acts inside.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-black-hole-smooth-center-unstable.html\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: Pesquisadores investigam se buracos negros com núcleos suaves, propostos pela gravidade quântica, conseguem manter a estabilidade em seu interior ou",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
+      "Ponto central: Pesquisadores investigam se buracos negros com núcleos suaves, propostos pela gravidade quântica, conseguem manter a estabilidade em seu interior ou.",
+      "Dado-chave: Pesquisadores investigam se buracos negros com núcleos suaves, propostos pela gravidade quântica, conseguem manter a estabilidade em seu."
     ],
     "highlights_pt": [
-      "Em foco: Pesquisadores investigam se buracos negros com núcleos suaves, propostos pela gravidade quântica, conseguem manter a estabilidade em seu interior ou",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
+      "Ponto central: Pesquisadores investigam se buracos negros com núcleos suaves, propostos pela gravidade quântica, conseguem manter a estabilidade em seu interior ou.",
+      "Dado-chave: Pesquisadores investigam se buracos negros com núcleos suaves, propostos pela gravidade quântica, conseguem manter a estabilidade em seu."
     ],
     "highlights_en": [
-      "Focus: Can a black hole have a smooth center and still fall apart inside",
-      "Detail: science reporting. whenever possible, verify the cited primary source",
-      "Editorial reading: science reporting; whenever possible, verify the cited primary source."
+      "Core point: Can a black hole have a smooth center and still fall apart inside. In Einstein's general relativity, a black hole hides a singularity where curvature.",
+      "Key detail: Can a black hole have a smooth center and still fall apart inside"
     ],
     "date": "17 dez 2026",
     "date_pt": "17 dez 2026",
@@ -1362,7 +1479,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 11,
+    "id": 12,
     "slug": "earth-s-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -1383,17 +1500,16 @@ window.postsData = [
     "body_pt": "<p>Quando o Observatório de Mundos Habitáveis iniciar sua busca por planetas semelhantes à Terra, os cientistas precisarão de um parâmetro confiable para comparar as novas observações. A missão OSIRIS-APEX da agência espacial norte-americana desempenhou esse papel ao apontar seus instrumentos para o próprio planeta de origem durante uma manobra orbital de assistência gravitacional.</p><p>A espaçonave, originalmente concebida para estudar asteroides, aproveitou um sobrevoo de retorno à órbita terrestre para registrar imagens do globo a uma distância de dezesseis milhões de quilômetros. Esse arranjo permitiu capturar o fenômeno conhecido como brilho especular, que ocorre quando a luz do Sol reflete diretamente sobre as extensões líquidas dos oceanos terrestres.</p><p>O resultado desse registro óptico fornece aos astrônomos um perfil detalhado de como a reflexão da água se manifesta à distância em um planeta dotado de atmosfera e hidrosfera. Esse padrão servirá de gabarito para que o futuro telescópio espacial consiga diferenciar oceanos reais de outras superfícies refletoras em exoplanetas distantes.</p><p>A identificação de exoplanetas habitáveis depende da capacidade de detectar bioassinaturas e características geofísicas cruciais, como a presença de água em estado líquido. A luz refletida pelos oceanos altera a polarização e a intensidade da radiação estelar captada pelos instrumentos, criando uma assinatura única que agora foi mapeada com precisão a partir do espaço profundo.</p><p>Com os dados coletados pela OSIRIS-APEX, a equipe responsável pelo projeto do observatório ganha uma vantagem metodológica na calibração dos instrumentos de alta sensibilidade. A estratégia transforma uma simples oportunidade de trânsito orbital em um marco tecnológico para a astrofísica moderna e para a exploração planetária.</p>",
     "body_en": "<p>When the Habitable Worlds Observatory begins its search for Earth-like worlds, it needs something to compare its observations to. NASA&#x27;s OSIRIS-APEX mission, an extension of its OSIRIS-REx asteroid sampling mission, stepped in to help.</p><p>NASA&#x27;s OSIRIS-APEX mission, an extension of its OSIRIS-REx asteroid sampling mission, stepped in to help. During a slingshot flyby, it captured observations of Earth and its ocean glint from 16 million km away.</p><p>The data can be used a reference in the HWO mission.</p><p class=\"art-source\"><a href=\"https://www.universetoday.com/articles/earths-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: Missão OSIRIS-APEX capturou o reflexo da luz solar nos oceanos terrestres para fornecer uma referência essencial aos futuros telescópios espaciais",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
+      "Ponto central: Missão OSIRIS-APEX capturou o reflexo da luz solar nos oceanos terrestres para fornecer uma referência essencial aos futuros telescópios espaciais.",
+      "Dado-chave: Missão OSIRIS-APEX capturou o reflexo da luz solar nos oceanos terrestres para fornecer uma referência essencial aos futuros telescópios."
     ],
     "highlights_pt": [
-      "Em foco: Missão OSIRIS-APEX capturou o reflexo da luz solar nos oceanos terrestres para fornecer uma referência essencial aos futuros telescópios espaciais",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
+      "Ponto central: Missão OSIRIS-APEX capturou o reflexo da luz solar nos oceanos terrestres para fornecer uma referência essencial aos futuros telescópios espaciais.",
+      "Dado-chave: Missão OSIRIS-APEX capturou o reflexo da luz solar nos oceanos terrestres para fornecer uma referência essencial aos futuros telescópios."
     ],
     "highlights_en": [
-      "Focus: When the Habitable Worlds Observatory begins its search for Earth-like worlds, it needs something to compare its observations to",
-      "Detail: science reporting. whenever possible, verify the cited primary source",
-      "Editorial reading: science reporting; whenever possible, verify the cited primary source."
+      "Core point: When the Habitable Worlds Observatory begins its search for Earth-like worlds, it needs something to compare its observations to.",
+      "Key detail: When the Habitable Worlds Observatory begins its search for Earth-like worlds, it needs something to compare its observations to"
     ],
     "date": "17 dez 2026",
     "date_pt": "17 dez 2026",
@@ -1482,7 +1598,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 12,
+    "id": 13,
     "slug": "curso-de-verao-sobre-o-sistema-solar-para-professores-de-ensino-medio-da-america-latina",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1601,7 +1717,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 13,
+    "id": 14,
     "slug": "a-mineracao-do-futuro-e-o-futuro-da-mineracao",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1720,7 +1836,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 14,
+    "id": 15,
     "slug": "rede-apoiada-pela-fapesp-vai-conectar-laboratorios-e-startups-para-converter-pesquisa-em-politic",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1867,7 +1983,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 15,
+    "id": 16,
     "slug": "a-century-of-quantum-spin-from-probing-protons-to-searching-for-dark-matter",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -2010,7 +2126,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 16,
+    "id": 17,
     "slug": "simulation-based-inference-of-the-galaxy-halo-connection-with-knn-statistics-in-deep-photometric",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -2040,7 +2156,7 @@ window.postsData = [
     ],
     "highlights_en": [
       "Core point: Given an assumed cosmology and structure formation model, the galaxy-halo connection can be inferred from galaxy clustering.",
-      "Key detail: Given an assumed cosmology and structure formation model, the galaxy-halo connection can be inferred from galaxy clustering"
+      "Key detail: Given an assumed cosmology and structure formation model, the galaxy-halo connection can be inferred from galaxy clustering."
     ],
     "date": "17 dez 2026",
     "date_pt": "17 dez 2026",
@@ -2135,7 +2251,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 17,
+    "id": 18,
     "slug": "seeding-the-first-galaxies-through-primordial-black-hole-clustering",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -2157,15 +2273,15 @@ window.postsData = [
     "body_en": "<p>We study an effective mechanism by which stellar-mass primordial black holes (PBHs) assemble into massive seeds for the first galaxies, which naturally avoids the cosmic microwave. Energy loss to the surrounding dark matter draws the PBHs towards the halo centre, where they form a dense cluster and can merge into a larger black hole.</p><p>Our model shows how gas cooling accelerates this process, allowing massive seeds to form within tens of millions of years under favourable conditions. Subsequent accretion can grow these seeds into the massive early black holes revealed by the James Webb Space Telescope, connecting a population of small primordial objects with.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.29289v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Ponto central: Pesquisa demonstra como buracos negros primordiais de massa estelar se agrupam e formam sementes galácticas sem violar restrições cosmológicas.",
-      "Dado-chave: Pesquisa demonstra como buracos negros primordiais de massa estelar se agrupam e formam sementes galácticas sem violar restrições cosmológicas"
+      "Dado-chave: Pesquisa demonstra como buracos negros primordiais de massa estelar se agrupam e formam sementes galácticas sem violar restrições cosmológicas."
     ],
     "highlights_pt": [
       "Ponto central: Pesquisa demonstra como buracos negros primordiais de massa estelar se agrupam e formam sementes galácticas sem violar restrições cosmológicas.",
-      "Dado-chave: Pesquisa demonstra como buracos negros primordiais de massa estelar se agrupam e formam sementes galácticas sem violar restrições cosmológicas"
+      "Dado-chave: Pesquisa demonstra como buracos negros primordiais de massa estelar se agrupam e formam sementes galácticas sem violar restrições cosmológicas."
     ],
     "highlights_en": [
       "Core point: We study an effective mechanism by which stellar-mass primordial black holes assemble into massive seeds for the first galaxies, which naturally.",
-      "Key detail: We study an effective mechanism by which stellar-mass primordial black holes assemble into massive seeds for the first galaxies, which naturally"
+      "Key detail: We study an effective mechanism by which stellar-mass primordial black holes assemble into massive seeds for the first galaxies, which naturally."
     ],
     "date": "17 dez 2026",
     "date_pt": "17 dez 2026",
@@ -2254,7 +2370,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 18,
+    "id": 19,
     "slug": "nasa-updates-exploration-architecture-to-align-with-space-policy",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -2373,7 +2489,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 19,
+    "id": 20,
     "slug": "the-hubble-probes-a-dark-nebula-and-finds-freggs",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -2587,7 +2703,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 20,
+    "id": 21,
     "slug": "perseverance-update-thirty-scientists-two-maps-one-crater-rim",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -2772,7 +2888,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 21,
+    "id": 22,
     "slug": "nasa-s-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -2941,7 +3057,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 22,
+    "id": 23,
     "slug": "a-new-window-on-cosmic-dawn-uv-bright-galaxies-in-the-first-roman-observations",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -3065,7 +3181,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 23,
+    "id": 24,
     "slug": "from-seeds-to-supermassive-black-holes-observational-diagnostics-of-black-hole-seeding-at-high-r",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -3189,7 +3305,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 24,
+    "id": 25,
     "slug": "coronal-magnetic-field-measurements-of-solar-flare-loops",
     "cat": "Física",
     "catCls": "fisica",
@@ -3308,7 +3424,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 25,
+    "id": 26,
     "slug": "storms-are-brewing-in-orion-a-search-for-additional-transiting-companions-to-young-substellar-ho",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -3432,7 +3548,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 26,
+    "id": 27,
     "slug": "nsf-doe-vera-c-rubin-observatory-follow-up-of-the-sub-solar-mass-gravitational-wave-candidate-s2",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -3556,7 +3672,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 27,
+    "id": 28,
     "slug": "pressao-12-por-8-ja-e-hipertensao-conheca-novas-diretrizes",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -3694,125 +3810,6 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 28,
-    "slug": "alma-data-suggests-black-holes-may-not-supress-star-formation-after-all",
-    "cat": "Astrofísica",
-    "catCls": "astrofisica",
-    "img": "https://www.universetoday.com/article_images/STScI-01FMN264HYQDPA4QV6T8T17G98_20250910_182442_20261212_221748.jpg",
-    "inline_images": [],
-    "video": null,
-    "audio": null,
-    "title": "Dados do ALMA sugerem que os buracos negros podem não suprimir a formação de estrelas",
-    "title_pt": "Dados do ALMA sugerem que os buracos negros podem não suprimir a formação de estrelas",
-    "title_en": "ALMA Data Suggests Black Holes May Not Supress Star Formation After All",
-    "sub": "A reanálise de 13 anos de dados do arquivo ALMA mostra que os buracos negros ativos não drenam sistematicamente os ~6.",
-    "sub_pt": "A reanálise de 13 anos de dados do arquivo ALMA mostra que os buracos negros ativos não drenam sistematicamente os ~6.",
-    "sub_en": "Reanalysis of 13 years of ALMA archive data shows that active black holes do not systematically drain the central ~6, 500 light-years of their host galaxies, narrowing the search.",
-    "excerpt": "A reanálise de 13 anos de dados do arquivo ALMA mostra que os buracos negros ativos não drenam sistematicamente os ~6.500 anos-luz centrais das suas galáxias hospedeiras, restringindo a investigação sobre como as galáxias interrompem a formação estelar.",
-    "excerpt_pt": "A reanálise de 13 anos de dados do arquivo ALMA mostra que os buracos negros ativos não drenam sistematicamente os ~6.500 anos-luz centrais das suas galáxias hospedeiras, restringindo a investigação sobre como as galáxias interrompem a formação estelar.",
-    "excerpt_en": "Reanalysis of 13 years of ALMA archive data shows that active black holes do not systematically drain the central ~6, 500 light-years of their host galaxies, narrowing the search for how galaxies shut down star formation.",
-    "body": "<p>A reanálise de 13 anos de dados do arquivo ALMA mostra que os buracos negros ativos não drenam sistematicamente os ~6.500 anos-luz centrais das suas galáxias hospedeiras, restringindo a investigação sobre como as galáxias interrompem a formação estelar.</p><p class=\"art-source\"><a href=\"https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
-    "body_pt": "<p>A reanálise de 13 anos de dados do arquivo ALMA mostra que os buracos negros ativos não drenam sistematicamente os ~6.500 anos-luz centrais das suas galáxias hospedeiras, restringindo a investigação sobre como as galáxias interrompem a formação estelar.</p><p class=\"art-source\"><a href=\"https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
-    "body_en": "<p>Reanalysis of 13 years of ALMA archive data shows that active black holes do not systematically drain the central ~6, 500 light-years of their host galaxies, narrowing the search for how galaxies shut down star formation.</p><p class=\"art-source\"><a href=\"https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
-    "highlights": [
-      "Ponto central: A reanálise de 13 anos de dados do arquivo ALMA mostra que os buracos negros ativos não drenam sistematicamente os ~6.",
-      "Dado-chave: A reanálise de 13 anos de dados do arquivo ALMA mostra que os buracos negros ativos não drenam sistematicamente os ~6"
-    ],
-    "highlights_pt": [
-      "Ponto central: A reanálise de 13 anos de dados do arquivo ALMA mostra que os buracos negros ativos não drenam sistematicamente os ~6.",
-      "Dado-chave: A reanálise de 13 anos de dados do arquivo ALMA mostra que os buracos negros ativos não drenam sistematicamente os ~6"
-    ],
-    "highlights_en": [
-      "Core point: Reanalysis of 13 years of ALMA archive data shows that active black holes do not systematically drain the central ~6, 500 light-years of their host.",
-      "Key detail: Reanalysis of 13 years of ALMA archive data shows that active black holes do not systematically drain the central ~6, 500 light-years of their."
-    ],
-    "date": "12 dez 2026",
-    "date_pt": "12 dez 2026",
-    "date_en": "12 Dec 2026",
-    "time": "22h33",
-    "time_pt": "22h33",
-    "time_en": "22: 33 UTC",
-    "read": "4 min de leitura",
-    "read_pt": "4 min de leitura",
-    "read_en": "4 min read",
-    "publishedIso": "2026-12-12T22:33:34+00:00",
-    "lastModifiedIso": "2026-12-17T21:58:51+00:00",
-    "source": "Universe Today",
-    "sourceDomain": "www. universetoday. com",
-    "sourceType": "news",
-    "sourceTypeLabel": "Jornalismo científico",
-    "sourceTypeLabel_pt": "Jornalismo científico",
-    "sourceTypeLabel_en": "Science journalism",
-    "sourceNote": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
-    "sourceNote_pt": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
-    "sourceNote_en": "Science journalism coverage. When possible, verify the cited paper, technical release or primary source.",
-    "evidenceKey": "journalistic",
-    "evidenceLabel": "Cobertura jornalística",
-    "evidenceLabel_pt": "Cobertura jornalística",
-    "evidenceLabel_en": "Journalistic coverage",
-    "editorialBand": "flagship",
-    "editorialBandLabel": "Prioridade máxima",
-    "editorialBandLabel_pt": "Prioridade máxima",
-    "editorialBandLabel_en": "Top priority",
-    "keywords": [
-      "Astrofísica",
-      "Universe Today",
-      "Cosmos Week",
-      "Dados do ALMA sugerem que os buracos negros podem não suprimir a formação de estrelas"
-    ],
-    "keywords_pt": [
-      "Astrofísica",
-      "Universe Today",
-      "Cosmos Week",
-      "Dados do ALMA sugerem que os buracos negros podem não suprimir a formação de estrelas"
-    ],
-    "keywords_en": [
-      "Astrophysics",
-      "Universe Today",
-      "Cosmos Week",
-      "ALMA data suggests black holes may not suppress star formation"
-    ],
-    "srcUrl": "https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all",
-    "realUrl": "https://www.cosmosweek.com/?article=alma-data-suggests-black-holes-may-not-supress-star-formation-after-all",
-    "realUrl_pt": "https://www.cosmosweek.com/?article=alma-data-suggests-black-holes-may-not-supress-star-formation-after-all",
-    "realUrl_en": "https://www.cosmosweek.com/?article=alma-data-suggests-black-holes-may-not-supress-star-formation-after-all&lang=en",
-    "shareUrl": "https://www.cosmosweek.com/noticia/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all/",
-    "shareUrl_pt": "https://www.cosmosweek.com/noticia/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all/",
-    "shareUrl_en": "https://www.cosmosweek.com/en/news/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all/",
-    "canonicalUrl": "https://www.cosmosweek.com/noticia/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all/",
-    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all/",
-    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all/",
-    "defaultLanguage": "pt-BR",
-    "availableLanguages": [
-      "pt-BR",
-      "en-US"
-    ],
-    "featured": false,
-    "trending": false,
-    "isPreprint": false,
-    "geminiReviewed": false,
-    "geminiModel": "gemini-2.5-flash",
-    "reviewStatus": "fallback",
-    "reviewProvider": "gemini",
-    "score": 92,
-    "scoreBreakdown": {
-      "source": 78,
-      "evidence": 60,
-      "relevance": 100,
-      "accessibility": 60,
-      "novelty": 46
-    },
-    "ptLanguageStatus": "pt",
-    "imageAlt": "Dados do ALMA sugerem que os buracos negros podem não suprimir a formação de estrelas",
-    "imageAlt_pt": "Dados do ALMA sugerem que os buracos negros podem não suprimir a formação de estrelas",
-    "imageAlt_en": "ALMA Data Suggests Black Holes May Not Supress Star Formation After All",
-    "coverageKind": "news",
-    "coverageKindLabel": "Jornalismo científico",
-    "coverageKindLabel_pt": "Jornalismo científico",
-    "coverageKindLabel_en": "Science journalism",
-    "storyKind": "science"
-  },
-  {
     "id": 29,
     "slug": "for-the-first-time-researchers-map-out-the-brain-s-behavioral-gatekeeper",
     "cat": "Biologia",
@@ -3835,15 +3832,15 @@ window.postsData = [
     "body_en": "<p>NIH BRAIN Initiative-supported atlas opens doors to a cellular understanding of neurological disorders.</p><p>The significance lies in biology becomes more informative when an observed effect begins to look like a mechanism rather than an isolated pattern. The gap between identifying a correlation in biological data and understanding the causal chain that produces it is routinely underestimated, and the history of biomedical research is populated with associations that collapsed when the mechanism was sought and not found. A result that comes with a proposed mechanism, even a partial one, is more useful than a purely descriptive finding because it generates testable predictions that can narrow the hypothesis space. In a National Institutes of Health (NIH)-funded breakthrough, scientists have comprehensively mapped out a brain region critically important for turning thoughts into actions. A product of the NIH Brain Research through Advancing Innovative Neurotechnologies® Initiative, or The BRAIN Initiative®, the atlas catalogues the activities, identities, and.</p><p>Representing the brain at this level of granularity opens so many opportunities to better understand basic brain function and the cellular underpinnings of devastating neurologic. Then, with advanced imaging techniques, they linked these characteristics to 3D coordinates in the basal ganglia.</p><p>Using the reference atlas as a blueprint to organize raw sequencing data from humans who had autism, one research group created new brain maps of the disorder. These multi-species atlases have unlocked important new findings about how the brain develops and functions at the single-cell level,” said Amy Bany Adams, Ph.</p><p>But what is perhaps just as notable is how much computational infrastructure these researchers have created to support and shape the future of neuroscience,” said Andrea. The collection’s 27 papers appear in the journals Cell, Cell Reports Medicine, Cell Systems, Cell Genomics, and Neuron.</p><p>The broader interest lies in whether the reported effect points toward a real mechanism and not merely a reproducible but unexplained association. Biology has learned from decades of biomarker failures that correlation, even robust correlation, is not a substitute for mechanistic understanding. A pathway that can be traced from molecular interaction to cellular response to organismal phenotype provides a far stronger foundation for intervention than a statistical association discovered in a large dataset, however well the statistics are done.</p><p>NIH supported this research through The BRAIN Initiative, which is co-led by NIMH and the National Institute of Neurological Disorders and Stroke (NINDS). The NIH BRAIN Initiative, a multidisciplinary collaboration across 10 NIH Institutes and Centers, is uniquely positioned for cross-cutting discoveries in neuroscience to.</p><p>Because the account originates with NIH News Releases, it functions best as a primary institutional report that is close to the data and operations, not as independent scientific validation.</p><p>The next step is to test whether the effect repeats across different methods, cell types, model organisms and experimental conditions. Reproducibility is the first test, but mechanistic dissection is the second, and a result that passes both has a substantially better chance of translating into something clinically or biotechnologically useful. The path from a laboratory finding to an applied outcome typically takes a decade or more, and most findings do not complete it; the current result sits at the beginning of that process.</p><p class=\"art-source\"><a href=\"https://www.nih.gov/news-events/news-releases/first-time-researchers-map-out-brains-behavioral-gatekeeper\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Ponto central: Atlas apoiado pela BRAIN Initiative, dos NIH, abre caminho para entender os transtornos neurológicos célula a célula.",
-      "Dado-chave: Atlas apoiado pela BRAIN Initiative, dos NIH, abre caminho para entender os transtornos neurológicos célula a célula"
+      "Dado-chave: Atlas apoiado pela BRAIN Initiative, dos NIH, abre caminho para entender os transtornos neurológicos célula a célula."
     ],
     "highlights_pt": [
       "Ponto central: Atlas apoiado pela BRAIN Initiative, dos NIH, abre caminho para entender os transtornos neurológicos célula a célula.",
-      "Dado-chave: Atlas apoiado pela BRAIN Initiative, dos NIH, abre caminho para entender os transtornos neurológicos célula a célula"
+      "Dado-chave: Atlas apoiado pela BRAIN Initiative, dos NIH, abre caminho para entender os transtornos neurológicos célula a célula."
     ],
     "highlights_en": [
       "Core point: NIH BRAIN Initiative-supported atlas opens doors to a cellular understanding of neurological disorders.",
-      "Key detail: NIH BRAIN Initiative-supported atlas opens doors to a cellular understanding of neurological disorders"
+      "Key detail: NIH BRAIN Initiative-supported atlas opens doors to a cellular understanding of neurological disorders."
     ],
     "date": "12 dez 2026",
     "date_pt": "12 dez 2026",

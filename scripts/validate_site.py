@@ -117,14 +117,23 @@ def main():
             tree = ElementTree.parse(ROOT / name)
             if name == 'sitemap.xml':
                 urls = [n.text for n in tree.findall('.//{*}loc')]
-                if len(urls) < 100 or len(urls) != len(set(urls)):
+                # Sitemap enxuto (correção AdSense, 22/12/2026): o teto
+                # antigo de 100+ URLs era o inventário que reprovou.
+                if len(urls) < 50 or len(urls) != len(set(urls)):
                     errors.append('Sitemap incompleto ou com URLs duplicadas')
+                news_urls = [u for u in urls if '/noticia/' in u]
+                if len(news_urls) > 40:
+                    errors.append(f'Sitemap com {len(news_urls)} matérias, teto indexável é 40')
+                if any('/en/news/' in u for u in urls):
+                    errors.append('Sitemap com duplicada EN, que deve ficar noindex fora do sitemap')
                 for url in urls:
                     local = ROOT / unquote(urlsplit(url).path).lstrip('/')
                     if local.is_dir():
                         local /= 'index.html'
                     if not local.is_file():
                         errors.append(f'Sitemap aponta para página ausente: {url}')
+                    elif 'content="noindex' in local.read_text(encoding='utf-8', errors='ignore'):
+                        errors.append(f'Sitemap lista página noindex: {url}')
         except (OSError, ElementTree.ParseError) as exc:
             errors.append(f'{name}: {exc}')
     robots = (ROOT / 'robots.txt').read_text(encoding='utf-8') if (ROOT / 'robots.txt').is_file() else ''
