@@ -5,7 +5,7 @@
     <link>https://www.cosmosweek.com/</link>
     <description>Portal de jornalismo científico com foco em astronomia, astrofísica, cosmologia e ciência de fronteira.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 17:39:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:04:30 +0000</lastBuildDate>
     <generator>CosmosWeekBot 5.0</generator>
     <item>
               <title>Drones lunares MoonFall da NASA tomando forma no JPL</title>
@@ -198,15 +198,15 @@
               <source url="https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/">NASA News Releases</source>
               <content:encoded>Como parte da política de transparência científica da agência, foram liberados os registros obtidos durante a primeira campanha de ensaios no túnel de vento, realizada em 2025. O documento técnico associado documenta detalhadamente a arquitetura do modelo, as condições operacionais aplicadas, os sistemas de medição empregados e amostras de dados coletados. Essa documentação serve como base de consulta para equipes que trabalham no projeto de aeronaves de decolagem e pouso vertical com asas basculantes. O programa experimental avaliou o modelo em seis configurações distintas para isolar o impacto aerodinâmico de cada componente estrutural. Entre as variações testadas estão a asa com o flap defletido em sessenta graus, a inclusão das nacelles dos motores e a adição das pás dos rotores em funcionamento. Cada etapa registrou forças e momentos em diferentes ângulos de ataque e derrapagem, map</content:encoded>
             </item><item>
-              <title>Missão espacial propõe trazer amostras de nuvens de Vênus para a Terra</title>
-              <link>https://www.cosmosweek.com/noticia/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology/</link>
-              <guid>https://www.cosmosweek.com/noticia/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology/</guid>
-              <pubDate>Fri, 18 Dec 2026 15:27:54 +0000</pubDate>
+              <title>Grupos de galáxias no universo primordial aceleram a morte estelar</title>
+              <link>https://www.cosmosweek.com/noticia/galaxy-groups-seem-to-hasten-the-end-of-star-formation/</link>
+              <guid>https://www.cosmosweek.com/noticia/galaxy-groups-seem-to-hasten-the-end-of-star-formation/</guid>
+              <pubDate>Fri, 18 Dec 2026 17:28:26 +0000</pubDate>
               <author>contato@cosmosweek.com (Cosmos Week)</author>
-              <description>Estudo financiado pela NASA detalha a viabilidade técnica de coletar material atmosférico e partículas das nuvens venusianas para análise laboratorial avançada.</description>
-              <category>Exoplanetas</category><category>NASA News Releases</category><category>Cosmos Week</category><category>Venus Atmosphere and Cloud Particle Sample Return for Astrobiology</category>
-              <source url="https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/">NASA News Releases</source>
-              <content:encoded>Um estudo anterior de fase inicial financiado pelo programa NIAC estabeleceu a viabilidade fundamental de coletar amostras da atmosfera e das partículas das nuvens de Vênus para trazê-las de volta à Terra. Com o retorno do material, instrumentos laboratoriais de última geração poderiam realizar análises detalhadas com uma precisão muito superior à alcançada por medições feitas diretamente no local pelas sondas espaciais tradicionais. Esta nova fase de pesquisa amplia e amadurece o conceito inicial para desenhar uma missão completa e viável, resolvendo as principais incógnitas tecnológicas remanescentes. Entre os desafios centrais superados estão os sistemas de inflação rápida de balões e a operação segura de plataformas aéreas na densa atmosfera do planeta vizinho. O planejamento técnico abrange o projeto integrado de toda a missão espacial, incluindo a modelagem e os testes práticos dos</content:encoded>
+              <description>Astrônomos descobriram que galáxias que pararam de formar estrelas há 12, 5 bilhões de anos habitavam grupos densos, indicando que interações precoces provocaram a extinção estelar.</description>
+              <category>Astronomia</category><category>Universe Today</category><category>Cosmos Week</category><category>Galaxy Groups Seem to Hasten the End of Star Formation</category>
+              <source url="https://www.universetoday.com/articles/galaxy-groups-seem-to-hasten-the-end-of-star-formation">Universe Today</source>
+              <content:encoded>A interrupção precoce da formação de estrelas no universo primordial encontra nova explicação nos ambientes galácticos compactos. Novas observações astronômicas revelam que galáxias que cessaram a atividade estelar há 12, 5 bilhões de anos já se concentravam em grupos densos naquela época remota. O fenômeno sugere que interações gravitacionais e colisões iniciais entre vizinhas cósmicas desempenharam um papel decisivo na exaustão das reservas de gás necessárias para a criação de novos sóis. O foco da investigação recente recai sobre a galáxia COSMOS-1047519, um objeto celeste que parou de produzir estrelas quando o universo tinha apenas uma fração de sua idade atual. A identificação inicial ocorreu por meio do levantamento COSMOS, o maior projeto já concluído pelo Telescópio Espacial Hubble. Esse esforço monumental combinou dados ópticos, infravermelhos e de rádio obtidos por diversos ob</content:encoded>
             </item>
   </channel>
 </rss>

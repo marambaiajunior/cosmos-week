@@ -36,12 +36,10 @@ window.postsData = [
     "body_pt": "<p>Inspirada nos voos pioneiros realizados pelos céus do Planeta Vermelho pelo Ingenuity Mars Helicopter da NASA, uma missão para enviar um grupo de drones voadores à região do Pólo Sul da Lua está avançando na Propulsão a Jato da agência. A missão, MoonFall, faz parte da Fase 1 da Base Lunar, da humanidade [. ].</p><p>5 min de leitura Preparativos para as próximas simulações de Moonwalk em andamento (e subaquáticas) Os três drones propulsores que compõem a missão MoonFall da NASA exploram a superfície lunar no conceito deste artista. Um modelo em tamanho real impresso em 3D dos drones lunares propulsores no centro da missão MoonFall da NASA é discutido por engenheiros no Makerspace do NASA JPL em dezembro de 2026.</p><p>A missão, MoonFall, faz parte da Fase 1 da Base Lunar, o primeiro posto avançado lunar da humanidade. Passamos de algo que era apenas um conceito em fevereiro, para o projeto preliminar e para a construção de hardware em tão pouco tempo”, disse Ray Baker, gerente de projeto da missão MoonFall no JPL.</p><p>Uma versão personalizada da espaçonave Elytra Dark da Firefly Aerospace se separará do foguete e transportará os drones da órbita da Terra até a Lua, e então os implantará cerca de 22 milhas (35 quilômetros) acima da superfície lunar. Então, durante as horas do dia de um único dia lunar (cerca de 14 dias terrestres), os drones farão até quatro saltos parabólicos, com cada drone visando cobrir cerca de 5 quilômetros no total.</p><p>Eles sobrevoarão e examinarão o terreno que não podemos acessar com astronautas ou rovers, fazendo reconhecimento para a Base Lunar”, disse Autumn Lui, vice-gerente de projeto da missão no JPL. Para obter vistas de perto da superfície da Lua, a missão contará com um novo sistema de câmeras chamado Lunar Dashcam, desenvolvido no JPL e baseado no sistema de câmeras de entrada, descida e pouso que capturou a chegada do rover Perseverance da NASA a Marte.</p><p class=\"art-source\"><a href=\"https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
     "body_en": "<p>Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion.</p><p>The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s. 5 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) The three propulsive drones that make up NASA’s MoonFall mission scout the lunar surface in this.</p><p>Advanced simplicity To get up-close views of the Moon’s surface, the mission will feature a new camera system called Lunar Dashcam, developed at JPL and based on the entry. A full-size 3D-printed model of the propulsive lunar drones at the heart of NASA’s MoonFall mission is discussed by engineers in the Makerspace at NASA JPL in December 2026.</p><p>The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s first lunar outpost. Since NASA announced MoonFall in March 2026, a team of about 140 JPL engineers and specialists has worked to refine the mission concept and drone design, construct prototypes.</p><p>We went from something that was barely a concept back in February to preliminary design to building hardware in such a short amount of time,” said Ray Baker, project manager for. A customized version of Firefly Aerospace’s Elytra Dark spacecraft will separate from the rocket and transport the drones from Earth orbit to the Moon, then deploy them about 22.</p><p>They’ll fly over and survey the terrain we can’t access with astronauts or rovers, doing reconnaissance for the Moon Base,” said Autumn Lui, deputy project manager for the mission. To get up-close views of the Moon’s surface, the mission will feature a new camera system called Lunar Dashcam, developed at JPL and based on the entry, descent, and landing.</p><p class=\"art-source\"><a href=\"https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: Inspirada nos voos pioneiros realizados pelos céus do Planeta Vermelho pelo Ingenuity Mars Helicopter da NASA, uma missão para enviar um grupo de",
-      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+      "Em foco: Inspirada nos voos pioneiros realizados pelos céus do Planeta Vermelho pelo Ingenuity Mars Helicopter da NASA, uma missão para enviar um grupo de"
     ],
     "highlights_pt": [
-      "Em foco: Inspirada nos voos pioneiros realizados pelos céus do Planeta Vermelho pelo Ingenuity Mars Helicopter da NASA, uma missão para enviar um grupo de",
-      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+      "Em foco: Inspirada nos voos pioneiros realizados pelos céus do Planeta Vermelho pelo Ingenuity Mars Helicopter da NASA, uma missão para enviar um grupo de"
     ],
     "highlights_en": [
       "Focus: Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones",
@@ -188,12 +186,10 @@ window.postsData = [
     "body_pt": "<p>23 de outubro de 2026, o 5.112º dia marciano, ou sol, da missão. Desde a aterragem na Cratera Gale em 2012, o rover operou durante 5.112 dias marcianos, ou sóis (um dia marciano tem 24 horas e 39 minutos), o que é um dia a mais do que o rover Opportunity da NASA operou em Marte.</p><p>No dia 17, os sóis 5.101 e 5.106 da missão Curiosity, a selfie mostra o veículo espacial coberto de poeira em um vale apelidado de “Valle Grande”, com um monte apelidado de “Cordilheira” aparecendo atrás. As fotos do Curiosity foram tiradas com a Mars Hand Lens Imager, ou MAHLI, uma câmera na extremidade do braço robótico de 2, 5 metros de comprimento do rover.</p><p>11 da MAHLI e costurados na Terra. É uma prova para todas as pessoas que construíram e operaram o Curiosity de que ele ainda está coletando dados científicos valiosos, agora mais tempo do que qualquer outra missão à superfície de Marte. ” Gerenciado pela Caltech em Pasadena.</p><p>Califórnia, o JPL construiu o rover e lidera a missão em nome da Diretoria de Missões Científicas da NASA em Washington, como parte do portfólio do Programa de Exploração de Marte da agência.</p><p class=\"art-source\"><a href=\"https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
     "body_en": "<p>23, 2026, the 5, 112th Martian day, or sol, of the mission. NASA/JPL-Caltech/MSSS On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the.</p><p>3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) NASA’s Curiosity Mars rover captured this selfie to celebrate the mission becoming the longest. To learn more about Curiosity, visit: https: //science. nasa. gov/mission/msl-curiosity/ -end- Media Contacts Andrew Good Jet Propulsion Laboratory, Pasadena, Calif.</p><p>Since landing in Gale Crater in 2012, the rover has operated for 5, 112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA’s Opportunity. 17, the 5, 101st and 5, 106th sols of Curiosity’s mission, the selfie shows the dust-covered rover in a valley nicknamed “Valle Grande,” with a butte nicknamed “Cordillera” looming.</p><p>Curiosity’s are taken with the Mars Hand Lens Imager, or MAHLI, a camera on the end of the rover’s 7-foot-long (2.5-meter-long) robotic arm. 11 by MAHLI and stitched together on Earth.</p><p>Joseph Carsten, the rover driver at NASA JPL who choreographed the arm motions for Curiosity’s very first selfie back in 2012, adapted that process to reduce wear on a rover arm. It’s a testament to all the people who built and operated Curiosity that it is still collecting valuable science data, now longer than any other Mars surface mission.</p><p class=\"art-source\"><a href=\"https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: Na quarta-feira, o rover Curiosity da NASA quebrou o recorde de missão mais longa em operação na superfície marciana e tirou uma selfie em",
-      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+      "Em foco: Na quarta-feira, o rover Curiosity da NASA quebrou o recorde de missão mais longa em operação na superfície marciana e tirou uma selfie em"
     ],
     "highlights_pt": [
-      "Em foco: Na quarta-feira, o rover Curiosity da NASA quebrou o recorde de missão mais longa em operação na superfície marciana e tirou uma selfie em",
-      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+      "Em foco: Na quarta-feira, o rover Curiosity da NASA quebrou o recorde de missão mais longa em operação na superfície marciana e tirou uma selfie em"
     ],
     "highlights_en": [
       "Focus: On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation",
@@ -418,13 +414,11 @@ window.postsData = [
     "body_en": "<p>Planetary Radio host Sarah Al-Ahmed speaks with Michael Küppers and Ian Carnelli, Hera’s project scientist and project manager at the European Space Agency, about what Hera’s first close-up images reveal.</p><p>Written by Sarah Al-Ahmed Planetary Radio Host and Producer, The Planetary Society December 23, 2026 In September 2022, NASA’s Double Asteroid Redirection Test (DART) spacecraft. Neither object poses a threat to Earth, but the pair made an ideal test site for a planetary defense technique called the kinetic impactor: hitting an asteroid hard enough to.</p><p>The impact shortened Dimorphos’ orbit by about 33 minutes, far more than predicted, and marked the first time humanity had moved an asteroid on purpose. That job fell to Hera, a European Space Agency (ESA) mission planned together with DART as an international partnership.</p><p>25, ESA shared the spacecraft’s first close-up images, revealing a huge crater, a tumbling moon, and hundreds of boulders. He has spent much of his career studying comets and asteroids, including comet 67P/Churyumov-Gerasimenko on ESA’s Rosetta mission.</p><p>He came to ESA in 2005, helped build Europe’s planetary defense program, and has led the Hera mission since 2019. This is really the most impressive thing you see when you first look at the new images from Hera.</p><p>We also see some prominent features at 90 degrees from the impact that are still there. It’s a fast impact, but still, DART was, I don’t remember exactly, maybe 1.5 to 2 meters (5 to 7 feet) in size, and Dimorphos is 150 meters (490 feet).</p><p class=\"art-source\"><a href=\"https://www.planetary.org/articles/hera-at-didymos-and-dimorphos-a-conversation-with-michael-kuppers-and-ian-carnelli\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Em foco: A apresentadora da Rádio Planetária, Sarah Al-Ahmed, fala com Michael Küppers e Ian Carnelli, cientista do projeto de Hera e gerente de projeto na",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
     ],
     "highlights_pt": [
       "Em foco: A apresentadora da Rádio Planetária, Sarah Al-Ahmed, fala com Michael Küppers e Ian Carnelli, cientista do projeto de Hera e gerente de projeto na",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
     ],
     "highlights_en": [
       "Focus: Planetary Radio host Sarah Al-Ahmed speaks with Michael Küppers and Ian Carnelli, Hera’s project scientist and project manager at the European Space",
@@ -584,13 +578,11 @@ window.postsData = [
     "body_en": "<p>To build higher resolution telescopes, they have to be bigger, and there are plenty of practical challenges to doing so on Earth and up in space. But a new concept that just received NASA Innovative Advanced Concepts (NIAC) Phase II funding, managed by Kenneth Carpenter of NASA’s Goddard Space Flight Center, could solve.</p><p>Earth’s atmosphere is its own worst enemy when it comes to building interferometers on our home planet. Fortunately, the Moon offers a happy middle ground between the two extremes.</p><p>It has essentially no atmosphere to speak of, allowing it to dispense with the adaptive optics that are necessary in Earth-based systems. In previous iterations, the problem with putting a telescope on the Moon was size.</p><p>Launching or building a massive singular mirror on the Moon itself is prohibitively expensive at this point in our species’ space infrastructural journey, which is why an. To do that, AeSI relies on 15 separate robotic rovers, each carrying a mirror about a meter in diameter, and can be expanded to include up to 30 separate robots if the system.</p><p>In Phase II, the plan jumps from feasibility to tackling the challenges required to actually build such a system on the Moon. We’d be looking at the late 2030s at best.</p><p class=\"art-source\"><a href=\"https://www.universetoday.com/articles/nasa-moves-forward-on-phase-ii-design-for-a-kilometer-wide-super-telescope-on-the-moon\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Em foco: Resolver estrelas distantes com maior resolução é o sonho de quase todo astrônomo. O problema é escala",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
     ],
     "highlights_pt": [
       "Em foco: Resolver estrelas distantes com maior resolução é o sonho de quase todo astrônomo. O problema é escala",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
     ],
     "highlights_en": [
       "Focus: Resolving far-away stars with higher resolution is the dream of almost every astronomer. The problem is scale",
@@ -706,13 +698,11 @@ window.postsData = [
     "body_en": "<p>Texto fraco, que não reafirmava nem o mais elementar do combate à crise climática, azedou os ânimos dos negociadores ao propor tecnologias controversas Não acontecia desde 2009. Não foi o que aconteceu na conferência que terminou no último dia 22, a mais longa da história, em Antália, na Turquia.</p><p>E todas as COPs até a do ano passado, a de número 30, em Belém, colocaram novas peças nessa engrenagem, apesar dos sinais crescentes de exaustão na diplomacia do consenso. Os documentos trazem propostas de como o mundo pode justamente fazer a transição para longe dos fósseis, linguagem acordada há apenas 3 anos, na COP28, em Dubai –, e como dar fim.</p><p>Ambos são referências para orientar políticas nacionais a fim de alcançar a meta principal do Acordo de Paris, que é a de tentar conter o aquecimento do planeta a 1, 5 grau Celsius. A aceitação dos mapas do caminho no acordo da COP31 seria uma maneira de dar peso político e respaldo a esses documentos, que foram feitos por iniciativa voluntária da presidência.</p><p>A COP de Antalya foi a primeira realizada depois que a ciência mostrou que a meta de 1, 5 °C vai ser ultrapassada nos próximos anos, ao menos por algum tempo, é o chamado overshoot. Mas também foi inserido um chamado aos países para acelerar a CCUS a pelo menos 500 milhões de toneladas de CO 2, com o objetivo de chegar a 2, 5 bilhões de toneladas de CO 2 até.</p><p>Na última versão da decisão de capa, restou uma meta aspiracional de alcançar a escala de 1 bilhão de toneladas para a CCUS. A ideia por trás disso é que, se fosse possível evitar em larga escala que o CO 2 resultante da queima dos combustíveis vá parar na atmosfera, então não seria necessário acabar.</p><p class=\"art-source\"><a href=\"https://revistapesquisa.fapesp.br/como-tecnicas-de-remocao-de-carbono-ajudaram-a-implodir-a-cop31/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Em foco: Texto fraco, que não reafirmava nem o mais elementar do combate à crise climática, azedou os ânimos dos negociadores ao propor tecnologias",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
     ],
     "highlights_pt": [
       "Em foco: Texto fraco, que não reafirmava nem o mais elementar do combate à crise climática, azedou os ânimos dos negociadores ao propor tecnologias",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
     ],
     "highlights_en": [
       "Focus: Texto fraco, que não reafirmava nem o mais elementar do combate à crise climática, azedou os ânimos dos negociadores ao propor tecnologias",
@@ -827,12 +817,10 @@ window.postsData = [
     "body_pt": "<p>A NASA está se preparando para mais um passo em direção à missão Artemis III enquanto seu foguete SLS segue para a plataforma de lançamento 39B para passar por um teste de tanque no Centro Espacial Kennedy da agência, na Flórida. A NASA está se preparando para mais um passo em direção à missão Artemis III enquanto seu foguete SLS (Sistema de Lançamento Espacial) segue para a Plataforma de Lançamento 39B para passar por um teste de tanque no Centro Espacial Kennedy da agência, na Flórida.</p><p>O estágio central do foguete SLS (Sistema de Lançamento Espacial) está integrado aos propulsores de foguetes sólidos do Artemis III em High Bay 3 do Vehicle Assembly Building no Kennedy Space Center da NASA, na Flórida, na segunda-feira, 20 de outubro.</p><p>28h 6h: Transmissão ao vivo do lançamento, visualizações do short stack Artemis III da NASA Kennedy O transportador de esteira da NASA transportará o estágio central de 212 pés do foguete e propulsores de foguete sólidos, a cerca de 1 mph do Edifício de Montagem de Veículos até. 6h 7h: Cobertura do teste de tanking short stack do Artemis III A NASA fornecerá um feed separado capturando atividades de tanking e compartilhará atualizações do blog em tempo real.</p><p>19h: coletiva de imprensa do teste de tanque short stack Artemis III Os participantes incluem: Jeremy Parsons, gerente do programa Artemis Nate Rychlik, gerente de missão Artemis III John Blevins, engenheiro-chefe do SLS Charlie Blackwell-Thompson, diretor de lançamento Artemis. Para saber mais sobre a missão Artemis III, visite: https: //www. nasa. gov/mission/artemis-iii/ -end- Amber Jacobson Headquarters, Washington 202-358-1600 amber. c. jacobson@nasa. gov Tiffany Fairley Kennedy Space Center, Flórida.</p><p>AVISO DE MÍDIA M26-097 Sede da NASA O estágio central do foguete SLS (Sistema de Lançamento Espacial) está integrado aos propulsores de foguetes sólidos do Artemis III em High Bay 3 do Vehicle Assembly Building no Kennedy Space Center da NASA, na Flórida, na segunda-feira.</p><p class=\"art-source\"><a href=\"https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
     "body_en": "<p>NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy. The SLS (Space Launch System) rocket core stage is integrated with the solid rocket boosters for Artemis III in High Bay 3 of the Vehicle Assembly Building at NASA’s Kennedy Space.</p><p>28: 6 a. m: Live feed of rollout, Artemis III short stack views from NASA Kennedy NASA’s crawler-transporter will carry the rocket’s 212-foot core stage and solid rocket boosters. 6: 7 a. m: Artemis III short stack tanking test coverage NASA will provide a separate feed capturing tanking activities and share real-time blog updates.</p><p>7: 1 p. m: Artemis III short stack tanking test news conference Participants include: Jeremy Parsons, Artemis program manager Nate Rychlik, Artemis III mission manager John. To learn more about the Artemis III mission, visit: https: //www. nasa. gov/mission/artemis-iii/ -end- Amber Jacobson Headquarters, Washington 202-358-1600 amber. c. jacobson@nasa.</p><p>321-747-8306 tiffany. l. fairley@nasa. gov Share Details Last Updated Dec 22, 2026 Editor Jessica Taveau Location NASA Headquarters Related Terms Space Launch System (SLS) Artemis. MEDIA ADVISORY M26-097 NASA Headquarters The SLS (Space Launch System) rocket core stage is integrated with the solid rocket boosters for Artemis III in High Bay 3 of the Vehicle.</p><p>NASA/Frank Michaux NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at. 6 a. m: Live feed of rollout, Artemis III short stack views from NASA Kennedy NASA’s crawler-transporter will carry the rocket’s 212-foot core stage and solid rocket boosters, at.</p><p class=\"art-source\"><a href=\"https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: A NASA está se preparando para mais um passo em direção à missão Artemis III enquanto seu foguete SLS segue para a plataforma de lançamento 39B para",
-      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+      "Em foco: A NASA está se preparando para mais um passo em direção à missão Artemis III enquanto seu foguete SLS segue para a plataforma de lançamento 39B para"
     ],
     "highlights_pt": [
-      "Em foco: A NASA está se preparando para mais um passo em direção à missão Artemis III enquanto seu foguete SLS segue para a plataforma de lançamento 39B para",
-      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+      "Em foco: A NASA está se preparando para mais um passo em direção à missão Artemis III enquanto seu foguete SLS segue para a plataforma de lançamento 39B para"
     ],
     "highlights_en": [
       "Focus: NASA is preparing for another step toward the Artemis III mission as its SLS rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s",
@@ -957,12 +945,10 @@ window.postsData = [
     "body_pt": "<p>2026 foi um ano histórico para a NASA. Enviar astronautas ao redor da Lua pela primeira vez em mais de 50 anos e trazê-los para casa em segurança durante a missão Artemis II foi apenas o começo.</p><p>Este ano, a NASA também anunciou planos para construir a primeira base lunar da humanidade e lançou a próxima geração do Telescópio Espacial Nancy Grace Roman, inspirando o mundo com as primeiras imagens. Isto foi demonstrado durante a histórica missão Artemis II e comissionamento do telescópio romano, nos passos muito significativos dados para a construção de uma base lunar e de uma nave espacial movida a energia nuclear, e no início do voo supersónico silencioso nas asas do X-59.</p><p>Em abril, durante uma missão de quase 10 dias, os astronautas da NASA Reid Wiseman. Os membros da tripulação do Artemis II fizeram mais do que entregar “Moon Joy” e partilhar imagens espectaculares com o mundo: no seu ponto mais distante, estavam a 252.756 milhas da Terra e, ao longo da sua missão, viajaram 695.</p><p>Além da Lua, as missões científicas da NASA também abriram novos caminhos em 2026. Aproveitando esse impulso, a NASA anunciou planos para aumentar sua frota de aviões X, com trabalhos de design em andamento no X-70 Fractal, uma nova plataforma de pesquisa tripulada de alto desempenho.</p><p>O programa Space Reactor-1 (SR-1) Freedom está começando a retirar a propulsão elétrica nuclear do laboratório, amadurecendo a tecnologia necessária para uma futura missão humana a Marte. A NASA também deu as boas-vindas a 20 novas nações aos Acordos Artemis este ano, o maior número de qualquer ano desde o lançamento dos acordos em 2020.</p><p>A agência deu as boas-vindas a Matt Anderson como seu 16º vice-administrador e o presidente Trump assinou uma ordem executiva estabelecendo uma comissão liderada pela NASA para avançar na criação dos EUA.</p><p class=\"art-source\"><a href=\"https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
     "body_en": "<p>Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space Telescope, inspiring the world with the first.</p><p>In April, over a nearly 10-day mission, NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, and CSA (Canadian Space Agency) astronaut Jeremy Hansen carried out the. The Artemis II crew members did more than deliver “Moon Joy” and share spectacular images with the world: at their farthest point, they were 252, 756 miles from Earth, and over the.</p><p>Beyond the Moon, NASA’s science missions also broke new ground in 2026. Building on that momentum, NASA announced plans to grow its fleet of X-planes, with design work now underway on the X-70 Fractal, a new crewed high-performance research platform.</p><p>The Space Reactor-1 (SR-1) Freedom program is beginning to take nuclear electric propulsion out of the lab, maturing the technology needed for a future human mission to Mars. NASA also welcomed 20 new nations to the Artemis Accords this year, the most of any year since the accords launched in 2020.</p><p>The agency welcomed Matt Anderson as its 16th deputy administrator and President Trump signed an executive order establishing a NASA-led commission to advance the creation of the. In celebration of America’s 250th birthday, NASA brought its mission to communities across the country, participating in the Great American State Fair, hosting its inaugural MAX.</p><p class=\"art-source\"><a href=\"https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: 2026 foi um ano histórico para a NASA",
-      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+      "Em foco: 2026 foi um ano histórico para a NASA"
     ],
     "highlights_pt": [
-      "Em foco: 2026 foi um ano histórico para a NASA",
-      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+      "Em foco: 2026 foi um ano histórico para a NASA"
     ],
     "highlights_en": [
       "Focus: 2026 was a historic year for NASA",
@@ -1084,13 +1070,11 @@ window.postsData = [
     "body_en": "<p>MICADO will be the first Extremely Large Telescope (ELT) instrument to enable direct near-infrared observations of exoplanets. MICADO&#x27;s Long-Slit Spectrograph (LSS) will deliver high-spectral-resolution observations (R~20000) in the IzY, J, and HK bands.</p><p>Here, we present MICADO LSS HK band simulations to evaluate the instrument&#x27;s performance and inform future observational strategies. In practice, we simulate a realistic point-spread function (PSF) using the Python tool MISTHIC, including atmospheric turbulence over 30 minutes.</p><p>We extract the PSF components for both the stellar speckle field and the planet as observed through the slit. We then convolve these components with stellar and planetary spectral models, apply a contrast factor, calibrate them to photon counts, and add noise.</p><p>Together, we produce MICADO LSS simulations of an AF Lep b-like exoplanet contaminated by speckles from an AF Lep A-like star. We assess MICADO&#x27;s performance in retrieving planetary properties as a function of angular separation and contrast using ForMoSA, a forward-modeling tool for spectral analysis.</p><p>We present a detailed analysis of observing AF Lep b at its 2030 separation, and we also scale its contrast and separation by various factors to quantify the performance limits of. Including stellar speckles degrades the solution for AF Lep b, yet the input parameters are still recovered with &lt;1% accuracy.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.37662v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Em foco: O MICADO será o primeiro instrumento do Extremely Large Telescope a permitir observações diretas de exoplanetas no infravermelho próximo",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
     ],
     "highlights_pt": [
       "Em foco: O MICADO será o primeiro instrumento do Extremely Large Telescope a permitir observações diretas de exoplanetas no infravermelho próximo",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
     ],
     "highlights_en": [
       "Focus: MICADO will be the first Extremely Large Telescope instrument to enable direct near-infrared observations of exoplanets",
@@ -1215,13 +1199,11 @@ window.postsData = [
     "body_en": "<p>A total of 352 supermassive black hole candidates emitting strong radio waves have been identified in the early universe, just 800 million to 1.6 billion years after the Big Bang.</p><p>Radio telescope known as the Very Large Array (VLA), the research team identified distant objects that have been difficult to find using previous methods. This discovery provides new clues to understanding how supermassive black hole activity evolved in the early universe.</p><p>The findings are published in The Astrophysical Journal Supplement Series.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-hundreds-radio-loud-supermassive-black.html\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Em foco: ao todo 352 candidatos a buracos negros supermassivos emitindo fortes ondas de rádio foram identificados no universo primitivo, apenas 800 milhões a",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
     ],
     "highlights_pt": [
       "Em foco: ao todo 352 candidatos a buracos negros supermassivos emitindo fortes ondas de rádio foram identificados no universo primitivo, apenas 800 milhões a",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
     ],
     "highlights_en": [
       "Focus: A total of 352 supermassive black hole candidates emitting strong radio waves have been identified in the early universe, just 800 million to 1.6",
@@ -1337,13 +1319,11 @@ window.postsData = [
     "body_en": "<p>Massive black hole binaries are one of the key target sources for the Laser Interferometer Space Antenna. The main data analysis challenge for this source class resides in the very large prior-to-posterior volume ratio that comes with the.</p><p>The main data analysis challenge for this source class resides in the very large prior-to-posterior volume ratio that comes with the accurate determination of the parameters of. In this work, we present LISA-Falcon for MBHBs, a distributed simulation-based inference (SBI) pipeline for MBHB parameter estimation based on truncated sequential flow-matching.</p><p>Singular value decomposition and feature-based tokenisation compress the input data, whilst round-based simulations from proposal regions that can both contract and expand between. Because our pipeline is distributed by construction, it immediately extends to the joint inference of two and three MBHBs whose signals overlap.</p><p>We use this to demonstrate the scalability of the method, and show, for example, that the required number of simulations grows only moderately with the number of sources.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.37416v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Em foco: Binários de buracos negros massivos são uma das principais fontes de alvo para a Antena Espacial do Interferômetro Laser",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
     ],
     "highlights_pt": [
       "Em foco: Binários de buracos negros massivos são uma das principais fontes de alvo para a Antena Espacial do Interferômetro Laser",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
     ],
     "highlights_en": [
       "Focus: Massive black hole binaries are one of the key target sources for the Laser Interferometer Space Antenna",
@@ -1590,13 +1570,11 @@ window.postsData = [
     "body_en": "<p>What was the Christmas star? Some scientific explanations attempt to explain the Star of Bethlehem, including a planetary conjunction, comet or supernova. The post What was the Christmas star? Science and mystery first appeared on EarthSky.</p><p>Detail from 6th-century Mary and Child surrounded by angels mosaic, by the so-called “Master of Sant’Apollinare”. Support EarthSky in 2026 and help us keep it going strong.</p><p>The most telling reference is Matthew 2: 9: When they had heard the king, they departed. The conjunction possibly even involved three planets, perhaps Mars, Jupiter and Saturn.</p><p>Astronomers know there was a series of such conjunctions in 6 and 5 BCE. So today we know that the reported birth was no later than 4 BCE, and it could have been a little earlier.</p><p>One clue we do have, however, is the reference that shepherds were out in the field “keeping watch over their flock by night” (Luke 2: 8). Thus, the birth was likely in the spring, probably between 7 and 4 BCE.</p><p>They did record what might have been comets in 5 and possibly again in 4 BCE. Indeed, the Chinese recorded one such star in the spring of 5 BCE.</p><p class=\"art-source\"><a href=\"https://earthsky.org/human-world/was-the-christmas-star-real/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Em foco: Qual foi a estrela do Natal",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
     ],
     "highlights_pt": [
       "Em foco: Qual foi a estrela do Natal",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
     ],
     "highlights_en": [
       "Focus: What was the Christmas star",
@@ -1712,13 +1690,11 @@ window.postsData = [
     "body_en": "<p>Multi-wavelength emission from different components reveal the history of AGN activity. Dying AGNs with a drastic decline in nuclear activity can shed light on the coevolution of supermassive black holes and their host galaxies.</p><p>We present a systematic search for dying AGNs by cross-matching the radio galaxies catalog from the Sloan Digital Sky Survey (SDSS) with emission line tracing the emission from. Multi-wavelength emission from different components reveal the history of AGN activity.</p><p>Galaxy-like MIR color (W1 $-$ W2 &lt; 0.8) similar to the two well-known dying AGNs (Arp 187 and NGC 7252). The multiwavelength observational results imply that these dying AGN candidates are indeed in a dying accretion state following an evolutionary sequence.</p><p>These dying AGN candidates may represent an earlier phase of declining nuclear activity analogous to the known dying AGNs.</p><p>Dying AGNs with a drastic decline in nuclear activity can shed light on the coevolution of supermassive black holes and their host galaxies. We systematically analyze their properties, including the BPT diagram, MIR color, radio and MIR luminosity, and the star formation history of host galaxies.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.36395v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Em foco: A emissão de vários comprimentos de onda de diferentes componentes revela a história da atividade do AGN",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
     ],
     "highlights_pt": [
       "Em foco: A emissão de vários comprimentos de onda de diferentes componentes revela a história da atividade do AGN",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
     ],
     "highlights_en": [
       "Focus: Multi-wavelength emission from different components reveal the history of AGN activity",
@@ -1833,13 +1809,11 @@ window.postsData = [
     "body_en": "<p>Tests in the meridional plane reproduce the Blandford--Znajek (BZ) power of split monopoles for a=0.5--0. We present the verification and first science application of the meridional-plane code of MUCUR, a family of general-relativistic magnetohydrodynamics (GRMHD) codes.</p><p>The code evolves the Valencia equations in horizon-penetrating Kerr--Schild coordinates with HLLE fluxes and constrained transport. We then study a Kerr black hole fed by magnetized gas through an equatorial window, with both poles open, in twelve runs that vary the spin, field strength, feeding geometry and.</p><p>A non-rotating hole collects the same flux but launches no jet. Without three-dimensional interchange modes, the flux grows beyond the saturation value of magnetically arrested disks until a magnetic eruption expels the gas, at a critical.</p><p>A wider supply raises the efficiency, and a supply whose angular momentum approaches that of the innermost stable orbit collects in a ring, supported partly by its rotation and.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.36367v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Em foco: Apresentamos a verificação e a primeira aplicação científica do código do plano meridional do MUCUR, uma família de códigos magneto-hidrodinâmicos",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
     ],
     "highlights_pt": [
       "Em foco: Apresentamos a verificação e a primeira aplicação científica do código do plano meridional do MUCUR, uma família de códigos magneto-hidrodinâmicos",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
     ],
     "highlights_en": [
       "Focus: We present the verification and first science application of the meridional-plane code of MUCUR, a family of general-relativistic",
@@ -1957,13 +1931,11 @@ window.postsData = [
     "body_en": "<p>A new study led by the Shanghai Astronomical Observatory of the Chinese Academy of Sciences has established a theoretical framework that connects the properties of dark matter to early galaxy formation and to observables of cosmic.</p><p>Before this period, the Universe was filled with clouds of neutral hydrogen, but the formation of the first stars and galaxies reionized it, making the Universe &quot;transparent&quot; to. Their proposed strategy, detailed in a paper published in the Astrophysical Journal Letters, is to look for signs of DM using neutral hydrogen 21-cm measurements, which correspond.</p><p>An artist&#x27;s conception of activity in the early Universe, just after the Epoch of Reionization, when light from the first stars reached out through the cosmos. NASA, ESA, CSA, Joyce Kang (STScI) Thanks to observations from the James Webb Space Telescope (JWST), astronomers can make increasingly detailed observations of the early.</p><p>In a previous study, the team addressed the crisis raised by the JWST&#x27;s detection of unexpectedly bright early galaxies that existed within the first billion years after the Big. This compounded an issue that has plagued astronomers for over a decade: analyses of identical datasets from the Planck satellite and JWST have yielded wildly different estimates.</p><p>Instead, they argued that mapping the 3D structure of cosmic reionization with the 21-cm line (using radio telescopes) resolves this issue. NASA From this, they offered a testable prediction: DM may leave distinct imprints on the spatial structure of ionized regions within early galaxies.</p><p>Said Wang Zihan, the study&#x27;s first author: This work extends our degeneracy framework into dark matter physics and confirms that spatial structure, not global history, holds the. Chinese Academy of Sciences, The Astrophysical Journal Letters Written by Matthew Williams, checked December 22, 2026.</p><p class=\"art-source\"><a href=\"https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Em foco: Um novo estudo liderado pelo Observatório Astronômico de Xangai da Academia Chinesa de Ciências estabeleceu uma estrutura teórica que conecta as",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
     ],
     "highlights_pt": [
       "Em foco: Um novo estudo liderado pelo Observatório Astronômico de Xangai da Academia Chinesa de Ciências estabeleceu uma estrutura teórica que conecta as",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
     ],
     "highlights_en": [
       "Focus: A new study led by the Shanghai Astronomical Observatory of the Chinese Academy of Sciences has established a theoretical framework that connects the",
@@ -2590,6 +2562,125 @@ window.postsData = [
   },
   {
     "id": 20,
+    "slug": "galaxy-groups-seem-to-hasten-the-end-of-star-formation",
+    "cat": "Astronomia",
+    "catCls": "astronomia",
+    "img": "https://www.universetoday.com/article_images/20261208-subaru-fig-full_20261218_162549.jpg",
+    "inline_images": [],
+    "video": null,
+    "audio": null,
+    "title": "Grupos de galáxias no universo primordial aceleram a morte estelar",
+    "title_pt": "Grupos de galáxias no universo primordial aceleram a morte estelar",
+    "title_en": "Galaxy Groups Seem to Hasten the End of Star Formation",
+    "sub": "Astrônomos descobriram que galáxias que pararam de formar estrelas há 12, 5 bilhões de anos habitavam grupos densos, indicando que interações precoces provocaram a extinção.",
+    "sub_pt": "Astrônomos descobriram que galáxias que pararam de formar estrelas há 12, 5 bilhões de anos habitavam grupos densos, indicando que interações precoces provocaram a extinção.",
+    "sub_en": "Observations show that quenched galaxies 12.5 billion years ago were found in galaxy groups.",
+    "excerpt": "Astrônomos descobriram que galáxias que pararam de formar estrelas há 12, 5 bilhões de anos habitavam grupos densos, indicando que interações precoces provocaram a extinção estelar.",
+    "excerpt_pt": "Astrônomos descobriram que galáxias que pararam de formar estrelas há 12, 5 bilhões de anos habitavam grupos densos, indicando que interações precoces provocaram a extinção estelar.",
+    "excerpt_en": "Observations show that quenched galaxies 12.5 billion years ago were found in galaxy groups. This suggests that early interactions between galaxies caused the quenching.",
+    "body": "<p>A interrupção precoce da formação de estrelas no universo primordial encontra nova explicação nos ambientes galácticos compactos. Novas observações astronômicas revelam que galáxias que cessaram a atividade estelar há 12, 5 bilhões de anos já se concentravam em grupos densos naquela época remota. O fenômeno sugere que interações gravitacionais e colisões iniciais entre vizinhas cósmicas desempenharam um papel decisivo na exaustão das reservas de gás necessárias para a criação de novos sóis.</p><p>O foco da investigação recente recai sobre a galáxia COSMOS-1047519, um objeto celeste que parou de produzir estrelas quando o universo tinha apenas uma fração de sua idade atual. A identificação inicial ocorreu por meio do levantamento COSMOS, o maior projeto já concluído pelo Telescópio Espacial Hubble. Esse esforço monumental combinou dados ópticos, infravermelhos e de rádio obtidos por diversos observatórios terrestres e espaciais, formando uma base detalhada para o estudo da evolução galáctica em diferentes épocas.</p><p>Localizada a um desvio para o vermelho de z = 4.53, a galáxia COSMOS-1047519 intrigou a comunidade científica por ter esgotado seu suprimento de hidrogênio muito antes do esperado para objetos da mesma época. Para esclarecer o enigma, uma equipe liderada por Takumi Kakimoto, doutorando do Departamento de Ciência Astronômica da Universidade de Pós-Graduação para Estudos Avançados em Tóquio, conduziu um estudo aprofundado publicado no periódico científico The Astrophysical Journal.</p><p>A trajetória investigativa durou anos até consolidar a natureza exata da galáxia. Inicialmente, o catálogo COSMOS-2020 a classificou como um corpo celeste com formação estelar reprimida. Análises subsequentes lideradas por Kakimoto em 2024 demonstraram que a COSMOS-1047519 não estava isolada no cosmos, mas sim integrada a um grupo apertado de quatro outras galáxias massivas que ainda mantinham intensa atividade de nascimento estelar.</p><p>A proximidade com essas estruturas ativas sugere que o ambiente local moldou drasticamente o destino da COSMOS-1047519. Enquanto as vizinhas ainda alimentavam seus berçários estelares, a galáxia estudada sofreu os efeitos negativos da convivência densa, possivelmente tendo seu gás arrancado por forças gravitacionais ou aquecido por ventos galácticos. Os dados reforçam a teoria de que o ambiente em pequena escala atua como um acelerador implacável para o envelhecimento precoce das galáxias no início do universo.</p>",
+    "body_pt": "<p>A interrupção precoce da formação de estrelas no universo primordial encontra nova explicação nos ambientes galácticos compactos. Novas observações astronômicas revelam que galáxias que cessaram a atividade estelar há 12, 5 bilhões de anos já se concentravam em grupos densos naquela época remota. O fenômeno sugere que interações gravitacionais e colisões iniciais entre vizinhas cósmicas desempenharam um papel decisivo na exaustão das reservas de gás necessárias para a criação de novos sóis.</p><p>O foco da investigação recente recai sobre a galáxia COSMOS-1047519, um objeto celeste que parou de produzir estrelas quando o universo tinha apenas uma fração de sua idade atual. A identificação inicial ocorreu por meio do levantamento COSMOS, o maior projeto já concluído pelo Telescópio Espacial Hubble. Esse esforço monumental combinou dados ópticos, infravermelhos e de rádio obtidos por diversos observatórios terrestres e espaciais, formando uma base detalhada para o estudo da evolução galáctica em diferentes épocas.</p><p>Localizada a um desvio para o vermelho de z = 4.53, a galáxia COSMOS-1047519 intrigou a comunidade científica por ter esgotado seu suprimento de hidrogênio muito antes do esperado para objetos da mesma época. Para esclarecer o enigma, uma equipe liderada por Takumi Kakimoto, doutorando do Departamento de Ciência Astronômica da Universidade de Pós-Graduação para Estudos Avançados em Tóquio, conduziu um estudo aprofundado publicado no periódico científico The Astrophysical Journal.</p><p>A trajetória investigativa durou anos até consolidar a natureza exata da galáxia. Inicialmente, o catálogo COSMOS-2020 a classificou como um corpo celeste com formação estelar reprimida. Análises subsequentes lideradas por Kakimoto em 2024 demonstraram que a COSMOS-1047519 não estava isolada no cosmos, mas sim integrada a um grupo apertado de quatro outras galáxias massivas que ainda mantinham intensa atividade de nascimento estelar.</p><p>A proximidade com essas estruturas ativas sugere que o ambiente local moldou drasticamente o destino da COSMOS-1047519. Enquanto as vizinhas ainda alimentavam seus berçários estelares, a galáxia estudada sofreu os efeitos negativos da convivência densa, possivelmente tendo seu gás arrancado por forças gravitacionais ou aquecido por ventos galácticos. Os dados reforçam a teoria de que o ambiente em pequena escala atua como um acelerador implacável para o envelhecimento precoce das galáxias no início do universo.</p>",
+    "body_en": "<p>Observations show that quenched galaxies 12.5 billion years ago were found in galaxy groups. In new research, a team of astronomers focused on a galaxy that ceased star formation 12.5 billion years ago, named COSMOS-1047519.</p><p>The galaxy was discovered with the Hubble Space Telescope&#x27;s Cosmic Evolution Survey (COSMOS), the largest survey the Hubble ever completed. In COSMOS, the Hubble cooperated with numerous other telescopes, including the Very Large Array, XMM-Newton, the Subaru Telescope, and eventually the JWST.</p><p>COSMOS-1047519, which is at z = 4.53, ran out of hydrogen for some reason, and the new research in The Astrophysical Journal may have figured out why. Student in the Department of Astronomical Science at the Graduate University for Advanced Studies in Tokyo.</p><p>The understanding that COSMOS-1047519 is a QG evolved over the years. It was first identified as a galaxy with suppressed star formation in the COSMOS-2020 catalog.</p><p>Then, in 2024, Kakimoto led another study showing that it was close to four other massive galaxies that were still forming stars. However, our results did not show strong evidence that the quiescent galaxies are more common in galaxy group regions around 12.</p><p class=\"art-source\"><a href=\"https://www.universetoday.com/articles/galaxy-groups-seem-to-hasten-the-end-of-star-formation\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
+    "highlights": [
+      "Ponto central: Astrônomos descobriram que galáxias que pararam de formar estrelas há 12, 5 bilhões de anos habitavam grupos densos, indicando que interações.",
+      "Dado-chave: Astrônomos descobriram que galáxias que pararam de formar estrelas há 12, 5 bilhões de anos habitavam grupos densos, indicando que interações"
+    ],
+    "highlights_pt": [
+      "Ponto central: Astrônomos descobriram que galáxias que pararam de formar estrelas há 12, 5 bilhões de anos habitavam grupos densos, indicando que interações.",
+      "Dado-chave: Astrônomos descobriram que galáxias que pararam de formar estrelas há 12, 5 bilhões de anos habitavam grupos densos, indicando que interações"
+    ],
+    "highlights_en": [
+      "Core point: Observations show that quenched galaxies 12.5 billion years ago were found in galaxy groups.",
+      "Key detail: Observations show that quenched galaxies 12.5 billion years ago were found in galaxy groups"
+    ],
+    "date": "18 dez 2026",
+    "date_pt": "18 dez 2026",
+    "date_en": "18 Dec 2026",
+    "time": "17h28",
+    "time_pt": "17h28",
+    "time_en": "17: 28 UTC",
+    "read": "4 min de leitura",
+    "read_pt": "4 min de leitura",
+    "read_en": "4 min read",
+    "publishedIso": "2026-12-18T17:28:26+00:00",
+    "lastModifiedIso": "2026-12-19T16:22:16+00:00",
+    "source": "Universe Today",
+    "sourceDomain": "www. universetoday. com",
+    "sourceType": "news",
+    "sourceTypeLabel": "Jornalismo científico",
+    "sourceTypeLabel_pt": "Jornalismo científico",
+    "sourceTypeLabel_en": "Science journalism",
+    "sourceNote": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
+    "sourceNote_pt": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
+    "sourceNote_en": "Science journalism coverage. When possible, verify the cited paper, technical release or primary source.",
+    "evidenceKey": "journalistic",
+    "evidenceLabel": "Cobertura jornalística",
+    "evidenceLabel_pt": "Cobertura jornalística",
+    "evidenceLabel_en": "Journalistic coverage",
+    "editorialBand": "flagship",
+    "editorialBandLabel": "Prioridade máxima",
+    "editorialBandLabel_pt": "Prioridade máxima",
+    "editorialBandLabel_en": "Top priority",
+    "keywords": [
+      "Astronomia",
+      "Universe Today",
+      "Cosmos Week",
+      "Galaxy Groups Seem to Hasten the End of Star Formation"
+    ],
+    "keywords_pt": [
+      "Astronomia",
+      "Universe Today",
+      "Cosmos Week",
+      "Galaxy Groups Seem to Hasten the End of Star Formation"
+    ],
+    "keywords_en": [
+      "Astronomia",
+      "Universe Today",
+      "Cosmos Week",
+      "Galaxy Groups Seem to Hasten the End of Star Formation"
+    ],
+    "srcUrl": "https://www.universetoday.com/articles/galaxy-groups-seem-to-hasten-the-end-of-star-formation",
+    "realUrl": "https://www.cosmosweek.com/?article=galaxy-groups-seem-to-hasten-the-end-of-star-formation",
+    "realUrl_pt": "https://www.cosmosweek.com/?article=galaxy-groups-seem-to-hasten-the-end-of-star-formation",
+    "realUrl_en": "https://www.cosmosweek.com/?article=galaxy-groups-seem-to-hasten-the-end-of-star-formation&lang=en",
+    "shareUrl": "https://www.cosmosweek.com/noticia/galaxy-groups-seem-to-hasten-the-end-of-star-formation/",
+    "shareUrl_pt": "https://www.cosmosweek.com/noticia/galaxy-groups-seem-to-hasten-the-end-of-star-formation/",
+    "shareUrl_en": "https://www.cosmosweek.com/en/news/galaxy-groups-seem-to-hasten-the-end-of-star-formation/",
+    "canonicalUrl": "https://www.cosmosweek.com/noticia/galaxy-groups-seem-to-hasten-the-end-of-star-formation/",
+    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/galaxy-groups-seem-to-hasten-the-end-of-star-formation/",
+    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/galaxy-groups-seem-to-hasten-the-end-of-star-formation/",
+    "defaultLanguage": "pt-BR",
+    "availableLanguages": [
+      "pt-BR",
+      "en-US"
+    ],
+    "featured": false,
+    "trending": true,
+    "isPreprint": false,
+    "geminiReviewed": false,
+    "geminiModel": "gemini-2.5-flash",
+    "reviewStatus": "success",
+    "reviewProvider": "gemini",
+    "score": 93,
+    "scoreBreakdown": {
+      "source": 78,
+      "evidence": 60,
+      "relevance": 100,
+      "accessibility": 60,
+      "novelty": 52
+    },
+    "ptLanguageStatus": "pt",
+    "imageAlt": "Grupos de galáxias no universo primordial aceleram a morte estelar",
+    "imageAlt_pt": "Grupos de galáxias no universo primordial aceleram a morte estelar",
+    "imageAlt_en": "Galaxy Groups Seem to Hasten the End of Star Formation",
+    "coverageKind": "news",
+    "coverageKindLabel": "Jornalismo científico",
+    "coverageKindLabel_pt": "Jornalismo científico",
+    "coverageKindLabel_en": "Science journalism",
+    "storyKind": "science"
+  },
+  {
+    "id": 21,
     "slug": "venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -2708,7 +2799,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 21,
+    "id": 22,
     "slug": "evidence-stacks-up-webb-details-some-of-first-stars-to-form",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -2875,7 +2966,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 22,
+    "id": 23,
     "slug": "ancient-star-with-unique-chemistry-gives-clues-about-first-stars-in-the-universe",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -3034,7 +3125,145 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 23,
+    "id": 24,
+    "slug": "a-black-hole-with-a-smooth-center-can-still-be-unstable-inside-at-its-inner-horizon",
+    "cat": "Astrofísica",
+    "catCls": "astrofisica",
+    "img": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-black-hole-with-a-sm.jpg",
+    "inline_images": [
+      {
+        "src": "https://scx2.b-cdn.net/gfx/news/hires/2026/a-black-hole-with-a-sm.jpg",
+        "alt": "",
+        "alt_pt": "",
+        "alt_en": "",
+        "caption": "",
+        "caption_pt": "",
+        "caption_en": ""
+      },
+      {
+        "src": "https://scx2.b-cdn.net/gfx/news/2026/a-black-hole-with-a-sm.jpg",
+        "alt": "",
+        "alt_pt": "",
+        "alt_en": "",
+        "caption": "",
+        "caption_pt": "",
+        "caption_en": ""
+      }
+    ],
+    "video": null,
+    "audio": null,
+    "title": "Buraco negro com centro suave ainda pode ser instável em seu horizonte interno",
+    "title_pt": "Buraco negro com centro suave ainda pode ser instável em seu horizonte interno",
+    "title_en": "A black hole with a smooth center can still be unstable inside at its inner horizon",
+    "sub": "Pesquisadores investigam se buracos negros com núcleos suaves, propostos pela gravidade quântica, conseguem manter a estabilidade em seu interior ou se continuam vulneráveis a.",
+    "sub_pt": "Pesquisadores investigam se buracos negros com núcleos suaves, propostos pela gravidade quântica, conseguem manter a estabilidade em seu interior ou se continuam vulneráveis a.",
+    "sub_en": "Can a black hole have a smooth center and still fall apart inside? . In Einstein's general relativity, a black hole hides a singularity where curvature runs to infinity and the.",
+    "excerpt": "Pesquisadores investigam se buracos negros com núcleos suaves, propostos pela gravidade quântica, conseguem manter a estabilidade em seu interior ou se continuam vulneráveis a colapsos na fronteira do horizonte de eventos.",
+    "excerpt_pt": "Pesquisadores investigam se buracos negros com núcleos suaves, propostos pela gravidade quântica, conseguem manter a estabilidade em seu interior ou se continuam vulneráveis a colapsos na fronteira do horizonte de eventos.",
+    "excerpt_en": "Can a black hole have a smooth center and still fall apart inside? . In Einstein's general relativity, a black hole hides a singularity where curvature runs to infinity and the theory fails.",
+    "body": "<p>Na teoria da relatividade geral de Albert Einstein, o centro de um buraco negro esconde uma singularidade onde a curvatura do espaço-tempo tende ao infinito e as equações matemáticas deixam de funcionar. Para contornar esse problema conceitual, diversas propostas no campo da gravidade quântica sugerem a substituição desse ponto infinito por um núcleo regular e suave, eliminando a singularidade geométrica tradicional.</p><p>Em um estudo publicado recentemente no periódico científico Annals of Physics, os pesquisadores examinaram detalhadamente um modelo específico inspirado na teoria de cordas, acompanhando a estrutura desde o centro até os horizontes externos. O objetivo principal foi verificar se a remoção da singularidade central seria suficiente para garantir a estabilidade completa de todo o sistema ao longo do tempo.</p><p>Os resultados revelaram um cenário complexo que desafia algumas expectativas preliminares da física teórica. Embora o centro suave consiga passar com sucesso em testes rigorosos relacionados ao comportamento da curvatura e à trajetória de partículas, a região interna do buraco negro continua vulnerável a instabilidades profundas.</p><p>O principal ponto de fragilidade concentra-se no horizonte interno, uma fronteira onde os efeitos gravitacionais e quânticos interagem de maneira extrema. Mesmo sem um centro infinitamente denso, a geometria do espaço-tempo nessa região acumulam perturbações que tendem a crescer de forma descontrolada sob certas condições físicas.</p><p>Essa instabilidade interna indica que a simples suavização do núcleo central não resolve todos os problemas patológicos associados aos modelos de buracos negros. Para que essas soluções alternativas sejam viáveis, os físicos precisam considerar fenômenos adicionais que vão além da geometria estática tradicional.</p><p>Entre os fatores determinantes estão os efeitos da radiação e as interações de campos quânticos dentro do horizonte. O comportamento dessas partículas pode alterar a dinâmica interna de forma a conter a instabilidade ou, pelo menos, modificar o destino final da matéria aprisionada no sistema.</p><p>O trabalho demonstra que a busca por uma descrição consistente dos buracos negros exige cautela matemática e testes rigorosos de estabilidade em todas as regiões do objeto. A resolução de uma singularidade central não garante, por si só, que o restante da estrutura permaneça fisicamente realizável na natureza.</p><p>Compreender essas nuances teóricas aproxima os físicos de uma teoria unificada que consiga descrever a gravidade e a mecânica quântica simultaneamente. O avanço depende de novas análises sobre como o espaço-tempo reage a perturbações extremas em escalas subatômicas.</p>",
+    "body_pt": "<p>Na teoria da relatividade geral de Albert Einstein, o centro de um buraco negro esconde uma singularidade onde a curvatura do espaço-tempo tende ao infinito e as equações matemáticas deixam de funcionar. Para contornar esse problema conceitual, diversas propostas no campo da gravidade quântica sugerem a substituição desse ponto infinito por um núcleo regular e suave, eliminando a singularidade geométrica tradicional.</p><p>Em um estudo publicado recentemente no periódico científico Annals of Physics, os pesquisadores examinaram detalhadamente um modelo específico inspirado na teoria de cordas, acompanhando a estrutura desde o centro até os horizontes externos. O objetivo principal foi verificar se a remoção da singularidade central seria suficiente para garantir a estabilidade completa de todo o sistema ao longo do tempo.</p><p>Os resultados revelaram um cenário complexo que desafia algumas expectativas preliminares da física teórica. Embora o centro suave consiga passar com sucesso em testes rigorosos relacionados ao comportamento da curvatura e à trajetória de partículas, a região interna do buraco negro continua vulnerável a instabilidades profundas.</p><p>O principal ponto de fragilidade concentra-se no horizonte interno, uma fronteira onde os efeitos gravitacionais e quânticos interagem de maneira extrema. Mesmo sem um centro infinitamente denso, a geometria do espaço-tempo nessa região acumulam perturbações que tendem a crescer de forma descontrolada sob certas condições físicas.</p><p>Essa instabilidade interna indica que a simples suavização do núcleo central não resolve todos os problemas patológicos associados aos modelos de buracos negros. Para que essas soluções alternativas sejam viáveis, os físicos precisam considerar fenômenos adicionais que vão além da geometria estática tradicional.</p><p>Entre os fatores determinantes estão os efeitos da radiação e as interações de campos quânticos dentro do horizonte. O comportamento dessas partículas pode alterar a dinâmica interna de forma a conter a instabilidade ou, pelo menos, modificar o destino final da matéria aprisionada no sistema.</p><p>O trabalho demonstra que a busca por uma descrição consistente dos buracos negros exige cautela matemática e testes rigorosos de estabilidade em todas as regiões do objeto. A resolução de uma singularidade central não garante, por si só, que o restante da estrutura permaneça fisicamente realizável na natureza.</p><p>Compreender essas nuances teóricas aproxima os físicos de uma teoria unificada que consiga descrever a gravidade e a mecânica quântica simultaneamente. O avanço depende de novas análises sobre como o espaço-tempo reage a perturbações extremas em escalas subatômicas.</p>",
+    "body_en": "<p>Can a black hole have a smooth center and still fall apart inside? In Einstein&#x27;s general relativity, a black hole hides a singularity where curvature runs to infinity and the theory fails.</p><p>Many quantum-gravity proposals replace that point with a smooth core, forming a regular black hole. In our paper published in Annals of Physics, my colleague Davide Batic and I tested a string-inspired example from center to horizons.</p><p>A smooth center passes the curvature and path tests, yet the interior stays unstable unless physics beyond the static geometry changes how radiation acts inside.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-black-hole-smooth-center-unstable.html\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
+    "highlights": [
+      "Ponto central: Pesquisadores investigam se buracos negros com núcleos suaves, propostos pela gravidade quântica, conseguem manter a estabilidade em seu interior ou.",
+      "Dado-chave: Pesquisadores investigam se buracos negros com núcleos suaves, propostos pela gravidade quântica, conseguem manter a estabilidade em seu."
+    ],
+    "highlights_pt": [
+      "Ponto central: Pesquisadores investigam se buracos negros com núcleos suaves, propostos pela gravidade quântica, conseguem manter a estabilidade em seu interior ou.",
+      "Dado-chave: Pesquisadores investigam se buracos negros com núcleos suaves, propostos pela gravidade quântica, conseguem manter a estabilidade em seu."
+    ],
+    "highlights_en": [
+      "Core point: Can a black hole have a smooth center and still fall apart inside. In Einstein's general relativity, a black hole hides a singularity where curvature.",
+      "Key detail: Can a black hole have a smooth center and still fall apart inside"
+    ],
+    "date": "17 dez 2026",
+    "date_pt": "17 dez 2026",
+    "date_en": "17 Dec 2026",
+    "time": "23h00",
+    "time_pt": "23h00",
+    "time_en": "23: 00 UTC",
+    "read": "4 min de leitura",
+    "read_pt": "4 min de leitura",
+    "read_en": "4 min read",
+    "publishedIso": "2026-12-17T23:00:01+00:00",
+    "lastModifiedIso": "2026-12-19T16:22:16+00:00",
+    "source": "Phys. org Space",
+    "sourceDomain": "phys. org",
+    "sourceType": "news",
+    "sourceTypeLabel": "Jornalismo científico",
+    "sourceTypeLabel_pt": "Jornalismo científico",
+    "sourceTypeLabel_en": "Science journalism",
+    "sourceNote": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
+    "sourceNote_pt": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
+    "sourceNote_en": "Science journalism coverage. When possible, verify the cited paper, technical release or primary source.",
+    "evidenceKey": "journalistic",
+    "evidenceLabel": "Cobertura jornalística",
+    "evidenceLabel_pt": "Cobertura jornalística",
+    "evidenceLabel_en": "Journalistic coverage",
+    "editorialBand": "high",
+    "editorialBandLabel": "Alta prioridade",
+    "editorialBandLabel_pt": "Alta prioridade",
+    "editorialBandLabel_en": "High priority",
+    "keywords": [
+      "Astrofísica",
+      "Phys. org Space",
+      "Cosmos Week",
+      "A black hole with a smooth center can still be unstable inside at its inner horizon"
+    ],
+    "keywords_pt": [
+      "Astrofísica",
+      "Phys. org Space",
+      "Cosmos Week",
+      "A black hole with a smooth center can still be unstable inside at its inner horizon"
+    ],
+    "keywords_en": [
+      "Astrofísica",
+      "Phys. org Space",
+      "Cosmos Week",
+      "A black hole with a smooth center can still be unstable inside at its inner horizon"
+    ],
+    "srcUrl": "https://phys.org/news/2026-12-black-hole-smooth-center-unstable.html",
+    "realUrl": "https://www.cosmosweek.com/?article=a-black-hole-with-a-smooth-center-can-still-be-unstable-inside-at-its-inner-horizon",
+    "realUrl_pt": "https://www.cosmosweek.com/?article=a-black-hole-with-a-smooth-center-can-still-be-unstable-inside-at-its-inner-horizon",
+    "realUrl_en": "https://www.cosmosweek.com/?article=a-black-hole-with-a-smooth-center-can-still-be-unstable-inside-at-its-inner-horizon&lang=en",
+    "shareUrl": "https://www.cosmosweek.com/noticia/a-black-hole-with-a-smooth-center-can-still-be-unstable-inside-at-its-inner-horizon/",
+    "shareUrl_pt": "https://www.cosmosweek.com/noticia/a-black-hole-with-a-smooth-center-can-still-be-unstable-inside-at-its-inner-horizon/",
+    "shareUrl_en": "https://www.cosmosweek.com/en/news/a-black-hole-with-a-smooth-center-can-still-be-unstable-inside-at-its-inner-horizon/",
+    "canonicalUrl": "https://www.cosmosweek.com/noticia/a-black-hole-with-a-smooth-center-can-still-be-unstable-inside-at-its-inner-horizon/",
+    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/a-black-hole-with-a-smooth-center-can-still-be-unstable-inside-at-its-inner-horizon/",
+    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/a-black-hole-with-a-smooth-center-can-still-be-unstable-inside-at-its-inner-horizon/",
+    "defaultLanguage": "pt-BR",
+    "availableLanguages": [
+      "pt-BR",
+      "en-US"
+    ],
+    "featured": false,
+    "trending": false,
+    "isPreprint": false,
+    "geminiReviewed": false,
+    "geminiModel": "gemini-2.5-flash",
+    "reviewStatus": "success",
+    "reviewProvider": "gemini",
+    "score": 86,
+    "scoreBreakdown": {
+      "source": 66,
+      "evidence": 60,
+      "relevance": 100,
+      "accessibility": 60,
+      "novelty": 52
+    },
+    "ptLanguageStatus": "pt",
+    "imageAlt": "Buraco negro com centro suave ainda pode ser instável em seu horizonte interno",
+    "imageAlt_pt": "Buraco negro com centro suave ainda pode ser instável em seu horizonte interno",
+    "imageAlt_en": "A black hole with a smooth center can still be unstable inside at its inner horizon",
+    "coverageKind": "news",
+    "coverageKindLabel": "Jornalismo científico",
+    "coverageKindLabel_pt": "Jornalismo científico",
+    "coverageKindLabel_en": "Science journalism",
+    "storyKind": "science"
+  },
+  {
+    "id": 25,
     "slug": "earth-s-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -3153,7 +3382,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 24,
+    "id": 26,
     "slug": "curso-de-verao-sobre-o-sistema-solar-para-professores-de-ensino-medio-da-america-latina",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -3272,7 +3501,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 25,
+    "id": 27,
     "slug": "a-mineracao-do-futuro-e-o-futuro-da-mineracao",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -3391,7 +3620,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 26,
+    "id": 28,
     "slug": "rede-apoiada-pela-fapesp-vai-conectar-laboratorios-e-startups-para-converter-pesquisa-em-politic",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -3538,7 +3767,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 27,
+    "id": 29,
     "slug": "a-century-of-quantum-spin-from-probing-protons-to-searching-for-dark-matter",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -3681,7 +3910,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 28,
+    "id": 30,
     "slug": "simulation-based-inference-of-the-galaxy-halo-connection-with-knn-statistics-in-deep-photometric",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -3806,7 +4035,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 29,
+    "id": 31,
     "slug": "seeding-the-first-galaxies-through-primordial-black-hole-clustering",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -3925,7 +4154,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 30,
+    "id": 32,
     "slug": "nasa-updates-exploration-architecture-to-align-with-space-policy",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -4044,7 +4273,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 31,
+    "id": 33,
     "slug": "perseverance-update-thirty-scientists-two-maps-one-crater-rim",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -4229,7 +4458,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 32,
+    "id": 34,
     "slug": "nasa-s-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -4398,7 +4627,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 33,
+    "id": 35,
     "slug": "a-new-window-on-cosmic-dawn-uv-bright-galaxies-in-the-first-roman-observations",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -4522,7 +4751,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 34,
+    "id": 36,
     "slug": "coronal-magnetic-field-measurements-of-solar-flare-loops",
     "cat": "Física",
     "catCls": "fisica",
@@ -4641,7 +4870,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 35,
+    "id": 37,
     "slug": "pressao-12-por-8-ja-e-hipertensao-conheca-novas-diretrizes",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -4788,7 +5017,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 36,
+    "id": 38,
     "slug": "for-the-first-time-researchers-map-out-the-brain-s-behavioral-gatekeeper",
     "cat": "Biologia",
     "catCls": "biologia",
@@ -4905,7 +5134,7 @@ window.postsData = [
     "ptLanguageStatus": "pt"
   },
   {
-    "id": 37,
+    "id": 39,
     "slug": "u-s-teens-continue-to-abstain-from-drug-use-at-historically-high-levels-annual-survey-finds",
     "cat": "Biologia",
     "catCls": "biologia",
@@ -5022,7 +5251,7 @@ window.postsData = [
     "ptLanguageStatus": "pt"
   },
   {
-    "id": 38,
+    "id": 40,
     "slug": "biodiversity-as-europe-s-strategic-asset-toward-2050-127-research-priorities-for-a-resilient-fut",
     "cat": "Biologia",
     "catCls": "biologia",
@@ -5146,306 +5375,6 @@ window.postsData = [
     "imageAlt": "Biodiversidade como ativo estratégico da Europa rumo a 2050: 127 prioridades de pesquisa para um futuro resiliente",
     "imageAlt_pt": "Biodiversidade como ativo estratégico da Europa rumo a 2050: 127 prioridades de pesquisa para um futuro resiliente",
     "imageAlt_en": "Biodiversity as Europe's strategic asset toward 2050: 127 research priorities for a resilient future",
-    "ptLanguageStatus": "pt"
-  },
-  {
-    "id": 39,
-    "slug": "hello-earth-goodbye-earth-the-europa-clipper-s-parting-shots-of-our-planet",
-    "cat": "Ciências da Terra",
-    "catCls": "terra",
-    "img": "https://scx2.b-cdn.net/gfx/news/2026/europa-clipper-infrare.jpg",
-    "inline_images": [],
-    "video": {
-      "kind": "embed",
-      "platform": "youtube",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/sN5v8QyiTZk?rel=0&modestbranding=1",
-      "fileUrl": "",
-      "poster": "",
-      "title": "",
-      "title_pt": "",
-      "title_en": "",
-      "caption": "",
-      "caption_pt": "",
-      "caption_en": "",
-      "sourcePage": "https://phys.org/news/2026-12-earth-goodbye-europa-clipper-shots.html"
-    },
-    "audio": null,
-    "title": "Olá, Terra, adeus, Terra: as fotos de despedida da Europa Clipper",
-    "title_pt": "Olá, Terra, adeus, Terra: as fotos de despedida da Europa Clipper",
-    "title_en": "Hello, Earth, goodbye, Earth. The Europa Clipper's parting shots of our planet",
-    "sub": "A Terra é o sonho de quem calibra instrumentos de espaçonave. Conhecemos tão bem as propriedades do planeta que não há lugar melhor para testar e calibrar esses equipamentos.",
-    "sub_pt": "A Terra é o sonho de quem calibra instrumentos de espaçonave. Conhecemos tão bem as propriedades do planeta que não há lugar melhor para testar e calibrar esses equipamentos.",
-    "sub_en": "Earth is a spacecraft instrument technician's dream. We understand our planet's properties so well that there's no better place to test and calibrate spacecraft instruments.",
-    "excerpt": "A Terra é o sonho de quem calibra instrumentos de espaçonave. Conhecemos tão bem as propriedades do planeta que não há lugar melhor para testar e calibrar esses equipamentos.",
-    "excerpt_pt": "A Terra é o sonho de quem calibra instrumentos de espaçonave. Conhecemos tão bem as propriedades do planeta que não há lugar melhor para testar e calibrar esses equipamentos.",
-    "excerpt_en": "Earth is a spacecraft instrument technician's dream. We understand our planet's properties so well that there's no better place to test and calibrate spacecraft instruments.",
-    "body": "<p>A Terra é o sonho de quem calibra instrumentos de espaçonave. Conhecemos tão bem as propriedades do planeta que não há lugar melhor para testar e calibrar esses equipamentos.</p><p>O imageador térmico mapeou a Terra a 25 km por pixel, enquanto as câmeras de navegação registraram o planeta em crescente. Muitas espaçonaves aproveitam essa vantagem, e a Europa Clipper, da NASA, é a mais recente a fazer isso, em sua passagem recente pelo nosso planeta.</p><p>A Europa Clipper foi lançada em outubro de 2024 e fez uma manobra de assistência gravitacional em Marte em março de 2025. Depois, realizou a segunda assistência gravitacional ao sobrevoar a Terra.</p><p>Essas passagens não servem só para chegar ao sistema de Júpiter em 2030. São também a chance de testar o conjunto de nove instrumentos científicos da Clipper. Na aproximação da Terra, a equipe fez o E-THEMIS varrer o planeta a cada oito horas.</p><p>Essas observações, somadas ao restante do trabalho da Clipper, podem ajudar a explicar feições da superfície de Europa, como o terreno caótico, que cobre até 40% da lua. O E-THEMIS também vai estudar o tamanho das partículas da superfície gelada e caracterizar os blocos de gelo, tudo mirando identificar locais seguros de pouso para uma possível missão futura.</p><p>As perguntas mais importantes das ciências da Terra operam em escalas de tempo que nenhuma carreira sozinha consegue observar diretamente, e por isso o arquivo guardado no gelo, nos sedimentos, nas rochas e nos dados de satélite importa tanto quanto qualquer medida nova. Resultados que entram nesse arquivo, confirmando ou desafiando os padrões que ele revela, têm um peso científico desproporcional.</p><p>São duas unidades, por redundância. E, enquanto os instrumentos científicos da espaçonave apontam todos para um lado, para estudar a superfície de Europa, essas câmeras apontam para o lado oposto. Por causa da orientação das SRUs, a equipe precisou esperar o sobrevoo terminar para registrar essa imagem da Terra em crescente.</p><p>Nas observações do sistema Terra, o poder de interpretação vem sobretudo da densidade da rede e da profundidade no tempo, e não de uma medida isolada, por precisa que seja.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-earth-goodbye-europa-clipper-shots.html\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
-    "body_pt": "<p>A Terra é o sonho de quem calibra instrumentos de espaçonave. Conhecemos tão bem as propriedades do planeta que não há lugar melhor para testar e calibrar esses equipamentos.</p><p>O imageador térmico mapeou a Terra a 25 km por pixel, enquanto as câmeras de navegação registraram o planeta em crescente. Muitas espaçonaves aproveitam essa vantagem, e a Europa Clipper, da NASA, é a mais recente a fazer isso, em sua passagem recente pelo nosso planeta.</p><p>A Europa Clipper foi lançada em outubro de 2024 e fez uma manobra de assistência gravitacional em Marte em março de 2025. Depois, realizou a segunda assistência gravitacional ao sobrevoar a Terra.</p><p>Essas passagens não servem só para chegar ao sistema de Júpiter em 2030. São também a chance de testar o conjunto de nove instrumentos científicos da Clipper. Na aproximação da Terra, a equipe fez o E-THEMIS varrer o planeta a cada oito horas.</p><p>Essas observações, somadas ao restante do trabalho da Clipper, podem ajudar a explicar feições da superfície de Europa, como o terreno caótico, que cobre até 40% da lua. O E-THEMIS também vai estudar o tamanho das partículas da superfície gelada e caracterizar os blocos de gelo, tudo mirando identificar locais seguros de pouso para uma possível missão futura.</p><p>As perguntas mais importantes das ciências da Terra operam em escalas de tempo que nenhuma carreira sozinha consegue observar diretamente, e por isso o arquivo guardado no gelo, nos sedimentos, nas rochas e nos dados de satélite importa tanto quanto qualquer medida nova. Resultados que entram nesse arquivo, confirmando ou desafiando os padrões que ele revela, têm um peso científico desproporcional.</p><p>São duas unidades, por redundância. E, enquanto os instrumentos científicos da espaçonave apontam todos para um lado, para estudar a superfície de Europa, essas câmeras apontam para o lado oposto. Por causa da orientação das SRUs, a equipe precisou esperar o sobrevoo terminar para registrar essa imagem da Terra em crescente.</p><p>Nas observações do sistema Terra, o poder de interpretação vem sobretudo da densidade da rede e da profundidade no tempo, e não de uma medida isolada, por precisa que seja.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-earth-goodbye-europa-clipper-shots.html\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
-    "body_en": "<p>Earth is a spacecraft instrument technician&#x27;s dream. We understand our planet&#x27;s properties so well that there&#x27;s no better place to test and calibrate spacecraft instruments.</p><p>The significance lies in Earth science becomes stronger when local observations can be placed inside a broader physical pattern that spans time and geography. The thermal imager mapped Earth at 25 km per pixel, while the navigation cameras captured a crescent Earth. Many spacecraft take advantage of this fact, and NASA&#x27;s Europa Clipper is the most recent mission to do so on its recent flyby of our planet.</p><p>The Europa Clipper launched in October 2024 and then performed a gravity-assist maneuver at Mars in March 2025. 3, it performed its second gravity assist during a flyby of Earth.</p><p>These flybys are not only critical to reaching the Jovian system in 2030, but they&#x27;re also opportunities to test the Clipper&#x27;s suite of nine science instruments. During the Europa Clipper&#x27;s approach to Earth, the science team had E-THEMIS scan Earth every eight hours.</p><p>Those observations, along with the Clipper&#x27;s other work, may help explain Europa&#x27;s surface features like its chaos terrain, which covers up to 40% of the moon&#x27;s surface. E-THEMIS will also study the size of surface particles on the icy moon and characterize icy blocks on the surface, all aimed at detecting safe landing sites for a potential future.</p><p>It has two of them for redundancy, and while the spacecraft&#x27;s science instruments are all aimed one way so they can study Europa&#x27;s surface, these cameras are pointed the opposite. Because of the orientation of the SRUs, the team had to wait until the flyby was complete to capture this image of a crescent Earth.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-earth-goodbye-europa-clipper-shots.html\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
-    "highlights": [
-      "Ponto central: A Terra é o sonho de quem calibra instrumentos de espaçonave. Conhecemos tão bem as propriedades do planeta que não há lugar melhor para testar e.",
-      "Dado-chave: A Terra é o sonho de quem calibra instrumentos de espaçonave. Conhecemos tão bem as propriedades do planeta que não há lugar melhor para testar."
-    ],
-    "highlights_pt": [
-      "Ponto central: A Terra é o sonho de quem calibra instrumentos de espaçonave. Conhecemos tão bem as propriedades do planeta que não há lugar melhor para testar e.",
-      "Dado-chave: A Terra é o sonho de quem calibra instrumentos de espaçonave. Conhecemos tão bem as propriedades do planeta que não há lugar melhor para testar."
-    ],
-    "highlights_en": [
-      "Core point: Earth is a spacecraft instrument technician's dream. We understand our planet's properties so well that there's no better place to test and calibrate.",
-      "Key detail: Earth is a spacecraft instrument technician's dream. We understand our planet's properties so well that there's no better place to test and."
-    ],
-    "date": "11 dez 2026",
-    "date_pt": "11 dez 2026",
-    "date_en": "11 Dec 2026",
-    "time": "21h40",
-    "time_pt": "21h40",
-    "time_en": "21: 40 UTC",
-    "read": "4 min de leitura",
-    "read_pt": "4 min de leitura",
-    "read_en": "4 min read",
-    "publishedIso": "2026-12-11T21:40:02+00:00",
-    "lastModifiedIso": "2026-12-11T21:40:02+00:00",
-    "source": "Phys. org Space",
-    "sourceDomain": "phys. org",
-    "sourceType": "news",
-    "sourceTypeLabel": "Jornalismo científico",
-    "sourceTypeLabel_pt": "Jornalismo científico",
-    "sourceTypeLabel_en": "Science journalism",
-    "sourceNote": "Cobertura de jornalismo científico. Útil para contexto, mas recebe peso menor que fonte primária ou periódico.",
-    "sourceNote_pt": "Cobertura de jornalismo científico. Útil para contexto, mas recebe peso menor que fonte primária ou periódico.",
-    "sourceNote_en": "Science journalism coverage. Useful for context, but weighted below primary sources and journals.",
-    "evidenceKey": "journalistic",
-    "evidenceLabel": "Cobertura jornalística",
-    "evidenceLabel_pt": "Cobertura jornalística",
-    "evidenceLabel_en": "Journalistic coverage",
-    "editorialBand": "standard",
-    "editorialBandLabel": "Prioridade editorial",
-    "editorialBandLabel_pt": "Prioridade editorial",
-    "editorialBandLabel_en": "Editorial priority",
-    "keywords": [
-      "Ciências da Terra",
-      "Phys. org Space",
-      "Cosmos Week",
-      "Terra",
-      "adeus",
-      "Terra. As imagens de despedida do nosso planeta feitas pela Europa Clipper"
-    ],
-    "keywords_pt": [
-      "Ciências da Terra",
-      "Phys. org Space",
-      "Cosmos Week",
-      "Terra",
-      "adeus",
-      "Terra. As imagens de despedida do nosso planeta feitas pela Europa Clipper"
-    ],
-    "keywords_en": [
-      "Ciências da Terra",
-      "Phys. org Space",
-      "Cosmos Week",
-      "Hello",
-      "Earth",
-      "goodbye",
-      "Earth. The Europa Clipper's parting shots of our planet"
-    ],
-    "srcUrl": "https://phys.org/news/2026-12-earth-goodbye-europa-clipper-shots.html",
-    "realUrl": "https://www.cosmosweek.com/?article=hello-earth-goodbye-earth-the-europa-clipper-s-parting-shots-of-our-planet",
-    "realUrl_pt": "https://www.cosmosweek.com/?article=hello-earth-goodbye-earth-the-europa-clipper-s-parting-shots-of-our-planet",
-    "realUrl_en": "https://www.cosmosweek.com/?article=hello-earth-goodbye-earth-the-europa-clipper-s-parting-shots-of-our-planet&lang=en",
-    "shareUrl": "https://www.cosmosweek.com/noticia/hello-earth-goodbye-earth-the-europa-clipper-s-parting-shots-of-our-planet/",
-    "shareUrl_pt": "https://www.cosmosweek.com/noticia/hello-earth-goodbye-earth-the-europa-clipper-s-parting-shots-of-our-planet/",
-    "shareUrl_en": "https://www.cosmosweek.com/en/news/hello-earth-goodbye-earth-the-europa-clipper-s-parting-shots-of-our-planet/",
-    "canonicalUrl": "https://www.cosmosweek.com/noticia/hello-earth-goodbye-earth-the-europa-clipper-s-parting-shots-of-our-planet/",
-    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/hello-earth-goodbye-earth-the-europa-clipper-s-parting-shots-of-our-planet/",
-    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/hello-earth-goodbye-earth-the-europa-clipper-s-parting-shots-of-our-planet/",
-    "defaultLanguage": "pt-BR",
-    "availableLanguages": [
-      "pt-BR",
-      "en-US"
-    ],
-    "featured": false,
-    "trending": true,
-    "isPreprint": false,
-    "geminiReviewed": false,
-    "geminiModel": "gemini-2.5-flash",
-    "reviewStatus": "fallback",
-    "reviewProvider": "gemini",
-    "score": 69,
-    "scoreBreakdown": {
-      "source": 66,
-      "evidence": 72,
-      "relevance": 80,
-      "accessibility": 60,
-      "novelty": 55
-    },
-    "imageAlt": "Olá, Terra, adeus, Terra. As imagens de despedida do nosso planeta feitas pela Europa Clipper",
-    "imageAlt_pt": "Olá, Terra, adeus, Terra. As imagens de despedida do nosso planeta feitas pela Europa Clipper",
-    "imageAlt_en": "Hello, Earth, goodbye, Earth. The Europa Clipper's parting shots of our planet",
-    "ptLanguageStatus": "pt"
-  },
-  {
-    "id": 40,
-    "slug": "nsf-and-doe-mark-inauguration-of-vera-c-rubin-observatory-in-chile",
-    "cat": "Astronomia",
-    "catCls": "astronomia",
-    "img": "https://nsf-gov-resources.nsf.gov/styles/_inline_image_full_width/s3/media_hub/noirlab2521i-cropped.jpg?itok=-TYWgdjZ",
-    "inline_images": [
-      {
-        "src": "https://nsf-gov-resources.nsf.gov/styles/featured_news/s3/media_hub/noirlab2521i-cropped.jpg?itok=UYaQaVal",
-        "alt": "",
-        "alt_pt": "",
-        "alt_en": "",
-        "caption": "",
-        "caption_pt": "",
-        "caption_en": ""
-      },
-      {
-        "src": "https://nsf-gov-resources.nsf.gov/styles/news_sidebar_teaser/s3/media_hub/NextGen_NOFO_Press_Release_Hero_Image7.jpg?itok=b6ihy0-o",
-        "alt": "NextGen NOFO Press Release Hero Image",
-        "alt_pt": "NextGen NOFO Press Release Hero Image",
-        "alt_en": "NextGen NOFO Press Release Hero Image",
-        "caption": "NextGen NOFO Press Release Hero Image",
-        "caption_pt": "NextGen NOFO Press Release Hero Image",
-        "caption_en": "NextGen NOFO Press Release Hero Image"
-      },
-      {
-        "src": "https://nsf-gov-resources.nsf.gov/styles/_inline_image_full_width/s3/media_hub/NextGen_NOFO_Press_Release_Hero_Image7.jpg?itok=nFQ7EInw",
-        "alt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
-        "alt_pt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
-        "alt_en": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
-        "caption": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
-        "caption_pt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
-        "caption_en": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent"
-      },
-      {
-        "src": "https://nsf-gov-resources.nsf.gov/styles/featured_news/s3/media_hub/NextGen_NOFO_Press_Release_Hero_Image7.jpg?itok=AsWMUrjA",
-        "alt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
-        "alt_pt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
-        "alt_en": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
-        "caption": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
-        "caption_pt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
-        "caption_en": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent"
-      },
-      {
-        "src": "https://www.nsf.gov/themes/custom/nsf_theme/plugins/uswds/dist/img/us_flag_small.png",
-        "alt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
-        "alt_pt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
-        "alt_en": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
-        "caption": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
-        "caption_pt": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
-        "caption_en": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent"
-      }
-    ],
-    "video": null,
-    "audio": null,
-    "title": "NSF e DOE inauguram o Observatório Vera C. Rubin no Chile",
-    "title_pt": "NSF e DOE inauguram o Observatório Vera C. Rubin no Chile",
-    "title_en": "NSF and DOE mark inauguration of Vera C. Rubin Observatory in Chile",
-    "sub": "O Departamento de Energia e a National Science Foundation dos Estados Unidos anunciaram hoje a inauguração oficial do Observatório Vera C. Rubin, da NSF e do DOE.",
-    "sub_pt": "O Departamento de Energia e a National Science Foundation dos Estados Unidos anunciaram hoje a inauguração oficial do Observatório Vera C. Rubin, da NSF e do DOE.",
-    "sub_en": "The U. S. Department of Energy and the U. S. National Science Foundation today announced the official inauguration of the NSF, DOE Vera C.",
-    "excerpt": "O Departamento de Energia e a National Science Foundation dos Estados Unidos anunciaram hoje a inauguração oficial do Observatório Vera C. Rubin, da NSF e do DOE, em seu sítio no topo da montanha.",
-    "excerpt_pt": "O Departamento de Energia e a National Science Foundation dos Estados Unidos anunciaram hoje a inauguração oficial do Observatório Vera C. Rubin, da NSF e do DOE, em seu sítio no topo da montanha.",
-    "excerpt_en": "It is relevant because astronomy does not advance on single detections. The field builds confidence by accumulating independent observations across different wavelengths, instruments and epochs until isolated signals.",
-    "body": "<p>O Departamento de Energia e a National Science Foundation dos Estados Unidos anunciaram hoje a inauguração oficial do Observatório Vera C. Rubin, da NSF e do DOE, em seu sítio no topo da montanha.</p><p>O levantamento já está a todo vapor, fotografando o céu do hemisfério sul repetidas vezes e montando um registro profundo e dinâmico do cosmos, como um filme em câmera lenta. Ao longo de 10 anos, ele vai documentar fenômenos que vão de objetos em movimento no Sistema Solar a supernovas distantes, e enviar milhões de alertas astronômicos por noite.</p><p>Do desenvolvimento da maior câmera digital do mundo, no SLAC, à parceria com a National Science Foundation e com o Chile, o Observatório Rubin é um exemplo notável de colaboração. A inauguração marca o começo de um empreendimento científico extraordinário, que promete fazer avançar nossa compreensão do universo e inspirar gerações de cientistas.</p><p>Os pesquisadores já usam as observações do Rubin para estudar objetos recém-identificados do Sistema Solar e outras mudanças no céu. Ao lado do Telescópio Espacial Nancy Grace Roman, da NASA, e de outros levantamentos, o Rubin vai ajudar a investigar a matéria escura e a energia escura, além da evolução do Sistema Solar.</p><p>Para saber mais sobre o Observatório Rubin, baixar materiais educativos para professores e alunos e descobrir como participar como cientista cidadão, vale visitar a página do NSF-DOE. O observatório, em seu sítio no topo da montanha no Chile, marca um marco importante da colaboração científica internacional e do levantamento de uma década do céu do sul.</p><p>O Observatório Rubin, da NSF e do DOE, é financiado em conjunto pela NSF e pelo Escritório de Ciência do DOE.</p><p class=\"art-source\"><a href=\"https://www.nsf.gov/news/nsf-doe-mark-inauguration-vera-c-rubin-observatory-chile\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
-    "body_pt": "<p>O Departamento de Energia e a National Science Foundation dos Estados Unidos anunciaram hoje a inauguração oficial do Observatório Vera C. Rubin, da NSF e do DOE, em seu sítio no topo da montanha.</p><p>O levantamento já está a todo vapor, fotografando o céu do hemisfério sul repetidas vezes e montando um registro profundo e dinâmico do cosmos, como um filme em câmera lenta. Ao longo de 10 anos, ele vai documentar fenômenos que vão de objetos em movimento no Sistema Solar a supernovas distantes, e enviar milhões de alertas astronômicos por noite.</p><p>Do desenvolvimento da maior câmera digital do mundo, no SLAC, à parceria com a National Science Foundation e com o Chile, o Observatório Rubin é um exemplo notável de colaboração. A inauguração marca o começo de um empreendimento científico extraordinário, que promete fazer avançar nossa compreensão do universo e inspirar gerações de cientistas.</p><p>Os pesquisadores já usam as observações do Rubin para estudar objetos recém-identificados do Sistema Solar e outras mudanças no céu. Ao lado do Telescópio Espacial Nancy Grace Roman, da NASA, e de outros levantamentos, o Rubin vai ajudar a investigar a matéria escura e a energia escura, além da evolução do Sistema Solar.</p><p>Para saber mais sobre o Observatório Rubin, baixar materiais educativos para professores e alunos e descobrir como participar como cientista cidadão, vale visitar a página do NSF-DOE. O observatório, em seu sítio no topo da montanha no Chile, marca um marco importante da colaboração científica internacional e do levantamento de uma década do céu do sul.</p><p>O Observatório Rubin, da NSF e do DOE, é financiado em conjunto pela NSF e pelo Escritório de Ciência do DOE.</p><p class=\"art-source\"><a href=\"https://www.nsf.gov/news/nsf-doe-mark-inauguration-vera-c-rubin-observatory-chile\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
-    "body_en": "<p>The U. S. Department of Energy and the U. S. National Science Foundation today announced the official inauguration of the NSF, DOE Vera C. Rubin Observatory at its mountaintop site.</p><p>It is relevant because astronomy does not advance on single detections. The survey is now in full swing, repeatedly imaging the Southern Sky and building a deep, dynamic time-lapse record of the cosmos. Over 10 years, it will document astronomical phenomena ranging from moving objects in the solar system to distant supernovae and send out millions of astronomical alerts nightly.</p><p>Rubin Observatory, from the development of the world’s largest digital camera at SLAC to our partnership with the National Science Foundation and Chile, is a remarkable example of. The inauguration marks the beginning of an extraordinary scientific endeavor, one that promises to advance our understanding of the universe and inspire generations of scientific.</p><p>Researchers are using Rubin&#x27;s observations to study newly identified solar system objects and other changes in the sky. Working alongside NASA’s Nancy Grace Roman Space Telescope and other surveys, the Rubin will help scientists investigate dark matter and dark energy, the evolution of the solar.</p><p>To learn more about Rubin Observatory, download educational resources for teachers and students, and find out how you can get involved as a citizen scientist, visit the NSF-DOE. Rubin Observatory at its mountaintop site in Chile, marking a major milestone in international scientific collaboration and the observatory’s decade-long survey of the Southern.</p><p>NSF, DOE Rubin Observatory is jointly funded by NSF and DOE’s Office of Science.</p><p>Because the account originates with NSF News, it functions best as a primary institutional report that is close to the data and operations, not as independent scientific validation.</p><p class=\"art-source\"><a href=\"https://www.nsf.gov/news/nsf-doe-mark-inauguration-vera-c-rubin-observatory-chile\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
-    "highlights": [
-      "Em destaque: o Departamento de Energia e a National Science Foundation dos Estados Unidos anunciaram hoje a inauguração oficial do Observatório Vera C. Rubin, da NSF e do DOE.",
-      "Detalhe: o ponto central é o anúncio do Departamento de Energia e da National Science Foundation dos Estados Unidos."
-    ],
-    "highlights_pt": [
-      "Em destaque: o Departamento de Energia e a National Science Foundation dos Estados Unidos anunciaram hoje a inauguração oficial do Observatório Vera C. Rubin, da NSF e do DOE.",
-      "Detalhe: o ponto central é o anúncio do Departamento de Energia e da National Science Foundation dos Estados Unidos."
-    ],
-    "highlights_en": [
-      "Focus: The U. S. Department of Energy and the U. S. National Science Foundation today announced the official inauguration of the NSF, DOE Vera C",
-      "Detail: Core point: The U. S. Department of Energy and the U. S",
-      "Editorial reading: institutional release, useful as a primary source but not independent validation."
-    ],
-    "date": "11 dez 2026",
-    "date_pt": "11 dez 2026",
-    "date_en": "11 Dec 2026",
-    "time": "19h01",
-    "time_pt": "19h01",
-    "time_en": "19: 01 UTC",
-    "read": "4 min de leitura",
-    "read_pt": "4 min de leitura",
-    "read_en": "4 min read",
-    "publishedIso": "2026-12-11T19:01:11+00:00",
-    "lastModifiedIso": "2026-12-12T08:00:46+00:00",
-    "source": "NSF News",
-    "sourceDomain": "www. nsf. gov",
-    "sourceType": "agency",
-    "sourceTypeLabel": "Fonte institucional",
-    "sourceTypeLabel_pt": "Fonte institucional",
-    "sourceTypeLabel_en": "Institutional source",
-    "sourceNote": "Fonte primária institucional. Boa para anúncio inicial e contexto operacional, mas não substitui validação independente.",
-    "sourceNote_pt": "Fonte primária institucional. Boa para anúncio inicial e contexto operacional, mas não substitui validação independente.",
-    "sourceNote_en": "Primary institutional source. Useful for first disclosure and operational context, but not a substitute for independent validation.",
-    "evidenceKey": "institutional_update",
-    "evidenceLabel": "Atualização institucional",
-    "evidenceLabel_pt": "Atualização institucional",
-    "evidenceLabel_en": "Institutional update",
-    "editorialBand": "flagship",
-    "editorialBandLabel": "Prioridade máxima",
-    "editorialBandLabel_pt": "Prioridade máxima",
-    "editorialBandLabel_en": "Top priority",
-    "keywords": [
-      "Astronomia",
-      "NSF News",
-      "Cosmos Week",
-      "NSF e DOE marcam a inauguração do Observatório Vera C. Rubin no Chile"
-    ],
-    "keywords_pt": [
-      "Astronomia",
-      "NSF News",
-      "Cosmos Week",
-      "NSF e DOE marcam a inauguração do Observatório Vera C. Rubin no Chile"
-    ],
-    "keywords_en": [
-      "Astronomia",
-      "NSF News",
-      "Cosmos Week",
-      "NSF and DOE mark inauguration of Vera C. Rubin Observatory in Chile"
-    ],
-    "srcUrl": "https://www.nsf.gov/news/nsf-doe-mark-inauguration-vera-c-rubin-observatory-chile",
-    "realUrl": "https://www.cosmosweek.com/?article=nsf-and-doe-mark-inauguration-of-vera-c-rubin-observatory-in-chile",
-    "realUrl_pt": "https://www.cosmosweek.com/?article=nsf-and-doe-mark-inauguration-of-vera-c-rubin-observatory-in-chile",
-    "realUrl_en": "https://www.cosmosweek.com/?article=nsf-and-doe-mark-inauguration-of-vera-c-rubin-observatory-in-chile&lang=en",
-    "shareUrl": "https://www.cosmosweek.com/noticia/nsf-and-doe-mark-inauguration-of-vera-c-rubin-observatory-in-chile/",
-    "shareUrl_pt": "https://www.cosmosweek.com/noticia/nsf-and-doe-mark-inauguration-of-vera-c-rubin-observatory-in-chile/",
-    "shareUrl_en": "https://www.cosmosweek.com/en/news/nsf-and-doe-mark-inauguration-of-vera-c-rubin-observatory-in-chile/",
-    "canonicalUrl": "https://www.cosmosweek.com/noticia/nsf-and-doe-mark-inauguration-of-vera-c-rubin-observatory-in-chile/",
-    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/nsf-and-doe-mark-inauguration-of-vera-c-rubin-observatory-in-chile/",
-    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/nsf-and-doe-mark-inauguration-of-vera-c-rubin-observatory-in-chile/",
-    "defaultLanguage": "pt-BR",
-    "availableLanguages": [
-      "pt-BR",
-      "en-US"
-    ],
-    "featured": false,
-    "trending": true,
-    "isPreprint": false,
-    "geminiReviewed": false,
-    "geminiModel": "gemini-2.5-flash",
-    "reviewStatus": "fallback",
-    "reviewProvider": "gemini",
-    "score": 96,
-    "scoreBreakdown": {
-      "source": 91,
-      "evidence": 92,
-      "relevance": 84,
-      "accessibility": 60,
-      "novelty": 55
-    },
-    "imageAlt": "NSF e DOE marcam a inauguração do Observatório Vera C. Rubin no Chile",
-    "imageAlt_pt": "NSF e DOE marcam a inauguração do Observatório Vera C. Rubin no Chile",
-    "imageAlt_en": "NSF and DOE mark inauguration of Vera C. Rubin Observatory in Chile",
-    "coverageKind": "agency",
-    "coverageKindLabel": "Fonte institucional",
-    "coverageKindLabel_pt": "Fonte institucional",
-    "coverageKindLabel_en": "Institutional source",
-    "storyKind": "science",
     "ptLanguageStatus": "pt"
   }
 ];
