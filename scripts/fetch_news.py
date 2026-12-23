@@ -5303,6 +5303,55 @@ def stale_related_link_slugs(archive_posts: list[dict], removed_slugs: set[str])
                 break
     return stale
 
+def repair_pruned_article_links(archive_posts: list[dict], removed_slugs: set[str]) -> int:
+    """Atualiza páginas principais e varre links para matérias podadas.
+
+    Rodadas #441 e #443 (21 e 22/12/2026): a poda apagou 17 matérias,
+    as páginas de artigo sobreviventes foram reconstruídas pelo reparo
+    de relacionadas, mas arquivo, sobre, padrões e equivalentes EN
+    seguiram com listas estáticas apontando para as podadas, porque o
+    passo --refresh-shell da poda era manual e o workflow diário não
+    o executava. A validação reprovou com 34 links ausentes (3
+    referências PT e 4 EN por slug). Correção na origem: o gerador
+    atualiza as páginas principais a cada rodada e, como rede de
+    segurança para qualquer poda futura, varre todo o HTML gerado
+    trocando link restante para matéria fora do acervo pelo arquivo
+    do idioma. Retorna quantos arquivos foram alterados.
+    """
+    root = PREVIEW_DIR.parent
+    changed = 0
+    try:
+        import prune_old_news
+        changed += prune_old_news.refresh_shell_static(archive_posts, root=root)
+    except Exception as exc:  # a varredura abaixo ainda protege a rodada
+        print(f'Aviso: páginas principais não atualizadas ({exc}).')
+    if not removed_slugs:
+        return changed
+    pattern = re.compile(
+        r'(href=")(?:https://www\.cosmosweek\.com)?/(noticia|en/news)/('
+        + '|'.join(re.escape(slug) for slug in sorted(removed_slugs))
+        + r')/(")'
+    )
+
+    def repl(match: re.Match) -> str:
+        archive = '/en/archive/' if match.group(2) == 'en/news' else '/arquivo/'
+        return f'{match.group(1)}{archive}{match.group(4)}'
+
+    for path in root.rglob('*.html'):
+        if '.git' in path.parts or '.github' in path.parts:
+            continue
+        try:
+            text = path.read_text(encoding='utf-8')
+        except OSError:
+            continue
+        repaired, count = pattern.subn(repl, text)
+        if count:
+            path.write_text(repaired, encoding='utf-8')
+            changed += 1
+    if changed:
+        print(f'Links para matérias podadas reparados em {changed} arquivos.')
+    return changed
+
 def save_archive_posts(posts: list[dict]) -> None:
     sanitized = sanitize_posts(sort_posts_desc(posts))
     ARCHIVE_POSTS_JSON.write_text(
@@ -5938,6 +5987,9 @@ def save_posts(posts: list[dict]) -> None:
         rebuild_slugs=(load_run_new_slugs_marker() or set()) | repaired_slugs | stale_slugs,
     )
     prune_article_dirs(archive_posts)
+    # Páginas principais e qualquer outro HTML com link para matéria
+    # podada: sem isto a validação derruba a coleta (rodadas #441/#443).
+    repair_pruned_article_links(archive_posts, removed_slugs)
 
 
 def load_all_items() -> list[dict]:

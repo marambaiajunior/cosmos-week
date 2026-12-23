@@ -261,6 +261,81 @@ class PreservationTests(unittest.TestCase):
                 self.assertNotIn(f"/{prefix}/{dropped['slug']}/", survivor_page)
                 self.assertTrue((root / prefix / newcomer['slug'] / 'index.html').is_file())
 
+    def test_pruned_post_does_not_leave_links_in_shell_pages(self):
+        # Regressão das rodadas #441 e #443 (21 e 22/12/2026): a poda
+        # apagou 17 matérias e as páginas principais (arquivo, sobre,
+        # padrões e equivalentes EN) seguiram com listas estáticas
+        # linkando para elas, porque o refresh dessas páginas era um
+        # passo manual fora do workflow. Validação: 34 links ausentes.
+        candidates = json.loads(cw.POSTS_JSON.read_text(encoding='utf-8'))
+        original = []
+        for post in candidates:
+            probe = copy.deepcopy(post)
+            cw.repair_formulaic_pt_post(probe)
+            if (probe.get('body_pt') == post.get('body_pt')
+                    and probe.get('body_en') == post.get('body_en')):
+                original.append(post)
+            if len(original) == 2:
+                break
+        self.assertEqual(len(original), 2)
+        survivor = cw.mark_preserve_content(copy.deepcopy(original[0]))
+        survivor['publishedIso'] = '2026-12-21T00:00:00+00:00'
+        dropped = cw.mark_preserve_content(copy.deepcopy(original[1]))
+        dropped['publishedIso'] = '2026-12-01T00:00:00+00:00'
+        newcomer = cw.mark_preserve_content(copy.deepcopy(original[1]))
+        newcomer['slug'] = 'materia-nova-do-dia'
+        newcomer['publishedIso'] = '2026-12-22T00:00:00+00:00'
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            replacements = {
+                'POSTS_JSON': root / 'posts.json', 'POSTS_JS': root / 'posts.js',
+                'POSTS_INDEX_JSON': root / 'assets/data/posts-index.json',
+                'ARCHIVE_POSTS_JSON': root / 'all_posts.json',
+                'FEED_XML': root / 'feed.xml', 'SITEMAP_XML': root / 'sitemap.xml',
+                'ROBOTS_TXT': root / 'robots.txt', 'LLMS_TXT': root / 'llms.txt',
+                'PREVIEW_DIR': root / 'noticia', 'PREVIEW_EN_DIR': root / 'en/news',
+                'RUN_NEW_SLUGS_JSON': root / '.cosmos-new-slugs.json',
+                'MAX_ARCHIVE_POSTS': 2,
+            }
+            (root / 'all_posts.json').write_text(
+                json.dumps([survivor, dropped], ensure_ascii=False), encoding='utf-8')
+            for lang, prefix in [('pt', 'noticia'), ('en', 'en/news')]:
+                for post in (survivor, dropped):
+                    page = root / prefix / post['slug'] / 'index.html'
+                    page.parent.mkdir(parents=True, exist_ok=True)
+                    page.write_text(
+                        cw.render_static_article_page(post, lang, []),
+                        encoding='utf-8')
+            # Páginas principais como estavam antes da poda, com a
+            # matéria que vai sair nas listas estáticas.
+            shell = {
+                'arquivo/index.html': (
+                    f'<a class="trend-item" href="https://www.cosmosweek.com/noticia/{dropped["slug"]}/">'
+                    '<div class="trend-num">1</div><div>'
+                    '<div class="trend-title">Antiga</div>'
+                    '<div class="trend-meta">x</div></div></a>'),
+                'sobre/index.html': (
+                    f'<a href="https://www.cosmosweek.com/noticia/{dropped["slug"]}/">antiga</a>'),
+                'en/archive/index.html': (
+                    f'<a class="sidebar-story-item" href="https://www.cosmosweek.com/en/news/{dropped["slug"]}/">'
+                    '<div class="sidebar-story-kicker">x</div>'
+                    '<div class="sidebar-story-title">Old</div>'
+                    '<div class="sidebar-story-meta">y</div></a>'),
+                'en/about/index.html': (
+                    f'<a href="/en/news/{dropped["slug"]}/">old</a>'),
+            }
+            for relative, body in shell.items():
+                page = root / relative
+                page.parent.mkdir(parents=True, exist_ok=True)
+                page.write_text(f'<html><body>{body}</body></html>', encoding='utf-8')
+            with patch.multiple(cw, **replacements), patch.object(cw, 'enrich_posts_media'), patch.object(cw, 'repair_broken_images', return_value=False), patch.object(cw, '_prewarm_image_status'), patch('urllib.request.urlopen', side_effect=AssertionError('Unexpected network request')):
+                cw.save_posts([copy.deepcopy(newcomer), copy.deepcopy(survivor)])
+            for prefix in ('noticia', 'en/news'):
+                self.assertFalse((root / prefix / dropped['slug']).exists())
+            for relative in shell:
+                text = (root / relative).read_text(encoding='utf-8')
+                self.assertNotIn(dropped['slug'], text, relative)
+
     def test_feed_outage_preserves_existing_edition(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / 'posts.json'
