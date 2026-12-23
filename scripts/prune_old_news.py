@@ -44,16 +44,24 @@ SHELL_PAGES = [
 ]
 
 
-def refresh_shell_static(kept: list[dict]) -> int:
+def refresh_shell_static(kept: list[dict], root: Path | None = None) -> int:
     """Troca links estáticos de notícias podadas nas páginas principais.
 
     As listas da barra lateral e o JSON-LD são conteúdo de reserva (o
     app.js renderiza por cima), mas não podem apontar para páginas
     removidas, senão a validação do site reprova.
+
+    Rodadas #441 e #443 (21 e 22/12/2026): este passo existia só como
+    modo manual (--refresh-shell) e o workflow diário não o executava,
+    então arquivo, sobre, padrões e equivalentes EN seguiram linkando
+    para 17 matérias podadas e a validação derrubou a coleta. Quem
+    chama agora é o próprio gerador (fetch_news.save_posts), a cada
+    rodada, com a raiz do site que ele está gerando.
     """
+    base = root if root is not None else ROOT
     changed = 0
     for relative in SHELL_PAGES:
-        path = ROOT / relative
+        path = base / relative
         if not path.is_file():
             continue
         is_en = relative.startswith('en/')
