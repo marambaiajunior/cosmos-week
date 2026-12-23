@@ -91,18 +91,6 @@
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
-    <loc>https://www.cosmosweek.com/noticia/a-dark-matter-halo-in-ngc-6397-the-role-of-tides-and-stellar-distances/</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
-    <loc>https://www.cosmosweek.com/noticia/a-higher-precision-distance-to-a-z-2-type-ia-supernova-via-twins-embedding-spectrophotometric-st/</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
-    <loc>https://www.cosmosweek.com/noticia/a-new-window-on-cosmic-dawn-uv-bright-galaxies-in-the-first-roman-observations/</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
     <loc>https://www.cosmosweek.com/noticia/an-ancient-star-with-puzzling-chemical-fingerprints/</loc>
     <lastmod>2026-12-19</lastmod>
   </url>
@@ -127,16 +115,16 @@
     <lastmod>2026-12-18</lastmod>
   </url>
   <url>
-    <loc>https://www.cosmosweek.com/noticia/coronal-magnetic-field-measurements-of-solar-flare-loops/</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
-    <loc>https://www.cosmosweek.com/noticia/cross-simulation-generalisation-of-galaxy-based-reconstruction-of-the-patchy-distribution-of-neu/</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
     <loc>https://www.cosmosweek.com/noticia/destinations-galore/</loc>
     <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://www.cosmosweek.com/noticia/distributed-sequential-simulation-based-inference-for-massive-black-hole-binaries/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://www.cosmosweek.com/noticia/double-thermal-inflation-with-a-pev-scale-flaton-moduli-dilution-and-gravitational-wave-signatur/</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://www.cosmosweek.com/noticia/earth-s-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search/</loc>
@@ -151,8 +139,8 @@
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
-    <loc>https://www.cosmosweek.com/noticia/exploring-chemical-inhomogeneities-in-the-atmosphere-of-kelt-20-b-with-high-resolution-spectrosc/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <loc>https://www.cosmosweek.com/noticia/exoplanet-atmospheric-characterization-with-elt-micado-through-simulated-long-slit-spectroscopy-/</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://www.cosmosweek.com/noticia/first-images-from-roman-telescope-foretell-bright-future/</loc>
@@ -163,10 +151,6 @@
     <lastmod>2026-12-18</lastmod>
   </url>
   <url>
-    <loc>https://www.cosmosweek.com/noticia/from-seeds-to-supermassive-black-holes-observational-diagnostics-of-black-hole-seeding-at-high-r/</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
     <loc>https://www.cosmosweek.com/noticia/galaxy-groups-seem-to-hasten-the-end-of-star-formation/</loc>
     <lastmod>2026-12-19</lastmod>
   </url>
@@ -175,44 +159,60 @@
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
-    <loc>https://www.cosmosweek.com/noticia/heaviest-known-sleeping-black-hole-may-be-a-relic-of-the-young-milky-way/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <loc>https://www.cosmosweek.com/noticia/hera-at-didymos-and-dimorphos-a-conversation-with-michael-kuppers-and-ian-carnelli/</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://www.cosmosweek.com/noticia/how-lisa-can-guide-telescopes-before-massive-black-holes-merge/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
-    <loc>https://www.cosmosweek.com/noticia/ligo-virgo-and-kagra-detect-nearly-500-gravitational-wave-signals/</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
-    <loc>https://www.cosmosweek.com/noticia/limb-darkening-of-18-tess-solar-like-oscillators-with-chara-interferometry/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <loc>https://www.cosmosweek.com/noticia/hundreds-of-radio-loud-supermassive-black-hole-candidates-discovered-in-the-early-universe/</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://www.cosmosweek.com/noticia/move-over-dune-3-space-worms-splash-down-to-support-future-moon-missions/</loc>
     <lastmod>2026-12-18</lastmod>
   </url>
   <url>
+    <loc>https://www.cosmosweek.com/noticia/mucur-grmhd-testing-the-meridional-plane-code-and-relativistic-jets-from-equatorially-fed-kerr-b/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://www.cosmosweek.com/noticia/nasa-moves-forward-on-phase-ii-design-for-a-kilometer-wide-super-telescope-on-the-moon/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://www.cosmosweek.com/noticia/nasa-s-roman-coronagraph-achieves-key-goal-suppressing-stellar-glare-more-than-10-millionfold/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://www.cosmosweek.com/noticia/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://www.cosmosweek.com/noticia/on-the-naturalness-of-gravitational-waves-from-strong-first-order-phase-transitions/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
     <loc>https://www.cosmosweek.com/noticia/orbit-recovery-and-demographics-from-a-simulated-exo-earth-survey-with-the-habitable-worlds-obse/</loc>
     <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://www.cosmosweek.com/noticia/primordial-black-holes-from-hyperinflation-to-slow-roll-inflation-and-back/</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://www.cosmosweek.com/noticia/radiatively-corrected-inflation-in-minimal-u-1-b-l-act-constraints-and-reheating/</loc>
     <lastmod>2026-12-18</lastmod>
   </url>
   <url>
-    <loc>https://www.cosmosweek.com/noticia/resonant-mode-excitations-in-subsolar-mass-neutron-star-binaries/</loc>
-    <lastmod>2026-12-19</lastmod>
-  </url>
-  <url>
     <loc>https://www.cosmosweek.com/noticia/saturn-s-moon-titan-how-its-icy-clouds-could-form-complex-organic-molecules/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
-    <loc>https://www.cosmosweek.com/noticia/seeding-the-first-galaxies-through-primordial-black-hole-clustering/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <loc>https://www.cosmosweek.com/noticia/searching-for-dying-active-galactic-nuclei-at-scales-from-jet-to-narrow-line-region/</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://www.cosmosweek.com/noticia/simulation-based-inference-of-the-galaxy-halo-connection-with-knn-statistics-in-deep-photometric/</loc>
@@ -221,14 +221,6 @@
   <url>
     <loc>https://www.cosmosweek.com/noticia/stasis-in-the-string-landscape/</loc>
     <lastmod>2026-12-18</lastmod>
-  </url>
-  <url>
-    <loc>https://www.cosmosweek.com/noticia/storms-are-brewing-in-orion-a-search-for-additional-transiting-companions-to-young-substellar-ho/</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
-    <loc>https://www.cosmosweek.com/noticia/the-hubble-probes-a-dark-nebula-and-finds-freggs/</loc>
-    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://www.cosmosweek.com/noticia/the-limits-of-black-hole-spectroscopy/</loc>
@@ -243,8 +235,16 @@
     <lastmod>2026-12-17</lastmod>
   </url>
   <url>
-    <loc>https://www.cosmosweek.com/noticia/warped-accretion-disks-around-black-holes-i-continuum-reverberation-mapping/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <loc>https://www.cosmosweek.com/noticia/two-loop-power-spectrum-one-loop-bispectrum-and-one-loop-trispectrum-of-galaxies-in-redshift-spa/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://www.cosmosweek.com/noticia/two-massive-galaxies-had-already-stopped-forming-stars-less-than-a-billion-years-after-the-big-b/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://www.cosmosweek.com/noticia/what-was-the-christmas-star-science-and-mystery/</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://www.cosmosweek.com/padroes/</loc>
