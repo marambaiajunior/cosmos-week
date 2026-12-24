@@ -43,13 +43,11 @@ window.postsData = [
     "body_en": "<p>A recent Physical Review Letters study proposes a class of models in which dark matter annihilates into particles carrying baryon number, offering a potential explanation for unusual antimatter nuclei tentatively detected by the AMS-02.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Em foco: Pesquisa publicada na Physical Review Letters aponta que a aniquilação da matéria escura pode gerar núcleos de antihélio detectados no espaço",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
     ],
     "highlights_pt": [
       "Em foco: Pesquisa publicada na Physical Review Letters aponta que a aniquilação da matéria escura pode gerar núcleos de antihélio detectados no espaço",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
     ],
     "highlights_en": [
       "Focus: A recent Physical Review Letters study proposes a class of models in which dark matter annihilates into particles carrying baryon number, offering a",
@@ -150,6 +148,219 @@ window.postsData = [
   },
   {
     "id": 2,
+    "slug": "calendar-of-space-events-2027",
+    "cat": "Astronomia",
+    "catCls": "astronomia",
+    "img": "https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x630_crop_center-center_82_none/two-eclipses-zaak-barnes.jpg?mtime=1753482337",
+    "inline_images": [
+      {
+        "src": "https://planetary.s3.amazonaws.com/web/assets/pictures/_768x768_crop_center-center_82_line/868774/didymos-and-dimorphos-with-crater.jpg.webp",
+        "alt": "",
+        "alt_pt": "",
+        "alt_en": "",
+        "caption": "",
+        "caption_pt": "",
+        "caption_en": ""
+      },
+      {
+        "src": "https://planetary.s3.amazonaws.com/web/assets/pictures/_768x768_crop_center-center_82_line/868774/didymos-and-dimorphos-with-crater.jpg",
+        "alt": "Didymos and Dimorphos with crater",
+        "alt_pt": "Didymos and Dimorphos with crater",
+        "alt_en": "Didymos and Dimorphos with crater",
+        "caption": "Didymos and Dimorphos with crater",
+        "caption_pt": "Didymos and Dimorphos with crater",
+        "caption_en": "Didymos and Dimorphos with crater"
+      },
+      {
+        "src": "https://planetary.s3.amazonaws.com/web/assets/pictures/_2400x2999_crop_center-center_82_line/total-solar-eclipse-over-the-mediterranean.jpg.webp",
+        "alt": "",
+        "alt_pt": "",
+        "alt_en": "",
+        "caption": "",
+        "caption_pt": "",
+        "caption_en": ""
+      },
+      {
+        "src": "https://planetary.s3.amazonaws.com/web/assets/pictures/_2400x2999_crop_center-center_82_line/total-solar-eclipse-over-the-mediterranean.jpg",
+        "alt": "Total solar eclipse over the Mediterranean",
+        "alt_pt": "Total solar eclipse over the Mediterranean",
+        "alt_en": "Total solar eclipse over the Mediterranean",
+        "caption": "Total solar eclipse over the Mediterranean",
+        "caption_pt": "Total solar eclipse over the Mediterranean",
+        "caption_en": "Total solar eclipse over the Mediterranean"
+      },
+      {
+        "src": "https://planetary.s3.amazonaws.com/web/assets/pictures/_2400x1600_crop_center-center_82_line/neo-surveyor-sunshade.jpg.webp",
+        "alt": "",
+        "alt_pt": "",
+        "alt_en": "",
+        "caption": "",
+        "caption_pt": "",
+        "caption_en": ""
+      },
+      {
+        "src": "https://planetary.s3.amazonaws.com/web/assets/pictures/_2400x1600_crop_center-center_82_line/neo-surveyor-sunshade.jpg",
+        "alt": "NEO Surveyor's sunshade",
+        "alt_pt": "NEO Surveyor's sunshade",
+        "alt_en": "NEO Surveyor's sunshade",
+        "caption": "NEO Surveyor's sunshade",
+        "caption_pt": "NEO Surveyor's sunshade",
+        "caption_en": "NEO Surveyor's sunshade"
+      },
+      {
+        "src": "https://planetary.s3.amazonaws.com/web/assets/pictures/_768x768_crop_center-center_82_line/869640/tianwen-2-sampling.jpg.webp",
+        "alt": "",
+        "alt_pt": "",
+        "alt_en": "",
+        "caption": "",
+        "caption_pt": "",
+        "caption_en": ""
+      },
+      {
+        "src": "https://planetary.s3.amazonaws.com/web/assets/pictures/_768x768_crop_center-center_82_line/869640/tianwen-2-sampling.jpg",
+        "alt": "Tianwen-2 sampling",
+        "alt_pt": "Tianwen-2 sampling",
+        "alt_en": "Tianwen-2 sampling",
+        "caption": "Tianwen-2 sampling",
+        "caption_pt": "Tianwen-2 sampling",
+        "caption_en": "Tianwen-2 sampling"
+      },
+      {
+        "src": "https://planetary.s3.amazonaws.com/web/assets/pictures/_576x576_crop_center-center_82_line/tnos-illustration.jpg",
+        "alt": "Tnos illustration",
+        "alt_pt": "Tnos illustration",
+        "alt_en": "Tnos illustration",
+        "caption": "Tnos illustration",
+        "caption_pt": "Tnos illustration",
+        "caption_en": "Tnos illustration"
+      },
+      {
+        "src": "https://planetary.s3.amazonaws.com/web/assets/pictures/_576x576_crop_center-center_82_line/the-carina-nebula-from-roman.jpg",
+        "alt": "The carina nebula from roman",
+        "alt_pt": "The carina nebula from roman",
+        "alt_en": "The carina nebula from roman",
+        "caption": "The carina nebula from roman",
+        "caption_pt": "The carina nebula from roman",
+        "caption_en": "The carina nebula from roman"
+      }
+    ],
+    "video": null,
+    "audio": null,
+    "title": "O calendário astronômico e espacial para o ano de 2027",
+    "title_pt": "O calendário astronômico e espacial para o ano de 2027",
+    "title_en": "Calendar of space events 2027",
+    "sub": "Um panorama detalhado sobre as principais missões espaciais, lançamentos de foguetes e eventos celestes programados para acontecer ao longo de 2027.",
+    "sub_pt": "Um panorama detalhado sobre as principais missões espaciais, lançamentos de foguetes e eventos celestes programados para acontecer ao longo de 2027.",
+    "sub_en": "The Planetary Society is the largest and most effective nonprofit organization that promotes the exploration of space through education, advocacy, and innovative projects.",
+    "excerpt": "Um panorama detalhado sobre as principais missões espaciais, lançamentos de foguetes e eventos celestes programados para acontecer ao longo de 2027.",
+    "excerpt_pt": "Um panorama detalhado sobre as principais missões espaciais, lançamentos de foguetes e eventos celestes programados para acontecer ao longo de 2027.",
+    "excerpt_en": "The Planetary Society is the largest and most effective nonprofit organization that promotes the exploration of space through education, advocacy, and innovative projects.",
+    "body": "<p>O ano de 2027 reserva uma série de marcos importantes para a exploração espacial, com o avanço de missões científicas e a observação de fenômenos astronômicos em todo o sistema solar. Organizações especializadas reúnem essas datas em calendários dedicados para acompanhar o progresso da ciência espacial e garantir que entusiastas e pesquisadores não percam os principais momentos do período.</p><p>Entre os destaques do início do ano, o Telescópio Espacial Nancy Grace Roman da agência espacial norte-americana deve iniciar suas operações científicas rotineiras em janeiro. O observatório orbital foi projetado para atuar na descoberta de milhares de planetas extrassolares, na investigação de buracos negros e na coleta de dados essenciais para compreender a natureza da energia escura no universo.</p><p>O calendário para os meses seguintes também contempla passagens e conjunções planetárias favoráveis à observação amadora e profissional. Vênus alcançará sua maior elongação em relação ao Sol, afastando-se visualmente da estrela mais do que em qualquer outro momento do ano e proporcionando condições excepcionais para a sua visualização na Terra.</p><p>As fases da Lua também colaborarão com a visibilidade de chuvas de meteoros e outros espetáculos celestes ao longo do ciclo anual. Em datas específicas de pico para observações noturnas, o satélite natural da Terra aparecerá com pouca iluminação e nascerá mais tarde, reduzindo a interferência da luz lunar na contemplação do céu.</p><p>No campo dos voos tripulados e de carga, a cápsula Starliner tem previsão de realizar o seu primeiro voo de carga sem tripulação rumo à Estação Espacial Internacional. A missão representa um passo técnico relevante para consolidar a segurança e a confiabilidade dos sistemas de transporte desenvolvidos para suprir o laboratório orbital.</p><p>Todas essas iniciativas demonstram o dinamismo contínuo das agências espaciais e de entidades civis dedicadas à divulgação científica e ao apoio financeiro a projetos inovadores. O acompanhamento rigoroso dessas missões permite que o público compreenda os impactos tecnológicos e os novos conhecimentos obtidos na exploração do espaço.</p>",
+    "body_pt": "<p>O ano de 2027 reserva uma série de marcos importantes para a exploração espacial, com o avanço de missões científicas e a observação de fenômenos astronômicos em todo o sistema solar. Organizações especializadas reúnem essas datas em calendários dedicados para acompanhar o progresso da ciência espacial e garantir que entusiastas e pesquisadores não percam os principais momentos do período.</p><p>Entre os destaques do início do ano, o Telescópio Espacial Nancy Grace Roman da agência espacial norte-americana deve iniciar suas operações científicas rotineiras em janeiro. O observatório orbital foi projetado para atuar na descoberta de milhares de planetas extrassolares, na investigação de buracos negros e na coleta de dados essenciais para compreender a natureza da energia escura no universo.</p><p>O calendário para os meses seguintes também contempla passagens e conjunções planetárias favoráveis à observação amadora e profissional. Vênus alcançará sua maior elongação em relação ao Sol, afastando-se visualmente da estrela mais do que em qualquer outro momento do ano e proporcionando condições excepcionais para a sua visualização na Terra.</p><p>As fases da Lua também colaborarão com a visibilidade de chuvas de meteoros e outros espetáculos celestes ao longo do ciclo anual. Em datas específicas de pico para observações noturnas, o satélite natural da Terra aparecerá com pouca iluminação e nascerá mais tarde, reduzindo a interferência da luz lunar na contemplação do céu.</p><p>No campo dos voos tripulados e de carga, a cápsula Starliner tem previsão de realizar o seu primeiro voo de carga sem tripulação rumo à Estação Espacial Internacional. A missão representa um passo técnico relevante para consolidar a segurança e a confiabilidade dos sistemas de transporte desenvolvidos para suprir o laboratório orbital.</p><p>Todas essas iniciativas demonstram o dinamismo contínuo das agências espaciais e de entidades civis dedicadas à divulgação científica e ao apoio financeiro a projetos inovadores. O acompanhamento rigoroso dessas missões permite que o público compreenda os impactos tecnológicos e os novos conhecimentos obtidos na exploração do espaço.</p>",
+    "body_en": "<p>The Planetary Society is the largest and most effective nonprofit organization that promotes the exploration of space through education, advocacy, and innovative projects.</p><p>Space missions, rocket launches, and celestial events are coming our way in 2027. Written by Asa Stahl, PhD Public Outreach Astronomer, The Planetary Society December 24, 2026 This is your one-stop space exploration and astronomy calendar for 2027.</p><p>From mission launches and space exploration milestones to celestial events and exciting changes in our Solar System, it’s all in this space events calendar. 1: The Roman Space Telescope starts routine science surveys Jan.</p><p>Please make your gift today to keep that work going strong into 2027 and beyond. Asa Stahl Public Outreach Astronomer for The Planetary Society Read more articles by Asa Stahl NASA’s Nancy Grace Roman Space Telescope is NASA’s latest flagship orbital.</p><p>It will discover thousands of planets beyond the Solar System, search for black holes, and help reveal the nature of dark energy. The Moon will appear to be only slightly lit and will rise later at night, so it should not interfere much with the display.</p><p>Venus will appear farther from the Sun in the sky than at any other time in the year, making this the best time to see the planet in 2027. This would be Starliner’s first uncrewed cargo flight to the International Space Station.</p><p class=\"art-source\"><a href=\"https://www.planetary.org/articles/calendar-of-space-events-2027\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
+    "highlights": [
+      "Em foco: Um panorama detalhado sobre as principais missões espaciais, lançamentos de foguetes e eventos celestes programados para acontecer ao longo de 2027",
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
+      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+    ],
+    "highlights_pt": [
+      "Em foco: Um panorama detalhado sobre as principais missões espaciais, lançamentos de foguetes e eventos celestes programados para acontecer ao longo de 2027",
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
+      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+    ],
+    "highlights_en": [
+      "Focus: The Planetary Society is the largest and most effective nonprofit organization that promotes the exploration of space through education, advocacy",
+      "Detail: science reporting. whenever possible, verify the cited primary source",
+      "Editorial reading: science reporting; whenever possible, verify the cited primary source."
+    ],
+    "date": "24 dez 2026",
+    "date_pt": "24 dez 2026",
+    "date_en": "24 Dec 2026",
+    "time": "15h08",
+    "time_pt": "15h08",
+    "time_en": "15: 08 UTC",
+    "read": "4 min de leitura",
+    "read_pt": "4 min de leitura",
+    "read_en": "4 min read",
+    "publishedIso": "2026-12-24T15:08:00+00:00",
+    "lastModifiedIso": "2026-12-24T20:56:22+00:00",
+    "source": "The Planetary Society",
+    "sourceDomain": "www. planetary. org",
+    "sourceType": "news",
+    "sourceTypeLabel": "Jornalismo científico",
+    "sourceTypeLabel_pt": "Jornalismo científico",
+    "sourceTypeLabel_en": "Science journalism",
+    "sourceNote": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
+    "sourceNote_pt": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
+    "sourceNote_en": "Science journalism coverage. When possible, verify the cited paper, technical release or primary source.",
+    "evidenceKey": "journalistic",
+    "evidenceLabel": "Cobertura jornalística",
+    "evidenceLabel_pt": "Cobertura jornalística",
+    "evidenceLabel_en": "Journalistic coverage",
+    "editorialBand": "high",
+    "editorialBandLabel": "Alta prioridade",
+    "editorialBandLabel_pt": "Alta prioridade",
+    "editorialBandLabel_en": "High priority",
+    "keywords": [
+      "Astronomia",
+      "The Planetary Society",
+      "Cosmos Week",
+      "Calendar of space events 2027"
+    ],
+    "keywords_pt": [
+      "Astronomia",
+      "The Planetary Society",
+      "Cosmos Week",
+      "Calendar of space events 2027"
+    ],
+    "keywords_en": [
+      "Astronomia",
+      "The Planetary Society",
+      "Cosmos Week",
+      "Calendar of space events 2027"
+    ],
+    "srcUrl": "https://www.planetary.org/articles/calendar-of-space-events-2027",
+    "realUrl": "https://www.cosmosweek.com/?article=calendar-of-space-events-2027",
+    "realUrl_pt": "https://www.cosmosweek.com/?article=calendar-of-space-events-2027",
+    "realUrl_en": "https://www.cosmosweek.com/?article=calendar-of-space-events-2027&lang=en",
+    "shareUrl": "https://www.cosmosweek.com/noticia/calendar-of-space-events-2027/",
+    "shareUrl_pt": "https://www.cosmosweek.com/noticia/calendar-of-space-events-2027/",
+    "shareUrl_en": "https://www.cosmosweek.com/en/news/calendar-of-space-events-2027/",
+    "canonicalUrl": "https://www.cosmosweek.com/noticia/calendar-of-space-events-2027/",
+    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/calendar-of-space-events-2027/",
+    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/calendar-of-space-events-2027/",
+    "defaultLanguage": "pt-BR",
+    "availableLanguages": [
+      "pt-BR",
+      "en-US"
+    ],
+    "featured": false,
+    "trending": true,
+    "isPreprint": false,
+    "geminiReviewed": false,
+    "geminiModel": "gemini-2.5-flash",
+    "reviewStatus": "success",
+    "reviewProvider": "gemini",
+    "score": 82,
+    "scoreBreakdown": {
+      "source": 83,
+      "evidence": 54,
+      "relevance": 86,
+      "accessibility": 52,
+      "novelty": 55
+    },
+    "ptLanguageStatus": "pt",
+    "imageAlt": "O calendário astronômico e espacial para o ano de 2027",
+    "imageAlt_pt": "O calendário astronômico e espacial para o ano de 2027",
+    "imageAlt_en": "Calendar of space events 2027",
+    "coverageKind": "news",
+    "coverageKindLabel": "Jornalismo científico",
+    "coverageKindLabel_pt": "Jornalismo científico",
+    "coverageKindLabel_en": "Science journalism",
+    "storyKind": "science"
+  },
+  {
+    "id": 3,
     "slug": "nearby-exoplanet-proxima-c-might-really-exist-gaia-data-shows",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -181,13 +392,11 @@ window.postsData = [
     "body_en": "<p>Is exoplanet Proxima c real? Newly analyzed data from the recent Gaia 4 release suggests it really is orbiting the nearest star to our sun. The post Nearby exoplanet Proxima c might really exist, Gaia data shows first appeared on EarthSky.</p><p>View of Proxima Centauri from the Hubble Space Telescope in 2013. An enormous amount of data was just released in the Gaia 4 dataset on December 2, 2026.</p><p>For 12 years, until the mission ended in 2025, Gaia tracked and studied billions of objects in space to make a precise 3D map of the Milky Way. Robin George Andrews wrote about the latest findings for The New York Times on December 4, 2026.</p><p>The researchers published the peer-reviewed details in Astronomy &amp; Astrophysics on November 25, 2026. Proxima b, discovered in 2016, is likely rocky and has a minimum mass of 1.055-1.3 Earth masses.</p><p>Astronomers first found hints of Proxima d in 2022. It was later confirmed in 2025.</p><p>It is smaller than Earth, about 0.692 the radius of our planet, with a minimum mass around 0.26 Earth masses, roughly twice the mass of Mars. The planet orbits closer to the star, with an equilibrium temperature of 87 degrees Celsius (188 degrees Fahrenheit).</p><p class=\"art-source\"><a href=\"https://earthsky.org/space/exoplanet-proxima-c-proxima-centauri-gaia/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Em foco: Novas análises do quarto conjunto de dados do observatório espacial Gaia indicam que o Proxima c realmente orbita a estrela Proxima Centauri",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
     ],
     "highlights_pt": [
       "Em foco: Novas análises do quarto conjunto de dados do observatório espacial Gaia indicam que o Proxima c realmente orbita a estrela Proxima Centauri",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
     ],
     "highlights_en": [
       "Focus: Is exoplanet Proxima c real. Newly analyzed data from the recent Gaia 4 release suggests it really is orbiting the nearest star to our sun",
@@ -284,7 +493,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 3,
+    "id": 4,
     "slug": "science-release-hubble-spots-host-star-stripping-planet-s-atmosphere",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -333,12 +542,10 @@ window.postsData = [
     "body_pt": "<p>O astro em questão, chamado DS Tucanae Ab, é um planeta quente com dimensões comparáveis às de Netuno que completa uma volta ao redor da estrela a cada oito dias. Essa órbita ocorre a uma distância inferior a 13 milhões de quilómetros da estrela hospedeira DS Tuc A, um corpo celeste jovem com características semelhantes às do Sol situado a aproximadamente 140 anos-luz da Terra.</p><p>Quando o satélite TESS identificou o DS Tucanae Ab em 2019 por meio do método de trânsito, a comunidade científica entendeu imediatamente que o sistema representava um laboratório ideal para investigar a fuga atmosférica. A proximidade extrema com uma estrela ativa criava condições propensas à evaporação das camadas gasosas externas do planeta.</p><p>Uma equipe liderada pelo pesquisador Leonardo dos Santos direcionou o Telescópio Espacial Hubble para o sistema em 2020. A sensibilidade do instrumento na faixa do ultravioleta permitiu a obtenção de espectros de alta resolução, essenciais para registrar o comportamento do gás ao redor do corpo celeste.</p><p>Os dados revelaram um fenômeno inesperado no qual correntes de hidrogênio gasoso fluem em direção à estrela com velocidades impressionantes que variam entre 100 e 400 quilômetros por segundo. Esse comportamento indica que o campo magnético da estrela atua como um canalizador do material perdido pelo planeta.</p><p>As simulações e medições realizadas pelos investigadores indicam que o DS Tucanae Ab perde massa a uma proporção superior a quatro massas terrestres a cada bilhão de anos. Essa taxa de desgaste evidencia como a radiação e o magnetismo estelar moldam drasticamente a composição e o destino de mundos jovens no universo.</p>",
     "body_en": "<p>Young planets outside our Solar System, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits.</p><p>Astronomers using the NASA/ESA Hubble Space Telescope have found a planet whose atmosphere is not only being removed, but also is being funneled toward the star by the star’s. The new finding, published today in Nature Astronomy, illustrates the extreme environments that planets can be exposed to in their early lives.</p><p>The planet, DS Tucanae A b, is a warm, Neptune-sized world that orbits its star every eight days at a distance of less than 13 million kilometres. Its host star, DS Tuc A, is a young, Sun-like star located only about 140 light-years from Earth.</p><p>When NASA’s TESS (Transiting Exoplanet Survey Satellite) discovered DS Tuc A b in 2019 through the transit method, astronomers recognised that it would be a perfect target to. A team led by lead author Leonardo dos Santos, associate astronomer at the Space Telescope Science Institute, first observed DS Tuc A b with Hubble in 2020.</p><p>Hubble’s ability to observe ultraviolet light and obtain high-resolution spectra were critical to the study. The puzzle was that the observations showed hydrogen gas streaming toward the star at high speeds, between 100 to 400 kilometres per second.</p><p>Much like Earth’s magnetic field, stars like DS Tuc A have both a north and south magnetic pole. Researchers estimate that the planet may be losing material at a rate of more than four Earth masses per 1 billion years.</p><p class=\"art-source\"><a href=\"https://esahubble.org/news/heic2615/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: Pesquisadores usaram dados do Telescópio Espacial Hubble para detectar um planeta do tamanho de Netuno cuja atmosfera é arrancada e canalizada",
-      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+      "Em foco: Pesquisadores usaram dados do Telescópio Espacial Hubble para detectar um planeta do tamanho de Netuno cuja atmosfera é arrancada e canalizada"
     ],
     "highlights_pt": [
-      "Em foco: Pesquisadores usaram dados do Telescópio Espacial Hubble para detectar um planeta do tamanho de Netuno cuja atmosfera é arrancada e canalizada",
-      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+      "Em foco: Pesquisadores usaram dados do Telescópio Espacial Hubble para detectar um planeta do tamanho de Netuno cuja atmosfera é arrancada e canalizada"
     ],
     "highlights_en": [
       "Focus: Young planets outside our Solar System, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly",
@@ -435,7 +642,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 4,
+    "id": 5,
     "slug": "a-dark-matter-dominated-galaxy-could-explain-why-those-around-it-have-little-to-none",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -470,13 +677,11 @@ window.postsData = [
     "body_en": "<p>Astronomers using the W. M. Keck Observatory have discovered a Dark Matter-dominated galaxy at the end of a trail of galaxies previously found to be deficient in Dark Matter.</p><p>According to the prevailing model of galaxy formation, dwarf galaxies form within Dark Matter halos, the invisible substance that accounts for 85% of the Universe&#x27;s mass. The discoveries were made in the NGC 1052 group, a series of galaxies in the constellation Cetus centered on the massive elliptical galaxy of the same name roughly 62, 63 million.</p><p>The path leading to this discovery began when a Yale team used Keck to observe dwarf galaxies in the NGC 1052 group that were found to contain little to no Dark Matter. These galaxies have an unusual alignment that raised questions about whether these galaxies formed from a trail of gas left by two merging galaxies about 8 billion years ago.</p><p>Van Dokkum (Yale University) According to the Yale team, the stars and Dark Matter haloes from these galaxies likely passed through one another without incident, leaving behind. LEDA 4014647 is a fascinating system because it&#x27;s so different from what we anticipated.</p><p>KCWI let us measure subtle differences in stellar motions across LEDA 4014647, including its internal velocity dispersion, a key measure for estimating mass and dark matter,&quot; said. Combining this with the galaxy&#x27;s size and stellar mass, the team estimated the total mass, concluding that Dark Matter accounts for about 70% of the galaxy.</p><p>It really highlights the unique capabilities of Keck Observatory. ” Given LEDA 4014647&#x27;s location and age, the team also theorizes that it might be one of the original galaxies. This is consistent with its compact nature and its measured velocity, which is different from the others, suggesting it may be separate.</p><p class=\"art-source\"><a href=\"https://www.universetoday.com/articles/a-dark-matter-dominated-galaxy-could-explain-why-those-around-it-have-little-to-none\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Em foco: Pesquisadores detectaram um sistema anão com alta concentração de matéria escura situado na extremidade de uma trilha galáctica com deficiência dessa",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
     ],
     "highlights_pt": [
       "Em foco: Pesquisadores detectaram um sistema anão com alta concentração de matéria escura situado na extremidade de uma trilha galáctica com deficiência dessa",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
     ],
     "highlights_en": [
       "Focus: Astronomers using the W. M",
@@ -570,7 +775,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 5,
+    "id": 6,
     "slug": "supermassive-black-hole-fuzzy-dark-matter-soliton-binary-system",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -591,18 +796,16 @@ window.postsData = [
     "body_pt": "<p>Para investigar o comportamento dessas estruturas diante de perturbações extremas, pesquisadores modelaram a interação entre um buraco negro supermassivo e um sóliton de matéria escura difusa. A análise focou em um sistema binário de massa igual, simulando a evolução temporal por meio de um algoritmo pseudoespectral implementado em um ambiente computacional especializado. Esse método permitiu rastrear com alta precisão as forças gravitacionais e os efeitos de maré exercidos sobre o núcleo difuso durante a aproximação orbital dos corpos celestes envolvidos.</p><p>Os resultados computacionais demonstraram que o destino do sólitons depende fortemente da proximidade da trajetória do buraco negro supermassivo. Quando a órbita é rasante e o objeto compacto apenas tangencia a periferia da estrutura, tanto o pico do buraco negro quanto o sóliton mantêm um comportamento que se alinha de maneira consistente com as previsões da mecânica orbital Kepleriana. Nesse cenário de perturbação leve, a integridade global do objeto estendido é preservada, indicando uma faixa de estabilidade para interações distantes em ambientes galácticos reais.</p><p>Por outro lado, quando o buraco negro penetra profundamente no interior do sóliton, o cenário dinâmico muda de forma radical. As simulações indicam que a passagem repetida ou profunda atua como um mecanismo de erosão severa, descascando camadas sucessivas da densidade de matéria escura. Em casos de penetração acentuada, a força gravitacional extrema consegue romper completamente a coerência do sóliton, dispersando sua matéria em correntes estendidas e alterando permanentemente a distribuição central da galáxia hospedeira.</p><p>Além de detalhar a destruição mecânica dessas estruturas, o trabalho calculou a assinatura de ondas gravitacionais geradas ao longo de toda a evolução do sistema binário. Esses sinais ondulatorios fornecem previsões teóricas cruciais que poderão ser testadas por futuros observadores espaciais e terrestres. A correlação entre a dinâmica de desrupção do sóliton e as ondas gravitacionais emitidas abre um novo caminho observacional para testar a validade da hipótese da matéria escura difusa no universo.</p>",
     "body_en": "<p>Fuzzy dark matter (FDM) solitons, as the only stable solution of the Schrödinger-Poisson (SP) equations, are a kind of diffuse and extended astrophysical object.</p><p>By incorporating the evolution of supermassive black hole (SMBH) into the SP system, this SP system extension can be used to study the SMBH--FDM soliton binary system. In this paper, we simulate the evolution of an equal-mass SMBH--FDM soliton binary system using a pseudospectral algorithm within a modified $\\mathtt{PyUltraLight}$.</p><p>We find that both SMBH and FDM soliton peak well follow the Keplerian orbit when SMBH merely grazes the soliton, while SMBH can ``peel the onion&quot; of the FDM soliton and eventually. For comparison with future observations, we also compute gravitational waves (GWs) throughout the binary evolution.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.39677v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: Pesquisadores utilizaram simulações numéricas para mapear a interação entre buracos negros supermassivos e sólitons de matéria escura difusa",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Ponto central: Pesquisadores utilizaram simulações numéricas para mapear a interação entre buracos negros supermassivos e sólitons de matéria escura difusa.",
+      "Dado-chave: Pesquisadores utilizaram simulações numéricas para mapear a interação entre buracos negros supermassivos e sólitons de matéria escura difusa"
     ],
     "highlights_pt": [
-      "Em foco: Pesquisadores utilizaram simulações numéricas para mapear a interação entre buracos negros supermassivos e sólitons de matéria escura difusa",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Ponto central: Pesquisadores utilizaram simulações numéricas para mapear a interação entre buracos negros supermassivos e sólitons de matéria escura difusa.",
+      "Dado-chave: Pesquisadores utilizaram simulações numéricas para mapear a interação entre buracos negros supermassivos e sólitons de matéria escura difusa"
     ],
     "highlights_en": [
-      "Focus: Fuzzy dark matter solitons, as the only stable solution of the Schrödinger-Poisson equations, are a kind of diffuse and extended astrophysical object",
-      "Editorial reading: provisional result, not yet formally peer reviewed."
+      "Core point: Fuzzy dark matter solitons, as the only stable solution of the Schrödinger-Poisson equations, are a kind of diffuse and extended astrophysical object.",
+      "Key detail: Fuzzy dark matter solitons, as the only stable solution of the Schrödinger-Poisson equations, are a kind of diffuse and extended astrophysical."
     ],
     "date": "23 dez 2026",
     "date_pt": "23 dez 2026",
@@ -694,7 +897,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 6,
+    "id": 7,
     "slug": "nasa-s-moonfall-lunar-drones-taking-shape-at-jpl",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -825,7 +1028,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 7,
+    "id": 8,
     "slug": "nasa-s-curiosity-mars-rover-becomes-longest-operating-surface-mission",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -975,7 +1178,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 8,
+    "id": 9,
     "slug": "hera-at-didymos-and-dimorphos-a-conversation-with-michael-kuppers-and-ian-carnelli",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1206,7 +1409,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 9,
+    "id": 10,
     "slug": "nasa-moves-forward-on-phase-ii-design-for-a-kilometer-wide-super-telescope-on-the-moon",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -1269,15 +1472,15 @@ window.postsData = [
     "body_en": "<p>To build higher resolution telescopes, they have to be bigger, and there are plenty of practical challenges to doing so on Earth and up in space. But a new concept that just received NASA Innovative Advanced Concepts (NIAC) Phase II funding, managed by Kenneth Carpenter of NASA’s Goddard Space Flight Center, could solve.</p><p>Earth’s atmosphere is its own worst enemy when it comes to building interferometers on our home planet. Fortunately, the Moon offers a happy middle ground between the two extremes.</p><p>It has essentially no atmosphere to speak of, allowing it to dispense with the adaptive optics that are necessary in Earth-based systems. In previous iterations, the problem with putting a telescope on the Moon was size.</p><p>Launching or building a massive singular mirror on the Moon itself is prohibitively expensive at this point in our species’ space infrastructural journey, which is why an. To do that, AeSI relies on 15 separate robotic rovers, each carrying a mirror about a meter in diameter, and can be expanded to include up to 30 separate robots if the system.</p><p>In Phase II, the plan jumps from feasibility to tackling the challenges required to actually build such a system on the Moon. We’d be looking at the late 2030s at best.</p><p class=\"art-source\"><a href=\"https://www.universetoday.com/articles/nasa-moves-forward-on-phase-ii-design-for-a-kilometer-wide-super-telescope-on-the-moon\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Ponto central: Resolver estrelas distantes com maior resolução é o sonho de quase todo astrônomo. O problema é escala.",
-      "Dado-chave: Resolver estrelas distantes com maior resolução é o sonho de quase todo astrônomo. O problema é escala"
+      "Dado-chave: Resolver estrelas distantes com maior resolução é o sonho de quase todo astrônomo. O problema é escala."
     ],
     "highlights_pt": [
       "Ponto central: Resolver estrelas distantes com maior resolução é o sonho de quase todo astrônomo. O problema é escala.",
-      "Dado-chave: Resolver estrelas distantes com maior resolução é o sonho de quase todo astrônomo. O problema é escala"
+      "Dado-chave: Resolver estrelas distantes com maior resolução é o sonho de quase todo astrônomo. O problema é escala."
     ],
     "highlights_en": [
       "Core point: Resolving far-away stars with higher resolution is the dream of almost every astronomer. The problem is scale.",
-      "Key detail: Resolving far-away stars with higher resolution is the dream of almost every astronomer. The problem is scale"
+      "Key detail: Resolving far-away stars with higher resolution is the dream of almost every astronomer. The problem is scale."
     ],
     "date": "23 dez 2026",
     "date_pt": "23 dez 2026",
@@ -1366,7 +1569,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 10,
+    "id": 11,
     "slug": "dwarf-galaxy-reticulum-ii-s-meerkat-l-band-observation-ii-constraining-axion-like-particle-dark-",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -1388,13 +1591,11 @@ window.postsData = [
     "body_en": "<p>Axions and axion-like particles (ALPs) are well-motivated dark matter candidates that can convert into photons in the presence of strong magnetic fields. In this work, we report interferometric radio observations of the ultra-faint dwarf spheroidal galaxy Reticulum II (RetII) with the MeerKAT telescope at L-band, targeting the.</p><p>We perform a high-resolution spectral line search across the MeerKAT L-band and apply a spectral matched filter to extract the ensemble signal, whose bandwidth is set by the. Finding no evidence of an ALP-induced radio excess, we place 95% credible upper limits on the ALP-photon coupling constant $|g_{aγγ}|$, yielding a median constraint of $|g_{aγγ}|.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.39170v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Em foco: Pesquisa utiliza dados de rádio interferometria para rastrear a conversão de partículas semelhantes a áxions em fortes campos magnéticos cósmicos",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
     ],
     "highlights_pt": [
       "Em foco: Pesquisa utiliza dados de rádio interferometria para rastrear a conversão de partículas semelhantes a áxions em fortes campos magnéticos cósmicos",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
     ],
     "highlights_en": [
       "Focus: Axions and axion-like particles are well-motivated dark matter candidates that can convert into photons in the presence of strong magnetic fields",
@@ -1490,7 +1691,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 11,
+    "id": 12,
     "slug": "como-tecnicas-de-remocao-de-carbono-ajudaram-a-implodir-a-cop31",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1511,17 +1712,16 @@ window.postsData = [
     "body_pt": "<p>Texto fraco, que não reafirmava nem o mais elementar do combate à crise climática, azedou os ânimos dos negociadores ao propor tecnologias controversas. Texto fraco, que não reafirmava nem o mais elementar do combate à crise climática, azedou os ânimos dos negociadores ao propor tecnologias controversas Não acontecia desde 2009.</p><p>Não foi o que aconteceu na conferência que terminou no último dia 22, a mais longa da história, em Antália, na Turquia. E todas as COPs até a do ano passado, a de número 30, em Belém, colocaram novas peças nessa engrenagem, apesar dos sinais crescentes de exaustão na diplomacia do consenso.</p><p>Os documentos trazem propostas de como o mundo pode justamente fazer a transição para longe dos fósseis, linguagem acordada há apenas 3 anos, na COP28, em Dubai –, e como dar fim ao desmatamento e à degradação florestal até 2030. Ambos são referências para orientar políticas nacionais a fim de alcançar a meta principal do Acordo de Paris, que é a de tentar conter o aquecimento do planeta a 1, 5 grau Celsius (°C) em relação aos níveis pré-industriais.</p><p>A aceitação dos mapas do caminho no acordo da COP31 seria uma maneira de dar peso político e respaldo a esses documentos, que foram feitos por iniciativa voluntária da presidência da COP30, sem caráter vinculante. A COP de Antalya foi a primeira realizada depois que a ciência mostrou que a meta de 1, 5 °C vai ser ultrapassada nos próximos anos, ao menos por algum tempo, é o chamado overshoot temporário.</p><p>Mas também foi inserido um chamado aos países para acelerar a CCUS a pelo menos 500 milhões de toneladas de CO 2, para chegar a 2, 5 bilhões de toneladas de CO 2 até 2035. Na última versão da decisão de capa, restou uma meta aspiracional de alcançar a escala de 1 bilhão de toneladas para a CCUS.</p><p>A ideia por trás disso é que, se fosse possível evitar em larga escala que o CO 2 resultante da queima dos combustíveis vá parar na atmosfera, então não seria necessário acabar com o uso dos fósseis.</p><p class=\"art-source\"><a href=\"https://revistapesquisa.fapesp.br/como-tecnicas-de-remocao-de-carbono-ajudaram-a-implodir-a-cop31/\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
     "body_en": "<p>Texto fraco, que não reafirmava nem o mais elementar do combate à crise climática, azedou os ânimos dos negociadores ao propor tecnologias controversas Não acontecia desde 2009. Não foi o que aconteceu na conferência que terminou no último dia 22, a mais longa da história, em Antália, na Turquia.</p><p>E todas as COPs até a do ano passado, a de número 30, em Belém, colocaram novas peças nessa engrenagem, apesar dos sinais crescentes de exaustão na diplomacia do consenso. Os documentos trazem propostas de como o mundo pode justamente fazer a transição para longe dos fósseis, linguagem acordada há apenas 3 anos, na COP28, em Dubai –, e como dar fim.</p><p>Ambos são referências para orientar políticas nacionais a fim de alcançar a meta principal do Acordo de Paris, que é a de tentar conter o aquecimento do planeta a 1, 5 grau Celsius. A aceitação dos mapas do caminho no acordo da COP31 seria uma maneira de dar peso político e respaldo a esses documentos, que foram feitos por iniciativa voluntária da presidência.</p><p>A COP de Antalya foi a primeira realizada depois que a ciência mostrou que a meta de 1, 5 °C vai ser ultrapassada nos próximos anos, ao menos por algum tempo, é o chamado overshoot. Mas também foi inserido um chamado aos países para acelerar a CCUS a pelo menos 500 milhões de toneladas de CO 2, com o objetivo de chegar a 2, 5 bilhões de toneladas de CO 2 até.</p><p>Na última versão da decisão de capa, restou uma meta aspiracional de alcançar a escala de 1 bilhão de toneladas para a CCUS. A ideia por trás disso é que, se fosse possível evitar em larga escala que o CO 2 resultante da queima dos combustíveis vá parar na atmosfera, então não seria necessário acabar.</p><p class=\"art-source\"><a href=\"https://revistapesquisa.fapesp.br/como-tecnicas-de-remocao-de-carbono-ajudaram-a-implodir-a-cop31/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: Texto fraco, que não reafirmava nem o mais elementar do combate à crise climática, azedou os ânimos dos negociadores ao propor tecnologias",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
+      "Ponto central: Texto fraco, que não reafirmava nem o mais elementar do combate à crise climática, azedou os ânimos dos negociadores ao propor tecnologias.",
+      "Dado-chave: Texto fraco, que não reafirmava nem o mais elementar do combate à crise climática, azedou os ânimos dos negociadores ao propor tecnologias"
     ],
     "highlights_pt": [
-      "Em foco: Texto fraco, que não reafirmava nem o mais elementar do combate à crise climática, azedou os ânimos dos negociadores ao propor tecnologias",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
+      "Ponto central: Texto fraco, que não reafirmava nem o mais elementar do combate à crise climática, azedou os ânimos dos negociadores ao propor tecnologias.",
+      "Dado-chave: Texto fraco, que não reafirmava nem o mais elementar do combate à crise climática, azedou os ânimos dos negociadores ao propor tecnologias"
     ],
     "highlights_en": [
-      "Focus: Texto fraco, que não reafirmava nem o mais elementar do combate à crise climática, azedou os ânimos dos negociadores ao propor tecnologias",
-      "Detail: science reporting. whenever possible, verify the cited primary source",
-      "Editorial reading: science reporting; whenever possible, verify the cited primary source."
+      "Core point: Texto fraco, que não reafirmava nem o mais elementar do combate à crise climática, azedou os ânimos dos negociadores ao propor tecnologias.",
+      "Key detail: Texto fraco, que não reafirmava nem o mais elementar do combate à crise climática, azedou os ânimos dos negociadores ao propor tecnologias"
     ],
     "date": "23 dez 2026",
     "date_pt": "23 dez 2026",
@@ -1610,7 +1810,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 12,
+    "id": 13,
     "slug": "latest-updates-bepicolombo-s-arrival-at-mercury",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1644,12 +1844,10 @@ window.postsData = [
     "body_pt": "<p>Após uma jornada de oito anos pelo interior do Sistema Solar, a missão BepiColombo alcança a etapa decisiva de sua trajetória rumo a Mercúrio. A iniciativa conjunta da Agência Espacial Europeia e da Agência Japonesa de Exploração Aeroespacial representa um marco tecnológico na exploração planetária moderna. Pela primeira vez, duas espaçonaves operarão simultaneamente em órbitas complementares ao redor do planeta mais próximo do Sol, permitindo mapear a superfície e estudar o campo magnético com detalhes sem precedentes.</p><p>A arquitetura da missão foi desenhada para desvendar os mistérios de um dos mundos mais extremos e menos explorados do nosso sistema estelar. O Mercury Planetary Orbiter, desenvolvido pela agência europeia, focará na caracterização detalhada da composição superficial e da estrutura interna do planeta. Em paralelo, o Mercury Magnetospheric Orbiter, construído pela contraparte japonesa, investigará a dinâmica da magnetosfera e a interação do planeta com o vento solar.</p><p>A aproximação final exige manobras extremamente precisas de frenagem gravitacional e uso de propulsão elétrica solar para ajustar a velocidade da espaçonave composta antes da captura orbital definitiva. A complexidade mecânica da viagem espacial profunda exige que os operadores em solo monitorem cada parâmetro telemétrico em tempo real, garantindo que a trajetória permaneça milimetricamente alinhada com o planejamento orbital estabelecido para o encontro com Mercúrio.</p><p>O cronograma operacional prevê que a navegação conjunta alcance a órbita de Mercúrio em 21 de novembro de 2026, sucedida pela separação dos dois módulos científicos nos dias seguintes. A fase comissionamento instrumental preparará os instrumentos para o início formal das operações científicas, programado para abril de 2027, quando os dados coletados começarão a revelar a origem e a evolução geológica mercuriana.</p><p>A recepção bem-sucedida dos primeiros sinais de telemetria pelas antenas da rede de espaço profundo confirmou a estabilidade operacional da espaçonave após passagens críticas de ocultação planetária. As equipes de engenharia continuam analisando os dados doppler para verificar o sucesso das manobras de separação e ajuste fino, consolidando o sucesso desta ambiciosa empreitada científica interplanetária.</p>",
     "body_en": "<p>After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission&#x27;s arrival.</p><p>It will be the first mission to orbit Mercury with two spacecraft, with ESA’s Mercury Planetary Orbiter (MPO) and JAXA’s Mercury Magnetospheric Orbiter (Mio) orbiting the. The composite spacecraft will enter orbit around Mercury on 21 November 2026, and MPO and Mio will separate from each other on 9, 10 December 2026.</p><p>The mission’s science phase is set to begin in April 2027. ESA &#x27;s Estrack New Norcia 3 antenna received the signal from MPO, confirming that the spacecraft was in its final configuration as a planetary orbiter.</p><p>This was expected as the spacecraft passed behind Mercury and the planet blocked the spacecraft&#x27;s signal from reaching Earth. Operators in the Main Control Room at ESOC received a first signal from ESA’s MPO.</p><p>It reached Earth via ESA’s New Norcia 1 deep space antenna. The measured change in the ‘Doppler signal’ indicted to ESA’s mission control team that there had been a ‘bump’ in the spacecraft velocity, most likely due to the ejection of Mio.</p><p>The BepiColombo mission control team at the European Space Operations Centre has finished the roll call and given the green light for ESA&#x27;s Mercury Planetary Orbiter and JAXA&#x27;s. The mission is safe and on track for the separation of its two science orbiters on 9, 10 December.</p><p class=\"art-source\"><a href=\"https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: Missão conjunta entre Europa e Japão se prepara para colocar duas espaçonaves em órbita ao redor do planeta mais interno do Sistema Solar, com início",
-      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+      "Em foco: Missão conjunta entre Europa e Japão se prepara para colocar duas espaçonaves em órbita ao redor do planeta mais interno do Sistema Solar, com início"
     ],
     "highlights_pt": [
-      "Em foco: Missão conjunta entre Europa e Japão se prepara para colocar duas espaçonaves em órbita ao redor do planeta mais interno do Sistema Solar, com início",
-      "Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente."
+      "Em foco: Missão conjunta entre Europa e Japão se prepara para colocar duas espaçonaves em órbita ao redor do planeta mais interno do Sistema Solar, com início"
     ],
     "highlights_en": [
       "Focus: After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury",
@@ -1746,7 +1944,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 13,
+    "id": 14,
     "slug": "nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1864,7 +2062,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 14,
+    "id": 15,
     "slug": "nasa-s-golden-age-historic-2026-from-moon-to-mars",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1998,7 +2196,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 15,
+    "id": 16,
     "slug": "two-loop-power-spectrum-one-loop-bispectrum-and-one-loop-trispectrum-of-galaxies-in-redshift-spa",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -2028,7 +2226,7 @@ window.postsData = [
     ],
     "highlights_en": [
       "Core point: We present a joint computation of the two-loop power spectrum, one-loop bispectrum and one-loop trispectrum of galaxies in redshift space, within.",
-      "Key detail: We present a joint computation of the two-loop power spectrum, one-loop bispectrum and one-loop trispectrum of galaxies in redshift space, within"
+      "Key detail: We present a joint computation of the two-loop power spectrum, one-loop bispectrum and one-loop trispectrum of galaxies in redshift space."
     ],
     "date": "22 dez 2026",
     "date_pt": "22 dez 2026",
@@ -2115,7 +2313,7 @@ window.postsData = [
     "imageAlt_en": "Two-Loop Power Spectrum, One-Loop Bispectrum, and One-Loop Trispectrum of Galaxies in Redshift Space"
   },
   {
-    "id": 16,
+    "id": 17,
     "slug": "exoplanet-atmospheric-characterization-with-elt-micado-through-simulated-long-slit-spectroscopy-",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -2234,7 +2432,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 17,
+    "id": 18,
     "slug": "hundreds-of-radio-loud-supermassive-black-hole-candidates-discovered-in-the-early-universe",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -2265,17 +2463,16 @@ window.postsData = [
     "body_pt": "<p>Ao todo 352 candidatos a buracos negros supermassivos emitindo fortes ondas de rádio foram identificados no universo primitivo, apenas 800 milhões a 1, 6 mil milhões de anos após o Big Bang. Ao combinar imagens ópticas profundas e de campo amplo do Telescópio Subaru com observações dos EUA.</p><p>Radiotelescópio conhecido como Very Large Array (VLA), a equipe de pesquisa identificou objetos distantes que eram difíceis de encontrar usando métodos anteriores. Esta descoberta fornece novas pistas para a compreensão de como a atividade dos buracos negros supermassivos evoluiu no início do Universo.</p><p>As descobertas foram publicadas na The Astrophysical Journal Supplement Series.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-hundreds-radio-loud-supermassive-black.html\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
     "body_en": "<p>A total of 352 supermassive black hole candidates emitting strong radio waves have been identified in the early universe, just 800 million to 1.6 billion years after the Big Bang.</p><p>Radio telescope known as the Very Large Array (VLA), the research team identified distant objects that have been difficult to find using previous methods. This discovery provides new clues to understanding how supermassive black hole activity evolved in the early universe.</p><p>The findings are published in The Astrophysical Journal Supplement Series.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-hundreds-radio-loud-supermassive-black.html\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: ao todo 352 candidatos a buracos negros supermassivos emitindo fortes ondas de rádio foram identificados no universo primitivo, apenas 800 milhões a",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
+      "Ponto central: ao todo 352 candidatos a buracos negros supermassivos emitindo fortes ondas de rádio foram identificados no universo primitivo, apenas 800 milhões a.",
+      "Dado-chave: ao todo 352 candidatos a buracos negros supermassivos emitindo fortes ondas de rádio foram identificados no universo primitivo, apenas 800."
     ],
     "highlights_pt": [
-      "Em foco: ao todo 352 candidatos a buracos negros supermassivos emitindo fortes ondas de rádio foram identificados no universo primitivo, apenas 800 milhões a",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
+      "Ponto central: ao todo 352 candidatos a buracos negros supermassivos emitindo fortes ondas de rádio foram identificados no universo primitivo, apenas 800 milhões a.",
+      "Dado-chave: ao todo 352 candidatos a buracos negros supermassivos emitindo fortes ondas de rádio foram identificados no universo primitivo, apenas 800."
     ],
     "highlights_en": [
-      "Focus: A total of 352 supermassive black hole candidates emitting strong radio waves have been identified in the early universe, just 800 million to 1.6",
-      "Detail: science reporting. whenever possible, verify the cited primary source",
-      "Editorial reading: science reporting; whenever possible, verify the cited primary source."
+      "Core point: A total of 352 supermassive black hole candidates emitting strong radio waves have been identified in the early universe, just 800 million to 1.",
+      "Key detail: A total of 352 supermassive black hole candidates emitting strong radio waves have been identified in the early universe, just 800 million to 1.6"
     ],
     "date": "22 dez 2026",
     "date_pt": "22 dez 2026",
@@ -2364,7 +2561,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 18,
+    "id": 19,
     "slug": "distributed-sequential-simulation-based-inference-for-massive-black-hole-binaries",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -2386,15 +2583,15 @@ window.postsData = [
     "body_en": "<p>Massive black hole binaries are one of the key target sources for the Laser Interferometer Space Antenna. The main data analysis challenge for this source class resides in the very large prior-to-posterior volume ratio that comes with the.</p><p>The main data analysis challenge for this source class resides in the very large prior-to-posterior volume ratio that comes with the accurate determination of the parameters of. In this work, we present LISA-Falcon for MBHBs, a distributed simulation-based inference (SBI) pipeline for MBHB parameter estimation based on truncated sequential flow-matching.</p><p>Singular value decomposition and feature-based tokenisation compress the input data, whilst round-based simulations from proposal regions that can both contract and expand between. Because our pipeline is distributed by construction, it immediately extends to the joint inference of two and three MBHBs whose signals overlap.</p><p>We use this to demonstrate the scalability of the method, and show, for example, that the required number of simulations grows only moderately with the number of sources.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.37416v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Ponto central: Binários de buracos negros massivos são uma das principais fontes de alvo para a Antena Espacial do Interferômetro Laser.",
-      "Dado-chave: Binários de buracos negros massivos são uma das principais fontes de alvo para a Antena Espacial do Interferômetro Laser"
+      "Dado-chave: Binários de buracos negros massivos são uma das principais fontes de alvo para a Antena Espacial do Interferômetro Laser."
     ],
     "highlights_pt": [
       "Ponto central: Binários de buracos negros massivos são uma das principais fontes de alvo para a Antena Espacial do Interferômetro Laser.",
-      "Dado-chave: Binários de buracos negros massivos são uma das principais fontes de alvo para a Antena Espacial do Interferômetro Laser"
+      "Dado-chave: Binários de buracos negros massivos são uma das principais fontes de alvo para a Antena Espacial do Interferômetro Laser."
     ],
     "highlights_en": [
       "Core point: Massive black hole binaries are one of the key target sources for the Laser Interferometer Space Antenna.",
-      "Key detail: Massive black hole binaries are one of the key target sources for the Laser Interferometer Space Antenna"
+      "Key detail: Massive black hole binaries are one of the key target sources for the Laser Interferometer Space Antenna."
     ],
     "date": "22 dez 2026",
     "date_pt": "22 dez 2026",
@@ -2483,7 +2680,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 19,
+    "id": 20,
     "slug": "beach-tennis-e-pickleball-ciencia-revela-os-beneficios-da-pratica-e-os-riscos-do-excesso",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -2605,7 +2802,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 20,
+    "id": 21,
     "slug": "what-was-the-christmas-star-science-and-mystery",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -2637,15 +2834,15 @@ window.postsData = [
     "body_en": "<p>What was the Christmas star? Some scientific explanations attempt to explain the Star of Bethlehem, including a planetary conjunction, comet or supernova. The post What was the Christmas star? Science and mystery first appeared on EarthSky.</p><p>Detail from 6th-century Mary and Child surrounded by angels mosaic, by the so-called “Master of Sant’Apollinare”. Support EarthSky in 2026 and help us keep it going strong.</p><p>The most telling reference is Matthew 2: 9: When they had heard the king, they departed. The conjunction possibly even involved three planets, perhaps Mars, Jupiter and Saturn.</p><p>Astronomers know there was a series of such conjunctions in 6 and 5 BCE. So today we know that the reported birth was no later than 4 BCE, and it could have been a little earlier.</p><p>One clue we do have, however, is the reference that shepherds were out in the field “keeping watch over their flock by night” (Luke 2: 8). Thus, the birth was likely in the spring, probably between 7 and 4 BCE.</p><p>They did record what might have been comets in 5 and possibly again in 4 BCE. Indeed, the Chinese recorded one such star in the spring of 5 BCE.</p><p class=\"art-source\"><a href=\"https://earthsky.org/human-world/was-the-christmas-star-real/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Ponto central: Qual foi a estrela do Natal. Algumas explicações científicas tentam explicar a Estrela de Belém, incluindo uma conjunção planetária, cometa ou.",
-      "Dado-chave: Qual foi a estrela do Natal"
+      "Dado-chave: Qual foi a estrela do Natal. Algumas explicações científicas tentam explicar a Estrela de Belém, incluindo uma conjunção planetária, cometa ou."
     ],
     "highlights_pt": [
       "Ponto central: Qual foi a estrela do Natal. Algumas explicações científicas tentam explicar a Estrela de Belém, incluindo uma conjunção planetária, cometa ou.",
-      "Dado-chave: Qual foi a estrela do Natal"
+      "Dado-chave: Qual foi a estrela do Natal. Algumas explicações científicas tentam explicar a Estrela de Belém, incluindo uma conjunção planetária, cometa ou."
     ],
     "highlights_en": [
       "Core point: What was the Christmas star. Some scientific explanations attempt to explain the Star of Bethlehem, including a planetary conjunction, comet or.",
-      "Key detail: What was the Christmas star"
+      "Key detail: What was the Christmas star. Some scientific explanations attempt to explain the Star of Bethlehem, including a planetary conjunction, comet or."
     ],
     "date": "22 dez 2026",
     "date_pt": "22 dez 2026",
@@ -2734,7 +2931,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 21,
+    "id": 22,
     "slug": "searching-for-dying-active-galactic-nuclei-at-scales-from-jet-to-narrow-line-region",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -2756,15 +2953,15 @@ window.postsData = [
     "body_en": "<p>Multi-wavelength emission from different components reveal the history of AGN activity. Dying AGNs with a drastic decline in nuclear activity can shed light on the coevolution of supermassive black holes and their host galaxies.</p><p>We present a systematic search for dying AGNs by cross-matching the radio galaxies catalog from the Sloan Digital Sky Survey (SDSS) with emission line tracing the emission from. Multi-wavelength emission from different components reveal the history of AGN activity.</p><p>Galaxy-like MIR color (W1 $-$ W2 &lt; 0.8) similar to the two well-known dying AGNs (Arp 187 and NGC 7252). The multiwavelength observational results imply that these dying AGN candidates are indeed in a dying accretion state following an evolutionary sequence.</p><p>These dying AGN candidates may represent an earlier phase of declining nuclear activity analogous to the known dying AGNs.</p><p>Dying AGNs with a drastic decline in nuclear activity can shed light on the coevolution of supermassive black holes and their host galaxies. We systematically analyze their properties, including the BPT diagram, MIR color, radio and MIR luminosity, and the star formation history of host galaxies.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.36395v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Ponto central: A emissão de vários comprimentos de onda de diferentes componentes revela a história da atividade do AGN.",
-      "Dado-chave: A emissão de vários comprimentos de onda de diferentes componentes revela a história da atividade do AGN"
+      "Dado-chave: A emissão de vários comprimentos de onda de diferentes componentes revela a história da atividade do AGN."
     ],
     "highlights_pt": [
       "Ponto central: A emissão de vários comprimentos de onda de diferentes componentes revela a história da atividade do AGN.",
-      "Dado-chave: A emissão de vários comprimentos de onda de diferentes componentes revela a história da atividade do AGN"
+      "Dado-chave: A emissão de vários comprimentos de onda de diferentes componentes revela a história da atividade do AGN."
     ],
     "highlights_en": [
       "Core point: Multi-wavelength emission from different components reveal the history of AGN activity.",
-      "Key detail: Multi-wavelength emission from different components reveal the history of AGN activity"
+      "Key detail: Multi-wavelength emission from different components reveal the history of AGN activity."
     ],
     "date": "22 dez 2026",
     "date_pt": "22 dez 2026",
@@ -2853,7 +3050,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 22,
+    "id": 23,
     "slug": "mucur-grmhd-testing-the-meridional-plane-code-and-relativistic-jets-from-equatorially-fed-kerr-b",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -2883,7 +3080,7 @@ window.postsData = [
     ],
     "highlights_en": [
       "Core point: We present the verification and first science application of the meridional-plane code of MUCUR, a family of general-relativistic.",
-      "Key detail: We present the verification and first science application of the meridional-plane code of MUCUR, a family of general-relativistic"
+      "Key detail: We present the verification and first science application of the meridional-plane code of MUCUR, a family of general-relativistic."
     ],
     "date": "22 dez 2026",
     "date_pt": "22 dez 2026",
@@ -2975,7 +3172,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 23,
+    "id": 24,
     "slug": "new-study-suggests-looking-for-dark-matter-in-the-very-early-universe",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -3095,7 +3292,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 24,
+    "id": 25,
     "slug": "nasa-s-hubble-data-helps-crack-egg-shaped-dwarf-planet-s-interior",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -3251,7 +3448,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 25,
+    "id": 26,
     "slug": "saturn-s-moon-titan-how-its-icy-clouds-could-form-complex-organic-molecules",
     "cat": "Física",
     "catCls": "fisica",
@@ -3376,7 +3573,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 26,
+    "id": 27,
     "slug": "two-tesla-field-shifts-exciton-energies-by-a-record-amount-in-a-layered-semiconductor",
     "cat": "Física",
     "catCls": "fisica",
@@ -3505,7 +3702,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 27,
+    "id": 28,
     "slug": "tilt-wing-test-rig-test-1-twtr1-performance-data",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -3627,7 +3824,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 28,
+    "id": 29,
     "slug": "galaxy-groups-seem-to-hasten-the-end-of-star-formation",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -3746,7 +3943,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 29,
+    "id": 30,
     "slug": "venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -3865,7 +4062,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 30,
+    "id": 31,
     "slug": "evidence-stacks-up-webb-details-some-of-first-stars-to-form",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -4032,7 +4229,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 31,
+    "id": 32,
     "slug": "ancient-star-with-unique-chemistry-gives-clues-about-first-stars-in-the-universe",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -4191,7 +4388,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 32,
+    "id": 33,
     "slug": "a-black-hole-with-a-smooth-center-can-still-be-unstable-inside-at-its-inner-horizon",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -4329,7 +4526,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 33,
+    "id": 34,
     "slug": "earth-s-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -4448,7 +4645,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 34,
+    "id": 35,
     "slug": "curso-de-verao-sobre-o-sistema-solar-para-professores-de-ensino-medio-da-america-latina",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -4567,7 +4764,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 35,
+    "id": 36,
     "slug": "a-mineracao-do-futuro-e-o-futuro-da-mineracao",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -4686,7 +4883,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 36,
+    "id": 37,
     "slug": "rede-apoiada-pela-fapesp-vai-conectar-laboratorios-e-startups-para-converter-pesquisa-em-politic",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -4833,7 +5030,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 37,
+    "id": 38,
     "slug": "simulation-based-inference-of-the-galaxy-halo-connection-with-knn-statistics-in-deep-photometric",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -4958,7 +5155,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 38,
+    "id": 39,
     "slug": "nasa-updates-exploration-architecture-to-align-with-space-policy",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -5077,14 +5274,14 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 39,
-    "slug": "perseverance-update-thirty-scientists-two-maps-one-crater-rim",
+    "id": 40,
+    "slug": "the-hubble-probes-a-dark-nebula-and-finds-freggs",
     "cat": "Astronomia",
     "catCls": "astronomia",
-    "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg?w=1024&h=1002&fit=clip",
+    "img": "https://www.universetoday.com/article_images/Hubble_NorthernCoalsack_potm2612a_20261216_215503.jpg",
     "inline_images": [
       {
-        "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg?w=2128&h=2083&fit=clip",
+        "src": "https://www.universetoday.com/article_images/1280px-Dark_Rift_2012_20261216_232916.jpg",
         "alt": "",
         "alt_pt": "",
         "alt_en": "",
@@ -5093,7 +5290,7 @@ window.postsData = [
         "caption_en": ""
       },
       {
-        "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg?w=150&h=150&fit=clip",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Dark_Rift_2012.jpg/1280px-Dark_Rift_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
         "alt": "",
         "alt_pt": "",
         "alt_en": "",
@@ -5102,7 +5299,7 @@ window.postsData = [
         "caption_en": ""
       },
       {
-        "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/mars/resources/detail_files/2/7/27795_PIA26202-web.jpg?w=768&h=900&fit=clip",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Dark_Rift_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
         "alt": "",
         "alt_pt": "",
         "alt_en": "",
@@ -5111,7 +5308,7 @@ window.postsData = [
         "caption_en": ""
       },
       {
-        "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/mars/resources/detail_files/2/5/25757_1-PIA24543-Curiositys-Selfie-at-Mont-Mercou-main-web.jpg?w=1200&h=792&fit=clip",
+        "src": "https://www.wikimedia.org/static/images/wmf-hor-googpub.png",
         "alt": "",
         "alt_pt": "",
         "alt_en": "",
@@ -5120,7 +5317,7 @@ window.postsData = [
         "caption_en": ""
       },
       {
-        "src": "https://assets.science.nasa.gov/content/dam/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg",
+        "src": "https://en.wikipedia.org/wiki/File:Dark_Rift_2012.jpg",
         "alt": "",
         "alt_pt": "",
         "alt_en": "",
@@ -5129,147 +5326,7 @@ window.postsData = [
         "caption_en": ""
       },
       {
-        "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg?w=2048&h=2048&fit=clip",
-        "alt": "Uma comparação lado a lado de dois mapas geológicos (rotulados como 'a' e 'b') de uma faixa vertical da borda ocidental da cratera de Jezero. O mapa 'a' mostra polígonos coloridos para unidades superficiais e rochosas.",
-        "alt_pt": "Uma comparação lado a lado de dois mapas geológicos (rotulados como 'a' e 'b') de uma faixa vertical da borda ocidental da cratera de Jezero. O mapa 'a' mostra polígonos coloridos para unidades superficiais e rochosas.",
-        "alt_en": "A side-by-side comparison of two geologic maps (labeled 'a' and 'b') of a vertical strip of the western Jezero Crater rim. Map 'a' shows colored polygons for both surficial and bedrock units.",
-        "caption": "Uma comparação lado a lado de dois mapas geológicos (rotulados como 'a' e 'b') de uma faixa vertical da borda ocidental da cratera de Jezero. O mapa 'a' mostra polígonos coloridos para unidades superficiais e rochosas.",
-        "caption_pt": "Uma comparação lado a lado de dois mapas geológicos (rotulados como 'a' e 'b') de uma faixa vertical da borda ocidental da cratera de Jezero. O mapa 'a' mostra polígonos coloridos para unidades superficiais e rochosas.",
-        "caption_en": "A side-by-side comparison of two geologic maps (labeled 'a' and 'b') of a vertical strip of the western Jezero Crater rim. Map 'a' shows colored polygons for both surficial and bedrock units."
-      }
-    ],
-    "video": null,
-    "audio": null,
-    "title": "Perseverance: trinta cientistas, dois mapas, uma borda de cratera",
-    "title_pt": "Perseverance: trinta cientistas, dois mapas, uma borda de cratera",
-    "title_en": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-    "sub": "Em agosto de 2024, o rover Perseverance, da missão Mars 2020 da NASA, começou a atravessar a borda da cratera Jezero.",
-    "sub_pt": "Em agosto de 2024, o rover Perseverance, da missão Mars 2020 da NASA, começou a atravessar a borda da cratera Jezero.",
-    "sub_en": "Written by Margaret Deahn, Ph. D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim.",
-    "excerpt": "Em agosto de 2024, o rover Perseverance, da missão Mars 2020 da NASA, começou a atravessar a borda da cratera Jezero.",
-    "excerpt_pt": "Em agosto de 2024, o rover Perseverance, da missão Mars 2020 da NASA, começou a atravessar a borda da cratera Jezero.",
-    "excerpt_en": "Written by Margaret Deahn, Ph. D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim.",
-    "body": "<p>Em agosto de 2024, o rover Perseverance, da missão Mars 2020 da NASA, começou a atravessar a borda da cratera Jezero. Cerca de um ano antes de o rover iniciar a subida, um grupo de cientistas da missão trabalhou em conjunto para mapear as unidades rochosas da borda e colocá-las no seu contexto regional.</p><p>A equipe científica do rover usa atualmente esses mapas para localizar regiões de interesse para análise no local e para coleta de amostras, com vistas a um possível retorno futuro à Terra pelo programa Mars Sample Return.</p>",
-    "body_pt": "<p>Em agosto de 2024, o rover Perseverance, da missão Mars 2020 da NASA, começou a atravessar a borda da cratera Jezero. Cerca de um ano antes de o rover iniciar a subida, um grupo de cientistas da missão trabalhou em conjunto para mapear as unidades rochosas da borda e colocá-las no seu contexto regional.</p><p>A equipe científica do rover usa atualmente esses mapas para localizar regiões de interesse para análise no local e para coleta de amostras, com vistas a um possível retorno futuro à Terra pelo programa Mars Sample Return.</p>",
-    "body_en": "<p>Written by Margaret Deahn, Ph. D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim.</p><p>The rover’s science team is currently using these maps to locate regions of interest for in situ analysis and sampling for potential future return to Earth via Mars Sample Return. If you’re interested in learning more about the crater rim mapping effort and those who helped make it possible, please check out the recently published research article, “Mapping.</p><p>Visit the Science Instruments page Explore More 2 min read Perseverance Update: When Hearing Hoofbeats. A Thanksgiving Plan Overflowing With Great Science Article 2 weeks ago Keep Exploring Discover More Topics From NASA All Mars Resources Explore this collection of Mars images.</p><p>Many attributes of a. Mars Exploration Science Mars Perseverance Rover The Mars Perseverance rover is the first leg the Mars Sample Return Campaign’s interplanetary relay team. Perseverance Home Mission Overview Rover Components Mars Rock Samples Where is Perseverance.</p><p>Candidate at Purdue University In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. About one year before the rover began its ascent, a group of Mars 2020 scientists worked together to map the rock units of the rim and place them in their regional context.</p><p class=\"art-source\"><a href=\"https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
-    "highlights": [
-      "Ponto central: Em agosto de 2024, o rover Perseverance, da missão Mars 2020 da NASA, começou a atravessar a borda da cratera Jezero.",
-      "Dado-chave: Em agosto de 2024, o rover Perseverance, da missão Mars 2020 da NASA, começou a atravessar a borda da cratera Jezero."
-    ],
-    "highlights_pt": [
-      "Ponto central: Em agosto de 2024, o rover Perseverance, da missão Mars 2020 da NASA, começou a atravessar a borda da cratera Jezero.",
-      "Dado-chave: Em agosto de 2024, o rover Perseverance, da missão Mars 2020 da NASA, começou a atravessar a borda da cratera Jezero."
-    ],
-    "highlights_en": [
-      "Core point: Written by Margaret Deahn, Ph. D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing.",
-      "Key detail: Written by Margaret Deahn, Ph. D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began."
-    ],
-    "date": "16 dez 2026",
-    "date_pt": "16 dez 2026",
-    "date_en": "16 Dec 2026",
-    "time": "23h03",
-    "time_pt": "23h03",
-    "time_en": "23: 03 UTC",
-    "read": "4 min de leitura",
-    "read_pt": "4 min de leitura",
-    "read_en": "4 min read",
-    "publishedIso": "2026-12-16T23:03:19+00:00",
-    "lastModifiedIso": "2026-12-17T21:58:51+00:00",
-    "source": "NASA News Releases",
-    "sourceDomain": "science. nasa. gov",
-    "sourceType": "agency",
-    "sourceTypeLabel": "Fonte institucional",
-    "sourceTypeLabel_pt": "Fonte institucional",
-    "sourceTypeLabel_en": "Institutional source",
-    "sourceNote": "Fonte primária institucional. Boa para anúncio inicial e contexto operacional, mas não substitui validação independente.",
-    "sourceNote_pt": "Fonte primária institucional. Boa para anúncio inicial e contexto operacional, mas não substitui validação independente.",
-    "sourceNote_en": "Primary institutional source. Useful for first disclosure and operational context, but not a substitute for independent validation.",
-    "evidenceKey": "institutional_update",
-    "evidenceLabel": "Atualização institucional",
-    "evidenceLabel_pt": "Atualização institucional",
-    "evidenceLabel_en": "Institutional update",
-    "editorialBand": "flagship",
-    "editorialBandLabel": "Prioridade máxima",
-    "editorialBandLabel_pt": "Prioridade máxima",
-    "editorialBandLabel_en": "Top priority",
-    "keywords": [
-      "Astronomia",
-      "NASA News Releases",
-      "Cosmos Week",
-      "Atualização do Perseverance",
-      "trinta cientistas",
-      "dois mapas",
-      "uma borda de cratera",
-      "Perseverance: trinta cientistas, dois mapas, uma borda de cratera"
-    ],
-    "keywords_pt": [
-      "Astronomia",
-      "NASA News Releases",
-      "Cosmos Week",
-      "Atualização do Perseverance",
-      "trinta cientistas",
-      "dois mapas",
-      "uma borda de cratera",
-      "Perseverance: trinta cientistas, dois mapas, uma borda de cratera"
-    ],
-    "keywords_en": [
-      "Astronomy",
-      "NASA News Releases",
-      "Cosmos Week",
-      "Perseverance update",
-      "thirty scientists",
-      "two maps",
-      "a crater rim"
-    ],
-    "srcUrl": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-    "realUrl": "https://www.cosmosweek.com/?article=perseverance-update-thirty-scientists-two-maps-one-crater-rim",
-    "realUrl_pt": "https://www.cosmosweek.com/?article=perseverance-update-thirty-scientists-two-maps-one-crater-rim",
-    "realUrl_en": "https://www.cosmosweek.com/?article=perseverance-update-thirty-scientists-two-maps-one-crater-rim&lang=en",
-    "shareUrl": "https://www.cosmosweek.com/noticia/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-    "shareUrl_pt": "https://www.cosmosweek.com/noticia/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-    "shareUrl_en": "https://www.cosmosweek.com/en/news/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-    "canonicalUrl": "https://www.cosmosweek.com/noticia/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-    "defaultLanguage": "pt-BR",
-    "availableLanguages": [
-      "pt-BR",
-      "en-US"
-    ],
-    "featured": false,
-    "trending": false,
-    "isPreprint": false,
-    "geminiReviewed": false,
-    "geminiModel": "gemini-2.5-flash",
-    "reviewStatus": "manual-pt-review-2026-12-17",
-    "reviewProvider": "gemini",
-    "score": 100,
-    "scoreBreakdown": {
-      "source": 98,
-      "evidence": 92,
-      "relevance": 100,
-      "accessibility": 60,
-      "novelty": 52
-    },
-    "ptLanguageStatus": "pt",
-    "imageAlt": "Perseverance: trinta cientistas, dois mapas, uma borda de cratera",
-    "imageAlt_pt": "Perseverance: trinta cientistas, dois mapas, uma borda de cratera",
-    "imageAlt_en": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-    "coverageKind": "agency",
-    "coverageKindLabel": "Fonte institucional",
-    "coverageKindLabel_pt": "Fonte institucional",
-    "coverageKindLabel_en": "Institutional source",
-    "storyKind": "science"
-  },
-  {
-    "id": 40,
-    "slug": "nasa-s-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel",
-    "cat": "Cosmologia",
-    "catCls": "cosmologia",
-    "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png?w=1024&h=557&fit=clip",
-    "inline_images": [
-      {
-        "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/images/gallery/EarthInformationCenter/NMNH_EIC.jpg?w=2048&h=2048&fit=clip",
+        "src": "https://en.wikipedia.org/wiki/File:Laser_Towards_Milky_Ways_Centre.jpg",
         "alt": "",
         "alt_pt": "",
         "alt_en": "",
@@ -5278,7 +5335,7 @@ window.postsData = [
         "caption_en": ""
       },
       {
-        "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/images/gallery/hyperwall/Hyperwall_AGU_Subbarao.jpg?w=2048&h=2048&fit=clip",
+        "src": "https://en.wikipedia.org/wiki/File:Milkyway360-hemispheres-32k_m14-g1_Clouds.jpg",
         "alt": "",
         "alt_pt": "",
         "alt_en": "",
@@ -5287,7 +5344,7 @@ window.postsData = [
         "caption_en": ""
       },
       {
-        "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/images/gallery/EarthInformationCenter/KSC_EIC.jpg?w=2048&h=1664&fit=clip",
+        "src": "https://en.wikipedia.org/wiki/File:Coricancha_museum_marker_graphically_explaining_the_Inca_astronomical_system.jpg",
         "alt": "",
         "alt_pt": "",
         "alt_en": "",
@@ -5296,7 +5353,7 @@ window.postsData = [
         "caption_en": ""
       },
       {
-        "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/general/images/2023/04/m/meatball-1041.jpg?w=1041&h=862&fit=clip",
+        "src": "https://en.wikipedia.org/wiki/File:Regioni_celesti_scelte_-_Osc_A.png",
         "alt": "",
         "alt_pt": "",
         "alt_en": "",
@@ -5306,128 +5363,128 @@ window.postsData = [
       }
     ],
     "video": {
-      "kind": "file",
-      "platform": "html5",
-      "embedUrl": "",
-      "fileUrl": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a015100/a015123/BRollforSVSFINAL.mp4",
+      "kind": "embed",
+      "platform": "youtube",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/CZS7ggwUaFo?rel=0&modestbranding=1",
+      "fileUrl": "",
       "poster": "",
       "title": "",
       "title_pt": "",
       "title_en": "",
-      "caption": "BRollforSVSFINAL. mp4 (Original) MP4",
-      "caption_pt": "BRollforSVSFINAL. mp4 (Original) MP4",
-      "caption_en": "BRollforSVSFINAL. mp4 (Original) MP4",
-      "sourcePage": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/"
+      "caption": "",
+      "caption_pt": "",
+      "caption_en": "",
+      "sourcePage": "https://www.universetoday.com/articles/the-hubble-probes-a-dark-nebula-and-finds-freggs"
     },
     "audio": null,
-    "title": "Telescópio Espacial Roman, da NASA, revela as primeiras imagens na próxima semana, e você pode reivindicar um pixel",
-    "title_pt": "Telescópio Espacial Roman, da NASA, revela as primeiras imagens na próxima semana, e você pode reivindicar um pixel",
-    "title_en": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-    "sub": "Com o seu amplo campo de visão, o Roman revela o cosmos com detalhes panorâmicos de tirar o fôlego, nunca vistos antes.",
-    "sub_pt": "Com o seu amplo campo de visão, o Roman revela o cosmos com detalhes panorâmicos de tirar o fôlego, nunca vistos antes.",
-    "sub_en": "Click here for Roman’s FIRST IMAGES! . Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen.",
-    "excerpt": "Com o seu amplo campo de visão, o Roman revela o cosmos com detalhes panorâmicos de tirar o fôlego, nunca vistos antes.",
-    "excerpt_pt": "Com o seu amplo campo de visão, o Roman revela o cosmos com detalhes panorâmicos de tirar o fôlego, nunca vistos antes.",
-    "excerpt_en": "Click here for Roman’s FIRST IMAGES! . Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail.",
-    "body": "<p>Com o seu amplo campo de visão, o Telescópio Espacial Roman, da NASA, está revelando o cosmos com detalhes panorâmicos de tirar o fôlego, nunca vistos antes. A NASA convida o público a reivindicar um canto do céu das imagens de estreia do Roman, adotando um pixel, onde cada pixel guarda uma fatia única do universo.</p><p>A agência revelará as primeiras imagens com qualidade científica do Telescópio Espacial Nancy Grace Roman. Desde o lançamento, a equipe da missão quase concluiu a fase de comissionamento, ligando e calibrando o observatório para a missão que vem pela frente. O telescópio leva o nome da primeira chefe de astronomia da NASA.</p><p>O observatório vai gerar impressionantes 1, 4 terabyte de dados por dia, todos acessíveis gratuitamente, e a NASA convida cientistas cidadãos de todos os lugares a participar do processo de descoberta. Da investigação da natureza da energia escura à descoberta de novos planetas em torno de estrelas distantes, o Roman está preparado para remodelar fundamentalmente a nossa compreensão do universo e do nosso lugar nele.</p>",
-    "body_pt": "<p>Com o seu amplo campo de visão, o Telescópio Espacial Roman, da NASA, está revelando o cosmos com detalhes panorâmicos de tirar o fôlego, nunca vistos antes. A NASA convida o público a reivindicar um canto do céu das imagens de estreia do Roman, adotando um pixel, onde cada pixel guarda uma fatia única do universo.</p><p>A agência revelará as primeiras imagens com qualidade científica do Telescópio Espacial Nancy Grace Roman. Desde o lançamento, a equipe da missão quase concluiu a fase de comissionamento, ligando e calibrando o observatório para a missão que vem pela frente. O telescópio leva o nome da primeira chefe de astronomia da NASA.</p><p>O observatório vai gerar impressionantes 1, 4 terabyte de dados por dia, todos acessíveis gratuitamente, e a NASA convida cientistas cidadãos de todos os lugares a participar do processo de descoberta. Da investigação da natureza da energia escura à descoberta de novos planetas em torno de estrelas distantes, o Roman está preparado para remodelar fundamentalmente a nossa compreensão do universo e do nosso lugar nele.</p>",
-    "body_en": "<p>Click here for Roman’s FIRST IMAGES! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail.</p><p>SVS Science Scientific Visualization. NASA’s Roman Space Telescope. SVS Home SVS Galleries SVS Search FAQ 4 min read NASA’s Roman Space Telescope Unveils Its First Images Next. NASA invites you to claim a corner of the sky from Roman’s debut images, where every single pixel holds a unique slice of the universe.</p><p>7, NASA will unveil the first science-quality images from the Nancy Grace Roman Space Telescope. To mark the milestone, NASA is inviting the public to claim a corner of the sky by “adopting a pixel” from one of Roman’s debut images.</p><p>30 launch, the Roman mission team has nearly completed the commissioning phase, powering on and calibrating the observatory for the mission ahead. Named for NASA’s first Chief of Astronomy, Dr.</p><p>The observatory will generate a staggering 1.4 terabytes of data daily, and all of it will be freely accessible, with NASA inviting citizen scientists everywhere to join the. From probing the nature of dark energy to discovering new planets around distant stars, Roman is poised to fundamentally reshape how we understand the universe around us and our.</p><p>Here to give us a closer look at these remarkable new views is from NASA’s Goddard Space Flight Center in Greenbelt, Maryland. NASA just unveiled the first images from the Roman Space Telescope.</p><p class=\"art-source\"><a href=\"https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
+    "title": "Hubble examina uma nebulosa escura e encontra frEGGs",
+    "title_pt": "Hubble examina uma nebulosa escura e encontra frEGGs",
+    "title_en": "The Hubble Probes a Dark Nebula and Finds frEGGs",
+    "sub": "Vemos muitas imagens de nebulosas brilhantes, iluminadas por estrelas próximas, mas algumas nebulosas não são iluminadas.",
+    "sub_pt": "Vemos muitas imagens de nebulosas brilhantes, iluminadas por estrelas próximas, mas algumas nebulosas não são iluminadas.",
+    "sub_en": "We see lots of images of brilliant nebulae, illuminated by nearby stars, but some nebulae are not illuminated.",
+    "excerpt": "Vemos muitas imagens de nebulosas brilhantes, iluminadas por estrelas próximas, mas algumas nebulosas não são iluminadas.",
+    "excerpt_pt": "Vemos muitas imagens de nebulosas brilhantes, iluminadas por estrelas próximas, mas algumas nebulosas não são iluminadas.",
+    "excerpt_en": "We see lots of images of brilliant nebulae, illuminated by nearby stars, but some nebulae are not illuminated. They're called dark nebulae because their thick gas and dust block light.",
+    "body": "<p>Vemos muitas imagens de nebulosas brilhantes, iluminadas por estrelas próximas, mas algumas nebulosas não recebem essa iluminação. São as nebulosas escuras, cujo gás espesso e poeira bloqueiam a luz. O Hubble examinou uma parte da nebulosa escura do Saco de Carvão do Norte e encontrou um par de glóbulos gasosos em evaporação flutuando livremente, os frEGGs.</p><p>Um dos programas de observação do Hubble fez imagens dessa parte da nebulosa escura, a cerca de 500 anos-luz de distância. Muito do que sabemos sobre frEGGs e formação de estrelas vem do próprio Hubble.</p><p>Um estudo de referência de 2002, anterior ao programa do Hubble, usou o VLT para observar 73 glóbulos EGGs na Nebulosa da Águia, nas estruturas conhecidas como Trombas do Elefante, observadas originalmente pelo Hubble. A maioria dos EGGs parece vazia, mas cerca de 15% mostram evidências de estrelas jovens de baixa massa ou anãs marrons associadas, com um pequeno aglomerado dessas fontes na cabeça da tromba maior.</p><p>A única forma de responder às perguntas restantes é com mais observações, especialmente no infravermelho, com telescópios como o Hubble e o James Webb.</p>",
+    "body_pt": "<p>Vemos muitas imagens de nebulosas brilhantes, iluminadas por estrelas próximas, mas algumas nebulosas não recebem essa iluminação. São as nebulosas escuras, cujo gás espesso e poeira bloqueiam a luz. O Hubble examinou uma parte da nebulosa escura do Saco de Carvão do Norte e encontrou um par de glóbulos gasosos em evaporação flutuando livremente, os frEGGs.</p><p>Um dos programas de observação do Hubble fez imagens dessa parte da nebulosa escura, a cerca de 500 anos-luz de distância. Muito do que sabemos sobre frEGGs e formação de estrelas vem do próprio Hubble.</p><p>Um estudo de referência de 2002, anterior ao programa do Hubble, usou o VLT para observar 73 glóbulos EGGs na Nebulosa da Águia, nas estruturas conhecidas como Trombas do Elefante, observadas originalmente pelo Hubble. A maioria dos EGGs parece vazia, mas cerca de 15% mostram evidências de estrelas jovens de baixa massa ou anãs marrons associadas, com um pequeno aglomerado dessas fontes na cabeça da tromba maior.</p><p>A única forma de responder às perguntas restantes é com mais observações, especialmente no infravermelho, com telescópios como o Hubble e o James Webb.</p>",
+    "body_en": "<p>We see lots of images of brilliant nebulae, illuminated by nearby stars, but some nebulae are not illuminated. They&#x27;re called dark nebulae because their thick gas and dust block light.</p><p>The Hubble examined one part of the dark Northern Coalsack Nebula and found a pair of free-floating Evaporating Gaseous Globules, or frEGGs. There’s no doubt that the Hubble Space Telescope lacks some of the capabilities of the newer space telescopes.</p><p>One of its observing programs led it to image this part of a dark nebula about 500 light years away. This Hubble image shows part of the Northern Coalsack Nebula.</p><p>Much of what we know about frEGGs and star formation comes from the Hubble. A benchmark 2002 study preceded the Hubble program and used the VLT to observe 73 EGGs in the Eagle Nebula.</p><p>The researchers examined EGGs found in the nebula&#x27;s Elephant Trunks originally observed with the Hubble. Most of the EGGs appear to be empty, but some 15% of them do show evidence for associated young low-mass stars or brown dwarfs: in particular, there is a small cluster of such.</p><p>A 2012 paper from Sahai et al. The only way to answer these questions, of course, is with more observations, especially infrared observations from telescopes like the Hubble and the JWST.</p><p class=\"art-source\"><a href=\"https://www.universetoday.com/articles/the-hubble-probes-a-dark-nebula-and-finds-freggs\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Ponto central: Com o seu amplo campo de visão, o Roman revela o cosmos com detalhes panorâmicos de tirar o fôlego, nunca vistos antes.",
-      "Dado-chave: Com o seu amplo campo de visão, o Roman revela o cosmos com detalhes panorâmicos de tirar o fôlego, nunca vistos antes."
+      "Ponto central: Vemos muitas imagens de nebulosas brilhantes, iluminadas por estrelas próximas, mas algumas nebulosas não são iluminadas.",
+      "Dado-chave: Vemos muitas imagens de nebulosas brilhantes, iluminadas por estrelas próximas, mas algumas nebulosas não são iluminadas"
     ],
     "highlights_pt": [
-      "Ponto central: Com o seu amplo campo de visão, o Roman revela o cosmos com detalhes panorâmicos de tirar o fôlego, nunca vistos antes.",
-      "Dado-chave: Com o seu amplo campo de visão, o Roman revela o cosmos com detalhes panorâmicos de tirar o fôlego, nunca vistos antes."
+      "Ponto central: Vemos muitas imagens de nebulosas brilhantes, iluminadas por estrelas próximas, mas algumas nebulosas não são iluminadas.",
+      "Dado-chave: Vemos muitas imagens de nebulosas brilhantes, iluminadas por estrelas próximas, mas algumas nebulosas não são iluminadas"
     ],
     "highlights_en": [
-      "Core point: Click here for Roman’s FIRST IMAGES. Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in.",
-      "Key detail: Click here for Roman’s FIRST IMAGES. Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in."
+      "Core point: We see lots of images of brilliant nebulae, illuminated by nearby stars, but some nebulae are not illuminated.",
+      "Key detail: We see lots of images of brilliant nebulae, illuminated by nearby stars, but some nebulae are not illuminated"
     ],
-    "date": "16 dez 2026",
-    "date_pt": "16 dez 2026",
-    "date_en": "16 Dec 2026",
-    "time": "21h08",
-    "time_pt": "21h08",
-    "time_en": "21: 08 UTC",
+    "date": "17 dez 2026",
+    "date_pt": "17 dez 2026",
+    "date_en": "17 Dec 2026",
+    "time": "15h50",
+    "time_pt": "15h50",
+    "time_en": "15: 50 UTC",
     "read": "4 min de leitura",
     "read_pt": "4 min de leitura",
     "read_en": "4 min read",
-    "publishedIso": "2026-12-16T21:08:26+00:00",
+    "publishedIso": "2026-12-17T15:50:43+00:00",
     "lastModifiedIso": "2026-12-17T21:58:51+00:00",
-    "source": "NASA News Releases",
-    "sourceDomain": "science. nasa. gov",
-    "sourceType": "agency",
-    "sourceTypeLabel": "Fonte institucional",
-    "sourceTypeLabel_pt": "Fonte institucional",
-    "sourceTypeLabel_en": "Institutional source",
-    "sourceNote": "Fonte primária institucional. Boa para anúncio inicial e contexto operacional, mas não substitui validação independente.",
-    "sourceNote_pt": "Fonte primária institucional. Boa para anúncio inicial e contexto operacional, mas não substitui validação independente.",
-    "sourceNote_en": "Primary institutional source. Useful for first disclosure and operational context, but not a substitute for independent validation.",
-    "evidenceKey": "institutional_update",
-    "evidenceLabel": "Atualização institucional",
-    "evidenceLabel_pt": "Atualização institucional",
-    "evidenceLabel_en": "Institutional update",
+    "source": "Universe Today",
+    "sourceDomain": "www. universetoday. com",
+    "sourceType": "news",
+    "sourceTypeLabel": "Jornalismo científico",
+    "sourceTypeLabel_pt": "Jornalismo científico",
+    "sourceTypeLabel_en": "Science journalism",
+    "sourceNote": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
+    "sourceNote_pt": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
+    "sourceNote_en": "Science journalism coverage. When possible, verify the cited paper, technical release or primary source.",
+    "evidenceKey": "journalistic",
+    "evidenceLabel": "Cobertura jornalística",
+    "evidenceLabel_pt": "Cobertura jornalística",
+    "evidenceLabel_en": "Journalistic coverage",
     "editorialBand": "flagship",
     "editorialBandLabel": "Prioridade máxima",
     "editorialBandLabel_pt": "Prioridade máxima",
     "editorialBandLabel_en": "Top priority",
     "keywords": [
-      "Cosmologia",
-      "NASA News Releases",
+      "Astronomia",
+      "Universe Today",
       "Cosmos Week",
-      "Telescópio Espacial Roman, da NASA, revela as primeiras imagens na próxima semana, e você pode reivindicar um pixel"
+      "Hubble examina uma nebulosa escura e encontra frEGGs"
     ],
     "keywords_pt": [
-      "Cosmologia",
-      "NASA News Releases",
+      "Astronomia",
+      "Universe Today",
       "Cosmos Week",
-      "Telescópio Espacial Roman, da NASA, revela as primeiras imagens na próxima semana, e você pode reivindicar um pixel"
+      "Hubble examina uma nebulosa escura e encontra frEGGs"
     ],
     "keywords_en": [
-      "Cosmology",
-      "NASA News Releases",
+      "Astronomy",
+      "Universe Today",
       "Cosmos Week",
-      "NASA's Roman Space Telescope reveals its first images next week — and you can claim a pixel!"
+      "Hubble probes a dark nebula and finds frEGGs"
     ],
-    "srcUrl": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-    "realUrl": "https://www.cosmosweek.com/?article=nasa-s-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel",
-    "realUrl_pt": "https://www.cosmosweek.com/?article=nasa-s-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel",
-    "realUrl_en": "https://www.cosmosweek.com/?article=nasa-s-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel&lang=en",
-    "shareUrl": "https://www.cosmosweek.com/noticia/nasa-s-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-    "shareUrl_pt": "https://www.cosmosweek.com/noticia/nasa-s-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-    "shareUrl_en": "https://www.cosmosweek.com/en/news/nasa-s-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-    "canonicalUrl": "https://www.cosmosweek.com/noticia/nasa-s-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/nasa-s-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/nasa-s-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+    "srcUrl": "https://www.universetoday.com/articles/the-hubble-probes-a-dark-nebula-and-finds-freggs",
+    "realUrl": "https://www.cosmosweek.com/?article=the-hubble-probes-a-dark-nebula-and-finds-freggs",
+    "realUrl_pt": "https://www.cosmosweek.com/?article=the-hubble-probes-a-dark-nebula-and-finds-freggs",
+    "realUrl_en": "https://www.cosmosweek.com/?article=the-hubble-probes-a-dark-nebula-and-finds-freggs&lang=en",
+    "shareUrl": "https://www.cosmosweek.com/noticia/the-hubble-probes-a-dark-nebula-and-finds-freggs/",
+    "shareUrl_pt": "https://www.cosmosweek.com/noticia/the-hubble-probes-a-dark-nebula-and-finds-freggs/",
+    "shareUrl_en": "https://www.cosmosweek.com/en/news/the-hubble-probes-a-dark-nebula-and-finds-freggs/",
+    "canonicalUrl": "https://www.cosmosweek.com/noticia/the-hubble-probes-a-dark-nebula-and-finds-freggs/",
+    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/the-hubble-probes-a-dark-nebula-and-finds-freggs/",
+    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/the-hubble-probes-a-dark-nebula-and-finds-freggs/",
     "defaultLanguage": "pt-BR",
     "availableLanguages": [
       "pt-BR",
       "en-US"
     ],
     "featured": false,
-    "trending": false,
+    "trending": true,
     "isPreprint": false,
     "geminiReviewed": false,
     "geminiModel": "gemini-2.5-flash",
     "reviewStatus": "manual-pt-review-2026-12-17",
     "reviewProvider": "gemini",
-    "score": 100,
+    "score": 92,
     "scoreBreakdown": {
-      "source": 98,
-      "evidence": 92,
+      "source": 78,
+      "evidence": 54,
       "relevance": 100,
       "accessibility": 60,
-      "novelty": 52
+      "novelty": 55
     },
     "ptLanguageStatus": "pt",
-    "imageAlt": "Telescópio Espacial Roman, da NASA, revela as primeiras imagens na próxima semana, e você pode reivindicar um pixel",
-    "imageAlt_pt": "Telescópio Espacial Roman, da NASA, revela as primeiras imagens na próxima semana, e você pode reivindicar um pixel",
-    "imageAlt_en": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-    "coverageKind": "agency",
-    "coverageKindLabel": "Fonte institucional",
-    "coverageKindLabel_pt": "Fonte institucional",
-    "coverageKindLabel_en": "Institutional source",
+    "imageAlt": "Hubble examina uma nebulosa escura e encontra frEGGs",
+    "imageAlt_pt": "Hubble examina uma nebulosa escura e encontra frEGGs",
+    "imageAlt_en": "The Hubble Probes a Dark Nebula and Finds frEGGs",
+    "coverageKind": "news",
+    "coverageKindLabel": "Jornalismo científico",
+    "coverageKindLabel_pt": "Jornalismo científico",
+    "coverageKindLabel_en": "Science journalism",
     "storyKind": "science"
   }
 ];
