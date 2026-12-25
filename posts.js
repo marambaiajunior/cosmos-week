@@ -3,6 +3,251 @@
 window.postsData = [
   {
     "id": 1,
+    "slug": "automating-coherent-error-compensation-with-a-learned-quantum-compiler",
+    "cat": "Cosmologia",
+    "catCls": "cosmologia",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Andromeda_Galaxy_%28with_h-alpha%29.jpg/1280px-Andromeda_Galaxy_%28with_h-alpha%29.jpg",
+    "inline_images": [],
+    "video": null,
+    "audio": null,
+    "title": "Compilador quântico baseado em aprendizado automatiza correção de erros coerentes",
+    "title_pt": "Compilador quântico baseado em aprendizado automatiza correção de erros coerentes",
+    "title_en": "Automating Coherent-Error Compensation with a Learned Quantum Compiler",
+    "sub": "Um novo compilador quântico utiliza aprendizado de máquina para determinar medições de hardware e aplicar correções em circuitos, reduzindo a infidelidade de estados quânticos sem.",
+    "sub_pt": "Um novo compilador quântico utiliza aprendizado de máquina para determinar medições de hardware e aplicar correções em circuitos, reduzindo a infidelidade de estados quânticos sem.",
+    "sub_en": "Coherent errors can accumulate rapidly in quantum circuits. effective compensation requires deciding what hardware behavior to measure and how those measurements should modify a.",
+    "excerpt": "Um novo compilador quântico utiliza aprendizado de máquina para determinar medições de hardware e aplicar correções em circuitos, reduzindo a infidelidade de estados quânticos sem exigir modelos prévios de ruído.",
+    "excerpt_pt": "Um novo compilador quântico utiliza aprendizado de máquina para determinar medições de hardware e aplicar correções em circuitos, reduzindo a infidelidade de estados quânticos sem exigir modelos prévios de ruído.",
+    "excerpt_en": "Coherent errors can accumulate rapidly in quantum circuits. effective compensation requires deciding what hardware behavior to measure and how those measurements should modify a target circuit.",
+    "body": "<p>Os erros coerentes representam um dos principais obstáculos para a computação quântica prática, acumulando-se rapidamente à medida que a complexidade dos circuitos aumenta. A compensação eficaz desses desvios exige decisões complexas sobre quais comportamentos do hardware devem ser mensurados e de que maneira essas observações precisam modificar o circuito alvo. Tradicionalmente, os compiladores conscientes do contexto dependem de diagnósticos escolhidos manualmente e de regras de correção derivadas por humanos, abordagens que exigem redesenho constante sempre que ocorrem alterações no hardware.</p><p>Para superar essa limitação, pesquisadores desenvolveram um compilador quântico baseado em aprendizado que determina autonomamente o que deve ser medido e como utilizar esses dados na correção. Diante de um determinado circuito, um seletor treinado escolhe um conjunto limitado de testes curtos, enquanto uma rede neural em grafo combina as respostas obtidas com a estrutura do circuito para selecionar as ações e os ângulos de correção adequados.</p><p>O modelo opera por meio de treinamento ponta a ponta a partir de feedback empírico sobre a qualidade do circuito, eliminando a necessidade de parâmetros de modelos de ruído ou de rótulos pré-definidos para sondas e correções. Essa política aprendida é específica para cada dispositivo, mas compartilhada entre diferentes circuitos alvo, o que distribui o custo do treinamento e viabiliza a correção de novos circuitos sem a necessidade de reprocessamento individual.</p><p>Os testes empíricos foram conduzidos com treinamento local derivado do hardware, seguido pela implantação com pesos fixos em três unidades de processamento quântico IBM Heron r2 sob diferentes estados operacionais. Em trinta e dois circuitos de onze qubits mantidos em reserva por dispositivo, o método reduziu a infidelidade residual média do estado por fatores entre 1, 7 e 3, 0 vezes em comparação com a ausência de correção.</p><p>Além disso, o desempenho alcançado superou a fidelidade média obtida por meio de técnicas tradicionais como o desacoplamento dinâmico e a implementação de correção de erros consciente do contexto testada no estudo. Experimentos complementares com orçamento reduzido indicam que medições diretas no processador quântico conseguem treinar o modelo a partir de uma inicialização aleatória, elevando a fidelidade em todos os circuitos avaliados.</p><p>Esses resultados demonstram a viabilidade de substituir heurísticas manuais por estratégias automatizadas de otimização em arquiteturas quânticas ruidosas. A capacidade de generalizar o aprendizado para circuitos inéditos sem retreinamento abre caminho para a execução mais confiável de algoritmos complexos em dispositivos quânticos intermediários de escala ruidosa.</p>",
+    "body_pt": "<p>Os erros coerentes representam um dos principais obstáculos para a computação quântica prática, acumulando-se rapidamente à medida que a complexidade dos circuitos aumenta. A compensação eficaz desses desvios exige decisões complexas sobre quais comportamentos do hardware devem ser mensurados e de que maneira essas observações precisam modificar o circuito alvo. Tradicionalmente, os compiladores conscientes do contexto dependem de diagnósticos escolhidos manualmente e de regras de correção derivadas por humanos, abordagens que exigem redesenho constante sempre que ocorrem alterações no hardware.</p><p>Para superar essa limitação, pesquisadores desenvolveram um compilador quântico baseado em aprendizado que determina autonomamente o que deve ser medido e como utilizar esses dados na correção. Diante de um determinado circuito, um seletor treinado escolhe um conjunto limitado de testes curtos, enquanto uma rede neural em grafo combina as respostas obtidas com a estrutura do circuito para selecionar as ações e os ângulos de correção adequados.</p><p>O modelo opera por meio de treinamento ponta a ponta a partir de feedback empírico sobre a qualidade do circuito, eliminando a necessidade de parâmetros de modelos de ruído ou de rótulos pré-definidos para sondas e correções. Essa política aprendida é específica para cada dispositivo, mas compartilhada entre diferentes circuitos alvo, o que distribui o custo do treinamento e viabiliza a correção de novos circuitos sem a necessidade de reprocessamento individual.</p><p>Os testes empíricos foram conduzidos com treinamento local derivado do hardware, seguido pela implantação com pesos fixos em três unidades de processamento quântico IBM Heron r2 sob diferentes estados operacionais. Em trinta e dois circuitos de onze qubits mantidos em reserva por dispositivo, o método reduziu a infidelidade residual média do estado por fatores entre 1, 7 e 3, 0 vezes em comparação com a ausência de correção.</p><p>Além disso, o desempenho alcançado superou a fidelidade média obtida por meio de técnicas tradicionais como o desacoplamento dinâmico e a implementação de correção de erros consciente do contexto testada no estudo. Experimentos complementares com orçamento reduzido indicam que medições diretas no processador quântico conseguem treinar o modelo a partir de uma inicialização aleatória, elevando a fidelidade em todos os circuitos avaliados.</p><p>Esses resultados demonstram a viabilidade de substituir heurísticas manuais por estratégias automatizadas de otimização em arquiteturas quânticas ruidosas. A capacidade de generalizar o aprendizado para circuitos inéditos sem retreinamento abre caminho para a execução mais confiável de algoritmos complexos em dispositivos quânticos intermediários de escala ruidosa.</p>",
+    "body_en": "<p>Effective compensation requires deciding what hardware behavior to measure and how those measurements should modify a target circuit. Existing context-aware compilers rely on manually chosen diagnostics and hand-derived correction rules that may require redesign when hardware changes.</p><p>We present a learning-based quantum compiler that jointly learns what to measure on the hardware and how to use those measurements to correct a target circuit. For a given circuit, a learned selector chooses a bounded set of short probes, and a graph neural network combines their measured responses with circuit structure to select legal.</p><p>The model supports end-to-end training from measured circuit-quality feedback, without requiring noise-model parameters or oracle probe/correction labels. Its learned policy is device-specific but shared across target circuits, amortizing training across workloads and enabling correction of unseen circuits without per-circuit.</p><p>We evaluate the full method using hardware-derived local training followed by fixed-weight deployment on three IBM Heron r2 QPUs under later hardware states. On 32 held-out 11-qubit circuits per device, the method reduces mean residual state infidelity by factors of $1.7\\times$ to $3.</p><p>Separately, a reduced-budget experiment demonstrates that live QPU measurements can train the model from random initialization, improving fidelity over no correction on all 32.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.41425v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
+    "highlights": [
+      "Em foco: Um novo compilador quântico utiliza aprendizado de máquina para determinar medições de hardware e aplicar correções em circuitos, reduzindo a",
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
+      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+    ],
+    "highlights_pt": [
+      "Em foco: Um novo compilador quântico utiliza aprendizado de máquina para determinar medições de hardware e aplicar correções em circuitos, reduzindo a",
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
+      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+    ],
+    "highlights_en": [
+      "Focus: Coherent errors can accumulate rapidly in quantum circuits",
+      "Editorial reading: provisional result, not yet formally peer reviewed."
+    ],
+    "date": "24 dez 2026",
+    "date_pt": "24 dez 2026",
+    "date_en": "24 Dec 2026",
+    "time": "18h54",
+    "time_pt": "18h54",
+    "time_en": "18: 54 UTC",
+    "read": "4 min de leitura",
+    "read_pt": "4 min de leitura",
+    "read_en": "4 min read",
+    "publishedIso": "2026-12-24T18:54:45+00:00",
+    "lastModifiedIso": "2026-12-25T17:40:03+00:00",
+    "source": "arXiv Physics Frontiers",
+    "sourceDomain": "arxiv. org",
+    "sourceType": "preprint",
+    "sourceTypeLabel": "Preprint",
+    "sourceTypeLabel_pt": "Preprint",
+    "sourceTypeLabel_en": "Preprint",
+    "sourceNote": "Preprint em circulação técnica. Resultado provisório, ainda sem revisão por pares formal.",
+    "sourceNote_pt": "Preprint em circulação técnica. Resultado provisório, ainda sem revisão por pares formal.",
+    "sourceNote_en": "Preprint in technical circulation. Preliminary result, not yet peer reviewed.",
+    "evidenceKey": "preprint",
+    "evidenceLabel": "Resultado provisório",
+    "evidenceLabel_pt": "Resultado provisório",
+    "evidenceLabel_en": "Preliminary result",
+    "editorialBand": "standard",
+    "editorialBandLabel": "Prioridade editorial",
+    "editorialBandLabel_pt": "Prioridade editorial",
+    "editorialBandLabel_en": "Editorial priority",
+    "keywords": [
+      "Cosmologia",
+      "arXiv Physics Frontiers",
+      "Cosmos Week",
+      "Automating Coherent",
+      "Error Compensation with a Learned Quantum Compiler"
+    ],
+    "keywords_pt": [
+      "Cosmologia",
+      "arXiv Physics Frontiers",
+      "Cosmos Week",
+      "Automating Coherent",
+      "Error Compensation with a Learned Quantum Compiler"
+    ],
+    "keywords_en": [
+      "Cosmologia",
+      "arXiv Physics Frontiers",
+      "Cosmos Week",
+      "Automating Coherent",
+      "Error Compensation with a Learned Quantum Compiler"
+    ],
+    "srcUrl": "https://arxiv.org/abs/2612.41425v1",
+    "realUrl": "https://www.cosmosweek.com/?article=automating-coherent-error-compensation-with-a-learned-quantum-compiler",
+    "realUrl_pt": "https://www.cosmosweek.com/?article=automating-coherent-error-compensation-with-a-learned-quantum-compiler",
+    "realUrl_en": "https://www.cosmosweek.com/?article=automating-coherent-error-compensation-with-a-learned-quantum-compiler&lang=en",
+    "shareUrl": "https://www.cosmosweek.com/noticia/automating-coherent-error-compensation-with-a-learned-quantum-compiler/",
+    "shareUrl_pt": "https://www.cosmosweek.com/noticia/automating-coherent-error-compensation-with-a-learned-quantum-compiler/",
+    "shareUrl_en": "https://www.cosmosweek.com/en/news/automating-coherent-error-compensation-with-a-learned-quantum-compiler/",
+    "canonicalUrl": "https://www.cosmosweek.com/noticia/automating-coherent-error-compensation-with-a-learned-quantum-compiler/",
+    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/automating-coherent-error-compensation-with-a-learned-quantum-compiler/",
+    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/automating-coherent-error-compensation-with-a-learned-quantum-compiler/",
+    "defaultLanguage": "pt-BR",
+    "availableLanguages": [
+      "pt-BR",
+      "en-US"
+    ],
+    "featured": false,
+    "trending": false,
+    "isPreprint": true,
+    "geminiReviewed": false,
+    "geminiModel": "gemini-2.5-flash",
+    "reviewStatus": "success",
+    "reviewProvider": "gemini",
+    "score": 72,
+    "scoreBreakdown": {
+      "source": 61,
+      "evidence": 35,
+      "relevance": 98,
+      "accessibility": 52,
+      "novelty": 52
+    },
+    "ptLanguageStatus": "pt",
+    "imageAlt": "Compilador quântico baseado em aprendizado automatiza correção de erros coerentes",
+    "imageAlt_pt": "Compilador quântico baseado em aprendizado automatiza correção de erros coerentes",
+    "imageAlt_en": "Automating Coherent-Error Compensation with a Learned Quantum Compiler",
+    "coverageKind": "preprint",
+    "coverageKindLabel": "Preprint",
+    "coverageKindLabel_pt": "Preprint",
+    "coverageKindLabel_en": "Preprint",
+    "storyKind": "science"
+  },
+  {
+    "id": 2,
+    "slug": "a-bound-tertiary-to-a-dormant-black-hole-relative-astrometry-from-epoch-images-of-gaia-bh42",
+    "cat": "Astrofísica",
+    "catCls": "astrofisica",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Black_hole_-_Messier_87_crop_max_res.jpg/1280px-Black_hole_-_Messier_87_crop_max_res.jpg",
+    "inline_images": [],
+    "video": null,
+    "audio": null,
+    "title": "Astrofísicos confirmam estrela companheira distante em sistema estelar com buraco negro inativo",
+    "title_pt": "Astrofísicos confirmam estrela companheira distante em sistema estelar com buraco negro inativo",
+    "title_en": "A bound tertiary to a dormant black hole. Relative astrometry from epoch images of Gaia BH42",
+    "sub": "Analise de imagens epocais da missão Gaia confirma a presença de um terceiro astro gravitacionalmente ligado ao sistema binário Gaia BH42.",
+    "sub_pt": "Analise de imagens epocais da missão Gaia confirma a presença de um terceiro astro gravitacionalmente ligado ao sistema binário Gaia BH42.",
+    "sub_en": "Gaia astrometry has revealed dormant black holes in binaries with a luminous star. A distant tertiary can constrain the mass loss and natal kick associated with black-hole.",
+    "excerpt": "Analise de imagens epocais da missão Gaia confirma a presença de um terceiro astro gravitacionalmente ligado ao sistema binário Gaia BH42.",
+    "excerpt_pt": "Analise de imagens epocais da missão Gaia confirma a presença de um terceiro astro gravitacionalmente ligado ao sistema binário Gaia BH42.",
+    "excerpt_en": "Gaia astrometry has revealed dormant black holes in binaries with a luminous star. A distant tertiary can constrain the mass loss and natal kick associated with black-hole formation.",
+    "body": "<p>O observatório espacial Gaia tem revolucionado a astrofísica moderna ao revelar a presença de buracos negros dormentes em sistemas binários, identificados por meio da influência gravitacional exercida sobre estrelas luminosas companheiras. Em sistemas complexos, a presença de uma terceira estrela distante pode impor restrições severas à perda de massa sofrida pelo progenitor e ao empurrão natal recebido pelo buraco negro durante o colapso gravitacional.</p><p>Um grupo de pesquisadores testou recentemente se uma estrela fraca localizada a 358 milissegundos de arco de um binário com buraco negro inativo, detectado nos dados preliminares do Gaia DR4, está de fato gravitacionalmente ligada ao sistema principal. A estrela em questão apresenta magnitude cerca de 3, 6 vezes mais fraca que a primária luminosa nos registros do catálogo. Embora o próprio sistema Gaia aponte restrições quanto à confiabilidade astrométrica geral dessa fonte específica, o astro permanece perfeitamente visível nas imagens individuais obtidas ao longo das diferentes épocas de observação do satélite.</p><p>Para superar as limitações dos catálogos convencionais, os autores realizaram uma análise minuciosa ajustando simultaneamente ambas as estrelas nas imagens epocais da primária. Esse procedimento permitiu medir a separação ao longo de cada varredura em um total de 65 trânsitos independentes registrados pelo telescópio espacial. A combinação dessas medições com a órbita conhecida da componente primária e com uma imagem de alta resolução obtida pelo instrumento VIS do telescópio Euclid viabilizou a determinação precisa do movimento relativo da estrela terciária em relação ao centro de massa do par interior.</p><p>Os resultados obtidos revelam que o movimento próprio da terceira estrela em relação ao baricentro do sistema binário é compatível com zero dentro das margens de erro estatístico. Essa constatação confirma que a estrela se move conjuntamente com o par central, sustentando a hipótese de uma órbita gravitacionalmente ligada em longos períodos. Adicionalmente, a análise da fotometria indica que o objeto distante possui características típicas de uma estrela de sequência principal, com baixa massa e baixa metalicidade, situada exatamente à mesma distância estimada para o binário principal.</p><p>Com uma separação projetada da ordem de 400 unidades astronômicas, o conjunto configura um sistema triplo hierárquico estável nas cercanias galácticas. As características observadas estabelecem semelhanças notáveis com o sistema Gaia BH3, especialmente no que tange à elevada massa do buraco negro central, à natureza empobrecida em metais da companheira luminosa e ao padrão cinemático global no contexto da galáxia. A confirmação desses arranjos múltiplos abre novos caminhos para compreender os ambientes dinâmicos onde esses remanescentes estelares extremos sobrevivem e evoluem ao longo dos bilhões de anos.</p>",
+    "body_pt": "<p>O observatório espacial Gaia tem revolucionado a astrofísica moderna ao revelar a presença de buracos negros dormentes em sistemas binários, identificados por meio da influência gravitacional exercida sobre estrelas luminosas companheiras. Em sistemas complexos, a presença de uma terceira estrela distante pode impor restrições severas à perda de massa sofrida pelo progenitor e ao empurrão natal recebido pelo buraco negro durante o colapso gravitacional.</p><p>Um grupo de pesquisadores testou recentemente se uma estrela fraca localizada a 358 milissegundos de arco de um binário com buraco negro inativo, detectado nos dados preliminares do Gaia DR4, está de fato gravitacionalmente ligada ao sistema principal. A estrela em questão apresenta magnitude cerca de 3, 6 vezes mais fraca que a primária luminosa nos registros do catálogo. Embora o próprio sistema Gaia aponte restrições quanto à confiabilidade astrométrica geral dessa fonte específica, o astro permanece perfeitamente visível nas imagens individuais obtidas ao longo das diferentes épocas de observação do satélite.</p><p>Para superar as limitações dos catálogos convencionais, os autores realizaram uma análise minuciosa ajustando simultaneamente ambas as estrelas nas imagens epocais da primária. Esse procedimento permitiu medir a separação ao longo de cada varredura em um total de 65 trânsitos independentes registrados pelo telescópio espacial. A combinação dessas medições com a órbita conhecida da componente primária e com uma imagem de alta resolução obtida pelo instrumento VIS do telescópio Euclid viabilizou a determinação precisa do movimento relativo da estrela terciária em relação ao centro de massa do par interior.</p><p>Os resultados obtidos revelam que o movimento próprio da terceira estrela em relação ao baricentro do sistema binário é compatível com zero dentro das margens de erro estatístico. Essa constatação confirma que a estrela se move conjuntamente com o par central, sustentando a hipótese de uma órbita gravitacionalmente ligada em longos períodos. Adicionalmente, a análise da fotometria indica que o objeto distante possui características típicas de uma estrela de sequência principal, com baixa massa e baixa metalicidade, situada exatamente à mesma distância estimada para o binário principal.</p><p>Com uma separação projetada da ordem de 400 unidades astronômicas, o conjunto configura um sistema triplo hierárquico estável nas cercanias galácticas. As características observadas estabelecem semelhanças notáveis com o sistema Gaia BH3, especialmente no que tange à elevada massa do buraco negro central, à natureza empobrecida em metais da companheira luminosa e ao padrão cinemático global no contexto da galáxia. A confirmação desses arranjos múltiplos abre novos caminhos para compreender os ambientes dinâmicos onde esses remanescentes estelares extremos sobrevivem e evoluem ao longo dos bilhões de anos.</p>",
+    "body_en": "<p>Gaia astrometry has revealed dormant black holes in binaries with a luminous star. A distant tertiary can constrain the mass loss and natal kick associated with black-hole formation.</p><p>We test whether a faint star 358 mas from a dormant black-hole binary found in Gaia DR4 is bound to it, and measure its properties. The star is about 3.6 mag fainter than the luminous primary in the Gaia catalog.</p><p>Gaia flags its astrometry as unreliable, but the star is visible in individual DR4 epoch images. We fit both stars in the epoch images of the primary to measure their along-scan separation in each of 65 transits.</p><p>We combine these measurements with the orbit of the primary and a resolved Euclid VIS image to determine the relative motion of the tertiary. The proper motion of the tertiary relative to the binary barycenter is $(-0.1 \\pm 0.8, -1.4 \\pm 0.9)$ mas yr$^{-1}$, consistent with zero and compatible with a bound orbit.</p><p>The photometry of the tertiary is consistent with a low-mass, metal-poor main-sequence star at the distance of the binary. The tertiary is most likely bound, at a projected separation of about 400 au, making the system a hierarchical triple.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.41350v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
+    "highlights": [
+      "Em foco: Analise de imagens epocais da missão Gaia confirma a presença de um terceiro astro gravitacionalmente ligado ao sistema binário Gaia BH42",
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
+      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+    ],
+    "highlights_pt": [
+      "Em foco: Analise de imagens epocais da missão Gaia confirma a presença de um terceiro astro gravitacionalmente ligado ao sistema binário Gaia BH42",
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
+      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+    ],
+    "highlights_en": [
+      "Focus: Gaia astrometry has revealed dormant black holes in binaries with a luminous star",
+      "Editorial reading: provisional result, not yet formally peer reviewed."
+    ],
+    "date": "24 dez 2026",
+    "date_pt": "24 dez 2026",
+    "date_en": "24 Dec 2026",
+    "time": "18h04",
+    "time_pt": "18h04",
+    "time_en": "18: 04 UTC",
+    "read": "4 min de leitura",
+    "read_pt": "4 min de leitura",
+    "read_en": "4 min read",
+    "publishedIso": "2026-12-24T18:04:56+00:00",
+    "lastModifiedIso": "2026-12-25T17:40:03+00:00",
+    "source": "arXiv Astrophysics",
+    "sourceDomain": "arxiv. org",
+    "sourceType": "preprint",
+    "sourceTypeLabel": "Preprint",
+    "sourceTypeLabel_pt": "Preprint",
+    "sourceTypeLabel_en": "Preprint",
+    "sourceNote": "Preprint em circulação técnica. Resultado provisório, ainda sem revisão por pares formal.",
+    "sourceNote_pt": "Preprint em circulação técnica. Resultado provisório, ainda sem revisão por pares formal.",
+    "sourceNote_en": "Preprint in technical circulation. Preliminary result, not yet peer reviewed.",
+    "evidenceKey": "preprint",
+    "evidenceLabel": "Resultado provisório",
+    "evidenceLabel_pt": "Resultado provisório",
+    "evidenceLabel_en": "Preliminary result",
+    "editorialBand": "high",
+    "editorialBandLabel": "Alta prioridade",
+    "editorialBandLabel_pt": "Alta prioridade",
+    "editorialBandLabel_en": "High priority",
+    "keywords": [
+      "Astrofísica",
+      "arXiv Astrophysics",
+      "Cosmos Week",
+      "A bound tertiary to a dormant black hole. Relative astrometry from epoch images of Gaia BH42"
+    ],
+    "keywords_pt": [
+      "Astrofísica",
+      "arXiv Astrophysics",
+      "Cosmos Week",
+      "A bound tertiary to a dormant black hole. Relative astrometry from epoch images of Gaia BH42"
+    ],
+    "keywords_en": [
+      "Astrofísica",
+      "arXiv Astrophysics",
+      "Cosmos Week",
+      "A bound tertiary to a dormant black hole. Relative astrometry from epoch images of Gaia BH42"
+    ],
+    "srcUrl": "https://arxiv.org/abs/2612.41350v1",
+    "realUrl": "https://www.cosmosweek.com/?article=a-bound-tertiary-to-a-dormant-black-hole-relative-astrometry-from-epoch-images-of-gaia-bh42",
+    "realUrl_pt": "https://www.cosmosweek.com/?article=a-bound-tertiary-to-a-dormant-black-hole-relative-astrometry-from-epoch-images-of-gaia-bh42",
+    "realUrl_en": "https://www.cosmosweek.com/?article=a-bound-tertiary-to-a-dormant-black-hole-relative-astrometry-from-epoch-images-of-gaia-bh42&lang=en",
+    "shareUrl": "https://www.cosmosweek.com/noticia/a-bound-tertiary-to-a-dormant-black-hole-relative-astrometry-from-epoch-images-of-gaia-bh42/",
+    "shareUrl_pt": "https://www.cosmosweek.com/noticia/a-bound-tertiary-to-a-dormant-black-hole-relative-astrometry-from-epoch-images-of-gaia-bh42/",
+    "shareUrl_en": "https://www.cosmosweek.com/en/news/a-bound-tertiary-to-a-dormant-black-hole-relative-astrometry-from-epoch-images-of-gaia-bh42/",
+    "canonicalUrl": "https://www.cosmosweek.com/noticia/a-bound-tertiary-to-a-dormant-black-hole-relative-astrometry-from-epoch-images-of-gaia-bh42/",
+    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/a-bound-tertiary-to-a-dormant-black-hole-relative-astrometry-from-epoch-images-of-gaia-bh42/",
+    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/a-bound-tertiary-to-a-dormant-black-hole-relative-astrometry-from-epoch-images-of-gaia-bh42/",
+    "defaultLanguage": "pt-BR",
+    "availableLanguages": [
+      "pt-BR",
+      "en-US"
+    ],
+    "featured": false,
+    "trending": false,
+    "isPreprint": true,
+    "geminiReviewed": false,
+    "geminiModel": "gemini-2.5-flash",
+    "reviewStatus": "success",
+    "reviewProvider": "gemini",
+    "score": 85,
+    "scoreBreakdown": {
+      "source": 66,
+      "evidence": 35,
+      "relevance": 100,
+      "accessibility": 60,
+      "novelty": 52
+    },
+    "ptLanguageStatus": "pt",
+    "imageAlt": "Astrofísicos confirmam estrela companheira distante em sistema estelar com buraco negro inativo",
+    "imageAlt_pt": "Astrofísicos confirmam estrela companheira distante em sistema estelar com buraco negro inativo",
+    "imageAlt_en": "A bound tertiary to a dormant black hole. Relative astrometry from epoch images of Gaia BH42",
+    "coverageKind": "preprint",
+    "coverageKindLabel": "Preprint",
+    "coverageKindLabel_pt": "Preprint",
+    "coverageKindLabel_en": "Preprint",
+    "storyKind": "science"
+  },
+  {
+    "id": 3,
     "slug": "baryon-number-may-be-the-missing-piece-in-the-cosmic-antihelium-puzzle-dark-matter-study-suggest",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -147,7 +392,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 2,
+    "id": 4,
     "slug": "calendar-of-space-events-2027",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -260,13 +505,11 @@ window.postsData = [
     "body_en": "<p>The Planetary Society is the largest and most effective nonprofit organization that promotes the exploration of space through education, advocacy, and innovative projects.</p><p>Space missions, rocket launches, and celestial events are coming our way in 2027. Written by Asa Stahl, PhD Public Outreach Astronomer, The Planetary Society December 24, 2026 This is your one-stop space exploration and astronomy calendar for 2027.</p><p>From mission launches and space exploration milestones to celestial events and exciting changes in our Solar System, it’s all in this space events calendar. 1: The Roman Space Telescope starts routine science surveys Jan.</p><p>Please make your gift today to keep that work going strong into 2027 and beyond. Asa Stahl Public Outreach Astronomer for The Planetary Society Read more articles by Asa Stahl NASA’s Nancy Grace Roman Space Telescope is NASA’s latest flagship orbital.</p><p>It will discover thousands of planets beyond the Solar System, search for black holes, and help reveal the nature of dark energy. The Moon will appear to be only slightly lit and will rise later at night, so it should not interfere much with the display.</p><p>Venus will appear farther from the Sun in the sky than at any other time in the year, making this the best time to see the planet in 2027. This would be Starliner’s first uncrewed cargo flight to the International Space Station.</p><p class=\"art-source\"><a href=\"https://www.planetary.org/articles/calendar-of-space-events-2027\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Em foco: Um panorama detalhado sobre as principais missões espaciais, lançamentos de foguetes e eventos celestes programados para acontecer ao longo de 2027",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
     ],
     "highlights_pt": [
       "Em foco: Um panorama detalhado sobre as principais missões espaciais, lançamentos de foguetes e eventos celestes programados para acontecer ao longo de 2027",
-      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada",
-      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+      "Detalhe: reportagem científica. quando possível, confira a fonte primária citada"
     ],
     "highlights_en": [
       "Focus: The Planetary Society is the largest and most effective nonprofit organization that promotes the exploration of space through education, advocacy",
@@ -360,7 +603,131 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 3,
+    "id": 5,
+    "slug": "identifying-subpopulations-and-outliers-in-the-gwtc-5-0-binary-black-hole-merger-population-with",
+    "cat": "Astrofísica",
+    "catCls": "astrofisica",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Black_hole_-_Messier_87_crop_max_res.jpg/1280px-Black_hole_-_Messier_87_crop_max_res.jpg",
+    "inline_images": [],
+    "video": null,
+    "audio": null,
+    "title": "Análise com UMAP revela subpopulações e anomalias na população de fusões de buracos negros do catálogo GWTC-5.0",
+    "title_pt": "Análise com UMAP revela subpopulações e anomalias na população de fusões de buracos negros do catálogo GWTC-5.0",
+    "title_en": "Identifying Subpopulations and Outliers in the GWTC-5.0 Binary Black Hole Merger Population With UMAP",
+    "sub": "Estudos populacionais de fusões de buracos negros detectadas pelo LIGO, Virgo e KAGRA costumam empregar modelos altamente parametrizados que podem ocultar características.",
+    "sub_pt": "Estudos populacionais de fusões de buracos negros detectadas pelo LIGO, Virgo e KAGRA costumam empregar modelos altamente parametrizados que podem ocultar características.",
+    "sub_en": "Population studies of LIGO/Virgo/KAGRA binary black hole mergers often use strongly parametrized models that may obscure unexpected features, but the expanded gravitational wave.",
+    "excerpt": "Estudos populacionais de fusões de buracos negros detectadas pelo LIGO, Virgo e KAGRA costumam empregar modelos altamente parametrizados que podem ocultar características inesperadas, mas a expansão do catálogo de ondas gravitacionais agora viabiliza.",
+    "excerpt_pt": "Estudos populacionais de fusões de buracos negros detectadas pelo LIGO, Virgo e KAGRA costumam empregar modelos altamente parametrizados que podem ocultar características inesperadas, mas a expansão do catálogo de ondas gravitacionais agora viabiliza.",
+    "excerpt_en": "Population studies of LIGO/Virgo/KAGRA binary black hole mergers often use strongly parametrized models that may obscure unexpected features, but the expanded gravitational wave transient catalog now enables flexible, agnostic approaches.",
+    "body": "<p>A estratégia metodológica consistiu em combinar a técnica de aprendizado de máquina Uniform Manifold Approximation and Projection com um algoritmo robusto de agrupamento, otimizando rigorosamente os hiperparâmetros envolvidos. Esse procedimento permitiu extrair uma representação de baixa dimensionalidade estável contemplando duzentos e cinquenta e nove eventos de fusão de buracos negros presentes no catálogo GWTC-5.0.</p><p>Os resultados indicam a presença de dois grandes grupos principais que apresentam picos de concentração na massa de chirp em aproximadamente oito e trinta massas solares. Além dessas estruturas dominantes, os pesquisadores identificaram um grupo de massa intermediária situado em torno de quinze massas solares, caracterizado por uma distribuição ampla de razão de massas. Essa configuração específica mostra consistência teórica com previsões associadas a cenários de transferência estável de massa e evolução química homogênea, bem como a um agrupamento adicional de massa muito baixa.</p><p>A análise detalhada também permitiu isolar três eventos atípicos chamados de GW231123_135430, GW241011_233834 e GW241110_124123. Esses três sinais se destacam de maneira clara do restante da amostra devido aos seus valores peculiares de massa ou de spins efetivos de inspiral. A investigação das amostras posteriores do grupo de baixa massa revelou uma correlação inversa mais acentuada entre a razão de massas e o spin efetivo do que aquela observada nos agrupamentos de maior massa.</p><p>Em contrapartida, a inferência bayesiana hierárquica tradicional tende a favorecer uma correlação positiva nas massas mais baixas e uma correlação negativa nas massas elevadas, tendências que acabam se cancelando parcialmente em um ajuste global. A divergência observada em relação aos resultados anteriores do catálogo GWTC-3 decorre tanto da incorporação de novos dados quanto da maior flexibilidade permitida pelo novo modelo de distribuição de massas.</p><p>A distribuição do spin efetivo demonstra uma tendência de alargamento em direção a razões de massa desiguais nos extremos inferior e superior da massa de chirp, ao passo que se estreita na faixa intermediária. Essas variações sugerem que as subpopulações mapeadas pela técnica UMAP podem refletir uma transição gradual entre diferentes canais de formação astrofísica, passando da evolução binária em campo isolado para ambientes de formação dinâmica. O estudo comprova que abordagens computacionais baseadas em redução de dimensionalidade oferecem ferramentas complementares valiosas para decifrar a história evolutiva dos buracos negros binários.</p>",
+    "body_pt": "<p>A estratégia metodológica consistiu em combinar a técnica de aprendizado de máquina Uniform Manifold Approximation and Projection com um algoritmo robusto de agrupamento, otimizando rigorosamente os hiperparâmetros envolvidos. Esse procedimento permitiu extrair uma representação de baixa dimensionalidade estável contemplando duzentos e cinquenta e nove eventos de fusão de buracos negros presentes no catálogo GWTC-5.0.</p><p>Os resultados indicam a presença de dois grandes grupos principais que apresentam picos de concentração na massa de chirp em aproximadamente oito e trinta massas solares. Além dessas estruturas dominantes, os pesquisadores identificaram um grupo de massa intermediária situado em torno de quinze massas solares, caracterizado por uma distribuição ampla de razão de massas. Essa configuração específica mostra consistência teórica com previsões associadas a cenários de transferência estável de massa e evolução química homogênea, bem como a um agrupamento adicional de massa muito baixa.</p><p>A análise detalhada também permitiu isolar três eventos atípicos chamados de GW231123_135430, GW241011_233834 e GW241110_124123. Esses três sinais se destacam de maneira clara do restante da amostra devido aos seus valores peculiares de massa ou de spins efetivos de inspiral. A investigação das amostras posteriores do grupo de baixa massa revelou uma correlação inversa mais acentuada entre a razão de massas e o spin efetivo do que aquela observada nos agrupamentos de maior massa.</p><p>Em contrapartida, a inferência bayesiana hierárquica tradicional tende a favorecer uma correlação positiva nas massas mais baixas e uma correlação negativa nas massas elevadas, tendências que acabam se cancelando parcialmente em um ajuste global. A divergência observada em relação aos resultados anteriores do catálogo GWTC-3 decorre tanto da incorporação de novos dados quanto da maior flexibilidade permitida pelo novo modelo de distribuição de massas.</p><p>A distribuição do spin efetivo demonstra uma tendência de alargamento em direção a razões de massa desiguais nos extremos inferior e superior da massa de chirp, ao passo que se estreita na faixa intermediária. Essas variações sugerem que as subpopulações mapeadas pela técnica UMAP podem refletir uma transição gradual entre diferentes canais de formação astrofísica, passando da evolução binária em campo isolado para ambientes de formação dinâmica. O estudo comprova que abordagens computacionais baseadas em redução de dimensionalidade oferecem ferramentas complementares valiosas para decifrar a história evolutiva dos buracos negros binários.</p>",
+    "body_en": "<p>Population studies of LIGO/Virgo/KAGRA binary black hole mergers often use strongly parametrized models that may obscure unexpected features, but the expanded gravitational wave transient catalog now enables flexible, agnostic approaches.</p><p>Combining Uniform Manifold Approximation and Projection (UMAP) with a clustering algorithm and optimizing the hyperparameters, we find a stable low-dimensional representation of. Two major groups peak at chirp mass $\\mathcal{M}_mathrm{chirp}\\simeq 8\\ \\mathrm{M}_\\odot$ and $\\simeq 30 \\ \\mathrm{M}_\\odot$.</p><p>In addition, we find an intermediate-mass group at $\\mathcal{M}_mathrm{chirp} \\simeq 15 \\ \\mathrm{M}_\\odot$ with a broad mass ration distribution (consistent with predictions from. We identify three outliers, GW231123\\_135430, GW241011\\_233834 and GW241110\\_124123, separated by their masses or effective inspiral spins.</p><p>Posterior samples from the low-mass group show a stronger anti-correlation between mass ratio and effective spin $χ_\\mathrm{eff}$ than higher-mass groups. Hierarchical Bayesian inference instead prefers a positive correlation at low masses and an anti-correlation at high masses, which largely cancel in a global fit.</p><p>The change from the GWTC-3 anti-correlation reflects both the new data and the more flexible mass model. The $χ_\\mathrm{eff}$ distribution broadens toward unequal masses at low and high chirp masses, but narrows at intermediate chirp masses.</p><p>The UMAP-groups may track a shift from isolated field binary evolution to dynamical formation channels. We demonstrate that UMAP, combined with clustering and hyperparameter optimization, can robustly identify features in the BBH population.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.39814v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
+    "highlights": [
+      "Em foco: Estudos populacionais de fusões de buracos negros detectadas pelo LIGO, Virgo e KAGRA costumam empregar modelos altamente parametrizados que podem",
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
+      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+    ],
+    "highlights_pt": [
+      "Em foco: Estudos populacionais de fusões de buracos negros detectadas pelo LIGO, Virgo e KAGRA costumam empregar modelos altamente parametrizados que podem",
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
+      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+    ],
+    "highlights_en": [
+      "Focus: Population studies of LIGO/Virgo/KAGRA binary black hole mergers often use strongly parametrized models that may obscure unexpected features, but the",
+      "Editorial reading: provisional result, not yet formally peer reviewed."
+    ],
+    "date": "24 dez 2026",
+    "date_pt": "24 dez 2026",
+    "date_en": "24 Dec 2026",
+    "time": "13h20",
+    "time_pt": "13h20",
+    "time_en": "13: 20 UTC",
+    "read": "4 min de leitura",
+    "read_pt": "4 min de leitura",
+    "read_en": "4 min read",
+    "publishedIso": "2026-12-24T13:20:12+00:00",
+    "lastModifiedIso": "2026-12-25T17:40:03+00:00",
+    "source": "arXiv High Energy Astrophysics",
+    "sourceDomain": "arxiv. org",
+    "sourceType": "preprint",
+    "sourceTypeLabel": "Preprint",
+    "sourceTypeLabel_pt": "Preprint",
+    "sourceTypeLabel_en": "Preprint",
+    "sourceNote": "Preprint em circulação técnica. Resultado provisório, ainda sem revisão por pares formal.",
+    "sourceNote_pt": "Preprint em circulação técnica. Resultado provisório, ainda sem revisão por pares formal.",
+    "sourceNote_en": "Preprint in technical circulation. Preliminary result, not yet peer reviewed.",
+    "evidenceKey": "preprint",
+    "evidenceLabel": "Resultado provisório",
+    "evidenceLabel_pt": "Resultado provisório",
+    "evidenceLabel_en": "Preliminary result",
+    "editorialBand": "high",
+    "editorialBandLabel": "Alta prioridade",
+    "editorialBandLabel_pt": "Alta prioridade",
+    "editorialBandLabel_en": "High priority",
+    "keywords": [
+      "Astrofísica",
+      "arXiv High Energy Astrophysics",
+      "Cosmos Week",
+      "Identifying Subpopulations and Outliers in the GWTC",
+      "5.0 Binary Black Hole Merger Population With UMAP"
+    ],
+    "keywords_pt": [
+      "Astrofísica",
+      "arXiv High Energy Astrophysics",
+      "Cosmos Week",
+      "Identifying Subpopulations and Outliers in the GWTC",
+      "5.0 Binary Black Hole Merger Population With UMAP"
+    ],
+    "keywords_en": [
+      "Astrofísica",
+      "arXiv High Energy Astrophysics",
+      "Cosmos Week",
+      "Identifying Subpopulations and Outliers in the GWTC",
+      "5.0 Binary Black Hole Merger Population With UMAP"
+    ],
+    "srcUrl": "https://arxiv.org/abs/2612.39814v1",
+    "realUrl": "https://www.cosmosweek.com/?article=identifying-subpopulations-and-outliers-in-the-gwtc-5-0-binary-black-hole-merger-population-with",
+    "realUrl_pt": "https://www.cosmosweek.com/?article=identifying-subpopulations-and-outliers-in-the-gwtc-5-0-binary-black-hole-merger-population-with",
+    "realUrl_en": "https://www.cosmosweek.com/?article=identifying-subpopulations-and-outliers-in-the-gwtc-5-0-binary-black-hole-merger-population-with&lang=en",
+    "shareUrl": "https://www.cosmosweek.com/noticia/identifying-subpopulations-and-outliers-in-the-gwtc-5-0-binary-black-hole-merger-population-with/",
+    "shareUrl_pt": "https://www.cosmosweek.com/noticia/identifying-subpopulations-and-outliers-in-the-gwtc-5-0-binary-black-hole-merger-population-with/",
+    "shareUrl_en": "https://www.cosmosweek.com/en/news/identifying-subpopulations-and-outliers-in-the-gwtc-5-0-binary-black-hole-merger-population-with/",
+    "canonicalUrl": "https://www.cosmosweek.com/noticia/identifying-subpopulations-and-outliers-in-the-gwtc-5-0-binary-black-hole-merger-population-with/",
+    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/identifying-subpopulations-and-outliers-in-the-gwtc-5-0-binary-black-hole-merger-population-with/",
+    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/identifying-subpopulations-and-outliers-in-the-gwtc-5-0-binary-black-hole-merger-population-with/",
+    "defaultLanguage": "pt-BR",
+    "availableLanguages": [
+      "pt-BR",
+      "en-US"
+    ],
+    "featured": false,
+    "trending": false,
+    "isPreprint": true,
+    "geminiReviewed": false,
+    "geminiModel": "gemini-2.5-flash",
+    "reviewStatus": "success",
+    "reviewProvider": "gemini",
+    "score": 85,
+    "scoreBreakdown": {
+      "source": 63,
+      "evidence": 39,
+      "relevance": 100,
+      "accessibility": 60,
+      "novelty": 52
+    },
+    "ptLanguageStatus": "pt",
+    "imageAlt": "Análise com UMAP revela subpopulações e anomalias na população de fusões de buracos negros do catálogo GWTC-5.0",
+    "imageAlt_pt": "Análise com UMAP revela subpopulações e anomalias na população de fusões de buracos negros do catálogo GWTC-5.0",
+    "imageAlt_en": "Identifying Subpopulations and Outliers in the GWTC-5.0 Binary Black Hole Merger Population With UMAP",
+    "coverageKind": "preprint",
+    "coverageKindLabel": "Preprint",
+    "coverageKindLabel_pt": "Preprint",
+    "coverageKindLabel_en": "Preprint",
+    "storyKind": "science"
+  },
+  {
+    "id": 6,
     "slug": "nearby-exoplanet-proxima-c-might-really-exist-gaia-data-shows",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -493,7 +860,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 4,
+    "id": 7,
     "slug": "science-release-hubble-spots-host-star-stripping-planet-s-atmosphere",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -642,7 +1009,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 5,
+    "id": 8,
     "slug": "a-dark-matter-dominated-galaxy-could-explain-why-those-around-it-have-little-to-none",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -775,50 +1142,52 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 6,
-    "slug": "supermassive-black-hole-fuzzy-dark-matter-soliton-binary-system",
-    "cat": "Cosmologia",
-    "catCls": "cosmologia",
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hubble_ultra_deep_field.jpg/1280px-Hubble_ultra_deep_field.jpg",
+    "id": 9,
+    "slug": "magnetic-field-accretion-and-planet-of-the-youngest-known-transiting-planet-host",
+    "cat": "Astrofísica",
+    "catCls": "astrofisica",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/1280px-The_Earth_seen_from_Apollo_17.jpg",
     "inline_images": [],
     "video": null,
     "audio": null,
-    "title": "Simulação revela como buracos negros supermassivos destroem sólitons de matéria escura",
-    "title_pt": "Simulação revela como buracos negros supermassivos destroem sólitons de matéria escura",
-    "title_en": "Supermassive Black Hole--Fuzzy Dark Matter Soliton Binary System",
-    "sub": "Pesquisadores utilizaram simulações numéricas para mapear a interação entre buracos negros supermassivos e sólitons de matéria escura difusa, detalhando desde órbitas estáveis até.",
-    "sub_pt": "Pesquisadores utilizaram simulações numéricas para mapear a interação entre buracos negros supermassivos e sólitons de matéria escura difusa, detalhando desde órbitas estáveis até.",
-    "sub_en": "Fuzzy dark matter solitons, as the only stable solution of the Schrödinger-Poisson equations, are a kind of diffuse and extended astrophysical object.",
-    "excerpt": "Pesquisadores utilizaram simulações numéricas para mapear a interação entre buracos negros supermassivos e sólitons de matéria escura difusa, detalhando desde órbitas estáveis até a desrupção completa dessas estruturas estendidas.",
-    "excerpt_pt": "Pesquisadores utilizaram simulações numéricas para mapear a interação entre buracos negros supermassivos e sólitons de matéria escura difusa, detalhando desde órbitas estáveis até a desrupção completa dessas estruturas estendidas.",
-    "excerpt_en": "Fuzzy dark matter solitons, as the only stable solution of the Schrödinger-Poisson equations, are a kind of diffuse and extended astrophysical object.",
-    "body": "<p>Para investigar o comportamento dessas estruturas diante de perturbações extremas, pesquisadores modelaram a interação entre um buraco negro supermassivo e um sóliton de matéria escura difusa. A análise focou em um sistema binário de massa igual, simulando a evolução temporal por meio de um algoritmo pseudoespectral implementado em um ambiente computacional especializado. Esse método permitiu rastrear com alta precisão as forças gravitacionais e os efeitos de maré exercidos sobre o núcleo difuso durante a aproximação orbital dos corpos celestes envolvidos.</p><p>Os resultados computacionais demonstraram que o destino do sólitons depende fortemente da proximidade da trajetória do buraco negro supermassivo. Quando a órbita é rasante e o objeto compacto apenas tangencia a periferia da estrutura, tanto o pico do buraco negro quanto o sóliton mantêm um comportamento que se alinha de maneira consistente com as previsões da mecânica orbital Kepleriana. Nesse cenário de perturbação leve, a integridade global do objeto estendido é preservada, indicando uma faixa de estabilidade para interações distantes em ambientes galácticos reais.</p><p>Por outro lado, quando o buraco negro penetra profundamente no interior do sóliton, o cenário dinâmico muda de forma radical. As simulações indicam que a passagem repetida ou profunda atua como um mecanismo de erosão severa, descascando camadas sucessivas da densidade de matéria escura. Em casos de penetração acentuada, a força gravitacional extrema consegue romper completamente a coerência do sóliton, dispersando sua matéria em correntes estendidas e alterando permanentemente a distribuição central da galáxia hospedeira.</p><p>Além de detalhar a destruição mecânica dessas estruturas, o trabalho calculou a assinatura de ondas gravitacionais geradas ao longo de toda a evolução do sistema binário. Esses sinais ondulatorios fornecem previsões teóricas cruciais que poderão ser testadas por futuros observadores espaciais e terrestres. A correlação entre a dinâmica de desrupção do sóliton e as ondas gravitacionais emitidas abre um novo caminho observacional para testar a validade da hipótese da matéria escura difusa no universo.</p>",
-    "body_pt": "<p>Para investigar o comportamento dessas estruturas diante de perturbações extremas, pesquisadores modelaram a interação entre um buraco negro supermassivo e um sóliton de matéria escura difusa. A análise focou em um sistema binário de massa igual, simulando a evolução temporal por meio de um algoritmo pseudoespectral implementado em um ambiente computacional especializado. Esse método permitiu rastrear com alta precisão as forças gravitacionais e os efeitos de maré exercidos sobre o núcleo difuso durante a aproximação orbital dos corpos celestes envolvidos.</p><p>Os resultados computacionais demonstraram que o destino do sólitons depende fortemente da proximidade da trajetória do buraco negro supermassivo. Quando a órbita é rasante e o objeto compacto apenas tangencia a periferia da estrutura, tanto o pico do buraco negro quanto o sóliton mantêm um comportamento que se alinha de maneira consistente com as previsões da mecânica orbital Kepleriana. Nesse cenário de perturbação leve, a integridade global do objeto estendido é preservada, indicando uma faixa de estabilidade para interações distantes em ambientes galácticos reais.</p><p>Por outro lado, quando o buraco negro penetra profundamente no interior do sóliton, o cenário dinâmico muda de forma radical. As simulações indicam que a passagem repetida ou profunda atua como um mecanismo de erosão severa, descascando camadas sucessivas da densidade de matéria escura. Em casos de penetração acentuada, a força gravitacional extrema consegue romper completamente a coerência do sóliton, dispersando sua matéria em correntes estendidas e alterando permanentemente a distribuição central da galáxia hospedeira.</p><p>Além de detalhar a destruição mecânica dessas estruturas, o trabalho calculou a assinatura de ondas gravitacionais geradas ao longo de toda a evolução do sistema binário. Esses sinais ondulatorios fornecem previsões teóricas cruciais que poderão ser testadas por futuros observadores espaciais e terrestres. A correlação entre a dinâmica de desrupção do sóliton e as ondas gravitacionais emitidas abre um novo caminho observacional para testar a validade da hipótese da matéria escura difusa no universo.</p>",
-    "body_en": "<p>Fuzzy dark matter (FDM) solitons, as the only stable solution of the Schrödinger-Poisson (SP) equations, are a kind of diffuse and extended astrophysical object.</p><p>By incorporating the evolution of supermassive black hole (SMBH) into the SP system, this SP system extension can be used to study the SMBH--FDM soliton binary system. In this paper, we simulate the evolution of an equal-mass SMBH--FDM soliton binary system using a pseudospectral algorithm within a modified $\\mathtt{PyUltraLight}$.</p><p>We find that both SMBH and FDM soliton peak well follow the Keplerian orbit when SMBH merely grazes the soliton, while SMBH can ``peel the onion&quot; of the FDM soliton and eventually. For comparison with future observations, we also compute gravitational waves (GWs) throughout the binary evolution.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.39677v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
+    "title": "Estudo detalha o campo magnético e a acreção da estrela jovem que abriga o planeta IRAS04125+2902",
+    "title_pt": "Estudo detalha o campo magnético e a acreção da estrela jovem que abriga o planeta IRAS04125+2902",
+    "title_en": "Magnetic field, accretion, and planet of the youngest known transiting-planet host",
+    "sub": "Pesquisa analisa dados espectroscópicos obtidos no CFHT para investigar a estrela T Tauri IRAS04125+2902 e as características físicas de seu planeta em trânsito.",
+    "sub_pt": "Pesquisa analisa dados espectroscópicos obtidos no CFHT para investigar a estrela T Tauri IRAS04125+2902 e as características físicas de seu planeta em trânsito.",
+    "sub_en": "We present a new study of the planet-hosting T Tauri star IRAS04125+2902 from SPIRou spectra collected at the CFHT, extending our previous data over one season and including a.",
+    "excerpt": "Pesquisa analisa dados espectroscópicos obtidos no CFHT para investigar a estrela T Tauri IRAS04125+2902 e as características físicas de seu planeta em trânsito.",
+    "excerpt_pt": "Pesquisa analisa dados espectroscópicos obtidos no CFHT para investigar a estrela T Tauri IRAS04125+2902 e as características físicas de seu planeta em trânsito.",
+    "excerpt_en": "We present a new study of the planet-hosting T Tauri star IRAS04125+2902 from SPIRou spectra collected at the CFHT, extending our previous data over one season and including a transit of the close-in planet.",
+    "body": "<p>Pesquisadores aprofundaram a investigação sobre a estrela T Tauri IRAS04125+2902, reconhecida como a hospedeira de planeta em trânsito mais jovem conhecida até o momento. O trabalho utilizou dados espectroscópicos adicionais obtidos ao longo de uma temporada completa com o instrumento SPIRou, instalado no Telescópio Canadá-França-Havaí. A ampliação do conjunto de observações permitiu mapear com maior precisão a variabilidade da estrela e examinar o comportamento durante o trânsito do planeta situado em órbita próxima.</p><p>A partir de modelagem espectral detalhada realizada com o programa ZeeTurbo, a equipe analisou o campo magnético de grande escala da estrela e a variação de temperatura sensível a manchas na superfície. Os resultados indicaram que a modulação rotacional desses fenômenos manteve coerência temporal ao longo do período observado, fornecendo parâmetros inéditos sobre a dínamo estelar em fases iniciais de evolução. Contudo, as velocidades radiais extraídas dos espectros refletiram predominantemente a forte atividade magnética da própria estrela, o que impediu a detecção direta do sinal gravitacional do planeta e estabeleceu um limite superior para sua massa de 0, 11 massa joviana.</p><p>A observação do trânsito planetário revelou que IRAS04125+2902 b possui um raio de 1, 37 raio joviano, acompanhado por um limite superior de densidade aparente de 0, 043 gramas por centímetro cúbico. Esses valores apontam para um objeto classificado como um planeta Netuno superinflado em sua juventude, em vez de um Saturno quente de alta densidade. Durante o evento de trânsito, os instrumentos registraram uma absorção em excesso deslocada para o vermelho na linha espectral do hélio neutro em 1083, 3 nanômetros logo após a entrada do disco planetário, embora a variabilidade intrínseca da estrela tenha impedido uma atribuição definitiva dessa assinatura à atmosfera do corpo celeste.</p><p>O comportamento dinâmico do sistema revelou que a estrela opera atualmente em um regime conhecido como modo hélice. Nessa configuração, a taxa de acreção de massa caiu para valores inferiores a 10 a menos 11, 3 massas solares por ano, enquanto o raio magnetosférico expandiu-se para além do raio de corrotação, onde o período kepleriano no disco coincide com o período de rotação estelar. Esse mecanismo físico fornece uma explicação plausível para a variabilidade observada na asa azul da linha de hélio, associada a ventos cônicos originados no disco protoplanetário.</p><p>Apesar dos avanços na caracterização do ambiente circunestelar, o modo hélice identificado não explica por si só a rotação notavelmente lenta apresentada pela estrela IRAS04125+2902. Os dados consolidados demonstram a complexidade das interações entre campos magnéticos intensos e discos de formação planetária em sistemas estelares muito jovens. A continuidade das campanhas observacionais em diferentes comprimentos de onda permanece essencial para elucidar os mecanismos responsáveis pela desaceleração rotacional e pela evolução atmosférica de planetas gigantes recém-formados.</p>",
+    "body_pt": "<p>Pesquisadores aprofundaram a investigação sobre a estrela T Tauri IRAS04125+2902, reconhecida como a hospedeira de planeta em trânsito mais jovem conhecida até o momento. O trabalho utilizou dados espectroscópicos adicionais obtidos ao longo de uma temporada completa com o instrumento SPIRou, instalado no Telescópio Canadá-França-Havaí. A ampliação do conjunto de observações permitiu mapear com maior precisão a variabilidade da estrela e examinar o comportamento durante o trânsito do planeta situado em órbita próxima.</p><p>A partir de modelagem espectral detalhada realizada com o programa ZeeTurbo, a equipe analisou o campo magnético de grande escala da estrela e a variação de temperatura sensível a manchas na superfície. Os resultados indicaram que a modulação rotacional desses fenômenos manteve coerência temporal ao longo do período observado, fornecendo parâmetros inéditos sobre a dínamo estelar em fases iniciais de evolução. Contudo, as velocidades radiais extraídas dos espectros refletiram predominantemente a forte atividade magnética da própria estrela, o que impediu a detecção direta do sinal gravitacional do planeta e estabeleceu um limite superior para sua massa de 0, 11 massa joviana.</p><p>A observação do trânsito planetário revelou que IRAS04125+2902 b possui um raio de 1, 37 raio joviano, acompanhado por um limite superior de densidade aparente de 0, 043 gramas por centímetro cúbico. Esses valores apontam para um objeto classificado como um planeta Netuno superinflado em sua juventude, em vez de um Saturno quente de alta densidade. Durante o evento de trânsito, os instrumentos registraram uma absorção em excesso deslocada para o vermelho na linha espectral do hélio neutro em 1083, 3 nanômetros logo após a entrada do disco planetário, embora a variabilidade intrínseca da estrela tenha impedido uma atribuição definitiva dessa assinatura à atmosfera do corpo celeste.</p><p>O comportamento dinâmico do sistema revelou que a estrela opera atualmente em um regime conhecido como modo hélice. Nessa configuração, a taxa de acreção de massa caiu para valores inferiores a 10 a menos 11, 3 massas solares por ano, enquanto o raio magnetosférico expandiu-se para além do raio de corrotação, onde o período kepleriano no disco coincide com o período de rotação estelar. Esse mecanismo físico fornece uma explicação plausível para a variabilidade observada na asa azul da linha de hélio, associada a ventos cônicos originados no disco protoplanetário.</p><p>Apesar dos avanços na caracterização do ambiente circunestelar, o modo hélice identificado não explica por si só a rotação notavelmente lenta apresentada pela estrela IRAS04125+2902. Os dados consolidados demonstram a complexidade das interações entre campos magnéticos intensos e discos de formação planetária em sistemas estelares muito jovens. A continuidade das campanhas observacionais em diferentes comprimentos de onda permanece essencial para elucidar os mecanismos responsáveis pela desaceleração rotacional e pela evolução atmosférica de planetas gigantes recém-formados.</p>",
+    "body_en": "<p>We present a new study of the planet-hosting T Tauri star IRAS04125+2902 from SPIRou spectra collected at the CFHT, extending our previous data over one season and including a transit of the close-in planet.</p><p>With ZDI, we reconstructed the large-scale magnetic field of IRAS04125+2902 from LSD unpolarized and circularly-polarized profiles derived from the SPIRou spectra, and found it to. RVs inferred from a LBL analysis of the SPIRou spectra mostly reflected stellar activity, causing the planet signature to remain undetected with a mass upper limit of 0.11 Mjup.</p><p>The planet transit observation indicated a planet radius of $1.37\\pm0.11$ Rjup and thus an upper limit on the planet bulk density of $0.043\\pm0. During the transit, we detected HeI $λ$1083.3 nm excess red-shifted absorption following ingress, but the stellar variability and limited baseline prevented us from unambiguously.</p><p>We also found that IRAS04125+2902 is in propeller mode with a mass-accretion rate lower than $10^{-11. This propeller mode may account for the observed variability in the blue wing of HeI probing the conical disk wind, but not for the unusually slow rotation rate of IRAS04125+2902.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.39870v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Ponto central: Pesquisadores utilizaram simulações numéricas para mapear a interação entre buracos negros supermassivos e sólitons de matéria escura difusa.",
-      "Dado-chave: Pesquisadores utilizaram simulações numéricas para mapear a interação entre buracos negros supermassivos e sólitons de matéria escura difusa"
+      "Em foco: Pesquisa analisa dados espectroscópicos obtidos no CFHT para investigar a estrela T Tauri IRAS04125+2902 e as características físicas de seu planeta",
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
+      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
     ],
     "highlights_pt": [
-      "Ponto central: Pesquisadores utilizaram simulações numéricas para mapear a interação entre buracos negros supermassivos e sólitons de matéria escura difusa.",
-      "Dado-chave: Pesquisadores utilizaram simulações numéricas para mapear a interação entre buracos negros supermassivos e sólitons de matéria escura difusa"
+      "Em foco: Pesquisa analisa dados espectroscópicos obtidos no CFHT para investigar a estrela T Tauri IRAS04125+2902 e as características físicas de seu planeta",
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
+      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
     ],
     "highlights_en": [
-      "Core point: Fuzzy dark matter solitons, as the only stable solution of the Schrödinger-Poisson equations, are a kind of diffuse and extended astrophysical object.",
-      "Key detail: Fuzzy dark matter solitons, as the only stable solution of the Schrödinger-Poisson equations, are a kind of diffuse and extended astrophysical."
+      "Focus: We present a new study of the planet-hosting T Tauri star IRAS04125+2902 from SPIRou spectra collected at the CFHT, extending our previous data over",
+      "Editorial reading: provisional result, not yet formally peer reviewed."
     ],
     "date": "23 dez 2026",
     "date_pt": "23 dez 2026",
     "date_en": "23 Dec 2026",
-    "time": "18h26",
-    "time_pt": "18h26",
-    "time_en": "18: 26 UTC",
+    "time": "19h19",
+    "time_pt": "19h19",
+    "time_en": "19: 19 UTC",
     "read": "4 min de leitura",
     "read_pt": "4 min de leitura",
     "read_en": "4 min read",
-    "publishedIso": "2026-12-23T18:26:52+00:00",
-    "lastModifiedIso": "2026-12-24T17:47:44+00:00",
-    "source": "arXiv Astrophysics",
+    "publishedIso": "2026-12-23T19:19:20+00:00",
+    "lastModifiedIso": "2026-12-25T17:40:03+00:00",
+    "source": "arXiv Earth & Planetary",
     "sourceDomain": "arxiv. org",
     "sourceType": "preprint",
     "sourceTypeLabel": "Preprint",
@@ -836,36 +1205,42 @@ window.postsData = [
     "editorialBandLabel_pt": "Alta prioridade",
     "editorialBandLabel_en": "High priority",
     "keywords": [
-      "Cosmologia",
-      "arXiv Astrophysics",
+      "Astrofísica",
+      "arXiv Earth & Planetary",
       "Cosmos Week",
-      "Buraco Negro Supermassivo",
-      "Sistema Binário Soliton de Matéria Escura Fuzzy"
+      "Magnetic field",
+      "accretion",
+      "and planet of the youngest known transiting",
+      "planet host"
     ],
     "keywords_pt": [
-      "Cosmologia",
-      "arXiv Astrophysics",
+      "Astrofísica",
+      "arXiv Earth & Planetary",
       "Cosmos Week",
-      "Buraco Negro Supermassivo",
-      "Sistema Binário Soliton de Matéria Escura Fuzzy"
+      "Magnetic field",
+      "accretion",
+      "and planet of the youngest known transiting",
+      "planet host"
     ],
     "keywords_en": [
-      "Cosmology",
-      "arXiv Astrophysics",
+      "Astrofísica",
+      "arXiv Earth & Planetary",
       "Cosmos Week",
-      "Supermassive Black Hole",
-      "Fuzzy Dark Matter Binary Soliton System"
+      "Magnetic field",
+      "accretion",
+      "and planet of the youngest known transiting",
+      "planet host"
     ],
-    "srcUrl": "https://arxiv.org/abs/2612.39677v1",
-    "realUrl": "https://www.cosmosweek.com/?article=supermassive-black-hole-fuzzy-dark-matter-soliton-binary-system",
-    "realUrl_pt": "https://www.cosmosweek.com/?article=supermassive-black-hole-fuzzy-dark-matter-soliton-binary-system",
-    "realUrl_en": "https://www.cosmosweek.com/?article=supermassive-black-hole-fuzzy-dark-matter-soliton-binary-system&lang=en",
-    "shareUrl": "https://www.cosmosweek.com/noticia/supermassive-black-hole-fuzzy-dark-matter-soliton-binary-system/",
-    "shareUrl_pt": "https://www.cosmosweek.com/noticia/supermassive-black-hole-fuzzy-dark-matter-soliton-binary-system/",
-    "shareUrl_en": "https://www.cosmosweek.com/en/news/supermassive-black-hole-fuzzy-dark-matter-soliton-binary-system/",
-    "canonicalUrl": "https://www.cosmosweek.com/noticia/supermassive-black-hole-fuzzy-dark-matter-soliton-binary-system/",
-    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/supermassive-black-hole-fuzzy-dark-matter-soliton-binary-system/",
-    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/supermassive-black-hole-fuzzy-dark-matter-soliton-binary-system/",
+    "srcUrl": "https://arxiv.org/abs/2612.39870v1",
+    "realUrl": "https://www.cosmosweek.com/?article=magnetic-field-accretion-and-planet-of-the-youngest-known-transiting-planet-host",
+    "realUrl_pt": "https://www.cosmosweek.com/?article=magnetic-field-accretion-and-planet-of-the-youngest-known-transiting-planet-host",
+    "realUrl_en": "https://www.cosmosweek.com/?article=magnetic-field-accretion-and-planet-of-the-youngest-known-transiting-planet-host&lang=en",
+    "shareUrl": "https://www.cosmosweek.com/noticia/magnetic-field-accretion-and-planet-of-the-youngest-known-transiting-planet-host/",
+    "shareUrl_pt": "https://www.cosmosweek.com/noticia/magnetic-field-accretion-and-planet-of-the-youngest-known-transiting-planet-host/",
+    "shareUrl_en": "https://www.cosmosweek.com/en/news/magnetic-field-accretion-and-planet-of-the-youngest-known-transiting-planet-host/",
+    "canonicalUrl": "https://www.cosmosweek.com/noticia/magnetic-field-accretion-and-planet-of-the-youngest-known-transiting-planet-host/",
+    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/magnetic-field-accretion-and-planet-of-the-youngest-known-transiting-planet-host/",
+    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/magnetic-field-accretion-and-planet-of-the-youngest-known-transiting-planet-host/",
     "defaultLanguage": "pt-BR",
     "availableLanguages": [
       "pt-BR",
@@ -878,18 +1253,18 @@ window.postsData = [
     "geminiModel": "gemini-2.5-flash",
     "reviewStatus": "success",
     "reviewProvider": "gemini",
-    "score": 84,
+    "score": 85,
     "scoreBreakdown": {
-      "source": 66,
-      "evidence": 35,
+      "source": 63,
+      "evidence": 39,
       "relevance": 100,
       "accessibility": 60,
       "novelty": 52
     },
     "ptLanguageStatus": "pt",
-    "imageAlt": "Simulação revela como buracos negros supermassivos destroem sólitons de matéria escura",
-    "imageAlt_pt": "Simulação revela como buracos negros supermassivos destroem sólitons de matéria escura",
-    "imageAlt_en": "Supermassive Black Hole--Fuzzy Dark Matter Soliton Binary System",
+    "imageAlt": "Estudo detalha o campo magnético e a acreção da estrela jovem que abriga o planeta IRAS04125+2902",
+    "imageAlt_pt": "Estudo detalha o campo magnético e a acreção da estrela jovem que abriga o planeta IRAS04125+2902",
+    "imageAlt_en": "Magnetic field, accretion, and planet of the youngest known transiting-planet host",
     "coverageKind": "preprint",
     "coverageKindLabel": "Preprint",
     "coverageKindLabel_pt": "Preprint",
@@ -897,7 +1272,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 7,
+    "id": 10,
     "slug": "nasa-s-moonfall-lunar-drones-taking-shape-at-jpl",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1028,7 +1403,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 8,
+    "id": 11,
     "slug": "nasa-s-curiosity-mars-rover-becomes-longest-operating-surface-mission",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1178,7 +1553,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 9,
+    "id": 12,
     "slug": "hera-at-didymos-and-dimorphos-a-conversation-with-michael-kuppers-and-ian-carnelli",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1409,7 +1784,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 10,
+    "id": 13,
     "slug": "nasa-moves-forward-on-phase-ii-design-for-a-kilometer-wide-super-telescope-on-the-moon",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -1569,7 +1944,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 11,
+    "id": 14,
     "slug": "dwarf-galaxy-reticulum-ii-s-meerkat-l-band-observation-ii-constraining-axion-like-particle-dark-",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -1590,16 +1965,16 @@ window.postsData = [
     "body_pt": "<p>A busca por respostas sobre a composição da matéria escura ganhou novos dados com observações astronômicas focadas na galáxia anã Reticulum II. Astrônomos utilizaram o radiotelescópio MeerKAT, operando na banda L, para investigar a possível presença de partículas hipotéticas conhecidas como áxions e partículas semelhantes a áxions, frequentemente chamadas de ALPs. Esses candidatos teóricos são considerados promissores para explicar a massa invisível do universo e possuem propriedades peculiares que facilitam a investigação astrofísica.</p><p>A principal premissa por trás desse tipo de investigação reside na conversão eletrodinâmica dessas partículas. Na presença de campos magnéticos intensos e de alta intensidade, teóricos preveem que áxions e ALPs possam se transformar diretamente em fótons de luz visíveis no espectro eletromagnético. Esse fenômeno de conversão ressonante serve como a base fundamental para experimentos e observações astronômicas que tentam capturar um sinal mensurável em frequências de rádio específicas.</p><p>A galáxia anã Reticulum II foi escolhida para esta campanha de observação por apresentar características estruturais e um ambiente propício para testes cosmológicos de alta precisão. Trata-se de um sistema satélite da Via Láctea extremamente difuso e com baixa luminosidade estelar, o que reduz significativamente a interferência de fundo gerada por emissões estelares convencionais e facilita o isolamento de eventuais sinais anômalos associados à matéria escura.</p><p>Durante o trabalho, a equipe conduziu uma análise minuciosa de alta resolução espectral em toda a faixa de frequência da banda L do MeerKAT. Para filtrar ruídos e destacar o sinal pretendido, os pesquisadores aplicaram um filtro espectral adaptado. A largura de banda desse filtro foi rigorosamente modelada com base no alargamento Doppler, fenômeno decorrente da dispersão das velocidades da população de anãs brancas magnéticas presentes na galáxia anã investigada.</p><p>O processamento avançado dos dados interferométricos permitiu refinar os limites de restrição para a massa e o acoplamento dessas partículas hipotéticas. Embora a detecção definitiva do sinal ainda permaneça como um desafio monumental para a física moderna, o rigor metodológico aplicado nestas observações demonstra a capacidade crescente dos instrumentos de nova geração em esmiuçar os recantos mais sutis do cosmos.</p><p>Os resultados obtidos com o MeerKAT estabelecem novos parâmetros restritivos que ajudam a guiar futuras campanhas teóricas e experimentais na física de partículas e na cosmologia. A continuidade dessas investigações em diferentes galáxias anãs poderá finalmente esclarecer a verdadeira natureza dos áxions e desvendar um dos maiores enigmas da estrutura do universo contemporâneo.</p>",
     "body_en": "<p>Axions and axion-like particles (ALPs) are well-motivated dark matter candidates that can convert into photons in the presence of strong magnetic fields. In this work, we report interferometric radio observations of the ultra-faint dwarf spheroidal galaxy Reticulum II (RetII) with the MeerKAT telescope at L-band, targeting the.</p><p>We perform a high-resolution spectral line search across the MeerKAT L-band and apply a spectral matched filter to extract the ensemble signal, whose bandwidth is set by the. Finding no evidence of an ALP-induced radio excess, we place 95% credible upper limits on the ALP-photon coupling constant $|g_{aγγ}|$, yielding a median constraint of $|g_{aγγ}|.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.39170v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: Pesquisa utiliza dados de rádio interferometria para rastrear a conversão de partículas semelhantes a áxions em fortes campos magnéticos cósmicos",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
+      "Ponto central: Pesquisa utiliza dados de rádio interferometria para rastrear a conversão de partículas semelhantes a áxions em fortes campos magnéticos cósmicos.",
+      "Dado-chave: Pesquisa utiliza dados de rádio interferometria para rastrear a conversão de partículas semelhantes a áxions em fortes campos magnéticos cósmicos"
     ],
     "highlights_pt": [
-      "Em foco: Pesquisa utiliza dados de rádio interferometria para rastrear a conversão de partículas semelhantes a áxions em fortes campos magnéticos cósmicos",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
+      "Ponto central: Pesquisa utiliza dados de rádio interferometria para rastrear a conversão de partículas semelhantes a áxions em fortes campos magnéticos cósmicos.",
+      "Dado-chave: Pesquisa utiliza dados de rádio interferometria para rastrear a conversão de partículas semelhantes a áxions em fortes campos magnéticos cósmicos"
     ],
     "highlights_en": [
-      "Focus: Axions and axion-like particles are well-motivated dark matter candidates that can convert into photons in the presence of strong magnetic fields",
-      "Editorial reading: provisional result, not yet formally peer reviewed."
+      "Core point: Axions and axion-like particles are well-motivated dark matter candidates that can convert into photons in the presence of strong magnetic fields.",
+      "Key detail: Axions and axion-like particles are well-motivated dark matter candidates that can convert into photons in the presence of strong magnetic fields"
     ],
     "date": "23 dez 2026",
     "date_pt": "23 dez 2026",
@@ -1691,7 +2066,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 12,
+    "id": 15,
     "slug": "como-tecnicas-de-remocao-de-carbono-ajudaram-a-implodir-a-cop31",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1713,15 +2088,15 @@ window.postsData = [
     "body_en": "<p>Texto fraco, que não reafirmava nem o mais elementar do combate à crise climática, azedou os ânimos dos negociadores ao propor tecnologias controversas Não acontecia desde 2009. Não foi o que aconteceu na conferência que terminou no último dia 22, a mais longa da história, em Antália, na Turquia.</p><p>E todas as COPs até a do ano passado, a de número 30, em Belém, colocaram novas peças nessa engrenagem, apesar dos sinais crescentes de exaustão na diplomacia do consenso. Os documentos trazem propostas de como o mundo pode justamente fazer a transição para longe dos fósseis, linguagem acordada há apenas 3 anos, na COP28, em Dubai –, e como dar fim.</p><p>Ambos são referências para orientar políticas nacionais a fim de alcançar a meta principal do Acordo de Paris, que é a de tentar conter o aquecimento do planeta a 1, 5 grau Celsius. A aceitação dos mapas do caminho no acordo da COP31 seria uma maneira de dar peso político e respaldo a esses documentos, que foram feitos por iniciativa voluntária da presidência.</p><p>A COP de Antalya foi a primeira realizada depois que a ciência mostrou que a meta de 1, 5 °C vai ser ultrapassada nos próximos anos, ao menos por algum tempo, é o chamado overshoot. Mas também foi inserido um chamado aos países para acelerar a CCUS a pelo menos 500 milhões de toneladas de CO 2, com o objetivo de chegar a 2, 5 bilhões de toneladas de CO 2 até.</p><p>Na última versão da decisão de capa, restou uma meta aspiracional de alcançar a escala de 1 bilhão de toneladas para a CCUS. A ideia por trás disso é que, se fosse possível evitar em larga escala que o CO 2 resultante da queima dos combustíveis vá parar na atmosfera, então não seria necessário acabar.</p><p class=\"art-source\"><a href=\"https://revistapesquisa.fapesp.br/como-tecnicas-de-remocao-de-carbono-ajudaram-a-implodir-a-cop31/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Ponto central: Texto fraco, que não reafirmava nem o mais elementar do combate à crise climática, azedou os ânimos dos negociadores ao propor tecnologias.",
-      "Dado-chave: Texto fraco, que não reafirmava nem o mais elementar do combate à crise climática, azedou os ânimos dos negociadores ao propor tecnologias"
+      "Dado-chave: Texto fraco, que não reafirmava nem o mais elementar do combate à crise climática, azedou os ânimos dos negociadores ao propor tecnologias."
     ],
     "highlights_pt": [
       "Ponto central: Texto fraco, que não reafirmava nem o mais elementar do combate à crise climática, azedou os ânimos dos negociadores ao propor tecnologias.",
-      "Dado-chave: Texto fraco, que não reafirmava nem o mais elementar do combate à crise climática, azedou os ânimos dos negociadores ao propor tecnologias"
+      "Dado-chave: Texto fraco, que não reafirmava nem o mais elementar do combate à crise climática, azedou os ânimos dos negociadores ao propor tecnologias."
     ],
     "highlights_en": [
       "Core point: Texto fraco, que não reafirmava nem o mais elementar do combate à crise climática, azedou os ânimos dos negociadores ao propor tecnologias.",
-      "Key detail: Texto fraco, que não reafirmava nem o mais elementar do combate à crise climática, azedou os ânimos dos negociadores ao propor tecnologias"
+      "Key detail: Texto fraco, que não reafirmava nem o mais elementar do combate à crise climática, azedou os ânimos dos negociadores ao propor tecnologias."
     ],
     "date": "23 dez 2026",
     "date_pt": "23 dez 2026",
@@ -1810,7 +2185,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 13,
+    "id": 16,
     "slug": "latest-updates-bepicolombo-s-arrival-at-mercury",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1944,7 +2319,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 14,
+    "id": 17,
     "slug": "nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -2062,7 +2437,120 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 15,
+    "id": 18,
+    "slug": "nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
+    "cat": "Astronomia",
+    "catCls": "astronomia",
+    "img": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg",
+    "inline_images": [],
+    "video": null,
+    "audio": null,
+    "title": "NASA cobrirá caminhadas espaciais nos EUA para corrigir problema térmico e substituir módulo de bomba",
+    "title_pt": "NASA cobrirá caminhadas espaciais nos EUA para corrigir problema térmico e substituir módulo de bomba",
+    "title_en": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+    "sub": "Este comunicado foi atualizado em 22 de dezembro de 2026, para refletir a cobertura mais recente e os horários de início da caminhada espacial 102 nos EUA.",
+    "sub_pt": "Este comunicado foi atualizado em 22 de dezembro de 2026, para refletir a cobertura mais recente e os horários de início da caminhada espacial 102 nos EUA.",
+    "sub_en": "This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U. S. spacewalk 102 start times. NASA will provide coverage of a series of U. S.",
+    "excerpt": "Este comunicado foi atualizado em 22 de dezembro de 2026, para refletir a cobertura mais recente e os horários de início da caminhada espacial 102 nos EUA. A NASA fornecerá cobertura de uma série de notícias dos EUA.",
+    "excerpt_pt": "Este comunicado foi atualizado em 22 de dezembro de 2026, para refletir a cobertura mais recente e os horários de início da caminhada espacial 102 nos EUA. A NASA fornecerá cobertura de uma série de notícias dos EUA.",
+    "excerpt_en": "This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U. S. spacewalk 102 start times. NASA will provide coverage of a series of U. S.",
+    "body": "<p>Este comunicado foi atualizado em 22 de dezembro de 2026, para refletir a cobertura mais recente e os horários de início da caminhada espacial 102 nos EUA. A NASA fornecerá cobertura de uma série de notícias dos EUA.</p><p>O astronauta da NASA e engenheiro de voo da Expedição 75, Anil Menon, conduz uma caminhada no espaço em 20 de agosto. Para saber mais sobre a pesquisa, operações e suas tripulações da Estação Espacial Internacional, visite: https: //www. nasa. gov/station -end- Sede de Joshua Finch / Jimi Russell.</p><p>AVISO DE MÍDIA M26-098 Sede da NASA O astronauta da NASA e engenheiro de vôo da Expedição 75, Anil Menon, conduz uma caminhada no espaço em 25 de agosto. A primeira caminhada no espaço está programada para começar às 7h30.</p><p>Dia 24, com cobertura a partir das 6h. Na caminhada espacial 102, o astronauta da NASA Anil Menon e o astronauta da CSA (Agência Espacial Canadense) Joshua Kutryk sairão da câmara de descompressão Quest da estação espacial para começar a trabalhar para substituir o módulo da bomba com defeito.</p><p>Menon servirá como membro da tripulação da caminhada espacial 1 e usará um terno com listras vermelhas. 26, a NASA agendará uma caminhada espacial subsequente, EUA.</p><p>Caminhada no espaço 103, onde dois astronautas removerão o módulo da bomba com falha e armazenarão temporariamente a unidade.</p><p class=\"art-source\"><a href=\"https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
+    "body_pt": "<p>Este comunicado foi atualizado em 22 de dezembro de 2026, para refletir a cobertura mais recente e os horários de início da caminhada espacial 102 nos EUA. A NASA fornecerá cobertura de uma série de notícias dos EUA.</p><p>O astronauta da NASA e engenheiro de voo da Expedição 75, Anil Menon, conduz uma caminhada no espaço em 20 de agosto. Para saber mais sobre a pesquisa, operações e suas tripulações da Estação Espacial Internacional, visite: https: //www. nasa. gov/station -end- Sede de Joshua Finch / Jimi Russell.</p><p>AVISO DE MÍDIA M26-098 Sede da NASA O astronauta da NASA e engenheiro de vôo da Expedição 75, Anil Menon, conduz uma caminhada no espaço em 25 de agosto. A primeira caminhada no espaço está programada para começar às 7h30.</p><p>Dia 24, com cobertura a partir das 6h. Na caminhada espacial 102, o astronauta da NASA Anil Menon e o astronauta da CSA (Agência Espacial Canadense) Joshua Kutryk sairão da câmara de descompressão Quest da estação espacial para começar a trabalhar para substituir o módulo da bomba com defeito.</p><p>Menon servirá como membro da tripulação da caminhada espacial 1 e usará um terno com listras vermelhas. 26, a NASA agendará uma caminhada espacial subsequente, EUA.</p><p>Caminhada no espaço 103, onde dois astronautas removerão o módulo da bomba com falha e armazenarão temporariamente a unidade.</p><p class=\"art-source\"><a href=\"https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
+    "body_en": "<p>Spacewalk 102, NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk will exit the space station’s Quest airlock to begin work to replace the failed. Menon will serve as spacewalk crew member 1 and wear a suit with red stripes.</p><p>Spacewalk 103, where two astronauts will remove the failed pump module and temporarily stow the unit. Spacewalks 102, 103, and 104, including coverage times, dates, and crew assignments, closer to each operation on the agency’s website and space station blog.</p><p>The spacewalks will be the 287th and 288th, and, if needed, the 289th conducted in support of space station assembly, maintenance, and upgrades.</p><p class=\"art-source\"><a href=\"https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
+    "highlights": [
+      "Em foco: Este comunicado foi atualizado em 22 de dezembro de 2026, para refletir a cobertura mais recente e os horários de início da caminhada espacial 102"
+    ],
+    "highlights_pt": [
+      "Em foco: Este comunicado foi atualizado em 22 de dezembro de 2026, para refletir a cobertura mais recente e os horários de início da caminhada espacial 102"
+    ],
+    "highlights_en": [
+      "Focus: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U. S. spacewalk 102 start times",
+      "Detail: institutional release, useful as a primary source but not independent validation",
+      "Editorial reading: institutional release, useful as a primary source but not independent validation."
+    ],
+    "date": "22 dez 2026",
+    "date_pt": "22 dez 2026",
+    "date_en": "22 Dec 2026",
+    "time": "21h57",
+    "time_pt": "21h57",
+    "time_en": "21: 57 UTC",
+    "read": "4 min de leitura",
+    "read_pt": "4 min de leitura",
+    "read_en": "4 min read",
+    "publishedIso": "2026-12-22T21:57:06+00:00",
+    "lastModifiedIso": "2026-12-22T21:57:06+00:00",
+    "source": "NASA News Releases",
+    "sourceDomain": "www. nasa. gov",
+    "sourceType": "agency",
+    "sourceTypeLabel": "Fonte institucional",
+    "sourceTypeLabel_pt": "Fonte institucional",
+    "sourceTypeLabel_en": "Institutional source",
+    "sourceNote": "Fonte primária institucional. Preferida para missões, observatórios, agências e laboratórios oficiais.",
+    "sourceNote_pt": "Fonte primária institucional. Preferida para missões, observatórios, agências e laboratórios oficiais.",
+    "sourceNote_en": "Primary institutional source. Preferred for missions, observatories, agencies and official laboratories.",
+    "evidenceKey": "institutional_update",
+    "evidenceLabel": "Atualização institucional",
+    "evidenceLabel_pt": "Atualização institucional",
+    "evidenceLabel_en": "Institutional update",
+    "editorialBand": "high",
+    "editorialBandLabel": "Alta prioridade",
+    "editorialBandLabel_pt": "Alta prioridade",
+    "editorialBandLabel_en": "High priority",
+    "keywords": [
+      "Astronomia",
+      "NASA News Releases",
+      "Cosmos Week",
+      "NASA cobrirá caminhadas espaciais nos EUA para corrigir problema térmico e substituir módulo de bomba"
+    ],
+    "keywords_pt": [
+      "Astronomia",
+      "NASA News Releases",
+      "Cosmos Week",
+      "NASA cobrirá caminhadas espaciais nos EUA para corrigir problema térmico e substituir módulo de bomba"
+    ],
+    "keywords_en": [
+      "Astronomy",
+      "NASA News Releases",
+      "Cosmos Week",
+      "NASA will cover US spacewalks to fix thermal problem and replace bomb module"
+    ],
+    "srcUrl": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+    "realUrl": "https://www.cosmosweek.com/?article=nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
+    "realUrl_pt": "https://www.cosmosweek.com/?article=nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
+    "realUrl_en": "https://www.cosmosweek.com/?article=nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module&lang=en",
+    "shareUrl": "https://www.cosmosweek.com/noticia/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+    "shareUrl_pt": "https://www.cosmosweek.com/noticia/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+    "shareUrl_en": "https://www.cosmosweek.com/en/news/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+    "canonicalUrl": "https://www.cosmosweek.com/noticia/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+    "defaultLanguage": "pt-BR",
+    "availableLanguages": [
+      "pt-BR",
+      "en-US"
+    ],
+    "featured": false,
+    "trending": false,
+    "isPreprint": false,
+    "geminiReviewed": false,
+    "geminiModel": "gemini-2.5-flash",
+    "reviewStatus": "fallback",
+    "reviewProvider": "gemini",
+    "score": 85,
+    "scoreBreakdown": {
+      "source": 98,
+      "evidence": 86,
+      "relevance": 100,
+      "accessibility": 60,
+      "novelty": 52
+    },
+    "ptLanguageStatus": "pt",
+    "imageAlt": "NASA cobrirá caminhadas espaciais nos EUA para corrigir problema térmico e substituir módulo de bomba",
+    "imageAlt_pt": "NASA cobrirá caminhadas espaciais nos EUA para corrigir problema térmico e substituir módulo de bomba",
+    "imageAlt_en": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module"
+  },
+  {
+    "id": 19,
     "slug": "nasa-s-golden-age-historic-2026-from-moon-to-mars",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -2093,15 +2581,16 @@ window.postsData = [
     "body_pt": "<p>2026 foi um ano histórico para a NASA. Enviar astronautas ao redor da Lua pela primeira vez em mais de 50 anos e trazê-los para casa em segurança durante a missão Artemis II foi apenas o começo.</p><p>Este ano, a NASA também anunciou planos para construir a primeira base lunar da humanidade e lançou a próxima geração do Telescópio Espacial Nancy Grace Roman, inspirando o mundo com as primeiras imagens. Isto foi demonstrado durante a histórica missão Artemis II e comissionamento do telescópio romano, nos passos muito significativos dados para a construção de uma base lunar e de uma nave espacial movida a energia nuclear, e no início do voo supersónico silencioso nas asas do X-59.</p><p>Em abril, durante uma missão de quase 10 dias, os astronautas da NASA Reid Wiseman. Os membros da tripulação do Artemis II fizeram mais do que entregar “Moon Joy” e partilhar imagens espectaculares com o mundo: no seu ponto mais distante, estavam a 252.756 milhas da Terra e, ao longo da sua missão, viajaram 695.</p><p>Além da Lua, as missões científicas da NASA também abriram novos caminhos em 2026. Aproveitando esse impulso, a NASA anunciou planos para aumentar sua frota de aviões X, com trabalhos de design em andamento no X-70 Fractal, uma nova plataforma de pesquisa tripulada de alto desempenho.</p><p>O programa Space Reactor-1 (SR-1) Freedom está começando a retirar a propulsão elétrica nuclear do laboratório, amadurecendo a tecnologia necessária para uma futura missão humana a Marte. A NASA também deu as boas-vindas a 20 novas nações aos Acordos Artemis este ano, o maior número de qualquer ano desde o lançamento dos acordos em 2020.</p><p>A agência deu as boas-vindas a Matt Anderson como seu 16º vice-administrador e o presidente Trump assinou uma ordem executiva estabelecendo uma comissão liderada pela NASA para avançar na criação dos EUA.</p><p class=\"art-source\"><a href=\"https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
     "body_en": "<p>Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space Telescope, inspiring the world with the first.</p><p>In April, over a nearly 10-day mission, NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, and CSA (Canadian Space Agency) astronaut Jeremy Hansen carried out the. The Artemis II crew members did more than deliver “Moon Joy” and share spectacular images with the world: at their farthest point, they were 252, 756 miles from Earth, and over the.</p><p>Beyond the Moon, NASA’s science missions also broke new ground in 2026. Building on that momentum, NASA announced plans to grow its fleet of X-planes, with design work now underway on the X-70 Fractal, a new crewed high-performance research platform.</p><p>The Space Reactor-1 (SR-1) Freedom program is beginning to take nuclear electric propulsion out of the lab, maturing the technology needed for a future human mission to Mars. NASA also welcomed 20 new nations to the Artemis Accords this year, the most of any year since the accords launched in 2020.</p><p>The agency welcomed Matt Anderson as its 16th deputy administrator and President Trump signed an executive order establishing a NASA-led commission to advance the creation of the. In celebration of America’s 250th birthday, NASA brought its mission to communities across the country, participating in the Great American State Fair, hosting its inaugural MAX.</p><p class=\"art-source\"><a href=\"https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: 2026 foi um ano histórico para a NASA"
+      "Ponto central: 2026 foi um ano histórico para a NASA. Enviar astronautas ao redor da Lua pela primeira vez em mais de 50 anos e trazê-los para casa em segurança.",
+      "Dado-chave: 2026 foi um ano histórico para a NASA"
     ],
     "highlights_pt": [
-      "Em foco: 2026 foi um ano histórico para a NASA"
+      "Ponto central: 2026 foi um ano histórico para a NASA. Enviar astronautas ao redor da Lua pela primeira vez em mais de 50 anos e trazê-los para casa em segurança.",
+      "Dado-chave: 2026 foi um ano histórico para a NASA"
     ],
     "highlights_en": [
-      "Focus: 2026 was a historic year for NASA",
-      "Detail: institutional release, useful as a primary source but not independent validation",
-      "Editorial reading: institutional release, useful as a primary source but not independent validation."
+      "Core point: 2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during.",
+      "Key detail: 2026 was a historic year for NASA"
     ],
     "date": "22 dez 2026",
     "date_pt": "22 dez 2026",
@@ -2196,124 +2685,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 16,
-    "slug": "two-loop-power-spectrum-one-loop-bispectrum-and-one-loop-trispectrum-of-galaxies-in-redshift-spa",
-    "cat": "Cosmologia",
-    "catCls": "cosmologia",
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Andromeda_Galaxy_%28with_h-alpha%29.jpg/1280px-Andromeda_Galaxy_%28with_h-alpha%29.jpg",
-    "inline_images": [],
-    "video": null,
-    "audio": null,
-    "title": "Espectro de potência de dois loops, bispectro de um loop e triespectro de galáxias de um loop no espaço Redshift",
-    "title_pt": "Espectro de potência de dois loops, bispectro de um loop e triespectro de galáxias de um loop no espaço Redshift",
-    "title_en": "Two-Loop Power Spectrum, One-Loop Bispectrum, and One-Loop Trispectrum of Galaxies in Redshift Space",
-    "sub": "Apresentamos um cálculo conjunto do espectro de potência de dois loops, bispectro de um loop e triespectro de um loop de galáxias no espaço redshift, dentro da teoria de campo.",
-    "sub_pt": "Apresentamos um cálculo conjunto do espectro de potência de dois loops, bispectro de um loop e triespectro de um loop de galáxias no espaço redshift, dentro da teoria de campo.",
-    "sub_en": "We present a joint computation of the two-loop power spectrum, one-loop bispectrum and one-loop trispectrum of galaxies in redshift space, within effective field theory.",
-    "excerpt": "Apresentamos um cálculo conjunto do espectro de potência de dois loops, bispectro de um loop e triespectro de um loop de galáxias no espaço redshift, dentro da teoria de campo efetiva.",
-    "excerpt_pt": "Apresentamos um cálculo conjunto do espectro de potência de dois loops, bispectro de um loop e triespectro de um loop de galáxias no espaço redshift, dentro da teoria de campo efetiva.",
-    "excerpt_en": "We present a joint computation of the two-loop power spectrum, one-loop bispectrum and one-loop trispectrum of galaxies in redshift space, within effective field theory.",
-    "body": "<p>Apresentamos um cálculo conjunto do espectro de potência de dois loops, bispectro de um loop e triespectro de um loop de galáxias no espaço redshift, dentro da teoria de campo efetiva. Prestamos especial atenção ao tratamento consistente do setor da matéria escura e à quebra de degenerescências presentes em cálculos de ordem inferior.</p><p>Derivamos todos os contratermos determinísticos e contribuições estocásticas exigidas pela renormalização e contagem de poder. Mostramos que todas as divergências ultravioleta (UV) espacialmente não locais são renormalizadas automaticamente pelos contratermos do tensor de tensão da matéria escura e não introduzem quaisquer novas condições de renormalização para galáxias.</p><p>As divergências UV restantes das estatísticas da galáxia são renormalizadas apenas por operadores locais. Também renormalizamos as mesmas estatísticas da matéria escura, incluindo os seus setores estocásticos.</p><p>Mostramos que os operadores de polarização estocástico-determinísticos mistos surgem da resposta dos correlacionadores de ruído a campos determinísticos de comprimento de onda longo, o que admite sua própria expansão de polarização. Isso reproduz todos os resultados perturbativos de ordem inferior e os generaliza para ordens superiores.</p><p>Ao contrário dos operadores de polarização mista, o estresse estocástico da matéria escura produz correções de loop misto não triviais para o espectro de potência da galáxia de dois loops. Finalmente, apresentamos modelos prontos para ajuste apenas para o espectro de potência de dois circuitos, com o biespectro e com o triespectro.</p><p>Para uma dependência fixa do tensor de tensão da matéria escura no tempo, eles têm o número mínimo de parâmetros livres consistentes com as restrições físicas: 51, 66 e 148.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.37701v1\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
-    "body_pt": "<p>Apresentamos um cálculo conjunto do espectro de potência de dois loops, bispectro de um loop e triespectro de um loop de galáxias no espaço redshift, dentro da teoria de campo efetiva. Prestamos especial atenção ao tratamento consistente do setor da matéria escura e à quebra de degenerescências presentes em cálculos de ordem inferior.</p><p>Derivamos todos os contratermos determinísticos e contribuições estocásticas exigidas pela renormalização e contagem de poder. Mostramos que todas as divergências ultravioleta (UV) espacialmente não locais são renormalizadas automaticamente pelos contratermos do tensor de tensão da matéria escura e não introduzem quaisquer novas condições de renormalização para galáxias.</p><p>As divergências UV restantes das estatísticas da galáxia são renormalizadas apenas por operadores locais. Também renormalizamos as mesmas estatísticas da matéria escura, incluindo os seus setores estocásticos.</p><p>Mostramos que os operadores de polarização estocástico-determinísticos mistos surgem da resposta dos correlacionadores de ruído a campos determinísticos de comprimento de onda longo, o que admite sua própria expansão de polarização. Isso reproduz todos os resultados perturbativos de ordem inferior e os generaliza para ordens superiores.</p><p>Ao contrário dos operadores de polarização mista, o estresse estocástico da matéria escura produz correções de loop misto não triviais para o espectro de potência da galáxia de dois loops. Finalmente, apresentamos modelos prontos para ajuste apenas para o espectro de potência de dois circuitos, com o biespectro e com o triespectro.</p><p>Para uma dependência fixa do tensor de tensão da matéria escura no tempo, eles têm o número mínimo de parâmetros livres consistentes com as restrições físicas: 51, 66 e 148.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.37701v1\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
-    "body_en": "<p>We present a joint computation of the two-loop power spectrum, one-loop bispectrum and one-loop trispectrum of galaxies in redshift space, within effective field theory.</p><p>We pay particular attention to the consistent treatment of the dark matter sector and the breaking of degeneracies present in lower-order calculations. We derive all deterministic counterterms and stochastic contributions required by renormalization and power counting.</p><p>We show that all spatially non-local ultraviolet (UV) divergences are renormalized automatically by the dark matter stress-tensor counterterms, and do not introduce any new. The remaining UV divergences of the galaxy statistics are renormalized by local operators only.</p><p>We also renormalize the same statistics of dark matter, including their stochastic sectors. We show that the mixed stochastic-deterministic bias operators arise from the response of the noise correlators to long-wavelength deterministic fields, which admits its own bias.</p><p>This reproduces all lower-order perturbative results and generalizes them to higher orders. Unlike the mixed bias operators, the stochastic stress of dark matter produces non-trivial mixed loop corrections to the two-loop galaxy power spectrum.</p><p>Finally, we present fit-ready models for the two-loop power spectrum alone, with the bispectrum, and with the trispectrum. For a fixed time dependence of the dark matter stress tensor, they have the minimal numbers of free parameters consistent with physical constraints: 51, 66 and 148.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.37701v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
-    "highlights": [
-      "Ponto central: Apresentamos um cálculo conjunto do espectro de potência de dois loops, bispectro de um loop e triespectro de um loop de galáxias no espaço redshift.",
-      "Dado-chave: Apresentamos um cálculo conjunto do espectro de potência de dois loops, bispectro de um loop e triespectro de um loop de galáxias no espaço."
-    ],
-    "highlights_pt": [
-      "Ponto central: Apresentamos um cálculo conjunto do espectro de potência de dois loops, bispectro de um loop e triespectro de um loop de galáxias no espaço redshift.",
-      "Dado-chave: Apresentamos um cálculo conjunto do espectro de potência de dois loops, bispectro de um loop e triespectro de um loop de galáxias no espaço."
-    ],
-    "highlights_en": [
-      "Core point: We present a joint computation of the two-loop power spectrum, one-loop bispectrum and one-loop trispectrum of galaxies in redshift space, within.",
-      "Key detail: We present a joint computation of the two-loop power spectrum, one-loop bispectrum and one-loop trispectrum of galaxies in redshift space."
-    ],
-    "date": "22 dez 2026",
-    "date_pt": "22 dez 2026",
-    "date_en": "22 Dec 2026",
-    "time": "18h45",
-    "time_pt": "18h45",
-    "time_en": "18: 45 UTC",
-    "read": "4 min de leitura",
-    "read_pt": "4 min de leitura",
-    "read_en": "4 min read",
-    "publishedIso": "2026-12-22T18:45:35+00:00",
-    "lastModifiedIso": "2026-12-22T18:45:35+00:00",
-    "source": "arXiv Physics Frontiers",
-    "sourceDomain": "arxiv. org",
-    "sourceType": "preprint",
-    "sourceTypeLabel": "Preprint",
-    "sourceTypeLabel_pt": "Preprint",
-    "sourceTypeLabel_en": "Preprint",
-    "sourceNote": "Preprint ainda sem revisão por pares.",
-    "sourceNote_pt": "Preprint ainda sem revisão por pares.",
-    "sourceNote_en": "Preprint not yet peer reviewed.",
-    "evidenceKey": "preprint",
-    "evidenceLabel": "Resultado provisório",
-    "evidenceLabel_pt": "Resultado provisório",
-    "evidenceLabel_en": "Preliminary result",
-    "editorialBand": "standard",
-    "editorialBandLabel": "Prioridade editorial",
-    "editorialBandLabel_pt": "Prioridade editorial",
-    "editorialBandLabel_en": "Editorial priority",
-    "keywords": [
-      "Cosmologia",
-      "arXiv Physics Frontiers",
-      "Cosmos Week",
-      "Espectro de potência de dois loops",
-      "bispectro de um loop e triespectro de galáxias de um loop no espaço Redshift"
-    ],
-    "keywords_pt": [
-      "Cosmologia",
-      "arXiv Physics Frontiers",
-      "Cosmos Week",
-      "Espectro de potência de dois loops",
-      "bispectro de um loop e triespectro de galáxias de um loop no espaço Redshift"
-    ],
-    "keywords_en": [
-      "Cosmology",
-      "arXiv Physics Frontiers",
-      "Cosmos Week",
-      "Two-loop power spectrum",
-      "One-loop bispectrum and trispectrum of one-loop galaxies in Redshift space"
-    ],
-    "srcUrl": "https://arxiv.org/abs/2612.37701v1",
-    "realUrl": "https://www.cosmosweek.com/?article=two-loop-power-spectrum-one-loop-bispectrum-and-one-loop-trispectrum-of-galaxies-in-redshift-spa",
-    "realUrl_pt": "https://www.cosmosweek.com/?article=two-loop-power-spectrum-one-loop-bispectrum-and-one-loop-trispectrum-of-galaxies-in-redshift-spa",
-    "realUrl_en": "https://www.cosmosweek.com/?article=two-loop-power-spectrum-one-loop-bispectrum-and-one-loop-trispectrum-of-galaxies-in-redshift-spa&lang=en",
-    "shareUrl": "https://www.cosmosweek.com/noticia/two-loop-power-spectrum-one-loop-bispectrum-and-one-loop-trispectrum-of-galaxies-in-redshift-spa/",
-    "shareUrl_pt": "https://www.cosmosweek.com/noticia/two-loop-power-spectrum-one-loop-bispectrum-and-one-loop-trispectrum-of-galaxies-in-redshift-spa/",
-    "shareUrl_en": "https://www.cosmosweek.com/en/news/two-loop-power-spectrum-one-loop-bispectrum-and-one-loop-trispectrum-of-galaxies-in-redshift-spa/",
-    "canonicalUrl": "https://www.cosmosweek.com/noticia/two-loop-power-spectrum-one-loop-bispectrum-and-one-loop-trispectrum-of-galaxies-in-redshift-spa/",
-    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/two-loop-power-spectrum-one-loop-bispectrum-and-one-loop-trispectrum-of-galaxies-in-redshift-spa/",
-    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/two-loop-power-spectrum-one-loop-bispectrum-and-one-loop-trispectrum-of-galaxies-in-redshift-spa/",
-    "defaultLanguage": "pt-BR",
-    "availableLanguages": [
-      "pt-BR",
-      "en-US"
-    ],
-    "featured": false,
-    "trending": false,
-    "isPreprint": true,
-    "geminiReviewed": false,
-    "geminiModel": "gemini-2.5-flash",
-    "reviewStatus": "fallback",
-    "reviewProvider": "gemini",
-    "score": 72,
-    "scoreBreakdown": {
-      "source": 61,
-      "evidence": 58,
-      "relevance": 100,
-      "accessibility": 60,
-      "novelty": 52
-    },
-    "ptLanguageStatus": "pt",
-    "imageAlt": "Espectro de potência de dois loops, bispectro de um loop e triespectro de galáxias de um loop no espaço Redshift",
-    "imageAlt_pt": "Espectro de potência de dois loops, bispectro de um loop e triespectro de galáxias de um loop no espaço Redshift",
-    "imageAlt_en": "Two-Loop Power Spectrum, One-Loop Bispectrum, and One-Loop Trispectrum of Galaxies in Redshift Space"
-  },
-  {
-    "id": 17,
+    "id": 20,
     "slug": "exoplanet-atmospheric-characterization-with-elt-micado-through-simulated-long-slit-spectroscopy-",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -2334,16 +2706,16 @@ window.postsData = [
     "body_pt": "<p>O MICADO será o primeiro instrumento do Extremely Large Telescope (ELT) a permitir observações diretas de exoplanetas no infravermelho próximo. O espectrógrafo de fenda longa (LSS) da MICADO fornecerá observações de alta resolução espectral (R~20000) nas bandas IzY, J e HK.</p><p>Aqui, apresentamos simulações da banda MICADO LSS HK para avaliar o desempenho do instrumento e informar futuras estratégias observacionais. Na prática, simulamos uma função de propagação de pontos (PSF) realista usando a ferramenta Python MISTHIC, incluindo turbulência atmosférica durante 30 minutos.</p><p>Extraímos os componentes do PSF tanto para o campo de manchas estelares quanto para o planeta observado através da fenda. Em seguida, envolvemos esses componentes com modelos espectrais estelares e planetários, aplicamos um fator de contraste, calibramo-los para contagens de fótons e adicionamos ruído.</p><p>Avaliamos o desempenho do MICADO na recuperação de propriedades planetárias em função da separação angular e contraste usando ForMoSA, uma ferramenta de modelagem direta para análise espectral. Apresentamos uma análise detalhada da observação de AF Lep b em sua separação de 2030 e também dimensionamos seu contraste e separação por vários fatores para quantificar os limites de desempenho de nosso método.</p><p>A inclusão de manchas estelares degrada a solução para AF Lep b, mas os parâmetros de entrada ainda são recuperados com precisão &lt;1%.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.37662v1\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
     "body_en": "<p>MICADO will be the first Extremely Large Telescope (ELT) instrument to enable direct near-infrared observations of exoplanets. MICADO&#x27;s Long-Slit Spectrograph (LSS) will deliver high-spectral-resolution observations (R~20000) in the IzY, J, and HK bands.</p><p>Here, we present MICADO LSS HK band simulations to evaluate the instrument&#x27;s performance and inform future observational strategies. In practice, we simulate a realistic point-spread function (PSF) using the Python tool MISTHIC, including atmospheric turbulence over 30 minutes.</p><p>We extract the PSF components for both the stellar speckle field and the planet as observed through the slit. We then convolve these components with stellar and planetary spectral models, apply a contrast factor, calibrate them to photon counts, and add noise.</p><p>Together, we produce MICADO LSS simulations of an AF Lep b-like exoplanet contaminated by speckles from an AF Lep A-like star. We assess MICADO&#x27;s performance in retrieving planetary properties as a function of angular separation and contrast using ForMoSA, a forward-modeling tool for spectral analysis.</p><p>We present a detailed analysis of observing AF Lep b at its 2030 separation, and we also scale its contrast and separation by various factors to quantify the performance limits of. Including stellar speckles degrades the solution for AF Lep b, yet the input parameters are still recovered with &lt;1% accuracy.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.37662v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: O MICADO será o primeiro instrumento do Extremely Large Telescope a permitir observações diretas de exoplanetas no infravermelho próximo",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
+      "Ponto central: O MICADO será o primeiro instrumento do Extremely Large Telescope a permitir observações diretas de exoplanetas no infravermelho próximo.",
+      "Dado-chave: O MICADO será o primeiro instrumento do Extremely Large Telescope a permitir observações diretas de exoplanetas no infravermelho próximo"
     ],
     "highlights_pt": [
-      "Em foco: O MICADO será o primeiro instrumento do Extremely Large Telescope a permitir observações diretas de exoplanetas no infravermelho próximo",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
+      "Ponto central: O MICADO será o primeiro instrumento do Extremely Large Telescope a permitir observações diretas de exoplanetas no infravermelho próximo.",
+      "Dado-chave: O MICADO será o primeiro instrumento do Extremely Large Telescope a permitir observações diretas de exoplanetas no infravermelho próximo"
     ],
     "highlights_en": [
-      "Focus: MICADO will be the first Extremely Large Telescope instrument to enable direct near-infrared observations of exoplanets",
-      "Editorial reading: provisional result, not yet formally peer reviewed."
+      "Core point: MICADO will be the first Extremely Large Telescope instrument to enable direct near-infrared observations of exoplanets.",
+      "Key detail: MICADO will be the first Extremely Large Telescope instrument to enable direct near-infrared observations of exoplanets"
     ],
     "date": "22 dez 2026",
     "date_pt": "22 dez 2026",
@@ -2432,7 +2804,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 18,
+    "id": 21,
     "slug": "hundreds-of-radio-loud-supermassive-black-hole-candidates-discovered-in-the-early-universe",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -2472,7 +2844,7 @@ window.postsData = [
     ],
     "highlights_en": [
       "Core point: A total of 352 supermassive black hole candidates emitting strong radio waves have been identified in the early universe, just 800 million to 1.",
-      "Key detail: A total of 352 supermassive black hole candidates emitting strong radio waves have been identified in the early universe, just 800 million to 1.6"
+      "Key detail: A total of 352 supermassive black hole candidates emitting strong radio waves have been identified in the early universe, just 800 million to 1."
     ],
     "date": "22 dez 2026",
     "date_pt": "22 dez 2026",
@@ -2561,7 +2933,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 19,
+    "id": 22,
     "slug": "distributed-sequential-simulation-based-inference-for-massive-black-hole-binaries",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -2680,7 +3052,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 20,
+    "id": 23,
     "slug": "beach-tennis-e-pickleball-ciencia-revela-os-beneficios-da-pratica-e-os-riscos-do-excesso",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -2802,7 +3174,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 21,
+    "id": 24,
     "slug": "what-was-the-christmas-star-science-and-mystery",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -2931,7 +3303,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 22,
+    "id": 25,
     "slug": "searching-for-dying-active-galactic-nuclei-at-scales-from-jet-to-narrow-line-region",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -3050,129 +3422,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 23,
-    "slug": "mucur-grmhd-testing-the-meridional-plane-code-and-relativistic-jets-from-equatorially-fed-kerr-b",
-    "cat": "Astrofísica",
-    "catCls": "astrofisica",
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Black_hole_-_Messier_87_crop_max_res.jpg/1280px-Black_hole_-_Messier_87_crop_max_res.jpg",
-    "inline_images": [],
-    "video": null,
-    "audio": null,
-    "title": "MUCUR GRMHD: Testando o código do plano meridional e jatos relativísticos de buracos negros Kerr alimentados equatorialmente",
-    "title_pt": "MUCUR GRMHD: Testando o código do plano meridional e jatos relativísticos de buracos negros Kerr alimentados equatorialmente",
-    "title_en": "MUCUR GRMHD: Testing the Meridional-Plane Code, and Relativistic Jets from Equatorially Fed Kerr Black Holes",
-    "sub": "Apresentamos a verificação e a primeira aplicação científica do código do plano meridional do MUCUR, uma família de códigos magneto-hidrodinâmicos relativísticos gerais.",
-    "sub_pt": "Apresentamos a verificação e a primeira aplicação científica do código do plano meridional do MUCUR, uma família de códigos magneto-hidrodinâmicos relativísticos gerais.",
-    "sub_en": "We present the verification and first science application of the meridional-plane code of MUCUR, a family of general-relativistic magnetohydrodynamics codes.",
-    "excerpt": "Apresentamos a verificação e a primeira aplicação científica do código do plano meridional do MUCUR, uma família de códigos magneto-hidrodinâmicos relativísticos gerais.",
-    "excerpt_pt": "Apresentamos a verificação e a primeira aplicação científica do código do plano meridional do MUCUR, uma família de códigos magneto-hidrodinâmicos relativísticos gerais.",
-    "excerpt_en": "We present the verification and first science application of the meridional-plane code of MUCUR, a family of general-relativistic magnetohydrodynamics codes.",
-    "body": "<p>Apresentamos a verificação e a primeira aplicação científica do código do plano meridional do MUCUR, uma família de códigos magneto-hidrodinâmicos relativísticos gerais. Testes no plano meridional reproduzem o poder de Blandford--Znajek (BZ) de monopolos divididos para a=0, 5--0.</p><p>Apresentamos a verificação e a primeira aplicação científica do código do plano meridional do MUCUR, uma família de códigos da magnetohidrodinâmica relativística geral (GRMHD). O código evolui as equações de Valência em coordenadas Kerr-Schild que penetram no horizonte com fluxos HLLE e transporte restrito.</p><p>Estudamos então um buraco negro de Kerr alimentado por gás magnetizado através de uma janela equatorial, com ambos os pólos abertos, em doze execuções que variam o spin, a intensidade do campo, a geometria de alimentação e o momento angular da fonte. O influxo arrasta o campo vertical para o buraco, e cada buraco giratório lança jatos com 0, 64--0, 92 da potência BZ do fluxo instantâneo do horizonte e eficiências de 0, 54, 1, 33 e 2, 05 para $a=0, 5$, 0, 9 e 0, 99.</p><p>Um buraco não giratório coleta o mesmo fluxo, mas não lança nenhum jato. Uma oferta mais ampla aumenta a eficiência, e uma oferta cujo momento angular se aproxima do da órbita estável mais interna acumula-se num anel, apoiado em parte pela sua rotação e principalmente pela pressão do gás, e acumula-se em rajadas.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.36367v1\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
-    "body_pt": "<p>Apresentamos a verificação e a primeira aplicação científica do código do plano meridional do MUCUR, uma família de códigos magneto-hidrodinâmicos relativísticos gerais. Testes no plano meridional reproduzem o poder de Blandford--Znajek (BZ) de monopolos divididos para a=0, 5--0.</p><p>Apresentamos a verificação e a primeira aplicação científica do código do plano meridional do MUCUR, uma família de códigos da magnetohidrodinâmica relativística geral (GRMHD). O código evolui as equações de Valência em coordenadas Kerr-Schild que penetram no horizonte com fluxos HLLE e transporte restrito.</p><p>Estudamos então um buraco negro de Kerr alimentado por gás magnetizado através de uma janela equatorial, com ambos os pólos abertos, em doze execuções que variam o spin, a intensidade do campo, a geometria de alimentação e o momento angular da fonte. O influxo arrasta o campo vertical para o buraco, e cada buraco giratório lança jatos com 0, 64--0, 92 da potência BZ do fluxo instantâneo do horizonte e eficiências de 0, 54, 1, 33 e 2, 05 para $a=0, 5$, 0, 9 e 0, 99.</p><p>Um buraco não giratório coleta o mesmo fluxo, mas não lança nenhum jato. Uma oferta mais ampla aumenta a eficiência, e uma oferta cujo momento angular se aproxima do da órbita estável mais interna acumula-se num anel, apoiado em parte pela sua rotação e principalmente pela pressão do gás, e acumula-se em rajadas.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.36367v1\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
-    "body_en": "<p>Tests in the meridional plane reproduce the Blandford--Znajek (BZ) power of split monopoles for a=0.5--0. We present the verification and first science application of the meridional-plane code of MUCUR, a family of general-relativistic magnetohydrodynamics (GRMHD) codes.</p><p>The code evolves the Valencia equations in horizon-penetrating Kerr--Schild coordinates with HLLE fluxes and constrained transport. We then study a Kerr black hole fed by magnetized gas through an equatorial window, with both poles open, in twelve runs that vary the spin, field strength, feeding geometry and.</p><p>A non-rotating hole collects the same flux but launches no jet. Without three-dimensional interchange modes, the flux grows beyond the saturation value of magnetically arrested disks until a magnetic eruption expels the gas, at a critical.</p><p>A wider supply raises the efficiency, and a supply whose angular momentum approaches that of the innermost stable orbit collects in a ring, supported partly by its rotation and.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.36367v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
-    "highlights": [
-      "Ponto central: Apresentamos a verificação e a primeira aplicação científica do código do plano meridional do MUCUR, uma família de códigos magneto-hidrodinâmicos.",
-      "Dado-chave: Apresentamos a verificação e a primeira aplicação científica do código do plano meridional do MUCUR, uma família de códigos."
-    ],
-    "highlights_pt": [
-      "Ponto central: Apresentamos a verificação e a primeira aplicação científica do código do plano meridional do MUCUR, uma família de códigos magneto-hidrodinâmicos.",
-      "Dado-chave: Apresentamos a verificação e a primeira aplicação científica do código do plano meridional do MUCUR, uma família de códigos."
-    ],
-    "highlights_en": [
-      "Core point: We present the verification and first science application of the meridional-plane code of MUCUR, a family of general-relativistic.",
-      "Key detail: We present the verification and first science application of the meridional-plane code of MUCUR, a family of general-relativistic."
-    ],
-    "date": "22 dez 2026",
-    "date_pt": "22 dez 2026",
-    "date_en": "22 Dec 2026",
-    "time": "06h18",
-    "time_pt": "06h18",
-    "time_en": "06: 18 UTC",
-    "read": "4 min de leitura",
-    "read_pt": "4 min de leitura",
-    "read_en": "4 min read",
-    "publishedIso": "2026-12-22T06:18:59+00:00",
-    "lastModifiedIso": "2026-12-23T17:38:37+00:00",
-    "source": "arXiv High Energy Astrophysics",
-    "sourceDomain": "arxiv. org",
-    "sourceType": "preprint",
-    "sourceTypeLabel": "Preprint",
-    "sourceTypeLabel_pt": "Preprint",
-    "sourceTypeLabel_en": "Preprint",
-    "sourceNote": "Preprint em circulação técnica. Resultado provisório, ainda sem revisão por pares formal.",
-    "sourceNote_pt": "Preprint em circulação técnica. Resultado provisório, ainda sem revisão por pares formal.",
-    "sourceNote_en": "Preprint in technical circulation. Preliminary result, not yet peer reviewed.",
-    "evidenceKey": "preprint",
-    "evidenceLabel": "Resultado provisório",
-    "evidenceLabel_pt": "Resultado provisório",
-    "evidenceLabel_en": "Preliminary result",
-    "editorialBand": "high",
-    "editorialBandLabel": "Alta prioridade",
-    "editorialBandLabel_pt": "Alta prioridade",
-    "editorialBandLabel_en": "High priority",
-    "keywords": [
-      "Astrofísica",
-      "arXiv High Energy Astrophysics",
-      "Cosmos Week",
-      "MUCUR GRMHD",
-      "Testando o código do plano meridional e jatos relativísticos de buracos negros Kerr alimentados equatorialmente"
-    ],
-    "keywords_pt": [
-      "Astrofísica",
-      "arXiv High Energy Astrophysics",
-      "Cosmos Week",
-      "MUCUR GRMHD",
-      "Testando o código do plano meridional e jatos relativísticos de buracos negros Kerr alimentados equatorialmente"
-    ],
-    "keywords_en": [
-      "Astrophysics",
-      "arXiv High Energy Astrophysics",
-      "Cosmos Week",
-      "MUCUR GRMHD",
-      "Testing the meridional plane code and relativistic jets of equatorially fed Kerr black holes"
-    ],
-    "srcUrl": "https://arxiv.org/abs/2612.36367v1",
-    "realUrl": "https://www.cosmosweek.com/?article=mucur-grmhd-testing-the-meridional-plane-code-and-relativistic-jets-from-equatorially-fed-kerr-b",
-    "realUrl_pt": "https://www.cosmosweek.com/?article=mucur-grmhd-testing-the-meridional-plane-code-and-relativistic-jets-from-equatorially-fed-kerr-b",
-    "realUrl_en": "https://www.cosmosweek.com/?article=mucur-grmhd-testing-the-meridional-plane-code-and-relativistic-jets-from-equatorially-fed-kerr-b&lang=en",
-    "shareUrl": "https://www.cosmosweek.com/noticia/mucur-grmhd-testing-the-meridional-plane-code-and-relativistic-jets-from-equatorially-fed-kerr-b/",
-    "shareUrl_pt": "https://www.cosmosweek.com/noticia/mucur-grmhd-testing-the-meridional-plane-code-and-relativistic-jets-from-equatorially-fed-kerr-b/",
-    "shareUrl_en": "https://www.cosmosweek.com/en/news/mucur-grmhd-testing-the-meridional-plane-code-and-relativistic-jets-from-equatorially-fed-kerr-b/",
-    "canonicalUrl": "https://www.cosmosweek.com/noticia/mucur-grmhd-testing-the-meridional-plane-code-and-relativistic-jets-from-equatorially-fed-kerr-b/",
-    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/mucur-grmhd-testing-the-meridional-plane-code-and-relativistic-jets-from-equatorially-fed-kerr-b/",
-    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/mucur-grmhd-testing-the-meridional-plane-code-and-relativistic-jets-from-equatorially-fed-kerr-b/",
-    "defaultLanguage": "pt-BR",
-    "availableLanguages": [
-      "pt-BR",
-      "en-US"
-    ],
-    "featured": false,
-    "trending": false,
-    "isPreprint": true,
-    "geminiReviewed": false,
-    "geminiModel": "gemini-2.5-flash",
-    "reviewStatus": "fallback",
-    "reviewProvider": "gemini",
-    "score": 85,
-    "scoreBreakdown": {
-      "source": 63,
-      "evidence": 39,
-      "relevance": 100,
-      "accessibility": 60,
-      "novelty": 52
-    },
-    "ptLanguageStatus": "pt",
-    "imageAlt": "MUCUR GRMHD: Testando o código do plano meridional e jatos relativísticos de buracos negros Kerr alimentados equatorialmente",
-    "imageAlt_pt": "MUCUR GRMHD: Testando o código do plano meridional e jatos relativísticos de buracos negros Kerr alimentados equatorialmente",
-    "imageAlt_en": "MUCUR GRMHD: Testing the Meridional-Plane Code, and Relativistic Jets from Equatorially Fed Kerr Black Holes",
-    "coverageKind": "preprint",
-    "coverageKindLabel": "Preprint",
-    "coverageKindLabel_pt": "Preprint",
-    "coverageKindLabel_en": "Preprint",
-    "storyKind": "science"
-  },
-  {
-    "id": 24,
+    "id": 26,
     "slug": "new-study-suggests-looking-for-dark-matter-in-the-very-early-universe",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -3292,7 +3542,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 25,
+    "id": 27,
     "slug": "nasa-s-hubble-data-helps-crack-egg-shaped-dwarf-planet-s-interior",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -3448,7 +3698,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 26,
+    "id": 28,
     "slug": "saturn-s-moon-titan-how-its-icy-clouds-could-form-complex-organic-molecules",
     "cat": "Física",
     "catCls": "fisica",
@@ -3573,7 +3823,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 27,
+    "id": 29,
     "slug": "two-tesla-field-shifts-exciton-energies-by-a-record-amount-in-a-layered-semiconductor",
     "cat": "Física",
     "catCls": "fisica",
@@ -3702,7 +3952,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 28,
+    "id": 30,
     "slug": "tilt-wing-test-rig-test-1-twtr1-performance-data",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -3824,7 +4074,124 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 29,
+    "id": 31,
+    "slug": "nasa-supported-mission-to-test-cryogenic-propellant-technologies",
+    "cat": "Cosmologia",
+    "catCls": "cosmologia",
+    "img": "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg",
+    "inline_images": [],
+    "video": null,
+    "audio": null,
+    "title": "Missão apoiada pela Nasa vai testar tecnologias de propelente criogênico na Nova Zelândia",
+    "title_pt": "Missão apoiada pela Nasa vai testar tecnologias de propelente criogênico na Nova Zelândia",
+    "title_en": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+    "sub": "Um lançamento programado na Nova Zelândia levará uma carga útil apoiada pela Nasa para avançar em tecnologias de propulsão essenciais para a exploração espacial profunda.",
+    "sub_pt": "Um lançamento programado na Nova Zelândia levará uma carga útil apoiada pela Nasa para avançar em tecnologias de propulsão essenciais para a exploração espacial profunda.",
+    "sub_en": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.",
+    "excerpt": "Um lançamento programado na Nova Zelândia levará uma carga útil apoiada pela Nasa para avançar em tecnologias de propulsão essenciais para a exploração espacial profunda.",
+    "excerpt_pt": "Um lançamento programado na Nova Zelândia levará uma carga útil apoiada pela Nasa para avançar em tecnologias de propulsão essenciais para a exploração espacial profunda.",
+    "excerpt_en": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.",
+    "body": "<p>Os propelentes criogênicos são extremamente frios e fervem transformando-se em vapor caso não sejam mantidos a temperaturas mínimas em torno de trezentos graus negativos Fahrenheit. O controle adequado desses materiais é um dos maiores desafios para manter espaçonaves operacionais por longos períodos em missões interplanetárias. Os dados coletados durante o voo ajudarão a definir como futuros veículos de exploração poderão realizar reabastecimentos em órbita e estender suas jornadas operacionais por décadas.</p><p>A carga útil batizada de LOXSAT está integrada a um ônibus espacial satelital Photon da empresa Rocket Lab e será lançada a bordo do foguete Electron. A decolagem está programada para o final de dezembro a partir do Complexo de Lançamento 1 da Rocket Lab, localizado na Península de Mahia, na Nova Zelândia. Durante o voo, uma câmera instalada dentro do tanque capturará vídeos e imagens detalhadas sobre a movimentação do propelente.</p><p>Essas imagens permitirão que as equipes técnicas da Eta Space e da Nasa validem os modelos de design e de análise desenvolvidos em laboratório. O manuseio de propelentes supergelados no espaço apresenta diferenças fundamentais em comparação aos procedimentos realizados em solo, o que torna os testes em ambiente real indispensáveis para o sucesso tecnológico. Travis Belcher, gerente de projetos da Nasa para o LOXSAT no Centro Marshall de Voos Espaciais, destacou a importância dessa validação prática para futuras missões tripuladas.</p><p>A equipe responsável pelo desenvolvimento do LOXSAT na Nasa integra o Portfólio de Projetos de Gerenciamento de Fluidos Criogênicos da agência. Esse grupo de trabalho reúne especialistas do Centro Marshall em Huntsville, do Centro de Pesquisa Glenn em Cleveland e do Centro Espacial Kennedy na Flórida. Os resultados obtidos nesta demonstração em microgravidade servirão de base para a arquitetura de novas espaçonaves focadas em missões de longa duração na Lua e em Marte.</p>",
+    "body_pt": "<p>Os propelentes criogênicos são extremamente frios e fervem transformando-se em vapor caso não sejam mantidos a temperaturas mínimas em torno de trezentos graus negativos Fahrenheit. O controle adequado desses materiais é um dos maiores desafios para manter espaçonaves operacionais por longos períodos em missões interplanetárias. Os dados coletados durante o voo ajudarão a definir como futuros veículos de exploração poderão realizar reabastecimentos em órbita e estender suas jornadas operacionais por décadas.</p><p>A carga útil batizada de LOXSAT está integrada a um ônibus espacial satelital Photon da empresa Rocket Lab e será lançada a bordo do foguete Electron. A decolagem está programada para o final de dezembro a partir do Complexo de Lançamento 1 da Rocket Lab, localizado na Península de Mahia, na Nova Zelândia. Durante o voo, uma câmera instalada dentro do tanque capturará vídeos e imagens detalhadas sobre a movimentação do propelente.</p><p>Essas imagens permitirão que as equipes técnicas da Eta Space e da Nasa validem os modelos de design e de análise desenvolvidos em laboratório. O manuseio de propelentes supergelados no espaço apresenta diferenças fundamentais em comparação aos procedimentos realizados em solo, o que torna os testes em ambiente real indispensáveis para o sucesso tecnológico. Travis Belcher, gerente de projetos da Nasa para o LOXSAT no Centro Marshall de Voos Espaciais, destacou a importância dessa validação prática para futuras missões tripuladas.</p><p>A equipe responsável pelo desenvolvimento do LOXSAT na Nasa integra o Portfólio de Projetos de Gerenciamento de Fluidos Criogênicos da agência. Esse grupo de trabalho reúne especialistas do Centro Marshall em Huntsville, do Centro de Pesquisa Glenn em Cleveland e do Centro Espacial Kennedy na Flórida. Os resultados obtidos nesta demonstração em microgravidade servirão de base para a arquitetura de novas espaçonaves focadas em missões de longa duração na Lua e em Marte.</p>",
+    "body_en": "<p>They boil into a vapor if they are not kept extremely cold, about minus 300 degrees Fahrenheit minimum in Article The LOXSAT payload, left, is displayed inside Rocket Lab’s. Rocket Lab An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.</p><p>Developed by Eta Space in collaboration with NASA. To learn more about NASA’s advanced research, visit: https: //www. nasa. gov/rtmd/ Share Details Last Updated Dec 18.</p><p>Developed by Eta Space in collaboration with NASA, the mission will demonstrate how liquid oxygen behaves in microgravity, how it can be controlled, and methods to reduce the. The data we collect will help define how exploration vehicles refuel and extend their missions for decades to come.</p><p>Launch is scheduled for late December from Rocket Lab’s Launch Complex 1 on New Zealand’s Mahia Peninsula. A camera inside the tank will capture video and images of how the propellant behaves, which will help Eta Space and NASA validate design and analysis models.</p><p>Handling super‑cold propellants in space is fundamentally different from doing it on the ground,” said Travis Belcher, NASA project manager for LOXSAT at NASA Marshall. NASA’s LOXSAT team is comprised of members of the agency’s Cryogenic Fluid Management Portfolio Project from NASA Marshall, NASA’s Glenn Research Center in Cleveland, and NASA’s.</p><p class=\"art-source\"><a href=\"https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
+    "highlights": [
+      "Ponto central: Um lançamento programado na Nova Zelândia levará uma carga útil apoiada pela Nasa para avançar em tecnologias de propulsão essenciais para a.",
+      "Dado-chave: Um lançamento programado na Nova Zelândia levará uma carga útil apoiada pela Nasa para avançar em tecnologias de propulsão essenciais para a"
+    ],
+    "highlights_pt": [
+      "Ponto central: Um lançamento programado na Nova Zelândia levará uma carga útil apoiada pela Nasa para avançar em tecnologias de propulsão essenciais para a.",
+      "Dado-chave: Um lançamento programado na Nova Zelândia levará uma carga útil apoiada pela Nasa para avançar em tecnologias de propulsão essenciais para a"
+    ],
+    "highlights_en": [
+      "Core point: An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space.",
+      "Key detail: An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space"
+    ],
+    "date": "18 dez 2026",
+    "date_pt": "18 dez 2026",
+    "date_en": "18 Dec 2026",
+    "time": "20h21",
+    "time_pt": "20h21",
+    "time_en": "20: 21 UTC",
+    "read": "4 min de leitura",
+    "read_pt": "4 min de leitura",
+    "read_en": "4 min read",
+    "publishedIso": "2026-12-18T20:21:49+00:00",
+    "lastModifiedIso": "2026-12-18T20:21:49+00:00",
+    "source": "NASA News Releases",
+    "sourceDomain": "www. nasa. gov",
+    "sourceType": "agency",
+    "sourceTypeLabel": "Fonte institucional",
+    "sourceTypeLabel_pt": "Fonte institucional",
+    "sourceTypeLabel_en": "Institutional source",
+    "sourceNote": "Fonte primária institucional. Preferida para missões, observatórios, agências e laboratórios oficiais.",
+    "sourceNote_pt": "Fonte primária institucional. Preferida para missões, observatórios, agências e laboratórios oficiais.",
+    "sourceNote_en": "Primary institutional source. Preferred for missions, observatories, agencies and official laboratories.",
+    "evidenceKey": "institutional_update",
+    "evidenceLabel": "Atualização institucional",
+    "evidenceLabel_pt": "Atualização institucional",
+    "evidenceLabel_en": "Institutional update",
+    "editorialBand": "high",
+    "editorialBandLabel": "Alta prioridade",
+    "editorialBandLabel_pt": "Alta prioridade",
+    "editorialBandLabel_en": "High priority",
+    "keywords": [
+      "Cosmologia",
+      "NASA News Releases",
+      "Cosmos Week",
+      "NASA",
+      "Supported Mission to Test Cryogenic Propellant Technologies"
+    ],
+    "keywords_pt": [
+      "Cosmologia",
+      "NASA News Releases",
+      "Cosmos Week",
+      "NASA",
+      "Supported Mission to Test Cryogenic Propellant Technologies"
+    ],
+    "keywords_en": [
+      "Cosmologia",
+      "NASA News Releases",
+      "Cosmos Week",
+      "NASA",
+      "Supported Mission to Test Cryogenic Propellant Technologies"
+    ],
+    "srcUrl": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+    "realUrl": "https://www.cosmosweek.com/?article=nasa-supported-mission-to-test-cryogenic-propellant-technologies",
+    "realUrl_pt": "https://www.cosmosweek.com/?article=nasa-supported-mission-to-test-cryogenic-propellant-technologies",
+    "realUrl_en": "https://www.cosmosweek.com/?article=nasa-supported-mission-to-test-cryogenic-propellant-technologies&lang=en",
+    "shareUrl": "https://www.cosmosweek.com/noticia/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+    "shareUrl_pt": "https://www.cosmosweek.com/noticia/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+    "shareUrl_en": "https://www.cosmosweek.com/en/news/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+    "canonicalUrl": "https://www.cosmosweek.com/noticia/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+    "defaultLanguage": "pt-BR",
+    "availableLanguages": [
+      "pt-BR",
+      "en-US"
+    ],
+    "featured": false,
+    "trending": true,
+    "isPreprint": false,
+    "geminiReviewed": false,
+    "geminiModel": "gemini-2.5-flash",
+    "reviewStatus": "success",
+    "reviewProvider": "gemini",
+    "score": 86,
+    "scoreBreakdown": {
+      "source": 98,
+      "evidence": 86,
+      "relevance": 100,
+      "accessibility": 60,
+      "novelty": 52
+    },
+    "ptLanguageStatus": "pt",
+    "imageAlt": "Missão apoiada pela Nasa vai testar tecnologias de propelente criogênico na Nova Zelândia",
+    "imageAlt_pt": "Missão apoiada pela Nasa vai testar tecnologias de propelente criogênico na Nova Zelândia",
+    "imageAlt_en": "NASA-Supported Mission to Test Cryogenic Propellant Technologies"
+  },
+  {
+    "id": 32,
     "slug": "galaxy-groups-seem-to-hasten-the-end-of-star-formation",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -3943,7 +4310,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 30,
+    "id": 33,
     "slug": "venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -4062,7 +4429,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 31,
+    "id": 34,
     "slug": "evidence-stacks-up-webb-details-some-of-first-stars-to-form",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -4229,7 +4596,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 32,
+    "id": 35,
     "slug": "ancient-star-with-unique-chemistry-gives-clues-about-first-stars-in-the-universe",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -4388,7 +4755,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 33,
+    "id": 36,
     "slug": "a-black-hole-with-a-smooth-center-can-still-be-unstable-inside-at-its-inner-horizon",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -4526,7 +4893,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 34,
+    "id": 37,
     "slug": "earth-s-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -4645,7 +5012,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 35,
+    "id": 38,
     "slug": "curso-de-verao-sobre-o-sistema-solar-para-professores-de-ensino-medio-da-america-latina",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -4764,7 +5131,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 36,
+    "id": 39,
     "slug": "a-mineracao-do-futuro-e-o-futuro-da-mineracao",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -4883,7 +5250,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 37,
+    "id": 40,
     "slug": "rede-apoiada-pela-fapesp-vai-conectar-laboratorios-e-startups-para-converter-pesquisa-em-politic",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -5023,464 +5390,6 @@ window.postsData = [
     "imageAlt": "Rede apoiada pela FAPESP vai conectar laboratórios e startups para converter pesquisa em políticas públicas",
     "imageAlt_pt": "Rede apoiada pela FAPESP vai conectar laboratórios e startups para converter pesquisa em políticas públicas",
     "imageAlt_en": "Rede apoiada pela FAPESP vai conectar laboratórios e startups para converter pesquisa em políticas públicas",
-    "coverageKind": "news",
-    "coverageKindLabel": "Jornalismo científico",
-    "coverageKindLabel_pt": "Jornalismo científico",
-    "coverageKindLabel_en": "Science journalism",
-    "storyKind": "science"
-  },
-  {
-    "id": 38,
-    "slug": "simulation-based-inference-of-the-galaxy-halo-connection-with-knn-statistics-in-deep-photometric",
-    "cat": "Cosmologia",
-    "catCls": "cosmologia",
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hubble_ultra_deep_field.jpg/1280px-Hubble_ultra_deep_field.jpg",
-    "inline_images": [],
-    "video": null,
-    "audio": null,
-    "title": "Inferência baseada em simulação revela a conexão entre galáxias e halos em levantamentos fotométricos profundos",
-    "title_pt": "Inferência baseada em simulação revela a conexão entre galáxias e halos em levantamentos fotométricos profundos",
-    "title_en": "Simulation-based inference of the galaxy-halo connection with kNN statistics in deep photometric surveys",
-    "sub": "Pesquisadores desenvolveram uma técnica que utiliza estatísticas de vizinhos mais próximos para mapear com maior precisão a ligação entre galáxias e halos de matéria escura usando.",
-    "sub_pt": "Pesquisadores desenvolveram uma técnica que utiliza estatísticas de vizinhos mais próximos para mapear com maior precisão a ligação entre galáxias e halos de matéria escura usando.",
-    "sub_en": "Given an assumed cosmology and structure formation model, the galaxy-halo connection can be inferred from galaxy clustering.",
-    "excerpt": "Pesquisadores desenvolveram uma técnica que utiliza estatísticas de vizinhos mais próximos para mapear com maior precisão a ligação entre galáxias e halos de matéria escura usando dados fotométricos.",
-    "excerpt_pt": "Pesquisadores desenvolveram uma técnica que utiliza estatísticas de vizinhos mais próximos para mapear com maior precisão a ligação entre galáxias e halos de matéria escura usando dados fotométricos.",
-    "excerpt_en": "Given an assumed cosmology and structure formation model, the galaxy-halo connection can be inferred from galaxy clustering.",
-    "body": "<p>Para contornar essa barreira analítica, os cientistas desenvolveram uma estrutura de inferência baseada em simulações em nível de catálogo. O método consiste em popular halos de matéria escura em simulações de N-corpos utilizando modelos de distribuição de ocupação. Em seguida, os pesquisadores atribuem desvios para o vermelho simulados às galáxias artificiais, incorporando a dispersão estatística real observada entre dados verdadeiros e fotométricos. O conjunto passa então pelas mesmas máscaras de observação dos telescópios, permitindo comparações diretas e justas entre o universo virtual e o real.</p><p>A etapa seguinte emprega um estimador neural de posteriori para aprender os parâmetros físicos diretamente a partir de dados observacionais. Esse sistema analisa a função angular de dois pontos, distribuições projetadas de k-vizinhos mais próximos e a densidade numérica das galáxias. A aplicação dessa metodologia em campos astronômicos profundos, como o COSMOS e o XMM-LSS, abrangeu quatro faixas distintas de desvio para o vermelho, demonstrando a robustez do procedimento frente à complexidade dos dados reais coletados por instrumentos avançados.</p><p>O grande diferencial do trabalho reside na inclusão das estatísticas de vizinhos mais próximos, conhecidas como kNN. Essa ferramenta matemática reduziu drasticamente o volume posterior em todas as análises realizadas, alcançando um fator mediano de melhora de 3, 6 nas combinações dos levantamentos. Esse ganho de precisão nos dados reais confirma as previsões obtidas anteriormente em testes com catálogos simulados, validando a eficácia da abordagem estatística no mapeamento da estrutura cósmica em grande escala.</p><p>As estatísticas de kNN fornecem informações cruciais especialmente sobre os parâmetros das galáxias satélites. Nas amostras com os menores limites de massa estelar, a técnica consegue medir com precisão a massa do halo abaixo da qual nenhuma galáxia satélite consegue se hospedar. Essa restrição física específica dificilmente seria alcançada apenas com o uso da tradicional aglomeração angular e da contagem de densidade numérica, provando o valor complementar da nova métrica.</p><p>A arquitetura computacional desenvolvida apresenta alta flexibilidade operacional. Como o modelo físico da conexão galáxia-halo e as estatísticas resumidas entram apenas na etapa de simulação, qualquer um desses componentes pode ser substituído sem a necessidade de reescrever o método de inferência. Essa versatilidade garante que a ferramenta esteja pronta para ser aplicada diretamente nos vastos conjuntos de dados que serão gerados pelos futuros levantamentos do observatório Vera C. Rubin e do telescópio espacial Euclid.</p>",
-    "body_pt": "<p>Para contornar essa barreira analítica, os cientistas desenvolveram uma estrutura de inferência baseada em simulações em nível de catálogo. O método consiste em popular halos de matéria escura em simulações de N-corpos utilizando modelos de distribuição de ocupação. Em seguida, os pesquisadores atribuem desvios para o vermelho simulados às galáxias artificiais, incorporando a dispersão estatística real observada entre dados verdadeiros e fotométricos. O conjunto passa então pelas mesmas máscaras de observação dos telescópios, permitindo comparações diretas e justas entre o universo virtual e o real.</p><p>A etapa seguinte emprega um estimador neural de posteriori para aprender os parâmetros físicos diretamente a partir de dados observacionais. Esse sistema analisa a função angular de dois pontos, distribuições projetadas de k-vizinhos mais próximos e a densidade numérica das galáxias. A aplicação dessa metodologia em campos astronômicos profundos, como o COSMOS e o XMM-LSS, abrangeu quatro faixas distintas de desvio para o vermelho, demonstrando a robustez do procedimento frente à complexidade dos dados reais coletados por instrumentos avançados.</p><p>O grande diferencial do trabalho reside na inclusão das estatísticas de vizinhos mais próximos, conhecidas como kNN. Essa ferramenta matemática reduziu drasticamente o volume posterior em todas as análises realizadas, alcançando um fator mediano de melhora de 3, 6 nas combinações dos levantamentos. Esse ganho de precisão nos dados reais confirma as previsões obtidas anteriormente em testes com catálogos simulados, validando a eficácia da abordagem estatística no mapeamento da estrutura cósmica em grande escala.</p><p>As estatísticas de kNN fornecem informações cruciais especialmente sobre os parâmetros das galáxias satélites. Nas amostras com os menores limites de massa estelar, a técnica consegue medir com precisão a massa do halo abaixo da qual nenhuma galáxia satélite consegue se hospedar. Essa restrição física específica dificilmente seria alcançada apenas com o uso da tradicional aglomeração angular e da contagem de densidade numérica, provando o valor complementar da nova métrica.</p><p>A arquitetura computacional desenvolvida apresenta alta flexibilidade operacional. Como o modelo físico da conexão galáxia-halo e as estatísticas resumidas entram apenas na etapa de simulação, qualquer um desses componentes pode ser substituído sem a necessidade de reescrever o método de inferência. Essa versatilidade garante que a ferramenta esteja pronta para ser aplicada diretamente nos vastos conjuntos de dados que serão gerados pelos futuros levantamentos do observatório Vera C. Rubin e do telescópio espacial Euclid.</p>",
-    "body_en": "<p>Given an assumed cosmology and structure formation model, the galaxy-halo connection can be inferred from galaxy clustering.</p><p>Modern analyses must increasingly incorporate beyond-two-point statistics, photometric-redshift uncertainties, complex survey masks and cosmic variance to achieve the required. We therefore develop a catalogue-level simulation-based inference framework.</p><p>We populate N-body lightcones with a halo occupation distribution (HOD), assign the mock galaxies redshift bins from the population scatter between true and photometric redshift. A neural posterior estimator then learns the posterior of the HOD parameters from the angular two-point function, projected k-nearest-neighbour (kNN) distributions and number.</p><p>We apply the framework to the deep COSMOS and XMM-LSS fields in four redshift bins over 0.25 &lt; z &lt; 1.5, fitting each field separately and then one HOD to both. Adding the kNN statistics shrinks the posterior volume in all fits, by a median factor of 3.6 in the joint survey fits, consistent with the gain in mocks.</p><p>The kNN statistics add information mainly on the satellite parameters: in the samples with the lowest stellar-mass thresholds they measure the halo mass below which no satellite. Because the galaxy-halo connection model and the summary statistics enter only through the simulator, either can be replaced without changing the inference method.</p><p>The framework can be applied directly to the deep fields of Euclid and LSST.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.29401v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
-    "highlights": [
-      "Ponto central: Pesquisadores desenvolveram uma técnica que utiliza estatísticas de vizinhos mais próximos para mapear com maior precisão a ligação entre galáxias e.",
-      "Dado-chave: Pesquisadores desenvolveram uma técnica que utiliza estatísticas de vizinhos mais próximos para mapear com maior precisão a ligação entre."
-    ],
-    "highlights_pt": [
-      "Ponto central: Pesquisadores desenvolveram uma técnica que utiliza estatísticas de vizinhos mais próximos para mapear com maior precisão a ligação entre galáxias e.",
-      "Dado-chave: Pesquisadores desenvolveram uma técnica que utiliza estatísticas de vizinhos mais próximos para mapear com maior precisão a ligação entre."
-    ],
-    "highlights_en": [
-      "Core point: Given an assumed cosmology and structure formation model, the galaxy-halo connection can be inferred from galaxy clustering.",
-      "Key detail: Given an assumed cosmology and structure formation model, the galaxy-halo connection can be inferred from galaxy clustering."
-    ],
-    "date": "17 dez 2026",
-    "date_pt": "17 dez 2026",
-    "date_en": "17 Dec 2026",
-    "time": "18h53",
-    "time_pt": "18h53",
-    "time_en": "18: 53 UTC",
-    "read": "4 min de leitura",
-    "read_pt": "4 min de leitura",
-    "read_en": "4 min read",
-    "publishedIso": "2026-12-17T18:53:19+00:00",
-    "lastModifiedIso": "2026-12-19T16:22:16+00:00",
-    "source": "arXiv Cosmology",
-    "sourceDomain": "arxiv. org",
-    "sourceType": "preprint",
-    "sourceTypeLabel": "Preprint",
-    "sourceTypeLabel_pt": "Preprint",
-    "sourceTypeLabel_en": "Preprint",
-    "sourceNote": "Preprint em circulação técnica. Resultado provisório, ainda sem revisão por pares formal.",
-    "sourceNote_pt": "Preprint em circulação técnica. Resultado provisório, ainda sem revisão por pares formal.",
-    "sourceNote_en": "Preprint in technical circulation. Preliminary result, not yet peer reviewed.",
-    "evidenceKey": "preprint",
-    "evidenceLabel": "Resultado provisório",
-    "evidenceLabel_pt": "Resultado provisório",
-    "evidenceLabel_en": "Preliminary result",
-    "editorialBand": "high",
-    "editorialBandLabel": "Alta prioridade",
-    "editorialBandLabel_pt": "Alta prioridade",
-    "editorialBandLabel_en": "High priority",
-    "keywords": [
-      "Cosmologia",
-      "arXiv Cosmology",
-      "Cosmos Week",
-      "Simulation",
-      "based inference of the galaxy",
-      "halo connection with kNN statistics in deep photometric surveys"
-    ],
-    "keywords_pt": [
-      "Cosmologia",
-      "arXiv Cosmology",
-      "Cosmos Week",
-      "Simulation",
-      "based inference of the galaxy",
-      "halo connection with kNN statistics in deep photometric surveys"
-    ],
-    "keywords_en": [
-      "Cosmologia",
-      "arXiv Cosmology",
-      "Cosmos Week",
-      "Simulation",
-      "based inference of the galaxy",
-      "halo connection with kNN statistics in deep photometric surveys"
-    ],
-    "srcUrl": "https://arxiv.org/abs/2612.29401v1",
-    "realUrl": "https://www.cosmosweek.com/?article=simulation-based-inference-of-the-galaxy-halo-connection-with-knn-statistics-in-deep-photometric",
-    "realUrl_pt": "https://www.cosmosweek.com/?article=simulation-based-inference-of-the-galaxy-halo-connection-with-knn-statistics-in-deep-photometric",
-    "realUrl_en": "https://www.cosmosweek.com/?article=simulation-based-inference-of-the-galaxy-halo-connection-with-knn-statistics-in-deep-photometric&lang=en",
-    "shareUrl": "https://www.cosmosweek.com/noticia/simulation-based-inference-of-the-galaxy-halo-connection-with-knn-statistics-in-deep-photometric/",
-    "shareUrl_pt": "https://www.cosmosweek.com/noticia/simulation-based-inference-of-the-galaxy-halo-connection-with-knn-statistics-in-deep-photometric/",
-    "shareUrl_en": "https://www.cosmosweek.com/en/news/simulation-based-inference-of-the-galaxy-halo-connection-with-knn-statistics-in-deep-photometric/",
-    "canonicalUrl": "https://www.cosmosweek.com/noticia/simulation-based-inference-of-the-galaxy-halo-connection-with-knn-statistics-in-deep-photometric/",
-    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/simulation-based-inference-of-the-galaxy-halo-connection-with-knn-statistics-in-deep-photometric/",
-    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/simulation-based-inference-of-the-galaxy-halo-connection-with-knn-statistics-in-deep-photometric/",
-    "defaultLanguage": "pt-BR",
-    "availableLanguages": [
-      "pt-BR",
-      "en-US"
-    ],
-    "featured": false,
-    "trending": false,
-    "isPreprint": true,
-    "geminiReviewed": false,
-    "geminiModel": "gemini-2.5-flash",
-    "reviewStatus": "success",
-    "reviewProvider": "gemini",
-    "score": 84,
-    "scoreBreakdown": {
-      "source": 64,
-      "evidence": 39,
-      "relevance": 100,
-      "accessibility": 60,
-      "novelty": 52
-    },
-    "ptLanguageStatus": "pt",
-    "imageAlt": "Inferência baseada em simulação revela a conexão entre galáxias e halos em levantamentos fotométricos profundos",
-    "imageAlt_pt": "Inferência baseada em simulação revela a conexão entre galáxias e halos em levantamentos fotométricos profundos",
-    "imageAlt_en": "Simulation-based inference of the galaxy-halo connection with kNN statistics in deep photometric surveys",
-    "coverageKind": "preprint",
-    "coverageKindLabel": "Preprint",
-    "coverageKindLabel_pt": "Preprint",
-    "coverageKindLabel_en": "Preprint",
-    "storyKind": "science"
-  },
-  {
-    "id": 39,
-    "slug": "nasa-updates-exploration-architecture-to-align-with-space-policy",
-    "cat": "Astronomia",
-    "catCls": "astronomia",
-    "img": "https://www.nasa.gov/wp-content/uploads/2026/12/geology-utilization-terrain-type-3.png",
-    "inline_images": [],
-    "video": null,
-    "audio": null,
-    "title": "NASA atualiza arquitetura de exploração para se alinhar à política espacial",
-    "title_pt": "NASA atualiza arquitetura de exploração para se alinhar à política espacial",
-    "title_en": "NASA Updates Exploration Architecture to Align with Space Policy",
-    "sub": "A NASA divulgou nesta quinta-feira documentos que alinham a sua arquitetura de exploração humana às prioridades da Política Espacial Nacional.",
-    "sub_pt": "A NASA divulgou nesta quinta-feira documentos que alinham a sua arquitetura de exploração humana às prioridades da Política Espacial Nacional.",
-    "sub_en": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities.",
-    "excerpt": "A NASA divulgou nesta quinta-feira documentos que alinham a sua arquitetura de exploração humana às prioridades da Política Espacial Nacional.",
-    "excerpt_pt": "A NASA divulgou nesta quinta-feira documentos que alinham a sua arquitetura de exploração humana às prioridades da Política Espacial Nacional.",
-    "excerpt_en": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities.",
-    "body": "<p>A NASA divulgou nesta quinta-feira documentos importantes que alinham a sua arquitetura de exploração humana às prioridades da Política Espacial Nacional.</p><p>O novo volume sobre a Base Lunar detalha a abordagem da agência para enfrentar os desafios do ambiente lunar, estabelecer infraestrutura distribuída, levar logística à superfície e desenvolver uma rede de energia na Lua. A NASA também atualizou os documentos já publicados sobre lacunas de tecnologia e de dados, para alinhá-los à implantação em fases da Base Lunar, e identificou 13 lacunas de dados prioritárias para as atividades lunares, buscando missões, cargas úteis ou conjuntos de dados existentes que possam fechá-las.</p><p>O volume sobre Marte inclui os primeiros elementos formalmente documentados para a exploração tripulada do planeta vermelho, entre eles a Rede de Telecomunicações de Marte, o Space Reactor-1 Freedom e o Skyfall, voltados a lacunas críticas de tecnologia, capacidade e conhecimento.</p><p>Além da documentação atualizada, a NASA publicou dois novos artigos de arquitetura sobre objetivos científicos para a exploração tripulada do espaço profundo.</p>",
-    "body_pt": "<p>A NASA divulgou nesta quinta-feira documentos importantes que alinham a sua arquitetura de exploração humana às prioridades da Política Espacial Nacional.</p><p>O novo volume sobre a Base Lunar detalha a abordagem da agência para enfrentar os desafios do ambiente lunar, estabelecer infraestrutura distribuída, levar logística à superfície e desenvolver uma rede de energia na Lua. A NASA também atualizou os documentos já publicados sobre lacunas de tecnologia e de dados, para alinhá-los à implantação em fases da Base Lunar, e identificou 13 lacunas de dados prioritárias para as atividades lunares, buscando missões, cargas úteis ou conjuntos de dados existentes que possam fechá-las.</p><p>O volume sobre Marte inclui os primeiros elementos formalmente documentados para a exploração tripulada do planeta vermelho, entre eles a Rede de Telecomunicações de Marte, o Space Reactor-1 Freedom e o Skyfall, voltados a lacunas críticas de tecnologia, capacidade e conhecimento.</p><p>Além da documentação atualizada, a NASA publicou dois novos artigos de arquitetura sobre objetivos científicos para a exploração tripulada do espaço profundo.</p>",
-    "body_en": "<p>NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities.</p><p>The new Moon Base volume provides details on NASA’s approach to address the challenges of the lunar environment, establish distributed infrastructure, deliver logistics to the. NASA has updated its previously published architecture-driven technology gaps and data gaps documents to align with the phased implementation of the Moon Base and captured these.</p><p>The agency identified 13 priority data gaps for Moon Base activities and is currently seeking missions, payloads, or existing data sets that could close them. The Mars volume includes the first formally documented elements for crewed exploration of the Red Planet.</p><p>These elements include the Mars Telecommunications Network, Space Reactor-1 Freedom, and Skyfall, which are contributing to critical technology, capability and knowledge gaps. In addition to updated documentation, NASA also published two new architecture white papers on science objectives for crewed deep space exploration.</p><p class=\"art-source\"><a href=\"https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
-    "highlights": [
-      "Ponto central: A NASA divulgou nesta quinta-feira documentos que alinham a sua arquitetura de exploração humana às prioridades da Política Espacial Nacional.",
-      "Dado-chave: A NASA divulgou nesta quinta-feira documentos que alinham a sua arquitetura de exploração humana às prioridades da Política Espacial Nacional."
-    ],
-    "highlights_pt": [
-      "Ponto central: A NASA divulgou nesta quinta-feira documentos que alinham a sua arquitetura de exploração humana às prioridades da Política Espacial Nacional.",
-      "Dado-chave: A NASA divulgou nesta quinta-feira documentos que alinham a sua arquitetura de exploração humana às prioridades da Política Espacial Nacional."
-    ],
-    "highlights_en": [
-      "Core point: NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities.",
-      "Key detail: NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities."
-    ],
-    "date": "17 dez 2026",
-    "date_pt": "17 dez 2026",
-    "date_en": "17 Dec 2026",
-    "time": "16h52",
-    "time_pt": "16h52",
-    "time_en": "16: 52 UTC",
-    "read": "4 min de leitura",
-    "read_pt": "4 min de leitura",
-    "read_en": "4 min read",
-    "publishedIso": "2026-12-17T16:52:46+00:00",
-    "lastModifiedIso": "2026-12-17T21:58:51+00:00",
-    "source": "NASA News Releases",
-    "sourceDomain": "www. nasa. gov",
-    "sourceType": "agency",
-    "sourceTypeLabel": "Fonte institucional",
-    "sourceTypeLabel_pt": "Fonte institucional",
-    "sourceTypeLabel_en": "Institutional source",
-    "sourceNote": "Fonte primária institucional. Boa para anúncio inicial e contexto operacional, mas não substitui validação independente.",
-    "sourceNote_pt": "Fonte primária institucional. Boa para anúncio inicial e contexto operacional, mas não substitui validação independente.",
-    "sourceNote_en": "Primary institutional source. Useful for first disclosure and operational context, but not a substitute for independent validation.",
-    "evidenceKey": "institutional_update",
-    "evidenceLabel": "Atualização institucional",
-    "evidenceLabel_pt": "Atualização institucional",
-    "evidenceLabel_en": "Institutional update",
-    "editorialBand": "flagship",
-    "editorialBandLabel": "Prioridade máxima",
-    "editorialBandLabel_pt": "Prioridade máxima",
-    "editorialBandLabel_en": "Top priority",
-    "keywords": [
-      "Astronomia",
-      "NASA News Releases",
-      "Cosmos Week",
-      "NASA atualiza arquitetura de exploração para se alinhar à política espacial"
-    ],
-    "keywords_pt": [
-      "Astronomia",
-      "NASA News Releases",
-      "Cosmos Week",
-      "NASA atualiza arquitetura de exploração para se alinhar à política espacial"
-    ],
-    "keywords_en": [
-      "Astronomy",
-      "NASA News Releases",
-      "Cosmos Week",
-      "NASA updates exploration architecture to align with space policy"
-    ],
-    "srcUrl": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-    "realUrl": "https://www.cosmosweek.com/?article=nasa-updates-exploration-architecture-to-align-with-space-policy",
-    "realUrl_pt": "https://www.cosmosweek.com/?article=nasa-updates-exploration-architecture-to-align-with-space-policy",
-    "realUrl_en": "https://www.cosmosweek.com/?article=nasa-updates-exploration-architecture-to-align-with-space-policy&lang=en",
-    "shareUrl": "https://www.cosmosweek.com/noticia/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-    "shareUrl_pt": "https://www.cosmosweek.com/noticia/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-    "shareUrl_en": "https://www.cosmosweek.com/en/news/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-    "canonicalUrl": "https://www.cosmosweek.com/noticia/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-    "defaultLanguage": "pt-BR",
-    "availableLanguages": [
-      "pt-BR",
-      "en-US"
-    ],
-    "featured": false,
-    "trending": true,
-    "isPreprint": false,
-    "geminiReviewed": false,
-    "geminiModel": "gemini-2.5-flash",
-    "reviewStatus": "manual-pt-review-2026-12-17",
-    "reviewProvider": "gemini",
-    "score": 100,
-    "scoreBreakdown": {
-      "source": 98,
-      "evidence": 86,
-      "relevance": 100,
-      "accessibility": 60,
-      "novelty": 55
-    },
-    "ptLanguageStatus": "pt",
-    "imageAlt": "NASA atualiza arquitetura de exploração para se alinhar à política espacial",
-    "imageAlt_pt": "NASA atualiza arquitetura de exploração para se alinhar à política espacial",
-    "imageAlt_en": "NASA Updates Exploration Architecture to Align with Space Policy",
-    "coverageKind": "agency",
-    "coverageKindLabel": "Fonte institucional",
-    "coverageKindLabel_pt": "Fonte institucional",
-    "coverageKindLabel_en": "Institutional source",
-    "storyKind": "science"
-  },
-  {
-    "id": 40,
-    "slug": "the-hubble-probes-a-dark-nebula-and-finds-freggs",
-    "cat": "Astronomia",
-    "catCls": "astronomia",
-    "img": "https://www.universetoday.com/article_images/Hubble_NorthernCoalsack_potm2612a_20261216_215503.jpg",
-    "inline_images": [
-      {
-        "src": "https://www.universetoday.com/article_images/1280px-Dark_Rift_2012_20261216_232916.jpg",
-        "alt": "",
-        "alt_pt": "",
-        "alt_en": "",
-        "caption": "",
-        "caption_pt": "",
-        "caption_en": ""
-      },
-      {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Dark_Rift_2012.jpg/1280px-Dark_Rift_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-        "alt": "",
-        "alt_pt": "",
-        "alt_en": "",
-        "caption": "",
-        "caption_pt": "",
-        "caption_en": ""
-      },
-      {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Dark_Rift_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
-        "alt": "",
-        "alt_pt": "",
-        "alt_en": "",
-        "caption": "",
-        "caption_pt": "",
-        "caption_en": ""
-      },
-      {
-        "src": "https://www.wikimedia.org/static/images/wmf-hor-googpub.png",
-        "alt": "",
-        "alt_pt": "",
-        "alt_en": "",
-        "caption": "",
-        "caption_pt": "",
-        "caption_en": ""
-      },
-      {
-        "src": "https://en.wikipedia.org/wiki/File:Dark_Rift_2012.jpg",
-        "alt": "",
-        "alt_pt": "",
-        "alt_en": "",
-        "caption": "",
-        "caption_pt": "",
-        "caption_en": ""
-      },
-      {
-        "src": "https://en.wikipedia.org/wiki/File:Laser_Towards_Milky_Ways_Centre.jpg",
-        "alt": "",
-        "alt_pt": "",
-        "alt_en": "",
-        "caption": "",
-        "caption_pt": "",
-        "caption_en": ""
-      },
-      {
-        "src": "https://en.wikipedia.org/wiki/File:Milkyway360-hemispheres-32k_m14-g1_Clouds.jpg",
-        "alt": "",
-        "alt_pt": "",
-        "alt_en": "",
-        "caption": "",
-        "caption_pt": "",
-        "caption_en": ""
-      },
-      {
-        "src": "https://en.wikipedia.org/wiki/File:Coricancha_museum_marker_graphically_explaining_the_Inca_astronomical_system.jpg",
-        "alt": "",
-        "alt_pt": "",
-        "alt_en": "",
-        "caption": "",
-        "caption_pt": "",
-        "caption_en": ""
-      },
-      {
-        "src": "https://en.wikipedia.org/wiki/File:Regioni_celesti_scelte_-_Osc_A.png",
-        "alt": "",
-        "alt_pt": "",
-        "alt_en": "",
-        "caption": "",
-        "caption_pt": "",
-        "caption_en": ""
-      }
-    ],
-    "video": {
-      "kind": "embed",
-      "platform": "youtube",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/CZS7ggwUaFo?rel=0&modestbranding=1",
-      "fileUrl": "",
-      "poster": "",
-      "title": "",
-      "title_pt": "",
-      "title_en": "",
-      "caption": "",
-      "caption_pt": "",
-      "caption_en": "",
-      "sourcePage": "https://www.universetoday.com/articles/the-hubble-probes-a-dark-nebula-and-finds-freggs"
-    },
-    "audio": null,
-    "title": "Hubble examina uma nebulosa escura e encontra frEGGs",
-    "title_pt": "Hubble examina uma nebulosa escura e encontra frEGGs",
-    "title_en": "The Hubble Probes a Dark Nebula and Finds frEGGs",
-    "sub": "Vemos muitas imagens de nebulosas brilhantes, iluminadas por estrelas próximas, mas algumas nebulosas não são iluminadas.",
-    "sub_pt": "Vemos muitas imagens de nebulosas brilhantes, iluminadas por estrelas próximas, mas algumas nebulosas não são iluminadas.",
-    "sub_en": "We see lots of images of brilliant nebulae, illuminated by nearby stars, but some nebulae are not illuminated.",
-    "excerpt": "Vemos muitas imagens de nebulosas brilhantes, iluminadas por estrelas próximas, mas algumas nebulosas não são iluminadas.",
-    "excerpt_pt": "Vemos muitas imagens de nebulosas brilhantes, iluminadas por estrelas próximas, mas algumas nebulosas não são iluminadas.",
-    "excerpt_en": "We see lots of images of brilliant nebulae, illuminated by nearby stars, but some nebulae are not illuminated. They're called dark nebulae because their thick gas and dust block light.",
-    "body": "<p>Vemos muitas imagens de nebulosas brilhantes, iluminadas por estrelas próximas, mas algumas nebulosas não recebem essa iluminação. São as nebulosas escuras, cujo gás espesso e poeira bloqueiam a luz. O Hubble examinou uma parte da nebulosa escura do Saco de Carvão do Norte e encontrou um par de glóbulos gasosos em evaporação flutuando livremente, os frEGGs.</p><p>Um dos programas de observação do Hubble fez imagens dessa parte da nebulosa escura, a cerca de 500 anos-luz de distância. Muito do que sabemos sobre frEGGs e formação de estrelas vem do próprio Hubble.</p><p>Um estudo de referência de 2002, anterior ao programa do Hubble, usou o VLT para observar 73 glóbulos EGGs na Nebulosa da Águia, nas estruturas conhecidas como Trombas do Elefante, observadas originalmente pelo Hubble. A maioria dos EGGs parece vazia, mas cerca de 15% mostram evidências de estrelas jovens de baixa massa ou anãs marrons associadas, com um pequeno aglomerado dessas fontes na cabeça da tromba maior.</p><p>A única forma de responder às perguntas restantes é com mais observações, especialmente no infravermelho, com telescópios como o Hubble e o James Webb.</p>",
-    "body_pt": "<p>Vemos muitas imagens de nebulosas brilhantes, iluminadas por estrelas próximas, mas algumas nebulosas não recebem essa iluminação. São as nebulosas escuras, cujo gás espesso e poeira bloqueiam a luz. O Hubble examinou uma parte da nebulosa escura do Saco de Carvão do Norte e encontrou um par de glóbulos gasosos em evaporação flutuando livremente, os frEGGs.</p><p>Um dos programas de observação do Hubble fez imagens dessa parte da nebulosa escura, a cerca de 500 anos-luz de distância. Muito do que sabemos sobre frEGGs e formação de estrelas vem do próprio Hubble.</p><p>Um estudo de referência de 2002, anterior ao programa do Hubble, usou o VLT para observar 73 glóbulos EGGs na Nebulosa da Águia, nas estruturas conhecidas como Trombas do Elefante, observadas originalmente pelo Hubble. A maioria dos EGGs parece vazia, mas cerca de 15% mostram evidências de estrelas jovens de baixa massa ou anãs marrons associadas, com um pequeno aglomerado dessas fontes na cabeça da tromba maior.</p><p>A única forma de responder às perguntas restantes é com mais observações, especialmente no infravermelho, com telescópios como o Hubble e o James Webb.</p>",
-    "body_en": "<p>We see lots of images of brilliant nebulae, illuminated by nearby stars, but some nebulae are not illuminated. They&#x27;re called dark nebulae because their thick gas and dust block light.</p><p>The Hubble examined one part of the dark Northern Coalsack Nebula and found a pair of free-floating Evaporating Gaseous Globules, or frEGGs. There’s no doubt that the Hubble Space Telescope lacks some of the capabilities of the newer space telescopes.</p><p>One of its observing programs led it to image this part of a dark nebula about 500 light years away. This Hubble image shows part of the Northern Coalsack Nebula.</p><p>Much of what we know about frEGGs and star formation comes from the Hubble. A benchmark 2002 study preceded the Hubble program and used the VLT to observe 73 EGGs in the Eagle Nebula.</p><p>The researchers examined EGGs found in the nebula&#x27;s Elephant Trunks originally observed with the Hubble. Most of the EGGs appear to be empty, but some 15% of them do show evidence for associated young low-mass stars or brown dwarfs: in particular, there is a small cluster of such.</p><p>A 2012 paper from Sahai et al. The only way to answer these questions, of course, is with more observations, especially infrared observations from telescopes like the Hubble and the JWST.</p><p class=\"art-source\"><a href=\"https://www.universetoday.com/articles/the-hubble-probes-a-dark-nebula-and-finds-freggs\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
-    "highlights": [
-      "Ponto central: Vemos muitas imagens de nebulosas brilhantes, iluminadas por estrelas próximas, mas algumas nebulosas não são iluminadas.",
-      "Dado-chave: Vemos muitas imagens de nebulosas brilhantes, iluminadas por estrelas próximas, mas algumas nebulosas não são iluminadas"
-    ],
-    "highlights_pt": [
-      "Ponto central: Vemos muitas imagens de nebulosas brilhantes, iluminadas por estrelas próximas, mas algumas nebulosas não são iluminadas.",
-      "Dado-chave: Vemos muitas imagens de nebulosas brilhantes, iluminadas por estrelas próximas, mas algumas nebulosas não são iluminadas"
-    ],
-    "highlights_en": [
-      "Core point: We see lots of images of brilliant nebulae, illuminated by nearby stars, but some nebulae are not illuminated.",
-      "Key detail: We see lots of images of brilliant nebulae, illuminated by nearby stars, but some nebulae are not illuminated"
-    ],
-    "date": "17 dez 2026",
-    "date_pt": "17 dez 2026",
-    "date_en": "17 Dec 2026",
-    "time": "15h50",
-    "time_pt": "15h50",
-    "time_en": "15: 50 UTC",
-    "read": "4 min de leitura",
-    "read_pt": "4 min de leitura",
-    "read_en": "4 min read",
-    "publishedIso": "2026-12-17T15:50:43+00:00",
-    "lastModifiedIso": "2026-12-17T21:58:51+00:00",
-    "source": "Universe Today",
-    "sourceDomain": "www. universetoday. com",
-    "sourceType": "news",
-    "sourceTypeLabel": "Jornalismo científico",
-    "sourceTypeLabel_pt": "Jornalismo científico",
-    "sourceTypeLabel_en": "Science journalism",
-    "sourceNote": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
-    "sourceNote_pt": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
-    "sourceNote_en": "Science journalism coverage. When possible, verify the cited paper, technical release or primary source.",
-    "evidenceKey": "journalistic",
-    "evidenceLabel": "Cobertura jornalística",
-    "evidenceLabel_pt": "Cobertura jornalística",
-    "evidenceLabel_en": "Journalistic coverage",
-    "editorialBand": "flagship",
-    "editorialBandLabel": "Prioridade máxima",
-    "editorialBandLabel_pt": "Prioridade máxima",
-    "editorialBandLabel_en": "Top priority",
-    "keywords": [
-      "Astronomia",
-      "Universe Today",
-      "Cosmos Week",
-      "Hubble examina uma nebulosa escura e encontra frEGGs"
-    ],
-    "keywords_pt": [
-      "Astronomia",
-      "Universe Today",
-      "Cosmos Week",
-      "Hubble examina uma nebulosa escura e encontra frEGGs"
-    ],
-    "keywords_en": [
-      "Astronomy",
-      "Universe Today",
-      "Cosmos Week",
-      "Hubble probes a dark nebula and finds frEGGs"
-    ],
-    "srcUrl": "https://www.universetoday.com/articles/the-hubble-probes-a-dark-nebula-and-finds-freggs",
-    "realUrl": "https://www.cosmosweek.com/?article=the-hubble-probes-a-dark-nebula-and-finds-freggs",
-    "realUrl_pt": "https://www.cosmosweek.com/?article=the-hubble-probes-a-dark-nebula-and-finds-freggs",
-    "realUrl_en": "https://www.cosmosweek.com/?article=the-hubble-probes-a-dark-nebula-and-finds-freggs&lang=en",
-    "shareUrl": "https://www.cosmosweek.com/noticia/the-hubble-probes-a-dark-nebula-and-finds-freggs/",
-    "shareUrl_pt": "https://www.cosmosweek.com/noticia/the-hubble-probes-a-dark-nebula-and-finds-freggs/",
-    "shareUrl_en": "https://www.cosmosweek.com/en/news/the-hubble-probes-a-dark-nebula-and-finds-freggs/",
-    "canonicalUrl": "https://www.cosmosweek.com/noticia/the-hubble-probes-a-dark-nebula-and-finds-freggs/",
-    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/the-hubble-probes-a-dark-nebula-and-finds-freggs/",
-    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/the-hubble-probes-a-dark-nebula-and-finds-freggs/",
-    "defaultLanguage": "pt-BR",
-    "availableLanguages": [
-      "pt-BR",
-      "en-US"
-    ],
-    "featured": false,
-    "trending": true,
-    "isPreprint": false,
-    "geminiReviewed": false,
-    "geminiModel": "gemini-2.5-flash",
-    "reviewStatus": "manual-pt-review-2026-12-17",
-    "reviewProvider": "gemini",
-    "score": 92,
-    "scoreBreakdown": {
-      "source": 78,
-      "evidence": 54,
-      "relevance": 100,
-      "accessibility": 60,
-      "novelty": 55
-    },
-    "ptLanguageStatus": "pt",
-    "imageAlt": "Hubble examina uma nebulosa escura e encontra frEGGs",
-    "imageAlt_pt": "Hubble examina uma nebulosa escura e encontra frEGGs",
-    "imageAlt_en": "The Hubble Probes a Dark Nebula and Finds frEGGs",
     "coverageKind": "news",
     "coverageKindLabel": "Jornalismo científico",
     "coverageKindLabel_pt": "Jornalismo científico",
