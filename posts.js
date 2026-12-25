@@ -24,13 +24,11 @@ window.postsData = [
     "body_en": "<p>Effective compensation requires deciding what hardware behavior to measure and how those measurements should modify a target circuit. Existing context-aware compilers rely on manually chosen diagnostics and hand-derived correction rules that may require redesign when hardware changes.</p><p>We present a learning-based quantum compiler that jointly learns what to measure on the hardware and how to use those measurements to correct a target circuit. For a given circuit, a learned selector chooses a bounded set of short probes, and a graph neural network combines their measured responses with circuit structure to select legal.</p><p>The model supports end-to-end training from measured circuit-quality feedback, without requiring noise-model parameters or oracle probe/correction labels. Its learned policy is device-specific but shared across target circuits, amortizing training across workloads and enabling correction of unseen circuits without per-circuit.</p><p>We evaluate the full method using hardware-derived local training followed by fixed-weight deployment on three IBM Heron r2 QPUs under later hardware states. On 32 held-out 11-qubit circuits per device, the method reduces mean residual state infidelity by factors of $1.7\\times$ to $3.</p><p>Separately, a reduced-budget experiment demonstrates that live QPU measurements can train the model from random initialization, improving fidelity over no correction on all 32.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.41425v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Em foco: Um novo compilador quântico utiliza aprendizado de máquina para determinar medições de hardware e aplicar correções em circuitos, reduzindo a",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
     ],
     "highlights_pt": [
       "Em foco: Um novo compilador quântico utiliza aprendizado de máquina para determinar medições de hardware e aplicar correções em circuitos, reduzindo a",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
     ],
     "highlights_en": [
       "Focus: Coherent errors can accumulate rapidly in quantum circuits",
@@ -148,13 +146,11 @@ window.postsData = [
     "body_en": "<p>Gaia astrometry has revealed dormant black holes in binaries with a luminous star. A distant tertiary can constrain the mass loss and natal kick associated with black-hole formation.</p><p>We test whether a faint star 358 mas from a dormant black-hole binary found in Gaia DR4 is bound to it, and measure its properties. The star is about 3.6 mag fainter than the luminous primary in the Gaia catalog.</p><p>Gaia flags its astrometry as unreliable, but the star is visible in individual DR4 epoch images. We fit both stars in the epoch images of the primary to measure their along-scan separation in each of 65 transits.</p><p>We combine these measurements with the orbit of the primary and a resolved Euclid VIS image to determine the relative motion of the tertiary. The proper motion of the tertiary relative to the binary barycenter is $(-0.1 \\pm 0.8, -1.4 \\pm 0.9)$ mas yr$^{-1}$, consistent with zero and compatible with a bound orbit.</p><p>The photometry of the tertiary is consistent with a low-mass, metal-poor main-sequence star at the distance of the binary. The tertiary is most likely bound, at a projected separation of about 400 au, making the system a hierarchical triple.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.41350v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Em foco: Analise de imagens epocais da missão Gaia confirma a presença de um terceiro astro gravitacionalmente ligado ao sistema binário Gaia BH42",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
     ],
     "highlights_pt": [
       "Em foco: Analise de imagens epocais da missão Gaia confirma a presença de um terceiro astro gravitacionalmente ligado ao sistema binário Gaia BH42",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
     ],
     "highlights_en": [
       "Focus: Gaia astrometry has revealed dormant black holes in binaries with a luminous star",
@@ -625,13 +621,11 @@ window.postsData = [
     "body_en": "<p>Population studies of LIGO/Virgo/KAGRA binary black hole mergers often use strongly parametrized models that may obscure unexpected features, but the expanded gravitational wave transient catalog now enables flexible, agnostic approaches.</p><p>Combining Uniform Manifold Approximation and Projection (UMAP) with a clustering algorithm and optimizing the hyperparameters, we find a stable low-dimensional representation of. Two major groups peak at chirp mass $\\mathcal{M}_mathrm{chirp}\\simeq 8\\ \\mathrm{M}_\\odot$ and $\\simeq 30 \\ \\mathrm{M}_\\odot$.</p><p>In addition, we find an intermediate-mass group at $\\mathcal{M}_mathrm{chirp} \\simeq 15 \\ \\mathrm{M}_\\odot$ with a broad mass ration distribution (consistent with predictions from. We identify three outliers, GW231123\\_135430, GW241011\\_233834 and GW241110\\_124123, separated by their masses or effective inspiral spins.</p><p>Posterior samples from the low-mass group show a stronger anti-correlation between mass ratio and effective spin $χ_\\mathrm{eff}$ than higher-mass groups. Hierarchical Bayesian inference instead prefers a positive correlation at low masses and an anti-correlation at high masses, which largely cancel in a global fit.</p><p>The change from the GWTC-3 anti-correlation reflects both the new data and the more flexible mass model. The $χ_\\mathrm{eff}$ distribution broadens toward unequal masses at low and high chirp masses, but narrows at intermediate chirp masses.</p><p>The UMAP-groups may track a shift from isolated field binary evolution to dynamical formation channels. We demonstrate that UMAP, combined with clustering and hyperparameter optimization, can robustly identify features in the BBH population.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.39814v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Em foco: Estudos populacionais de fusões de buracos negros detectadas pelo LIGO, Virgo e KAGRA costumam empregar modelos altamente parametrizados que podem",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
     ],
     "highlights_pt": [
       "Em foco: Estudos populacionais de fusões de buracos negros detectadas pelo LIGO, Virgo e KAGRA costumam empregar modelos altamente parametrizados que podem",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
     ],
     "highlights_en": [
       "Focus: Population studies of LIGO/Virgo/KAGRA binary black hole mergers often use strongly parametrized models that may obscure unexpected features, but the",
@@ -1164,13 +1158,11 @@ window.postsData = [
     "body_en": "<p>We present a new study of the planet-hosting T Tauri star IRAS04125+2902 from SPIRou spectra collected at the CFHT, extending our previous data over one season and including a transit of the close-in planet.</p><p>With ZDI, we reconstructed the large-scale magnetic field of IRAS04125+2902 from LSD unpolarized and circularly-polarized profiles derived from the SPIRou spectra, and found it to. RVs inferred from a LBL analysis of the SPIRou spectra mostly reflected stellar activity, causing the planet signature to remain undetected with a mass upper limit of 0.11 Mjup.</p><p>The planet transit observation indicated a planet radius of $1.37\\pm0.11$ Rjup and thus an upper limit on the planet bulk density of $0.043\\pm0. During the transit, we detected HeI $λ$1083.3 nm excess red-shifted absorption following ingress, but the stellar variability and limited baseline prevented us from unambiguously.</p><p>We also found that IRAS04125+2902 is in propeller mode with a mass-accretion rate lower than $10^{-11. This propeller mode may account for the observed variability in the blue wing of HeI probing the conical disk wind, but not for the unusually slow rotation rate of IRAS04125+2902.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.39870v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Em foco: Pesquisa analisa dados espectroscópicos obtidos no CFHT para investigar a estrela T Tauri IRAS04125+2902 e as características físicas de seu planeta",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
     ],
     "highlights_pt": [
       "Em foco: Pesquisa analisa dados espectroscópicos obtidos no CFHT para investigar a estrela T Tauri IRAS04125+2902 e as características físicas de seu planeta",
-      "Detalhe: resultado provisório, ainda sem revisão por pares formal",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
+      "Detalhe: resultado provisório, ainda sem revisão por pares formal"
     ],
     "highlights_en": [
       "Focus: We present a new study of the planet-hosting T Tauri star IRAS04125+2902 from SPIRou spectra collected at the CFHT, extending our previous data over",
@@ -1966,15 +1958,15 @@ window.postsData = [
     "body_en": "<p>Axions and axion-like particles (ALPs) are well-motivated dark matter candidates that can convert into photons in the presence of strong magnetic fields. In this work, we report interferometric radio observations of the ultra-faint dwarf spheroidal galaxy Reticulum II (RetII) with the MeerKAT telescope at L-band, targeting the.</p><p>We perform a high-resolution spectral line search across the MeerKAT L-band and apply a spectral matched filter to extract the ensemble signal, whose bandwidth is set by the. Finding no evidence of an ALP-induced radio excess, we place 95% credible upper limits on the ALP-photon coupling constant $|g_{aγγ}|$, yielding a median constraint of $|g_{aγγ}|.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.39170v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Ponto central: Pesquisa utiliza dados de rádio interferometria para rastrear a conversão de partículas semelhantes a áxions em fortes campos magnéticos cósmicos.",
-      "Dado-chave: Pesquisa utiliza dados de rádio interferometria para rastrear a conversão de partículas semelhantes a áxions em fortes campos magnéticos cósmicos"
+      "Dado-chave: Pesquisa utiliza dados de rádio interferometria para rastrear a conversão de partículas semelhantes a áxions em fortes campos magnéticos."
     ],
     "highlights_pt": [
       "Ponto central: Pesquisa utiliza dados de rádio interferometria para rastrear a conversão de partículas semelhantes a áxions em fortes campos magnéticos cósmicos.",
-      "Dado-chave: Pesquisa utiliza dados de rádio interferometria para rastrear a conversão de partículas semelhantes a áxions em fortes campos magnéticos cósmicos"
+      "Dado-chave: Pesquisa utiliza dados de rádio interferometria para rastrear a conversão de partículas semelhantes a áxions em fortes campos magnéticos."
     ],
     "highlights_en": [
       "Core point: Axions and axion-like particles are well-motivated dark matter candidates that can convert into photons in the presence of strong magnetic fields.",
-      "Key detail: Axions and axion-like particles are well-motivated dark matter candidates that can convert into photons in the presence of strong magnetic fields"
+      "Key detail: Axions and axion-like particles are well-motivated dark matter candidates that can convert into photons in the presence of strong magnetic."
     ],
     "date": "23 dez 2026",
     "date_pt": "23 dez 2026",
@@ -2582,15 +2574,15 @@ window.postsData = [
     "body_en": "<p>Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space Telescope, inspiring the world with the first.</p><p>In April, over a nearly 10-day mission, NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, and CSA (Canadian Space Agency) astronaut Jeremy Hansen carried out the. The Artemis II crew members did more than deliver “Moon Joy” and share spectacular images with the world: at their farthest point, they were 252, 756 miles from Earth, and over the.</p><p>Beyond the Moon, NASA’s science missions also broke new ground in 2026. Building on that momentum, NASA announced plans to grow its fleet of X-planes, with design work now underway on the X-70 Fractal, a new crewed high-performance research platform.</p><p>The Space Reactor-1 (SR-1) Freedom program is beginning to take nuclear electric propulsion out of the lab, maturing the technology needed for a future human mission to Mars. NASA also welcomed 20 new nations to the Artemis Accords this year, the most of any year since the accords launched in 2020.</p><p>The agency welcomed Matt Anderson as its 16th deputy administrator and President Trump signed an executive order establishing a NASA-led commission to advance the creation of the. In celebration of America’s 250th birthday, NASA brought its mission to communities across the country, participating in the Great American State Fair, hosting its inaugural MAX.</p><p class=\"art-source\"><a href=\"https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Ponto central: 2026 foi um ano histórico para a NASA. Enviar astronautas ao redor da Lua pela primeira vez em mais de 50 anos e trazê-los para casa em segurança.",
-      "Dado-chave: 2026 foi um ano histórico para a NASA"
+      "Dado-chave: 2026 foi um ano histórico para a NASA. Enviar astronautas ao redor da Lua pela primeira vez em mais de 50 anos e trazê-los para casa em."
     ],
     "highlights_pt": [
       "Ponto central: 2026 foi um ano histórico para a NASA. Enviar astronautas ao redor da Lua pela primeira vez em mais de 50 anos e trazê-los para casa em segurança.",
-      "Dado-chave: 2026 foi um ano histórico para a NASA"
+      "Dado-chave: 2026 foi um ano histórico para a NASA. Enviar astronautas ao redor da Lua pela primeira vez em mais de 50 anos e trazê-los para casa em."
     ],
     "highlights_en": [
       "Core point: 2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during.",
-      "Key detail: 2026 was a historic year for NASA"
+      "Key detail: 2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely."
     ],
     "date": "22 dez 2026",
     "date_pt": "22 dez 2026",
@@ -2707,15 +2699,15 @@ window.postsData = [
     "body_en": "<p>MICADO will be the first Extremely Large Telescope (ELT) instrument to enable direct near-infrared observations of exoplanets. MICADO&#x27;s Long-Slit Spectrograph (LSS) will deliver high-spectral-resolution observations (R~20000) in the IzY, J, and HK bands.</p><p>Here, we present MICADO LSS HK band simulations to evaluate the instrument&#x27;s performance and inform future observational strategies. In practice, we simulate a realistic point-spread function (PSF) using the Python tool MISTHIC, including atmospheric turbulence over 30 minutes.</p><p>We extract the PSF components for both the stellar speckle field and the planet as observed through the slit. We then convolve these components with stellar and planetary spectral models, apply a contrast factor, calibrate them to photon counts, and add noise.</p><p>Together, we produce MICADO LSS simulations of an AF Lep b-like exoplanet contaminated by speckles from an AF Lep A-like star. We assess MICADO&#x27;s performance in retrieving planetary properties as a function of angular separation and contrast using ForMoSA, a forward-modeling tool for spectral analysis.</p><p>We present a detailed analysis of observing AF Lep b at its 2030 separation, and we also scale its contrast and separation by various factors to quantify the performance limits of. Including stellar speckles degrades the solution for AF Lep b, yet the input parameters are still recovered with &lt;1% accuracy.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.37662v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Ponto central: O MICADO será o primeiro instrumento do Extremely Large Telescope a permitir observações diretas de exoplanetas no infravermelho próximo.",
-      "Dado-chave: O MICADO será o primeiro instrumento do Extremely Large Telescope a permitir observações diretas de exoplanetas no infravermelho próximo"
+      "Dado-chave: O MICADO será o primeiro instrumento do Extremely Large Telescope a permitir observações diretas de exoplanetas no infravermelho próximo."
     ],
     "highlights_pt": [
       "Ponto central: O MICADO será o primeiro instrumento do Extremely Large Telescope a permitir observações diretas de exoplanetas no infravermelho próximo.",
-      "Dado-chave: O MICADO será o primeiro instrumento do Extremely Large Telescope a permitir observações diretas de exoplanetas no infravermelho próximo"
+      "Dado-chave: O MICADO será o primeiro instrumento do Extremely Large Telescope a permitir observações diretas de exoplanetas no infravermelho próximo."
     ],
     "highlights_en": [
       "Core point: MICADO will be the first Extremely Large Telescope instrument to enable direct near-infrared observations of exoplanets.",
-      "Key detail: MICADO will be the first Extremely Large Telescope instrument to enable direct near-infrared observations of exoplanets"
+      "Key detail: MICADO will be the first Extremely Large Telescope instrument to enable direct near-infrared observations of exoplanets."
     ],
     "date": "22 dez 2026",
     "date_pt": "22 dez 2026",
@@ -4096,15 +4088,15 @@ window.postsData = [
     "body_en": "<p>They boil into a vapor if they are not kept extremely cold, about minus 300 degrees Fahrenheit minimum in Article The LOXSAT payload, left, is displayed inside Rocket Lab’s. Rocket Lab An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.</p><p>Developed by Eta Space in collaboration with NASA. To learn more about NASA’s advanced research, visit: https: //www. nasa. gov/rtmd/ Share Details Last Updated Dec 18.</p><p>Developed by Eta Space in collaboration with NASA, the mission will demonstrate how liquid oxygen behaves in microgravity, how it can be controlled, and methods to reduce the. The data we collect will help define how exploration vehicles refuel and extend their missions for decades to come.</p><p>Launch is scheduled for late December from Rocket Lab’s Launch Complex 1 on New Zealand’s Mahia Peninsula. A camera inside the tank will capture video and images of how the propellant behaves, which will help Eta Space and NASA validate design and analysis models.</p><p>Handling super‑cold propellants in space is fundamentally different from doing it on the ground,” said Travis Belcher, NASA project manager for LOXSAT at NASA Marshall. NASA’s LOXSAT team is comprised of members of the agency’s Cryogenic Fluid Management Portfolio Project from NASA Marshall, NASA’s Glenn Research Center in Cleveland, and NASA’s.</p><p class=\"art-source\"><a href=\"https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
       "Ponto central: Um lançamento programado na Nova Zelândia levará uma carga útil apoiada pela Nasa para avançar em tecnologias de propulsão essenciais para a.",
-      "Dado-chave: Um lançamento programado na Nova Zelândia levará uma carga útil apoiada pela Nasa para avançar em tecnologias de propulsão essenciais para a"
+      "Dado-chave: Um lançamento programado na Nova Zelândia levará uma carga útil apoiada pela Nasa para avançar em tecnologias de propulsão essenciais para a."
     ],
     "highlights_pt": [
       "Ponto central: Um lançamento programado na Nova Zelândia levará uma carga útil apoiada pela Nasa para avançar em tecnologias de propulsão essenciais para a.",
-      "Dado-chave: Um lançamento programado na Nova Zelândia levará uma carga útil apoiada pela Nasa para avançar em tecnologias de propulsão essenciais para a"
+      "Dado-chave: Um lançamento programado na Nova Zelândia levará uma carga útil apoiada pela Nasa para avançar em tecnologias de propulsão essenciais para a."
     ],
     "highlights_en": [
       "Core point: An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space.",
-      "Key detail: An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space"
+      "Key detail: An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space."
     ],
     "date": "18 dez 2026",
     "date_pt": "18 dez 2026",
