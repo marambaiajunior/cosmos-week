@@ -1,6 +1,130 @@
 [
   {
     "id": 1,
+    "slug": "computer-simulations-challenge-the-idea-that-the-womb-is-completely-dark",
+    "cat": "Física",
+    "catCls": "fisica",
+    "img": "https://scx2.b-cdn.net/gfx/news/hires/2026/computer-simulations-c.jpg",
+    "inline_images": [
+      {
+        "src": "https://scx2.b-cdn.net/gfx/news/2026/computer-simulations-c.jpg",
+        "alt": "",
+        "alt_pt": "",
+        "alt_en": "",
+        "caption": "",
+        "caption_pt": "",
+        "caption_en": ""
+      }
+    ],
+    "video": null,
+    "audio": null,
+    "title": "Simulações de computador desafiam a ideia de que o útero está completamente escuro",
+    "title_pt": "Simulações de computador desafiam a ideia de que o útero está completamente escuro",
+    "title_en": "Computer simulations challenge the idea that the womb is completely dark",
+    "sub": "O útero humano pode não ser o ambiente completamente escuro que antes presumimos que fosse.",
+    "sub_pt": "O útero humano pode não ser o ambiente completamente escuro que antes presumimos que fosse.",
+    "sub_en": "The human womb may not be the completely dark environment we once assumed it to be. Given the layers of skin, fat and muscle that light must pass through to reach the womb, it was.",
+    "excerpt": "O útero humano pode não ser o ambiente completamente escuro que antes presumimos que fosse. Dadas as camadas de pele, gordura e músculos pelas quais a luz deve passar para chegar ao útero, pensava-se que muito pouco, ou nenhum, chegaria tão longe.",
+    "excerpt_pt": "O útero humano pode não ser o ambiente completamente escuro que antes presumimos que fosse. Dadas as camadas de pele, gordura e músculos pelas quais a luz deve passar para chegar ao útero, pensava-se que muito pouco, ou nenhum, chegaria tão longe.",
+    "excerpt_en": "The human womb may not be the completely dark environment we once assumed it to be. Given the layers of skin, fat and muscle that light must pass through to reach the womb, it was thought that very little, if any, would make it that far.",
+    "body": "<p>O útero humano pode não ser o ambiente completamente escuro que antes presumimos que fosse. Dadas as camadas de pele, gordura e músculos pelas quais a luz deve passar para chegar ao útero, pensava-se que muito pouco, ou nenhum, chegaria tão longe.</p><p>Sob a luz solar intensa simulada do meio-dia, a iluminância atingiu 0, 138 lux com o abdômen nu e foi muito menor com uma camisa fina. Para as suas simulações, os investigadores estudaram sete comprimentos de onda de luz abrangendo o espectro visível, desde a luz violeta a 400 nanómetros até à luz vermelha a 700 nanómetros.</p><p>Para cada comprimento de onda, rastrearam os caminhos de cerca de mil milhões de pacotes de luz, simulando como a luz era absorvida e espalhada à medida que viajava através dos tecidos maternos. A luz vermelha penetrou muito mais profundamente do que a luz azul ou violeta, com a maior parte da luz atingindo o detector virtual tendo comprimentos de onda entre 650 e 700 nanômetros.</p><p>Quando os pesquisadores simularam uma fonte de luz comparável em intensidade à luz solar intensa do meio-dia brilhando sobre um abdômen nu, eles calcularam que os níveis de luz dentro do útero poderiam atingir 0, 138 lux (uma medida de iluminância). Isso é comparável à iluminação em uma noite clara com algo entre um quarto de lua e uma lua cheia.</p><p>Contamos com leitores como você para manter vivo o jornalismo científico independente. Zac Isaac et al, Modelagem de Monte Carlo do transporte de luz visível para o ambiente uterino humano, Journal of the Royal Society Interface (2026).</p><p>Informações do periódico: Journal of the Royal Society Interface BSc Biology pela University of London.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-simulations-idea-womb-dark.html\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
+    "body_pt": "<p>O útero humano pode não ser o ambiente completamente escuro que antes presumimos que fosse. Dadas as camadas de pele, gordura e músculos pelas quais a luz deve passar para chegar ao útero, pensava-se que muito pouco, ou nenhum, chegaria tão longe.</p><p>Sob a luz solar intensa simulada do meio-dia, a iluminância atingiu 0, 138 lux com o abdômen nu e foi muito menor com uma camisa fina. Para as suas simulações, os investigadores estudaram sete comprimentos de onda de luz abrangendo o espectro visível, desde a luz violeta a 400 nanómetros até à luz vermelha a 700 nanómetros.</p><p>Para cada comprimento de onda, rastrearam os caminhos de cerca de mil milhões de pacotes de luz, simulando como a luz era absorvida e espalhada à medida que viajava através dos tecidos maternos. A luz vermelha penetrou muito mais profundamente do que a luz azul ou violeta, com a maior parte da luz atingindo o detector virtual tendo comprimentos de onda entre 650 e 700 nanômetros.</p><p>Quando os pesquisadores simularam uma fonte de luz comparável em intensidade à luz solar intensa do meio-dia brilhando sobre um abdômen nu, eles calcularam que os níveis de luz dentro do útero poderiam atingir 0, 138 lux (uma medida de iluminância). Isso é comparável à iluminação em uma noite clara com algo entre um quarto de lua e uma lua cheia.</p><p>Contamos com leitores como você para manter vivo o jornalismo científico independente. Zac Isaac et al, Modelagem de Monte Carlo do transporte de luz visível para o ambiente uterino humano, Journal of the Royal Society Interface (2026).</p><p>Informações do periódico: Journal of the Royal Society Interface BSc Biology pela University of London.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-simulations-idea-womb-dark.html\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
+    "body_en": "<p>The human womb may not be the completely dark environment we once assumed it to be. Given the layers of skin, fat and muscle that light must pass through to reach the womb, it was thought that very little, if any, would make it that far.</p><p>This article has been reviewed according to Science X&#x27;s editorial process and policies. Editors have highlighted the following attributes while ensuring the content&#x27;s credibility: Add to Preferred Sources Get Instant Summarized Text (GIST) Computer simulations.</p><p>Under simulated bright midday sunlight, illuminance reached 0.138 lux with a bare abdomen and was much lower with a thin shirt. For their simulations, the researchers studied seven wavelengths of light spanning the visible spectrum, from violet light at 400 nanometers to red light at 700 nanometers.</p><p>For each wavelength, they tracked the paths of around 1 billion packets of light, simulating how the light was absorbed and scattered as it traveled through the maternal tissues. Red light penetrated much deeper than blue or violet light, with most of the light reaching the virtual detector having wavelengths between 650 and 700 nanometers.</p><p>When the researchers simulated a light source comparable in intensity to bright midday sunlight shining on a bare abdomen, they calculated that light levels inside the womb could. This is comparable to the illumination on a clear night with somewhere between a quarter moon and a full moon.</p><p>We rely on readers like you to keep independent science journalism alive. Zac Isaac et al, Monte Carlo modelling of visible-light transport to the human uterine environment, Journal of the Royal Society Interface (2026).</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-simulations-idea-womb-dark.html\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
+    "highlights": [
+      "Em foco: O útero humano pode não ser o ambiente completamente escuro que antes presumimos que fosse",
+      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+    ],
+    "highlights_pt": [
+      "Em foco: O útero humano pode não ser o ambiente completamente escuro que antes presumimos que fosse",
+      "Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada."
+    ],
+    "highlights_en": [
+      "Focus: The human womb may not be the completely dark environment we once assumed it to be",
+      "Editorial reading: science reporting; whenever possible, verify the cited primary source."
+    ],
+    "date": "26 dez 2026",
+    "date_pt": "26 dez 2026",
+    "date_en": "26 Dec 2026",
+    "time": "15h00",
+    "time_pt": "15h00",
+    "time_en": "15: 00 UTC",
+    "read": "4 min de leitura",
+    "read_pt": "4 min de leitura",
+    "read_en": "4 min read",
+    "publishedIso": "2026-12-26T15:00:01+00:00",
+    "lastModifiedIso": "2026-12-26T15:00:01+00:00",
+    "source": "Phys. org Physics",
+    "sourceDomain": "phys. org",
+    "sourceType": "news",
+    "sourceTypeLabel": "Jornalismo científico",
+    "sourceTypeLabel_pt": "Jornalismo científico",
+    "sourceTypeLabel_en": "Science journalism",
+    "sourceNote": "Cobertura de jornalismo científico. Útil para contexto, mas recebe peso menor que fonte primária ou periódico.",
+    "sourceNote_pt": "Cobertura de jornalismo científico. Útil para contexto, mas recebe peso menor que fonte primária ou periódico.",
+    "sourceNote_en": "Science journalism coverage. Useful for context, but weighted below primary sources and journals.",
+    "evidenceKey": "journalistic",
+    "evidenceLabel": "Cobertura jornalística",
+    "evidenceLabel_pt": "Cobertura jornalística",
+    "evidenceLabel_en": "Journalistic coverage",
+    "editorialBand": "watch",
+    "editorialBandLabel": "Leitura monitorada",
+    "editorialBandLabel_pt": "Leitura monitorada",
+    "editorialBandLabel_en": "Watchlist",
+    "keywords": [
+      "Física",
+      "Phys. org Physics",
+      "Cosmos Week",
+      "Simulações de computador desafiam a ideia de que o útero está completamente escuro"
+    ],
+    "keywords_pt": [
+      "Física",
+      "Phys. org Physics",
+      "Cosmos Week",
+      "Simulações de computador desafiam a ideia de que o útero está completamente escuro"
+    ],
+    "keywords_en": [
+      "Physical",
+      "Phys. org Physics",
+      "Cosmos Week",
+      "Computer simulations challenge the idea that the uterus is completely dark"
+    ],
+    "srcUrl": "https://phys.org/news/2026-12-simulations-idea-womb-dark.html",
+    "realUrl": "https://www.cosmosweek.com/?article=computer-simulations-challenge-the-idea-that-the-womb-is-completely-dark",
+    "realUrl_pt": "https://www.cosmosweek.com/?article=computer-simulations-challenge-the-idea-that-the-womb-is-completely-dark",
+    "realUrl_en": "https://www.cosmosweek.com/?article=computer-simulations-challenge-the-idea-that-the-womb-is-completely-dark&lang=en",
+    "shareUrl": "https://www.cosmosweek.com/noticia/computer-simulations-challenge-the-idea-that-the-womb-is-completely-dark/",
+    "shareUrl_pt": "https://www.cosmosweek.com/noticia/computer-simulations-challenge-the-idea-that-the-womb-is-completely-dark/",
+    "shareUrl_en": "https://www.cosmosweek.com/en/news/computer-simulations-challenge-the-idea-that-the-womb-is-completely-dark/",
+    "canonicalUrl": "https://www.cosmosweek.com/noticia/computer-simulations-challenge-the-idea-that-the-womb-is-completely-dark/",
+    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/computer-simulations-challenge-the-idea-that-the-womb-is-completely-dark/",
+    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/computer-simulations-challenge-the-idea-that-the-womb-is-completely-dark/",
+    "defaultLanguage": "pt-BR",
+    "availableLanguages": [
+      "pt-BR",
+      "en-US"
+    ],
+    "featured": false,
+    "trending": true,
+    "isPreprint": false,
+    "geminiReviewed": false,
+    "geminiModel": "gemini-2.5-flash",
+    "reviewStatus": "fallback",
+    "reviewProvider": "gemini",
+    "score": 60,
+    "scoreBreakdown": {
+      "source": 62,
+      "evidence": 72,
+      "relevance": 52,
+      "accessibility": 52,
+      "novelty": 55
+    },
+    "ptLanguageStatus": "pt",
+    "imageAlt": "Simulações de computador desafiam a ideia de que o útero está completamente escuro",
+    "imageAlt_pt": "Simulações de computador desafiam a ideia de que o útero está completamente escuro",
+    "imageAlt_en": "Computer simulations challenge the idea that the womb is completely dark"
+  },
+  {
+    "id": 2,
     "slug": "two-intensely-star-forming-galaxies-confirmed-in-the-universe-s-first-billion-years",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -128,7 +252,7 @@
     "imageAlt_en": "Two intensely star-forming galaxies confirmed in the universe's first billion years"
   },
   {
-    "id": 2,
+    "id": 3,
     "slug": "which-molecular-properties-allow-us-to-detect-smells-it-depends-on-the-smell",
     "cat": "Física",
     "catCls": "fisica",
@@ -168,7 +292,6 @@
     ],
     "highlights_en": [
       "Focus: Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of signals",
-      "Detail: science reporting. whenever possible, verify the cited primary source",
       "Editorial reading: science reporting; whenever possible, verify the cited primary source."
     ],
     "date": "25 dez 2026",
@@ -253,7 +376,7 @@
     "imageAlt_en": "Which molecular properties allow us to detect smells? It depends on the smell"
   },
   {
-    "id": 3,
+    "id": 4,
     "slug": "neat-endings",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -368,7 +491,7 @@
     "imageAlt_en": "Neat endings"
   },
   {
-    "id": 4,
+    "id": 5,
     "slug": "jwst-spots-the-bazaar-a-group-of-early-galaxies-taking-shape-as-a-galaxy-cluster-core",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -496,7 +619,7 @@
     "imageAlt_en": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core"
   },
   {
-    "id": 5,
+    "id": 6,
     "slug": "automating-coherent-error-compensation-with-a-learned-quantum-compiler",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -618,7 +741,7 @@
     "storyKind": "science"
   },
   {
-    "id": 6,
+    "id": 7,
     "slug": "analytic-full-shape-primordial-bispectrum-from-fermion-loop-at-finite-chemical-potential",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -735,7 +858,7 @@
     "imageAlt_en": "Analytic Full-Shape Primordial Bispectrum from Fermion Loop at Finite Chemical Potential"
   },
   {
-    "id": 7,
+    "id": 8,
     "slug": "a-bound-tertiary-to-a-dormant-black-hole-relative-astrometry-from-epoch-images-of-gaia-bh42",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -854,7 +977,7 @@
     "storyKind": "science"
   },
   {
-    "id": 8,
+    "id": 9,
     "slug": "changing-laser-color-redirects-electrons-from-a-single-molecule-without-moving-the-beam",
     "cat": "Física",
     "catCls": "fisica",
@@ -978,7 +1101,7 @@
     "imageAlt_en": "Changing laser color redirects electrons from a single molecule without moving the beam"
   },
   {
-    "id": 9,
+    "id": 10,
     "slug": "astronauts-make-christmas-eve-spacewalk-to-replace-iss-cooling-pump",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1092,7 +1215,7 @@
     "imageAlt_en": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump"
   },
   {
-    "id": 10,
+    "id": 11,
     "slug": "galaxy-cluster-cool-cores-as-calorimeters-of-evaporating-primordial-black-holes",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -1209,7 +1332,7 @@
     "imageAlt_en": "Galaxy-Cluster Cool Cores as Calorimeters of Evaporating Primordial Black Holes"
   },
   {
-    "id": 11,
+    "id": 12,
     "slug": "hubble-spots-signs-of-a-star-s-magnetic-field-siphoning-a-planet-s-escaping-atmosphere",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -1333,7 +1456,7 @@
     "imageAlt_en": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere"
   },
   {
-    "id": 12,
+    "id": 13,
     "slug": "baryon-number-may-be-the-missing-piece-in-the-cosmic-antihelium-puzzle-dark-matter-study-suggest",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -1478,7 +1601,7 @@
     "storyKind": "science"
   },
   {
-    "id": 13,
+    "id": 14,
     "slug": "a-macroscopic-thermodynamic-representation-of-dynamical-dark-energy-bayesian-constraints-from-la",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -1598,7 +1721,7 @@
     "imageAlt_en": "A Macroscopic Thermodynamic Representation of Dynamical Dark Energy: Bayesian Constraints from Late-Time Data and Planck Distance Priors"
   },
   {
-    "id": 14,
+    "id": 15,
     "slug": "calendar-of-space-events-2027",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1809,7 +1932,7 @@
     "storyKind": "science"
   },
   {
-    "id": 15,
+    "id": 16,
     "slug": "identifying-subpopulations-and-outliers-in-the-gwtc-5-0-binary-black-hole-merger-population-with",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -1931,7 +2054,7 @@
     "storyKind": "science"
   },
   {
-    "id": 16,
+    "id": 17,
     "slug": "nearby-exoplanet-proxima-c-might-really-exist-gaia-data-shows",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -2064,7 +2187,7 @@
     "storyKind": "science"
   },
   {
-    "id": 17,
+    "id": 18,
     "slug": "science-release-hubble-spots-host-star-stripping-planet-s-atmosphere",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -2213,7 +2336,7 @@
     "storyKind": "science"
   },
   {
-    "id": 18,
+    "id": 19,
     "slug": "the-gamma-ray-source-catalog-from-ten-years-of-dampe-observations",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -2330,7 +2453,7 @@
     "imageAlt_en": "The gamma-ray source catalog from ten years of DAMPE observations"
   },
   {
-    "id": 19,
+    "id": 20,
     "slug": "a-dark-matter-dominated-galaxy-could-explain-why-those-around-it-have-little-to-none",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -2463,7 +2586,7 @@
     "storyKind": "science"
   },
   {
-    "id": 20,
+    "id": 21,
     "slug": "could-life-have-ever-existed-on-venus",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -2577,7 +2700,7 @@
     "imageAlt_en": "Could Life Have Ever Existed on Venus?"
   },
   {
-    "id": 21,
+    "id": 22,
     "slug": "moonfall-drones-take-shape-ahead-of-a-2028-mission-to-scout-the-lunar-south-pole",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -2714,7 +2837,7 @@
     "imageAlt_en": "MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole"
   },
   {
-    "id": 22,
+    "id": 23,
     "slug": "stacked-graphene-hosts-unusual-magnetic-and-superconducting-states-at-its-surfaces",
     "cat": "Física",
     "catCls": "fisica",
@@ -2838,7 +2961,7 @@
     "imageAlt_en": "Stacked graphene hosts unusual magnetic and superconducting states at its surfaces"
   },
   {
-    "id": 23,
+    "id": 24,
     "slug": "magnetic-field-accretion-and-planet-of-the-youngest-known-transiting-planet-host",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -2966,7 +3089,7 @@
     "storyKind": "science"
   },
   {
-    "id": 24,
+    "id": 25,
     "slug": "sita-an-unmixed-very-metal-poor-polar-stream-crossing-the-solar-neighbourhood",
     "cat": "Física",
     "catCls": "fisica",
@@ -3083,7 +3206,7 @@
     "imageAlt_en": "Sita: an unmixed, very metal-poor polar stream crossing the solar neighbourhood"
   },
   {
-    "id": 25,
+    "id": 26,
     "slug": "nasa-s-curiosity-mars-rover-sets-record-for-longest-operating-surface-mission",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -3220,7 +3343,7 @@
     "imageAlt_en": "NASA's Curiosity Mars rover sets record for longest-operating surface mission"
   },
   {
-    "id": 26,
+    "id": 27,
     "slug": "turbulent-magnetic-decay-at-low-reynolds-numbers-across-cosmic-recombination",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -3334,7 +3457,7 @@
     "imageAlt_en": "Turbulent magnetic decay at low Reynolds numbers across cosmic recombination"
   },
   {
-    "id": 27,
+    "id": 28,
     "slug": "supermassive-black-hole-fuzzy-dark-matter-soliton-binary-system",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -3456,7 +3579,7 @@
     "storyKind": "science"
   },
   {
-    "id": 28,
+    "id": 29,
     "slug": "a-simple-form-of-the-kerr-newman-and-reissner-nordstrom-black-holes-accelerating-in-a-bertotti-r",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -3579,7 +3702,7 @@
     "imageAlt_en": "A simple form of the Kerr-Newman and Reissner-Nordström black holes accelerating in a Bertotti-Robinson field"
   },
   {
-    "id": 29,
+    "id": 30,
     "slug": "a-dual-atom-electrode-enables-stable-hydrogen-production-at-high-current-densities",
     "cat": "Física",
     "catCls": "fisica",
@@ -3693,7 +3816,7 @@
     "imageAlt_en": "A dual-atom electrode enables stable hydrogen production at high current densities"
   },
   {
-    "id": 30,
+    "id": 31,
     "slug": "nasa-s-moonfall-lunar-drones-taking-shape-at-jpl",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -3824,7 +3947,7 @@
     "storyKind": "science"
   },
   {
-    "id": 31,
+    "id": 32,
     "slug": "optical-variability-of-five-spider-pulsars-observed-with-tess",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -3938,7 +4061,7 @@
     "imageAlt_en": "Optical Variability of Five Spider Pulsars Observed with TESS"
   },
   {
-    "id": 32,
+    "id": 33,
     "slug": "nasa-s-curiosity-mars-rover-becomes-longest-operating-surface-mission",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -4088,7 +4211,7 @@
     "storyKind": "science"
   },
   {
-    "id": 33,
+    "id": 34,
     "slug": "hera-at-didymos-and-dimorphos-a-conversation-with-michael-kuppers-and-ian-carnelli",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -4319,7 +4442,7 @@
     "storyKind": "science"
   },
   {
-    "id": 34,
+    "id": 35,
     "slug": "nasa-s-roman-coronagraph-achieves-key-goal-suppressing-stellar-glare-more-than-10-millionfold",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -4359,7 +4482,6 @@
     ],
     "highlights_en": [
       "Focus: The Coronagraph Instrument on NASA's Nancy Grace Roman Space Telescope has passed a key milestone",
-      "Detail: science reporting. whenever possible, verify the cited primary source",
       "Editorial reading: science reporting; whenever possible, verify the cited primary source."
     ],
     "date": "23 dez 2026",
@@ -4447,7 +4569,7 @@
     "imageAlt_en": "NASA's Roman Coronagraph achieves key goal, suppressing stellar glare more than 10 millionfold"
   },
   {
-    "id": 35,
+    "id": 36,
     "slug": "nasa-moves-forward-on-phase-ii-design-for-a-kilometer-wide-super-telescope-on-the-moon",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -4607,7 +4729,7 @@
     "storyKind": "science"
   },
   {
-    "id": 36,
+    "id": 37,
     "slug": "dwarf-galaxy-reticulum-ii-s-meerkat-l-band-observation-ii-constraining-axion-like-particle-dark-",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -4729,7 +4851,7 @@
     "storyKind": "science"
   },
   {
-    "id": 37,
+    "id": 38,
     "slug": "gaussian-process-constraints-on-the-metric-of-sgr-a-from-its-shadow-to-its-stars",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -4843,7 +4965,7 @@
     "imageAlt_en": "Gaussian-process constraints on the metric of Sgr A* from its shadow to its stars"
   },
   {
-    "id": 38,
+    "id": 39,
     "slug": "two-massive-galaxies-had-already-stopped-forming-stars-less-than-a-billion-years-after-the-big-b",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -4957,7 +5079,7 @@
     "imageAlt_en": "Two massive galaxies had already stopped forming stars less than a billion years after the Big Bang"
   },
   {
-    "id": 39,
+    "id": 40,
     "slug": "como-tecnicas-de-remocao-de-carbono-ajudaram-a-implodir-a-cop31",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -5076,7 +5198,7 @@
     "storyKind": "science"
   },
   {
-    "id": 40,
+    "id": 41,
     "slug": "latest-updates-bepicolombo-s-arrival-at-mercury",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -5210,7 +5332,7 @@
     "storyKind": "science"
   },
   {
-    "id": 41,
+    "id": 42,
     "slug": "nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -5328,7 +5450,7 @@
     "storyKind": "science"
   },
   {
-    "id": 42,
+    "id": 43,
     "slug": "nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -5349,15 +5471,16 @@
     "body_pt": "<p>Este comunicado foi atualizado em 22 de dezembro de 2026, para refletir a cobertura mais recente e os horários de início da caminhada espacial 102 nos EUA. A NASA fornecerá cobertura de uma série de notícias dos EUA.</p><p>O astronauta da NASA e engenheiro de voo da Expedição 75, Anil Menon, conduz uma caminhada no espaço em 20 de agosto. Para saber mais sobre a pesquisa, operações e suas tripulações da Estação Espacial Internacional, visite: https: //www. nasa. gov/station -end- Sede de Joshua Finch / Jimi Russell.</p><p>AVISO DE MÍDIA M26-098 Sede da NASA O astronauta da NASA e engenheiro de vôo da Expedição 75, Anil Menon, conduz uma caminhada no espaço em 25 de agosto. A primeira caminhada no espaço está programada para começar às 7h30.</p><p>Dia 24, com cobertura a partir das 6h. Na caminhada espacial 102, o astronauta da NASA Anil Menon e o astronauta da CSA (Agência Espacial Canadense) Joshua Kutryk sairão da câmara de descompressão Quest da estação espacial para começar a trabalhar para substituir o módulo da bomba com defeito.</p><p>Menon servirá como membro da tripulação da caminhada espacial 1 e usará um terno com listras vermelhas. 26, a NASA agendará uma caminhada espacial subsequente, EUA.</p><p>Caminhada no espaço 103, onde dois astronautas removerão o módulo da bomba com falha e armazenarão temporariamente a unidade.</p><p class=\"art-source\"><a href=\"https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
     "body_en": "<p>Spacewalk 102, NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk will exit the space station’s Quest airlock to begin work to replace the failed. Menon will serve as spacewalk crew member 1 and wear a suit with red stripes.</p><p>Spacewalk 103, where two astronauts will remove the failed pump module and temporarily stow the unit. Spacewalks 102, 103, and 104, including coverage times, dates, and crew assignments, closer to each operation on the agency’s website and space station blog.</p><p>The spacewalks will be the 287th and 288th, and, if needed, the 289th conducted in support of space station assembly, maintenance, and upgrades.</p><p class=\"art-source\"><a href=\"https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
     "highlights": [
-      "Em foco: Este comunicado foi atualizado em 22 de dezembro de 2026, para refletir a cobertura mais recente e os horários de início da caminhada espacial 102"
+      "Ponto central: Este comunicado foi atualizado em 22 de dezembro de 2026, para refletir a cobertura mais recente e os horários de início da caminhada espacial 102.",
+      "Dado-chave: Este comunicado foi atualizado em 22 de dezembro de 2026, para refletir a cobertura mais recente e os horários de início da caminhada espacial."
     ],
     "highlights_pt": [
-      "Em foco: Este comunicado foi atualizado em 22 de dezembro de 2026, para refletir a cobertura mais recente e os horários de início da caminhada espacial 102"
+      "Ponto central: Este comunicado foi atualizado em 22 de dezembro de 2026, para refletir a cobertura mais recente e os horários de início da caminhada espacial 102.",
+      "Dado-chave: Este comunicado foi atualizado em 22 de dezembro de 2026, para refletir a cobertura mais recente e os horários de início da caminhada espacial."
     ],
     "highlights_en": [
-      "Focus: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U. S. spacewalk 102 start times",
-      "Detail: institutional release, useful as a primary source but not independent validation",
-      "Editorial reading: institutional release, useful as a primary source but not independent validation."
+      "Core point: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U. S. spacewalk 102 start times.",
+      "Key detail: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U. S. spacewalk 102 start times"
     ],
     "date": "22 dez 2026",
     "date_pt": "22 dez 2026",
@@ -5441,7 +5564,7 @@
     "imageAlt_en": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module"
   },
   {
-    "id": 43,
+    "id": 44,
     "slug": "nasa-s-golden-age-historic-2026-from-moon-to-mars",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -5576,7 +5699,7 @@
     "storyKind": "science"
   },
   {
-    "id": 44,
+    "id": 45,
     "slug": "on-the-naturalness-of-gravitational-waves-from-strong-first-order-phase-transitions",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -5690,7 +5813,7 @@
     "imageAlt_en": "On the naturalness of gravitational waves from strong first-order phase transitions"
   },
   {
-    "id": 45,
+    "id": 46,
     "slug": "two-loop-power-spectrum-one-loop-bispectrum-and-one-loop-trispectrum-of-galaxies-in-redshift-spa",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -5807,7 +5930,7 @@
     "imageAlt_en": "Two-Loop Power Spectrum, One-Loop Bispectrum, and One-Loop Trispectrum of Galaxies in Redshift Space"
   },
   {
-    "id": 46,
+    "id": 47,
     "slug": "exoplanet-atmospheric-characterization-with-elt-micado-through-simulated-long-slit-spectroscopy-",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -5926,7 +6049,7 @@
     "storyKind": "science"
   },
   {
-    "id": 47,
+    "id": 48,
     "slug": "hundreds-of-radio-loud-supermassive-black-hole-candidates-discovered-in-the-early-universe",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -6055,7 +6178,7 @@
     "storyKind": "science"
   },
   {
-    "id": 48,
+    "id": 49,
     "slug": "prospects-for-exoplanet-atmospheric-characterization-with-the-proposed-13-7-m-national-large-opt",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -6172,7 +6295,7 @@
     "imageAlt_en": "Prospects for Exoplanet Atmospheric Characterization with the Proposed 13.7 m National Large Optical-Infrared Telescope (NLOT)"
   },
   {
-    "id": 49,
+    "id": 50,
     "slug": "distributed-sequential-simulation-based-inference-for-massive-black-hole-binaries",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -6291,7 +6414,7 @@
     "storyKind": "science"
   },
   {
-    "id": 50,
+    "id": 51,
     "slug": "double-thermal-inflation-with-a-pev-scale-flaton-moduli-dilution-and-gravitational-wave-signatur",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -6408,7 +6531,7 @@
     "imageAlt_en": "Double Thermal Inflation with a PeV-Scale Flaton: Moduli Dilution and Gravitational Wave Signatures"
   },
   {
-    "id": 51,
+    "id": 52,
     "slug": "primordial-black-holes-from-hyperinflation-to-slow-roll-inflation-and-back",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -6525,7 +6648,7 @@
     "imageAlt_en": "Primordial Black Holes from Hyperinflation to Slow-Roll Inflation and Back"
   },
   {
-    "id": 52,
+    "id": 53,
     "slug": "beach-tennis-e-pickleball-ciencia-revela-os-beneficios-da-pratica-e-os-riscos-do-excesso",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -6647,7 +6770,7 @@
     "storyKind": "science"
   },
   {
-    "id": 53,
+    "id": 54,
     "slug": "what-was-the-christmas-star-science-and-mystery",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -6776,7 +6899,7 @@
     "storyKind": "science"
   },
   {
-    "id": 54,
+    "id": 55,
     "slug": "searching-for-dying-active-galactic-nuclei-at-scales-from-jet-to-narrow-line-region",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -6895,7 +7018,7 @@
     "storyKind": "science"
   },
   {
-    "id": 55,
+    "id": 56,
     "slug": "mucur-grmhd-testing-the-meridional-plane-code-and-relativistic-jets-from-equatorially-fed-kerr-b",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -7017,7 +7140,7 @@
     "storyKind": "science"
   },
   {
-    "id": 56,
+    "id": 57,
     "slug": "new-study-suggests-looking-for-dark-matter-in-the-very-early-universe",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -7137,7 +7260,7 @@
     "storyKind": "science"
   },
   {
-    "id": 57,
+    "id": 58,
     "slug": "unifying-the-compositions-and-dynamics-of-directly-imaged-planets-and-brown-dwarfs-evidence-for-",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -7254,7 +7377,7 @@
     "imageAlt_en": "Unifying the Compositions and Dynamics of Directly Imaged Planets and Brown Dwarfs: Evidence for Two Underlying Populations"
   },
   {
-    "id": 58,
+    "id": 59,
     "slug": "a-protein-in-nerve-cells-bends-the-rules-of-bundling",
     "cat": "Física",
     "catCls": "fisica",
@@ -7383,7 +7506,7 @@
     "imageAlt_en": "A protein in nerve cells bends the rules of bundling"
   },
   {
-    "id": 59,
+    "id": 60,
     "slug": "nasa-s-hubble-data-helps-crack-egg-shaped-dwarf-planet-s-interior",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -7539,7 +7662,7 @@
     "storyKind": "science"
   },
   {
-    "id": 60,
+    "id": 61,
     "slug": "saturn-s-moon-titan-how-its-icy-clouds-could-form-complex-organic-molecules",
     "cat": "Física",
     "catCls": "fisica",
@@ -7664,7 +7787,7 @@
     "storyKind": "science"
   },
   {
-    "id": 61,
+    "id": 62,
     "slug": "astronomers-discover-pulsar-system-with-unusually-elongated-orbit",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -7801,7 +7924,7 @@
     "imageAlt_en": "Astronomers discover pulsar system with unusually elongated orbit"
   },
   {
-    "id": 62,
+    "id": 63,
     "slug": "studying-spotted-lanternflies-pee-could-help-researchers-devise-ways-to-control-these-invasive-i",
     "cat": "Física",
     "catCls": "fisica",
@@ -7915,7 +8038,7 @@
     "imageAlt_en": "Studying spotted lanternflies' pee could help researchers devise ways to control these invasive insects"
   },
   {
-    "id": 63,
+    "id": 64,
     "slug": "researchers-develop-new-ways-to-understand-binding-in-complex-proteins",
     "cat": "Física",
     "catCls": "fisica",
@@ -8039,7 +8162,7 @@
     "imageAlt_en": "Researchers develop new ways to understand binding in complex proteins"
   },
   {
-    "id": 64,
+    "id": 65,
     "slug": "gravitational-wave-discoveries-reveal-black-hole-mysteries",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -8163,7 +8286,7 @@
     "imageAlt_en": "Gravitational wave discoveries reveal black hole mysteries"
   },
   {
-    "id": 65,
+    "id": 66,
     "slug": "first-images-from-roman-telescope-foretell-bright-future",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -8287,7 +8410,7 @@
     "imageAlt_en": "First images from Roman telescope foretell bright future"
   },
   {
-    "id": 66,
+    "id": 67,
     "slug": "two-tesla-field-shifts-exciton-energies-by-a-record-amount-in-a-layered-semiconductor",
     "cat": "Física",
     "catCls": "fisica",
@@ -8416,7 +8539,7 @@
     "storyKind": "science"
   },
   {
-    "id": 67,
+    "id": 68,
     "slug": "an-ancient-star-with-puzzling-chemical-fingerprints",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -8544,7 +8667,7 @@
     "imageAlt_en": "An Ancient Star With Puzzling Chemical Fingerprints"
   },
   {
-    "id": 68,
+    "id": 69,
     "slug": "tilt-wing-test-rig-test-1-twtr1-performance-data",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -8666,7 +8789,7 @@
     "storyKind": "science"
   },
   {
-    "id": 69,
+    "id": 70,
     "slug": "space-technology-early-stage-innovations-smallsat-technology-partnerships-released",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -8780,7 +8903,7 @@
     "imageAlt_en": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released"
   },
   {
-    "id": 70,
+    "id": 71,
     "slug": "what-is-fluctuation-engineering-how-light-in-the-dark-can-reshape-materials",
     "cat": "Física",
     "catCls": "fisica",
@@ -8894,7 +9017,7 @@
     "imageAlt_en": "What is fluctuation engineering? How light in the dark can reshape materials"
   },
   {
-    "id": 71,
+    "id": 72,
     "slug": "nasa-supported-mission-to-test-cryogenic-propellant-technologies",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -9011,7 +9134,7 @@
     "imageAlt_en": "NASA-Supported Mission to Test Cryogenic Propellant Technologies"
   },
   {
-    "id": 72,
+    "id": 73,
     "slug": "nasa-takes-quantum-communications-to-skies",
     "cat": "Física",
     "catCls": "fisica",
@@ -9125,7 +9248,7 @@
     "imageAlt_en": "NASA Takes Quantum Communications to Skies"
   },
   {
-    "id": 73,
+    "id": 74,
     "slug": "stasis-in-the-string-landscape",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -9239,7 +9362,7 @@
     "imageAlt_en": "Stasis in the string landscape"
   },
   {
-    "id": 74,
+    "id": 75,
     "slug": "efficient-and-accurate-galaxy-catalogs-with-massless-aggregation-particles-maps",
     "cat": "Física",
     "catCls": "fisica",
@@ -9353,7 +9476,7 @@
     "imageAlt_en": "Efficient and Accurate Galaxy Catalogs with Massless Aggregation Particles (MAPs)"
   },
   {
-    "id": 75,
+    "id": 76,
     "slug": "radiatively-corrected-inflation-in-minimal-u-1-b-l-act-constraints-and-reheating",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -9473,7 +9596,7 @@
     "imageAlt_en": "Radiatively corrected inflation in minimal \\(U(1)_{B-L}\\): ACT constraints and reheating"
   },
   {
-    "id": 76,
+    "id": 77,
     "slug": "move-over-dune-3-space-worms-splash-down-to-support-future-moon-missions",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -9593,7 +9716,7 @@
     "imageAlt_en": "Move over, 'Dune 3': Space worms splash down to support future moon missions"
   },
   {
-    "id": 77,
+    "id": 78,
     "slug": "from-galaxy-to-pdf-shapes-systematics-in-the-joint-weak-lensing-galaxy-clustering-pdf",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -9713,7 +9836,7 @@
     "imageAlt_en": "From galaxy to PDF shapes: Systematics in the joint weak lensing - galaxy clustering PDF"
   },
   {
-    "id": 78,
+    "id": 79,
     "slug": "exposicao-no-mac-usp-traca-panorama-de-cinco-decadas-de-videoarte",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -9830,7 +9953,7 @@
     "imageAlt_en": "Exposição no MAC-USP traça panorama de cinco décadas de videoarte"
   },
   {
-    "id": 79,
+    "id": 80,
     "slug": "ictp-saifr-promove-escola-sobre-modelagem-do-sistema-imunologico",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -9947,7 +10070,7 @@
     "imageAlt_en": "ICTP-SAIFR promove escola sobre modelagem do sistema imunológico"
   },
   {
-    "id": 80,
+    "id": 81,
     "slug": "revista-da-faculdade-de-saude-publica-da-usp-recebe-trabalhos-para-edicao-especial",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -10061,7 +10184,7 @@
     "imageAlt_en": "Revista da Faculdade de Saúde Pública da USP recebe trabalhos para edição especial"
   },
   {
-    "id": 81,
+    "id": 82,
     "slug": "galaxy-groups-seem-to-hasten-the-end-of-star-formation",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -10180,7 +10303,7 @@
     "storyKind": "science"
   },
   {
-    "id": 82,
+    "id": 83,
     "slug": "black-hole-spectroscopy-beyond-quasinormal-modes",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -10297,7 +10420,7 @@
     "imageAlt_en": "Black hole spectroscopy: beyond quasinormal modes"
   },
   {
-    "id": 83,
+    "id": 84,
     "slug": "ancient-galaxy-offers-clues-to-how-the-universe-s-first-stars-formed",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -10411,7 +10534,7 @@
     "imageAlt_en": "Ancient galaxy offers clues to how the universe's first stars formed"
   },
   {
-    "id": 84,
+    "id": 85,
     "slug": "destinations-galore",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -10525,7 +10648,7 @@
     "imageAlt_en": "Destinations galore"
   },
   {
-    "id": 85,
+    "id": 86,
     "slug": "venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -10644,7 +10767,7 @@
     "storyKind": "science"
   },
   {
-    "id": 86,
+    "id": 87,
     "slug": "evidence-stacks-up-webb-details-some-of-first-stars-to-form",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -10811,7 +10934,7 @@
     "storyKind": "science"
   },
   {
-    "id": 87,
+    "id": 88,
     "slug": "ancient-star-with-unique-chemistry-gives-clues-about-first-stars-in-the-universe",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -10970,7 +11093,7 @@
     "storyKind": "science"
   },
   {
-    "id": 88,
+    "id": 89,
     "slug": "how-lisa-can-guide-telescopes-before-massive-black-holes-merge",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -11089,7 +11212,7 @@
     "storyKind": "science"
   },
   {
-    "id": 89,
+    "id": 90,
     "slug": "orbit-recovery-and-demographics-from-a-simulated-exo-earth-survey-with-the-habitable-worlds-obse",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -11206,7 +11329,7 @@
     "imageAlt_en": "Orbit Recovery and Demographics from a Simulated Exo-Earth Survey with the Habitable Worlds Observatory"
   },
   {
-    "id": 90,
+    "id": 91,
     "slug": "a-black-hole-with-a-smooth-center-can-still-be-unstable-inside-at-its-inner-horizon",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -11344,7 +11467,7 @@
     "storyKind": "science"
   },
   {
-    "id": 91,
+    "id": 92,
     "slug": "earth-s-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -11463,7 +11586,7 @@
     "storyKind": "science"
   },
   {
-    "id": 92,
+    "id": 93,
     "slug": "curso-de-verao-sobre-o-sistema-solar-para-professores-de-ensino-medio-da-america-latina",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -11582,7 +11705,7 @@
     "storyKind": "science"
   },
   {
-    "id": 93,
+    "id": 94,
     "slug": "a-mineracao-do-futuro-e-o-futuro-da-mineracao",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -11701,7 +11824,7 @@
     "storyKind": "science"
   },
   {
-    "id": 94,
+    "id": 95,
     "slug": "rede-apoiada-pela-fapesp-vai-conectar-laboratorios-e-startups-para-converter-pesquisa-em-politic",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -11848,7 +11971,7 @@
     "storyKind": "science"
   },
   {
-    "id": 95,
+    "id": 96,
     "slug": "the-star-of-bethlehem-may-not-have-been-a-real-star",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -11972,7 +12095,7 @@
     "imageAlt_en": "The Star of Bethlehem may not have been a real star"
   },
   {
-    "id": 96,
+    "id": 97,
     "slug": "tiny-nanowires-pave-the-way-for-ultrasensitive-infrared-imaging",
     "cat": "Física",
     "catCls": "fisica",
@@ -12096,7 +12219,7 @@
     "imageAlt_en": "Tiny nanowires pave the way for ultrasensitive infrared imaging"
   },
   {
-    "id": 97,
+    "id": 98,
     "slug": "a-century-of-quantum-spin-from-probing-protons-to-searching-for-dark-matter",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -12239,7 +12362,7 @@
     "storyKind": "science"
   },
   {
-    "id": 98,
+    "id": 99,
     "slug": "the-limits-of-black-hole-spectroscopy",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -12353,7 +12476,7 @@
     "imageAlt_en": "The limits of black hole spectroscopy"
   },
   {
-    "id": 99,
+    "id": 100,
     "slug": "beyond-little-red-dots-a-rubies-census-of-broad-line-agn-at-3-z-9",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -12471,130 +12594,5 @@
     "imageAlt": "Censo do Telescópio James Webb revela núcleos galácticos ativos no universo primitivo",
     "imageAlt_pt": "Censo do Telescópio James Webb revela núcleos galácticos ativos no universo primitivo",
     "imageAlt_en": "Beyond Little Red Dots: a RUBIES Census of Broad-line AGN at $3<z<9$"
-  },
-  {
-    "id": 100,
-    "slug": "simulation-based-inference-of-the-galaxy-halo-connection-with-knn-statistics-in-deep-photometric",
-    "cat": "Cosmologia",
-    "catCls": "cosmologia",
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hubble_ultra_deep_field.jpg/1280px-Hubble_ultra_deep_field.jpg",
-    "inline_images": [],
-    "video": null,
-    "audio": null,
-    "title": "Inferência baseada em simulação revela a conexão entre galáxias e halos em levantamentos fotométricos profundos",
-    "title_pt": "Inferência baseada em simulação revela a conexão entre galáxias e halos em levantamentos fotométricos profundos",
-    "title_en": "Simulation-based inference of the galaxy-halo connection with kNN statistics in deep photometric surveys",
-    "sub": "Pesquisadores desenvolveram uma técnica que utiliza estatísticas de vizinhos mais próximos para mapear com maior precisão a ligação entre galáxias e halos de matéria escura usando.",
-    "sub_pt": "Pesquisadores desenvolveram uma técnica que utiliza estatísticas de vizinhos mais próximos para mapear com maior precisão a ligação entre galáxias e halos de matéria escura usando.",
-    "sub_en": "Given an assumed cosmology and structure formation model, the galaxy-halo connection can be inferred from galaxy clustering.",
-    "excerpt": "Pesquisadores desenvolveram uma técnica que utiliza estatísticas de vizinhos mais próximos para mapear com maior precisão a ligação entre galáxias e halos de matéria escura usando dados fotométricos.",
-    "excerpt_pt": "Pesquisadores desenvolveram uma técnica que utiliza estatísticas de vizinhos mais próximos para mapear com maior precisão a ligação entre galáxias e halos de matéria escura usando dados fotométricos.",
-    "excerpt_en": "Given an assumed cosmology and structure formation model, the galaxy-halo connection can be inferred from galaxy clustering.",
-    "body": "<p>Para contornar essa barreira analítica, os cientistas desenvolveram uma estrutura de inferência baseada em simulações em nível de catálogo. O método consiste em popular halos de matéria escura em simulações de N-corpos utilizando modelos de distribuição de ocupação. Em seguida, os pesquisadores atribuem desvios para o vermelho simulados às galáxias artificiais, incorporando a dispersão estatística real observada entre dados verdadeiros e fotométricos. O conjunto passa então pelas mesmas máscaras de observação dos telescópios, permitindo comparações diretas e justas entre o universo virtual e o real.</p><p>A etapa seguinte emprega um estimador neural de posteriori para aprender os parâmetros físicos diretamente a partir de dados observacionais. Esse sistema analisa a função angular de dois pontos, distribuições projetadas de k-vizinhos mais próximos e a densidade numérica das galáxias. A aplicação dessa metodologia em campos astronômicos profundos, como o COSMOS e o XMM-LSS, abrangeu quatro faixas distintas de desvio para o vermelho, demonstrando a robustez do procedimento frente à complexidade dos dados reais coletados por instrumentos avançados.</p><p>O grande diferencial do trabalho reside na inclusão das estatísticas de vizinhos mais próximos, conhecidas como kNN. Essa ferramenta matemática reduziu drasticamente o volume posterior em todas as análises realizadas, alcançando um fator mediano de melhora de 3, 6 nas combinações dos levantamentos. Esse ganho de precisão nos dados reais confirma as previsões obtidas anteriormente em testes com catálogos simulados, validando a eficácia da abordagem estatística no mapeamento da estrutura cósmica em grande escala.</p><p>As estatísticas de kNN fornecem informações cruciais especialmente sobre os parâmetros das galáxias satélites. Nas amostras com os menores limites de massa estelar, a técnica consegue medir com precisão a massa do halo abaixo da qual nenhuma galáxia satélite consegue se hospedar. Essa restrição física específica dificilmente seria alcançada apenas com o uso da tradicional aglomeração angular e da contagem de densidade numérica, provando o valor complementar da nova métrica.</p><p>A arquitetura computacional desenvolvida apresenta alta flexibilidade operacional. Como o modelo físico da conexão galáxia-halo e as estatísticas resumidas entram apenas na etapa de simulação, qualquer um desses componentes pode ser substituído sem a necessidade de reescrever o método de inferência. Essa versatilidade garante que a ferramenta esteja pronta para ser aplicada diretamente nos vastos conjuntos de dados que serão gerados pelos futuros levantamentos do observatório Vera C. Rubin e do telescópio espacial Euclid.</p>",
-    "body_pt": "<p>Para contornar essa barreira analítica, os cientistas desenvolveram uma estrutura de inferência baseada em simulações em nível de catálogo. O método consiste em popular halos de matéria escura em simulações de N-corpos utilizando modelos de distribuição de ocupação. Em seguida, os pesquisadores atribuem desvios para o vermelho simulados às galáxias artificiais, incorporando a dispersão estatística real observada entre dados verdadeiros e fotométricos. O conjunto passa então pelas mesmas máscaras de observação dos telescópios, permitindo comparações diretas e justas entre o universo virtual e o real.</p><p>A etapa seguinte emprega um estimador neural de posteriori para aprender os parâmetros físicos diretamente a partir de dados observacionais. Esse sistema analisa a função angular de dois pontos, distribuições projetadas de k-vizinhos mais próximos e a densidade numérica das galáxias. A aplicação dessa metodologia em campos astronômicos profundos, como o COSMOS e o XMM-LSS, abrangeu quatro faixas distintas de desvio para o vermelho, demonstrando a robustez do procedimento frente à complexidade dos dados reais coletados por instrumentos avançados.</p><p>O grande diferencial do trabalho reside na inclusão das estatísticas de vizinhos mais próximos, conhecidas como kNN. Essa ferramenta matemática reduziu drasticamente o volume posterior em todas as análises realizadas, alcançando um fator mediano de melhora de 3, 6 nas combinações dos levantamentos. Esse ganho de precisão nos dados reais confirma as previsões obtidas anteriormente em testes com catálogos simulados, validando a eficácia da abordagem estatística no mapeamento da estrutura cósmica em grande escala.</p><p>As estatísticas de kNN fornecem informações cruciais especialmente sobre os parâmetros das galáxias satélites. Nas amostras com os menores limites de massa estelar, a técnica consegue medir com precisão a massa do halo abaixo da qual nenhuma galáxia satélite consegue se hospedar. Essa restrição física específica dificilmente seria alcançada apenas com o uso da tradicional aglomeração angular e da contagem de densidade numérica, provando o valor complementar da nova métrica.</p><p>A arquitetura computacional desenvolvida apresenta alta flexibilidade operacional. Como o modelo físico da conexão galáxia-halo e as estatísticas resumidas entram apenas na etapa de simulação, qualquer um desses componentes pode ser substituído sem a necessidade de reescrever o método de inferência. Essa versatilidade garante que a ferramenta esteja pronta para ser aplicada diretamente nos vastos conjuntos de dados que serão gerados pelos futuros levantamentos do observatório Vera C. Rubin e do telescópio espacial Euclid.</p>",
-    "body_en": "<p>Given an assumed cosmology and structure formation model, the galaxy-halo connection can be inferred from galaxy clustering.</p><p>Modern analyses must increasingly incorporate beyond-two-point statistics, photometric-redshift uncertainties, complex survey masks and cosmic variance to achieve the required. We therefore develop a catalogue-level simulation-based inference framework.</p><p>We populate N-body lightcones with a halo occupation distribution (HOD), assign the mock galaxies redshift bins from the population scatter between true and photometric redshift. A neural posterior estimator then learns the posterior of the HOD parameters from the angular two-point function, projected k-nearest-neighbour (kNN) distributions and number.</p><p>We apply the framework to the deep COSMOS and XMM-LSS fields in four redshift bins over 0.25 &lt; z &lt; 1.5, fitting each field separately and then one HOD to both. Adding the kNN statistics shrinks the posterior volume in all fits, by a median factor of 3.6 in the joint survey fits, consistent with the gain in mocks.</p><p>The kNN statistics add information mainly on the satellite parameters: in the samples with the lowest stellar-mass thresholds they measure the halo mass below which no satellite. Because the galaxy-halo connection model and the summary statistics enter only through the simulator, either can be replaced without changing the inference method.</p><p>The framework can be applied directly to the deep fields of Euclid and LSST.</p><p class=\"art-source\"><a href=\"https://arxiv.org/abs/2612.29401v1\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
-    "highlights": [
-      "Em foco: Pesquisadores desenvolveram uma técnica que utiliza estatísticas de vizinhos mais próximos para mapear com maior precisão a ligação entre galáxias e",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
-    ],
-    "highlights_pt": [
-      "Em foco: Pesquisadores desenvolveram uma técnica que utiliza estatísticas de vizinhos mais próximos para mapear com maior precisão a ligação entre galáxias e",
-      "Leitura editorial: resultado provisório, ainda sem revisão por pares formal."
-    ],
-    "highlights_en": [
-      "Focus: Given an assumed cosmology and structure formation model, the galaxy-halo connection can be inferred from galaxy clustering",
-      "Editorial reading: provisional result, not yet formally peer reviewed."
-    ],
-    "date": "17 dez 2026",
-    "date_pt": "17 dez 2026",
-    "date_en": "17 Dec 2026",
-    "time": "18h53",
-    "time_pt": "18h53",
-    "time_en": "18: 53 UTC",
-    "read": "4 min de leitura",
-    "read_pt": "4 min de leitura",
-    "read_en": "4 min read",
-    "publishedIso": "2026-12-17T18:53:19+00:00",
-    "lastModifiedIso": "2026-12-19T16:22:16+00:00",
-    "source": "arXiv Cosmology",
-    "sourceDomain": "arxiv. org",
-    "sourceType": "preprint",
-    "sourceTypeLabel": "Preprint",
-    "sourceTypeLabel_pt": "Preprint",
-    "sourceTypeLabel_en": "Preprint",
-    "sourceNote": "Preprint em circulação técnica. Resultado provisório, ainda sem revisão por pares formal.",
-    "sourceNote_pt": "Preprint em circulação técnica. Resultado provisório, ainda sem revisão por pares formal.",
-    "sourceNote_en": "Preprint in technical circulation. Preliminary result, not yet peer reviewed.",
-    "evidenceKey": "preprint",
-    "evidenceLabel": "Resultado provisório",
-    "evidenceLabel_pt": "Resultado provisório",
-    "evidenceLabel_en": "Preliminary result",
-    "editorialBand": "high",
-    "editorialBandLabel": "Alta prioridade",
-    "editorialBandLabel_pt": "Alta prioridade",
-    "editorialBandLabel_en": "High priority",
-    "keywords": [
-      "Cosmologia",
-      "arXiv Cosmology",
-      "Cosmos Week",
-      "Simulation",
-      "based inference of the galaxy",
-      "halo connection with kNN statistics in deep photometric surveys"
-    ],
-    "keywords_pt": [
-      "Cosmologia",
-      "arXiv Cosmology",
-      "Cosmos Week",
-      "Simulation",
-      "based inference of the galaxy",
-      "halo connection with kNN statistics in deep photometric surveys"
-    ],
-    "keywords_en": [
-      "Cosmologia",
-      "arXiv Cosmology",
-      "Cosmos Week",
-      "Simulation",
-      "based inference of the galaxy",
-      "halo connection with kNN statistics in deep photometric surveys"
-    ],
-    "srcUrl": "https://arxiv.org/abs/2612.29401v1",
-    "realUrl": "https://www.cosmosweek.com/?article=simulation-based-inference-of-the-galaxy-halo-connection-with-knn-statistics-in-deep-photometric",
-    "realUrl_pt": "https://www.cosmosweek.com/?article=simulation-based-inference-of-the-galaxy-halo-connection-with-knn-statistics-in-deep-photometric",
-    "realUrl_en": "https://www.cosmosweek.com/?article=simulation-based-inference-of-the-galaxy-halo-connection-with-knn-statistics-in-deep-photometric&lang=en",
-    "shareUrl": "https://www.cosmosweek.com/noticia/simulation-based-inference-of-the-galaxy-halo-connection-with-knn-statistics-in-deep-photometric/",
-    "shareUrl_pt": "https://www.cosmosweek.com/noticia/simulation-based-inference-of-the-galaxy-halo-connection-with-knn-statistics-in-deep-photometric/",
-    "shareUrl_en": "https://www.cosmosweek.com/en/news/simulation-based-inference-of-the-galaxy-halo-connection-with-knn-statistics-in-deep-photometric/",
-    "canonicalUrl": "https://www.cosmosweek.com/noticia/simulation-based-inference-of-the-galaxy-halo-connection-with-knn-statistics-in-deep-photometric/",
-    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/simulation-based-inference-of-the-galaxy-halo-connection-with-knn-statistics-in-deep-photometric/",
-    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/simulation-based-inference-of-the-galaxy-halo-connection-with-knn-statistics-in-deep-photometric/",
-    "defaultLanguage": "pt-BR",
-    "availableLanguages": [
-      "pt-BR",
-      "en-US"
-    ],
-    "featured": false,
-    "trending": false,
-    "isPreprint": true,
-    "geminiReviewed": false,
-    "geminiModel": "gemini-2.5-flash",
-    "reviewStatus": "success",
-    "reviewProvider": "gemini",
-    "score": 84,
-    "scoreBreakdown": {
-      "source": 64,
-      "evidence": 39,
-      "relevance": 100,
-      "accessibility": 60,
-      "novelty": 52
-    },
-    "ptLanguageStatus": "pt",
-    "imageAlt": "Inferência baseada em simulação revela a conexão entre galáxias e halos em levantamentos fotométricos profundos",
-    "imageAlt_pt": "Inferência baseada em simulação revela a conexão entre galáxias e halos em levantamentos fotométricos profundos",
-    "imageAlt_en": "Simulation-based inference of the galaxy-halo connection with kNN statistics in deep photometric surveys",
-    "coverageKind": "preprint",
-    "coverageKindLabel": "Preprint",
-    "coverageKindLabel_pt": "Preprint",
-    "coverageKindLabel_en": "Preprint",
-    "storyKind": "science"
   }
 ]
