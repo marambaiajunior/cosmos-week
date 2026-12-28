@@ -1,0 +1,874 @@
+/* Cosmos Week, camada de navegação moderna (dez/2026)
+   Tema escuro espacial com acento teal, carregado depois de main.css e
+   modern.css. Só sobrescreve superfícies, cores e estados de navegação;
+   o layout estrutural continua vindo das folhas anteriores. */
+
+:root {
+  color-scheme: dark;
+  --bg: #050b14;
+  --bg-2: #081120;
+  --bg-3: #0b1728;
+  --ink: #e9eff8;
+  --ink-2: #c6d2e3;
+  --ink-3: #a3b4ca;
+  --ink-4: #8699b1;
+  --line: rgba(148, 184, 220, .16);
+  --line-2: rgba(148, 184, 220, .3);
+  --accent: #5eead4;
+  --accent-2: #2dd4bf;
+  --accent-light: rgba(94, 234, 212, .12);
+  --accent-dark: #99f6e4;
+  --cyan: #5eead4;
+  --cyan-light: rgba(94, 234, 212, .12);
+  --gold: #fbbf24;
+  --gold-light: rgba(251, 191, 36, .12);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, .35), 0 6px 18px rgba(0, 0, 0, .28);
+  --shadow: 0 14px 34px rgba(0, 0, 0, .42);
+  --shadow-lg: 0 28px 80px rgba(0, 0, 0, .55);
+  --cw-surface: linear-gradient(180deg, #0c1a2d 0%, #081322 100%);
+  --cw-surface-2: rgba(13, 27, 45, .72);
+  --cw-teal-ink: #04241d;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body.modern-editorial {
+  background:
+    radial-gradient(1100px 520px at 85% -120px, rgba(45, 212, 191, .13), transparent 62%),
+    radial-gradient(900px 480px at -10% 240px, rgba(56, 120, 246, .12), transparent 60%),
+    linear-gradient(180deg, #071120 0%, #050b14 420px, #050b14 100%);
+  color: var(--ink);
+}
+
+::selection {
+  background: rgba(94, 234, 212, .32);
+  color: #f2fffc;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Barra superior e cabeçalho fixo com vidro fosco */
+.topbar {
+  background: rgba(4, 10, 19, .92);
+}
+
+.topbar-inner strong {
+  color: var(--accent);
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(6, 14, 25, .82);
+  border-bottom: 1px solid rgba(94, 234, 212, .16);
+  box-shadow: 0 12px 38px rgba(0, 0, 0, .34);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+}
+
+.site-header.cw-scrolled {
+  background: rgba(5, 11, 20, .94);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, .5);
+}
+
+.logo-mark {
+  color: var(--accent);
+  background: linear-gradient(145deg, rgba(94, 234, 212, .18), rgba(56, 120, 246, .1));
+  border-color: rgba(94, 234, 212, .38);
+}
+
+.logo-mark svg circle {
+  fill: var(--accent);
+}
+
+.logo-title em {
+  color: var(--accent);
+}
+
+.nav-link {
+  color: #b7c6da;
+}
+
+.nav-link:hover,
+.nav-link.on,
+.nav-link[aria-current="page"] {
+  color: #ffffff;
+  background: rgba(94, 234, 212, .1);
+}
+
+.nav-link.on::after,
+.nav-link[aria-current="page"]::after {
+  position: absolute;
+  right: 11px;
+  bottom: 4px;
+  left: 11px;
+  height: 2px;
+  content: "";
+  background: linear-gradient(90deg, var(--accent), #38bdf8);
+  border-radius: 999px;
+}
+
+.searchbox input {
+  background: rgba(255, 255, 255, .06);
+  border: 1px solid rgba(148, 184, 220, .22);
+}
+
+.searchbox input:focus {
+  border-color: rgba(94, 234, 212, .55);
+  box-shadow: 0 0 0 3px rgba(94, 234, 212, .16);
+}
+
+.lang-switch a.on,
+.lang-switch a[aria-current="true"] {
+  color: var(--cw-teal-ink);
+  background: var(--accent);
+}
+
+.social-icon-link:hover {
+  color: var(--accent);
+  border-color: rgba(94, 234, 212, .5);
+}
+
+/* Faixa de destaques e categorias */
+.ticker {
+  background: rgba(8, 18, 33, .66);
+  border-top: 1px solid rgba(148, 184, 220, .1);
+}
+
+.ticker-badge {
+  color: var(--cw-teal-ink);
+  background: var(--accent);
+}
+
+.catbar {
+  background: rgba(7, 16, 29, .88);
+  border-bottom: 1px solid var(--line);
+  box-shadow: none;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.cat-pill {
+  color: var(--ink-3);
+  border: 1px solid transparent;
+}
+
+.cat-pill:hover {
+  color: #ffffff;
+  background: rgba(94, 234, 212, .1);
+  border-color: rgba(94, 234, 212, .3);
+}
+
+.cat-pill.on,
+.cat-pill[aria-pressed="true"] {
+  color: var(--cw-teal-ink);
+  background: var(--accent);
+  border-color: var(--accent);
+  box-shadow: 0 8px 20px rgba(45, 212, 191, .28);
+}
+
+/* Seções e grade de notícias */
+.section-head {
+  border-bottom-color: var(--line);
+}
+
+.section-title {
+  color: var(--ink);
+}
+
+.section-kicker {
+  color: var(--ink-3);
+}
+
+.section-link {
+  color: var(--accent);
+  background: var(--accent-light);
+  border: 1px solid rgba(94, 234, 212, .28);
+}
+
+.section-link:hover {
+  color: var(--cw-teal-ink);
+  background: var(--accent);
+}
+
+.hero-primary,
+.hero-side-card,
+.visual-card {
+  border: 1px solid rgba(148, 184, 220, .2);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+}
+
+.story-card,
+.compact-item {
+  color: var(--ink);
+  background: var(--cw-surface);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-sm);
+}
+
+.story-card:hover,
+.compact-item:hover {
+  border-color: rgba(94, 234, 212, .45);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, .48);
+}
+
+.card-cover,
+.compact-cover {
+  background: linear-gradient(135deg, #12263f, #0a1829);
+}
+
+.headline-md {
+  color: var(--ink);
+}
+
+.deck.small {
+  color: var(--ink-3);
+}
+
+.label,
+.status-chip,
+.meta-chip {
+  color: var(--accent);
+  background: var(--accent-light);
+  border: 1px solid rgba(94, 234, 212, .26);
+}
+
+.meta-row,
+.compact-meta {
+  color: var(--ink-4);
+}
+
+/* Barra lateral */
+.widget,
+.highlights-box,
+.source-box,
+.score-box,
+.warning-box,
+.share-box {
+  background: var(--cw-surface);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-sm);
+}
+
+.widget-head,
+.box-head {
+  color: var(--ink);
+  background: rgba(94, 234, 212, .06);
+  border-bottom: 1px solid var(--line);
+}
+
+.trend-item,
+.sidebar-story-item {
+  color: var(--ink);
+  border-bottom-color: rgba(148, 184, 220, .12);
+}
+
+.trend-item:hover,
+.sidebar-story-item:hover {
+  color: var(--accent);
+}
+
+.trend-num {
+  color: var(--accent);
+}
+
+.trend-meta,
+.sidebar-story-meta,
+.sidebar-story-kicker {
+  color: var(--ink-4);
+}
+
+.topic-map {
+  background: var(--cw-surface);
+  border: 1px solid var(--line);
+}
+
+.topic-chip {
+  color: var(--ink-2);
+  background: rgba(255, 255, 255, .04);
+  border-color: var(--line);
+}
+
+.topic-chip:hover {
+  color: var(--accent);
+  background: var(--accent-light);
+  border-color: rgba(94, 234, 212, .4);
+}
+
+/* Arquivo e botões */
+.archive-stat,
+.archive-summary {
+  background: var(--cw-surface);
+  border: 1px solid var(--line);
+}
+
+.archive-stat-num {
+  color: var(--accent);
+}
+
+.archive-load-more {
+  color: var(--cw-teal-ink);
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.archive-load-more:hover {
+  background: #7ff0dd;
+}
+
+.ghost-btn {
+  color: var(--ink-2);
+  border-color: var(--line-2);
+  background: rgba(255, 255, 255, .03);
+}
+
+.ghost-btn:hover {
+  color: var(--accent);
+  border-color: rgba(94, 234, 212, .5);
+}
+
+.primary-btn {
+  color: var(--cw-teal-ink);
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.cookie-banner {
+  color: var(--ink);
+  background: rgba(9, 20, 36, .97);
+  border-color: var(--line-2);
+}
+
+.cookie-banner .ghost-btn {
+  color: var(--ink-2);
+  border-color: var(--line-2);
+}
+
+.cookie-banner .primary-btn {
+  color: var(--cw-teal-ink);
+  background: var(--accent);
+}
+
+/* Rodapé */
+.site-footer {
+  background: #040a13;
+  border-top: 1px solid rgba(94, 234, 212, .14);
+}
+
+.footer-links a:hover {
+  color: var(--accent);
+}
+
+/* Botão voltar ao topo, injetado por nav-modern.js */
+.cw-to-top {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 1100;
+  display: grid;
+  width: 46px;
+  height: 46px;
+  place-items: center;
+  color: var(--cw-teal-ink);
+  background: var(--accent);
+  border: 0;
+  border-radius: 999px;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, .45);
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(10px);
+  transition: opacity .2s var(--ease), transform .2s var(--ease);
+}
+
+.cw-to-top.cw-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: none;
+}
+
+.cw-to-top svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Menu mobile: painel escuro de vidro */
+@media (max-width: 900px) {
+  body.nav-open .main-nav {
+    background: rgba(6, 14, 25, .97);
+    border-bottom: 1px solid rgba(94, 234, 212, .2);
+    box-shadow: 0 28px 60px rgba(0, 0, 0, .55);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+  }
+
+  body.nav-open .main-nav .nav-link {
+    min-height: 48px;
+    font-size: 15px;
+  }
+
+  .story-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .story-card,
+  .compact-item,
+  .cw-to-top {
+    transition: none;
+  }
+}
+
+/* Página de guias (estilo inline próprio) */
+body.modern-editorial .top {
+  background: rgba(6, 14, 25, .92);
+  border-bottom: 1px solid rgba(94, 234, 212, .2);
+}
+
+body.modern-editorial .brand em {
+  color: var(--accent);
+}
+
+body.modern-editorial .nav a:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+body.modern-editorial .card,
+body.modern-editorial .article {
+  background: var(--cw-surface);
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+body.modern-editorial .lead,
+body.modern-editorial .side p,
+body.modern-editorial .side li,
+body.modern-editorial .footer {
+  color: var(--ink-3);
+}
+
+body.modern-editorial .kicker {
+  color: var(--accent);
+}
+
+body.modern-editorial .notice {
+  background: var(--accent-light);
+  border-left-color: var(--accent);
+  color: var(--ink-2);
+}
+
+/* Páginas de notícia (article-base): mesmo tema escuro */
+body:not(.modern-editorial) {
+  --bg: #050b14;
+  --panel: #0a1728;
+  --panel-soft: #0c1c30;
+  --ink: #e9eff8;
+  --muted: #a3b4ca;
+  --line: rgba(148, 184, 220, .18);
+  --accent: #5eead4;
+  --accent-dark: #99f6e4;
+  --accent-soft: rgba(94, 234, 212, .1);
+  --accent-ink: #c9f7ee;
+  --shadow: 0 18px 48px rgba(0, 0, 0, .45);
+  background:
+    radial-gradient(1000px 460px at 85% -120px, rgba(45, 212, 191, .12), transparent 62%),
+    linear-gradient(180deg, #071120 0%, #050b14 420px, #050b14 100%);
+  color: var(--ink);
+}
+
+body:not(.modern-editorial) .dek {
+  color: var(--ink-2, #c6d2e3);
+}
+
+body:not(.modern-editorial) .editorial-panel p,
+body:not(.modern-editorial) .editorial-panel li {
+  color: #c6d2e3;
+}
+
+body:not(.modern-editorial) .pill-link {
+  background: rgba(255, 255, 255, .04);
+  color: var(--accent);
+}
+
+body:not(.modern-editorial) .kicker-row span {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-color: rgba(94, 234, 212, .3);
+}
+
+body:not(.modern-editorial) .hero {
+  background: #0a1829;
+  border-bottom-color: var(--line);
+}
+
+body:not(.modern-editorial) .body blockquote {
+  border-left-color: rgba(94, 234, 212, .5);
+  color: #c6d2e3;
+}
+
+/* Contraste forte nos cards e superfícies das páginas de notícia
+   (correção de 13/12/2026: título de "Leitura relacionada" estava
+   quase invisível, texto claro sobre card branco). Superfície escura
+   com texto claro, ou superfície clara com texto escuro, nunca os dois
+   claros. Vale também sobre o tema claro injetado pelo article-layout.js. */
+body:not(.modern-editorial) .related-item,
+html.cw-story-reflow .related-item {
+  background: #0c1c30 !important;
+  border-color: rgba(148, 184, 220, .28) !important;
+  color: #e9eff8 !important;
+}
+body:not(.modern-editorial) .related-item:hover,
+html.cw-story-reflow .related-item:hover {
+  border-color: rgba(94, 234, 212, .55) !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .4) !important;
+}
+body:not(.modern-editorial) .related-title,
+html.cw-story-reflow .related-title {
+  color: #f2f6fc !important;
+}
+body:not(.modern-editorial) .related-kicker,
+html.cw-story-reflow .related-kicker {
+  color: #5eead4 !important;
+}
+body:not(.modern-editorial) .related-meta,
+html.cw-story-reflow .related-meta {
+  color: #b7c6da !important;
+}
+body:not(.modern-editorial) .story-tool-btn,
+body:not(.modern-editorial) .story-link-btn,
+body:not(.modern-editorial) .btn,
+body:not(.modern-editorial) .pill-link,
+body:not(.modern-editorial) .skip-link {
+  background: #0c1c30 !important;
+  color: #e9eff8 !important;
+  border-color: rgba(148, 184, 220, .32) !important;
+}
+body:not(.modern-editorial) .story-tool-btn.primary,
+body:not(.modern-editorial) .story-link-btn.primary,
+body:not(.modern-editorial) .btn.primary {
+  background: #0f766e !important;
+  color: #ffffff !important;
+  border-color: #0f766e !important;
+}
+body:not(.modern-editorial) .meta-chip {
+  background: #0c1c30 !important;
+  border-color: rgba(148, 184, 220, .24) !important;
+}
+body:not(.modern-editorial) .meta-chip span {
+  color: #a3b4ca !important;
+}
+body:not(.modern-editorial) .meta-chip strong {
+  color: #f2f6fc !important;
+}
+body:not(.modern-editorial) .editorial-strap {
+  background: rgba(94, 234, 212, .1) !important;
+  border-color: rgba(94, 234, 212, .35) !important;
+  color: #c9f7ee !important;
+}
+body:not(.modern-editorial) .editorial-strap strong {
+  color: #5eead4 !important;
+}
+body:not(.modern-editorial) .book-context-btn {
+  background: #2a1c12 !important;
+  color: #f5d9bd !important;
+  border-color: #8a5a3b !important;
+}
+body:not(.modern-editorial) .hero,
+body:not(.modern-editorial) .preview-inline-figure img {
+  background: #0c1c30 !important;
+}
+
+/* Correção mobile de 13/12/2026 (prints do Humberto no iPhone):
+   cabeçalho compacto, PT/EN lado a lado, busca em largura total com o
+   botão dentro, categorias em fileira rolável sem vazar, título que
+   cabe na tela, skip link só no foco de teclado e cards clicáveis em
+   toda a área. Esta camada é a última a carregar, então as regras
+   abaixo vencem main.css e modern.css e sobrevivem à coleta diária. */
+
+html,
+body {
+  overflow-x: clip;
+}
+
+img,
+video,
+iframe {
+  max-width: 100%;
+}
+
+/* Skip link: escondido até receber foco de teclado */
+.skip-link {
+  position: fixed;
+  top: -120px;
+  left: 16px;
+  z-index: 10000;
+  padding: 10px 14px;
+  color: var(--cw-teal-ink);
+  background: var(--accent);
+  border-radius: 8px;
+  font: 600 13px/1.2 system-ui, sans-serif;
+  text-decoration: none;
+  transition: top .16s ease;
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  top: 12px;
+}
+
+/* Rótulos só para leitor de tela nunca aparecem na tela */
+.sr-only,
+.visually-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+/* Título grande sempre cabe na largura */
+h1,
+.headline-xl {
+  max-width: 100%;
+  overflow-wrap: break-word;
+}
+
+/* Cards são links de verdade: toque em qualquer parte abre a matéria,
+   sem camada interna interceptando o clique */
+a.hero-primary,
+a.visual-card,
+a.story-card,
+a.compact-item,
+a.hero-side-card {
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: rgba(94, 234, 212, .25);
+}
+
+a.hero-primary *,
+a.visual-card *,
+a.story-card *,
+a.compact-item *,
+a.hero-side-card * {
+  pointer-events: none;
+}
+
+@media (max-width: 760px) {
+  .topbar,
+  .ticker {
+    display: none;
+  }
+
+  /* Cabeçalho compacto: logo, PT/EN e hambúrguer na mesma linha,
+     busca em largura total na linha de baixo */
+  .header-inner {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    grid-template-areas: "logo tools toggle";
+    align-items: center;
+    gap: 8px;
+    height: auto;
+    min-height: 0;
+    padding: 10px 14px 56px;
+  }
+
+  .logo {
+    grid-area: logo;
+    min-width: 0;
+  }
+
+  .logo-title {
+    font-size: clamp(19px, 5.6vw, 22px);
+    white-space: nowrap;
+  }
+
+  .logo-sub {
+    display: none;
+  }
+
+  .header-tools {
+    grid-area: tools;
+    position: static;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+  }
+
+  .header-tools .social-icon-link,
+  .header-tools .ghost-btn,
+  .header-tools .primary-btn {
+    display: none !important;
+  }
+
+  /* PT/EN lado a lado, alinhados com logo e hambúrguer */
+  .lang-switch {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 2px;
+    padding: 3px;
+  }
+
+  .lang-switch a {
+    display: grid;
+    width: 32px;
+    height: 32px;
+    min-height: 32px;
+    place-items: center;
+    font-size: 11px;
+  }
+
+  .mobile-nav-toggle {
+    grid-area: toggle;
+    display: grid;
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    min-height: 40px;
+  }
+
+  /* Busca em largura total, botão dentro da caixa */
+  html[lang] .header-tools .searchbox,
+  .header-tools .searchbox {
+    position: absolute;
+    right: 14px;
+    bottom: 8px;
+    left: 14px;
+    width: auto;
+    max-width: none;
+    flex: none;
+  }
+
+  .searchbox input {
+    width: 100%;
+    min-width: 0;
+    height: 40px;
+    min-height: 40px;
+    padding: 0 46px 0 14px;
+    font-size: 16px;
+    box-sizing: border-box;
+  }
+
+  .searchbox button {
+    position: absolute;
+    top: 50%;
+    right: 4px;
+    display: grid;
+    width: 34px;
+    min-width: 34px;
+    height: 34px;
+    min-height: 34px;
+    place-items: center;
+    color: var(--cw-teal-ink);
+    background: var(--accent);
+    border: 0;
+    border-radius: 999px;
+    transform: translateY(-50%);
+  }
+
+  .searchbox button svg {
+    position: static;
+    color: var(--cw-teal-ink);
+    width: 17px;
+    height: 17px;
+    pointer-events: none;
+  }
+
+  /* Categorias em fileira rolável, sem vazar da tela */
+  .catbar {
+    max-width: 100%;
+    overflow: hidden;
+  }
+
+  .catbar-inner {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 6px;
+    max-width: 100%;
+    min-height: 0;
+    padding: 7px 14px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    box-sizing: border-box;
+  }
+
+  .catbar-inner::-webkit-scrollbar {
+    display: none;
+  }
+
+  .cat-pill {
+    flex: 0 0 auto;
+    min-height: 36px;
+    height: 36px;
+    padding: 0 14px;
+    font-size: 12.5px;
+    white-space: nowrap;
+  }
+
+  /* Conteúdo e títulos dentro da largura */
+  main.wrap {
+    max-width: 100%;
+    padding-inline: 16px;
+    box-sizing: border-box;
+  }
+
+  .section-title {
+    font-size: clamp(1.45rem, 6.4vw, 1.8rem);
+  }
+
+  .hero-primary .headline-xl,
+  .article-cover .headline-xl {
+    font-size: clamp(1.9rem, 8.6vw, 2.6rem);
+  }
+
+  /* Página de notícia */
+  body:not(.modern-editorial) .wrap {
+    max-width: 100%;
+    padding-inline: 16px;
+    box-sizing: border-box;
+  }
+
+  body:not(.modern-editorial) h1 {
+    font-size: clamp(1.7rem, 7.4vw, 2.3rem);
+    line-height: 1.14;
+  }
+
+  body:not(.modern-editorial) .top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+}

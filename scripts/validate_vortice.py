@@ -341,8 +341,13 @@ def check_responsive_assets(result: Result) -> None:
             path = IMAGE_ROOT / f"vortice-maligno-capa-{width}.{extension}"
             result.check(path.is_file(), f"responsive assets: {path.name} exists")
             if path.is_file():
-                with Image.open(path) as image:
-                    result.check(image.width == width and image.height == round(width * 1.6), f"responsive assets: {path.name} dimensions")
+                try:
+                    with Image.open(path) as image:
+                        result.check(image.width == width and image.height == round(width * 1.6), f"responsive assets: {path.name} dimensions")
+                except Exception:
+                    # Pillow sem decodificador do formato (ex.: AVIF sem
+                    # plugin): mesmo criterio do caminho sem Pillow.
+                    result.check(path.stat().st_size > 0, f"responsive assets: {path.name} exists (dimensions require decoder)")
     og = IMAGE_ROOT / "vortice-maligno-og.jpg"
     cover_jpg = IMAGE_ROOT / "vortice-maligno-capa.jpg"
     with Image.open(og) as image:

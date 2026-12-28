@@ -130,6 +130,103 @@ await check('search loads the complete archive and renders only a page of result
   assert.match(env.nodes.get('searchLoadMore').textContent, /70/);
 });
 
+function listRuntime() {
+  const env = runtime();
+  env.run(`
+    DB = Array.from({length: 80}, (_, i) => ({slug: 'star-' + i, title: 'Estrela distante', cat: 'Astronomia'}));
+    fullArchiveLoaded = true;
+    applyUIStrings = updateMetaStatic = renderTopicNav = () => {};
+    visualCardMarkup = cardMarkup = compactMarkup = post => '<article>' + post.slug + '</article>';
+    history.replaceState = state => { history.state = state; };
+  `);
+  env.context.scrollY = 2300;
+  env.context.scrollTo = ({ top }) => { env.context.lastScroll = top; };
+  return env;
+}
+
+await check('Back restores the expanded search and a new query starts at page one', async () => {
+  const { run, context, document, nodes } = listRuntime();
+  const lookup = document.getElementById.bind(document);
+  document.getElementById = id => id === 'searchLoadMore' ? nodes.get(id) || null : lookup(id);
+  const grid = lookup('searchGrid');
+  grid.insertAdjacentElement = (_, node) => nodes.set(node.id, node);
+  context.location.search = '?q=estrela';
+  await run('parseRoute()');
+  nodes.get('searchLoadMore').listeners.get('click')[0]();
+  assert.match(grid.innerHTML, /star-59</);
+  run("storeCurrentScrollInHistory(); activatePage('article')");
+  await run('parseRoute({historyNavigation:true})');
+  assert.match(grid.innerHTML, /star-59</);
+  assert.equal(context.lastScroll, 2300);
+  run("renderSearch('distante')");
+  assert.equal((grid.innerHTML.match(/<article>/g) || []).length, 30);
+});
+
+await check('Back restores the selected archive topic and expanded list', async () => {
+  const { run, context, nodes } = listRuntime();
+  context.location.pathname = '/arquivo/';
+  await run('parseRoute()');
+  run("setCategory('Astronomia'); loadMoreArchive()");
+  assert.match(nodes.get('archiveList').innerHTML, /star-63</);
+  run("storeCurrentScrollInHistory(); activatePage('article'); currentCategory = 'all'");
+  await run('parseRoute({historyNavigation:true})');
+  assert.equal(run('currentCategory'), 'Astronomia');
+  assert.match(nodes.get('archiveList').innerHTML, /star-63</);
+  assert.equal(context.lastScroll, 2300);
+  run("setCategory('all')");
+  assert.equal((nodes.get('archiveList').innerHTML.match(/<article>/g) || []).length, 30);
+});
+
+await check('the current edition survives archive loads without retaining obsolete cached slugs', async () => {
+  const env = runtime();
+  env.run("DB = [{slug:'gone',title:'Stale',publishedIso:'2026-11-10'}]");
+  const edition = [{slug:'featured',title:'Current edition',publishedIso:'2026-01-01',sub:'Deck'}];
+  const history = Array.from({ length: 110 }, (_, i) => ({
+    slug: 'archive-' + i, title: 'News', publishedIso: new Date(Date.UTC(2026, 5, 30 - i)).toISOString(),
+  }));
+  env.context.fetch = async () => ({ ok: true, json: async () => edition });
+  await env.run('ensureSummaryFeedLoaded()');
+  assert.equal(env.run('DB.length'), 1);
+  env.context.fetch = async () => ({ ok: true, json: async () => [...history, {slug:'featured'}] });
+  await env.run('ensureFullArchiveLoaded()');
+  assert.equal(env.run('DB.length'), 100);
+  assert.equal(env.run("DB.find(p => p.slug === 'featured').sub"), 'Deck');
+  assert.ok(env.run("DB.some(p => p.slug === 'archive-98')"));
+  assert.ok(!env.run("DB.some(p => p.slug === 'archive-99')"));
+  env.context.fetch = async () => { throw new Error('Offline'); };
+  await assert.rejects(env.run('ensureSummaryFeedLoaded(true)'));
+  await env.run('ensureFullArchiveLoaded(true)');
+  assert.equal(env.run('DB.length'), 100);
+  env.context.fetch = async () => ({ ok: true, json: async () => history.slice(0, 5) });
+  await env.run('ensureFullArchiveLoaded(true)');
+  assert.equal(env.run('DB.length'), 6);
+  assert.ok(!env.run("DB.some(p => p.slug === 'archive-98')"));
+});
+
+await check('refresh rotates the edition and archive together while keeping historical cards out of the lead', async () => {
+  const env = runtime();
+  let edition = [{slug:'previous',title:'Previous'}];
+  let archive = [...edition, {slug:'retired',title:'Retired'}];
+  env.context.fetch = async url => ({ok:true, json:async () => url.includes('archive') ? archive : edition});
+  await env.run('ensureSummaryFeedLoaded()');
+  await env.run('ensureFullArchiveLoaded()');
+  assert.equal(env.run('filteredRegularPosts().length'), 1);
+  edition = [{slug:'fresh',title:'New'}];
+  archive = [...edition, {slug:'previous',title:'Previous'}];
+  await env.run('ensureSummaryFeedLoaded(true)');
+  assert.equal(env.run('filteredRegularPosts()[0].slug'), 'fresh');
+  assert.equal(env.run('DB.length'), 2);
+  assert.ok(env.run("DB.some(p => p.slug === 'previous')"));
+  assert.ok(!env.run("DB.some(p => p.slug === 'retired')"));
+});
+
+await check('reading in Portuguese preserves measurements and removes old highlight labels', () => {
+  const env = runtime();
+  env.run("currentLang='pt'; var testStory = {highlights_pt:['Em foco: Às 12:30, o sinal durou 3,5 ms.', 'Leitura editorial: veja a fonte.']}");
+  assert.deepEqual(JSON.parse(env.run("JSON.stringify(listFor(testStory, 'highlights'))")), ['Às 12:30, o sinal durou 3,5 ms.']);
+  assert.equal(env.run("textFor({title_pt:'A massa é de 1,5 kg'}, 'title')"), 'A massa é de 1,5 kg');
+});
+
 await check('feed text cannot become markup in headline cards', () => {
   const env = runtime();
   const card = env.run("cardMarkup({slug:'safe',title:'<img src=x onerror=alert(1)>',cat:'Astronomia',source:'Source'})");
@@ -172,6 +269,37 @@ await check('malformed compact archives fail visibly and remain retryable', asyn
     assert.equal(env.run('archiveLoadFailed'), true);
     assert.equal(env.run('fullArchiveLoaded'), false);
   }
+});
+
+await check('lead story rotates every 3 hours across coverage areas', () => {
+  const env = runtime();
+  const areas = ['Astrofísica', 'Física', 'Astronomia', 'Química', 'Biologia', 'Cosmologia', 'Exoplanetas', 'Ciências da Terra'];
+  const posts = areas.flatMap((cat, areaIndex) => [0, 1].map(n => ({
+    slug: `${areaIndex}-${n}`, cat,
+    publishedIso: new Date(Date.UTC(2026, 11, 17 - n, 12)).toISOString(),
+    score: 50,
+  })));
+  env.context.posts = posts;
+  const picked = JSON.parse(env.run('JSON.stringify(Array.from({length: 16}, (_, w) => pickLeadPost(posts, w).slug))'));
+  // One full cycle visits every area once, newest story of each area first.
+  assert.deepEqual(picked.slice(0, 8), areas.map((_, i) => `${i}-0`));
+  // The next cycle advances to the second story of each area.
+  assert.deepEqual(picked.slice(8), areas.map((_, i) => `${i}-1`));
+  // The window only changes on 3-hour boundaries.
+  const start = Date.UTC(2026, 11, 17, 15, 0, 0);
+  assert.equal(env.run(`leadRotationWindow(${start})`), env.run(`leadRotationWindow(${start + 3 * 3600000 - 1})`));
+  assert.equal(env.run(`leadRotationWindow(${start + 3 * 3600000})`), env.run(`leadRotationWindow(${start})`) + 1);
+});
+
+await check('lead rotation skips areas without stories in the edition', () => {
+  const env = runtime();
+  env.context.posts = [
+    { slug: 'bio', cat: 'Biologia', publishedIso: '2026-12-17T12:00:00Z', score: 50 },
+    { slug: 'astro', cat: 'Astrofísica', publishedIso: '2026-12-17T12:00:00Z', score: 50 },
+  ];
+  // Window 1 targets Física, which is absent, so it falls forward to Biologia.
+  assert.equal(env.run('pickLeadPost(posts, 1).slug'), 'bio');
+  assert.equal(env.run('pickLeadPost([], 1)'), null);
 });
 
 console.log(`Application logic: ${passed} regression cases passed.`);

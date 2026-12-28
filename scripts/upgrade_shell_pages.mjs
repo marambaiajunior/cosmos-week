@@ -103,6 +103,29 @@ for (const relativePath of pages) {
     if (/aria-label=/.test(attrs)) return match;
     return `<input aria-label="${isEnglish ? 'Search Cosmos Week' : 'Buscar no Cosmos Week'}"${attrs}>`;
   });
+  /* Camada de navegação moderna (dez/2026): tema escuro espacial. */
+  if (!html.includes('/assets/css/nav-modern.css')) {
+    const before = html;
+    html = html.replace(
+      /(<link href="\/assets\/css\/(?:book-promo|book|modern)\.css" rel="stylesheet"\s*\/?>)(?![\s\S]*\/assets\/css\/(?:book-promo|book|modern)\.css)/,
+      '$1\n<link href="/assets/css/nav-modern.css" rel="stylesheet"/>'
+    );
+    if (html === before) html = html.replace('</head>', '<link href="/assets/css/nav-modern.css" rel="stylesheet"/>\n</head>');
+  }
+  if (!html.includes('/assets/js/nav-modern.js')) {
+    const before = html;
+    html = html.replace(
+      /(<script defer="" src="\/assets\/js\/app\.js"><\/script>)/,
+      '$1\n<script defer="" src="/assets/js/nav-modern.js"></script>'
+    );
+    if (html === before) html = html.replace('</body>', '<script defer="" src="/assets/js/nav-modern.js"></script>\n</body>');
+  }
+
+  /* Um único H1 por página: os títulos institucionais das seções ocultas
+     do shell viram H2, o H1 é o título da página. */
+  html = html.replace(/<h1 class="headline-xl"/g, '<h2 class="headline-xl"');
+  html = html.replace(/(<h2 class="headline-xl"[^>]*>[^<]*)<\/h1>/g, '$1</h2>');
+
   html = html.replace('<div class="toast" id="toast"></div>', '<div aria-live="polite" class="toast" id="toast" role="status"></div>');
   html = html.replace(/\s*·\s*<a href="\/guias\/">Guias<\/a><\/footer>/, '</footer>');
 

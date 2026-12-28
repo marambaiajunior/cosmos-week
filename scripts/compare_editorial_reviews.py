@@ -18,20 +18,32 @@ def main() -> None:
     if not posts:
         raise SystemExit('A edição atual não tem matérias para comparar.')
     comparisons = []
-    for post in posts[:5]:
+    for post in posts:
+        if len(comparisons) == 5:
+            break
         title = post['title_pt']
         summary = post['sub_pt']
         facts = post.get('highlights_pt', [])[:3]
         body = post['body_pt']
+        if any(news.is_probably_english(field) for field in (title, summary, body)):
+            continue
         comparisons.append({
             'slug': post['slug'],
             'original': {'title': title, 'summary': summary, 'facts': facts, 'body': body},
+            'entrada': news.review_payload(title, summary, facts, body),
             'gemini': news.review_portuguese_content(title, summary, facts, body, provider='gemini'),
             'openai': news.review_portuguese_content(title, summary, facts, body, provider='openai'),
         })
 
+    if not comparisons:
+        raise SystemExit('Nenhuma matéria em português disponível para comparar.')
+    models = {
+        provider: sorted({item[provider]['model'] for item in comparisons
+                          if item[provider]['status'] == 'success'})
+        for provider in ('gemini', 'openai')
+    }
     args.output.write_text(json.dumps({
-        'modelos': {'gemini': news.GEMINI_MODEL, 'openai': news.OPENAI_MODEL},
+        'modelos': models,
         'materias': comparisons,
     }, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     paired = sum(all(post[provider]['status'] == 'success' for provider in ('gemini', 'openai'))

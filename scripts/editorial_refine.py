@@ -22,7 +22,6 @@ import re
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Iterable
 
 import fetch_news as cw
 
@@ -170,12 +169,18 @@ def story_kind(post: dict) -> str:
     return 'science'
 
 
-def age_hours(post: dict) -> float:
+def published_utc(post: dict) -> datetime:
     try:
         published = datetime.fromisoformat(str(post.get('publishedIso') or ''))
-    except Exception:
-        return 99999.0
-    return max(0.0, (datetime.now(timezone.utc) - published).total_seconds() / 3600)
+        if published.tzinfo is None:
+            published = published.replace(tzinfo=timezone.utc)
+        return published.astimezone(timezone.utc)
+    except (ValueError, OverflowError):
+        return datetime.min.replace(tzinfo=timezone.utc)
+
+
+def age_hours(post: dict) -> float:
+    return max(0.0, (datetime.now(timezone.utc) - published_utc(post)).total_seconds() / 3600)
 
 
 def refined_score(post: dict) -> int:
@@ -227,101 +232,10 @@ def smooth_title(text: str) -> str:
 
 
 def sentence_safe_excerpt(text: str, limit: int, fallback: str = '') -> str:
-    clean = cw.smooth_prose(cw.strip_html(text or ''))
-    clean = re.sub(r'\s+', ' ', clean).strip()
-    if not clean:
-        clean = cw.smooth_prose(cw.strip_html(fallback or ''))
-    if not clean:
-        return ''
-
-    sentences = [
-        cw.collapse_ws(part) for part in re.split(r'(?<=[.!?])\s+', clean)
-        if cw.collapse_ws(part)
-    ]
-    built: list[str] = []
-    total = 0
-    for sentence in sentences:
-        sentence = sentence.rstrip(' .;,:') + '.'
-        needed = len(sentence) + (1 if built else 0)
-        if built and total + needed > limit:
-            break
-        if not built and len(sentence) > limit:
-            clipped = sentence[:limit].rsplit(' ', 1)[0].rstrip(' .;,:')
-            return clipped + '.' if clipped else cw.truncate(clean, limit)
-        built.append(sentence)
-        total += needed
-        if total >= max(90, limit // 2):
-            break
-    return ' '.join(built) if built else cw.truncate(clean, limit)
-
-
-def bulletize(text: str, limit: int = 145) -> str:
-    cleaned = sentence_safe_excerpt(text, limit)
-    cleaned = cleaned.rstrip('.')
-    return cleaned if cleaned else cw.truncate(cw.smooth_prose(text or ''), limit)
-
-
-def strip_highlight_prefix(text: str) -> str:
-    return re.sub(r'^(Em foco|Detalhe|Leitura editorial|Focus|Detail|Editorial reading):\s+', '', cw.collapse_ws(text or ''), flags=re.I)
-
-
-def significantly_different(a: str, b: str) -> bool:
-    a_words = {w for w in re.findall(r'[\wÀ-ÿ]+', cw.normalize_text(a)) if len(w) > 3}
-    b_words = {w for w in re.findall(r'[\wÀ-ÿ]+', cw.normalize_text(b)) if len(w) > 3}
-    if not a_words or not b_words:
-        return cw.normalize_text(a) != cw.normalize_text(b)
-    overlap = len(a_words & b_words) / max(1, min(len(a_words), len(b_words)))
-    return overlap < 0.72
-
-
-def highlight_note(kind: str, lang: str) -> str:
-    notes = {
-        'pt': {
-            'agency': 'Leitura editorial: release institucional, útil como fonte primária, mas não como validação independente.',
-            'journal': 'Leitura editorial: estudo publicado, com base mais robusta que release ou preprint.',
-            'preprint': 'Leitura editorial: resultado provisório, ainda sem revisão por pares formal.',
-            'news': 'Leitura editorial: reportagem científica; quando possível, confira a fonte primária citada.',
-        },
-        'en': {
-            'agency': 'Editorial reading: institutional release, useful as a primary source but not independent validation.',
-            'journal': 'Editorial reading: published study, on firmer ground than a release or preprint.',
-            'preprint': 'Editorial reading: provisional result, not yet formally peer reviewed.',
-            'news': 'Editorial reading: science reporting; whenever possible, verify the cited primary source.',
-        },
-    }
-    return notes['en' if lang == 'en' else 'pt'][kind]
-
-
-def build_highlights(summary: str, facts: Iterable[str], kind: str, lang: str) -> list[str]:
-    facts_clean = [strip_highlight_prefix(str(f)) for f in facts if cw.collapse_ws(str(f))]
-    summary_line = bulletize(summary, 150)
-    second_source = ''
-    for fact in facts_clean:
-        candidate = bulletize(fact, 145)
-        low_candidate = cw.normalize_text(candidate)
-        if any(marker in low_candidate for marker in ('leitura editorial', 'editorial reading', 'release institucional', 'journalistic coverage', 'resultado provisório', 'peer reviewed')):
-            continue
-        if candidate and significantly_different(candidate, summary_line):
-            second_source = candidate
-            break
-
-    if lang == 'en':
-        bullets = [f'Focus: {summary_line}']
-        if second_source:
-            bullets.append(f'Detail: {second_source}')
-        bullets.append(highlight_note(kind, 'en'))
-    else:
-        bullets = [f'Em foco: {summary_line}']
-        if second_source:
-            bullets.append(f'Detalhe: {second_source}')
-        bullets.append(highlight_note(kind, 'pt'))
-
-    return cw.distinct_facts([cw.collapse_ws(b) for b in bullets], 3)
-
-
-def build_highlights_wrapper(title: str, summary: str, facts: list[str], source_type: str, lang: str) -> list[str]:
-    del title
-    return build_highlights(summary or '', facts or [], source_type or 'news', lang)
+    # Os textos já passaram pela revisão. Manter intervalos, interrogações
+    # e ressalvas intactos quando o trecho cabe no cartão.
+    clean = cw.strip_html(text or '') or cw.strip_html(fallback or '')
+    return cw.truncate(clean, limit)
 
 
 def recalc_score_breakdown(post: dict, score: int, kind: str, kind_story: str) -> dict:
@@ -395,10 +309,10 @@ def refresh_post_fields(post: dict) -> dict:
     post['excerpt_en'] = excerpt_en
 
     facts_pt = post.get('highlights_pt') or post.get('highlights') or []
-    facts_en = post.get('highlights_en') or []
-    post['highlights'] = build_highlights(sub_pt or excerpt_pt or title_pt_clean, facts_pt, kind, 'pt')
+    # A natureza da fonte e o status de revisão por pares ficam na nota
+    # de fonte. Os destaques são reservados aos fatos da própria matéria.
+    post['highlights'] = cw.build_highlights(title_pt_clean, sub_pt or excerpt_pt, facts_pt, kind, 'pt')
     post['highlights_pt'] = post['highlights']
-    post['highlights_en'] = build_highlights(sub_en or excerpt_en or title_en_clean, facts_en or facts_pt, kind, 'en')
 
     post['coverageKind'] = kind
     post['coverageKindLabel'] = COVERAGE_LABELS[kind]['pt']
@@ -482,13 +396,21 @@ def choose_posts(pool: list[dict]) -> list[dict]:
     guides = [p for p in pool if post_story_kind(p) == 'guide']
     ops = [p for p in pool if post_story_kind(p) == 'ops']
 
-    for collection in (science, guides, ops):
-        collection.sort(key=lambda post: (
+    def selection_priority(post: dict) -> tuple:
+        # A nota de um artigo arquivado fica congelada. Priorizar o dia
+        # de publicação evita que uma nota antiga bloqueie a renovação.
+        published = published_utc(post)
+        group = source_group_for(post)
+        return (
+            published.date(),
             int(post.get('score') or 0),
-            1 if source_group_for(post) == 'primary_institutional' else 0,
-            1 if source_group_for(post) == 'peer_reviewed_journals' else 0,
-            post.get('publishedIso') or '',
-        ), reverse=True)
+            group == 'primary_institutional',
+            group == 'peer_reviewed_journals',
+            published,
+        )
+
+    for collection in (science, guides, ops):
+        collection.sort(key=selection_priority, reverse=True)
 
     selected: list[dict] = []
     seen: set[str] = set()
@@ -588,7 +510,7 @@ def choose_posts(pool: list[dict]) -> list[dict]:
         if can_take_emergency(post):
             take(post)
 
-    selected.sort(key=lambda post: post.get('publishedIso') or '', reverse=True)
+    selected.sort(key=published_utc, reverse=True)
     for idx, post in enumerate(selected, start=1):
         post['id'] = idx
     return selected
@@ -620,7 +542,6 @@ def main() -> None:
     if not selected:
         raise SystemExit('Nenhum post elegível após a curadoria editorial.')
     print_report(selected, pool)
-    cw.build_highlights = build_highlights_wrapper
     cw.save_posts(selected)
     cw.remove_run_new_slugs_marker()
     print('[editorial-refine] artefatos reconstruídos com sucesso')
