@@ -37,6 +37,8 @@ from pathlib import Path
 from typing import Iterable, Optional
 from xml.sax.saxutils import escape as xml_escape
 
+from article_text import clean_article_text
+
 ROOT = Path(__file__).resolve().parents[1]
 POSTS_JSON = ROOT / 'posts.json'
 POSTS_JS = ROOT / 'posts.js'
@@ -692,6 +694,15 @@ def strip_html(text: str) -> str:
     return collapse_ws(text)
 
 
+def _without_figures(raw: str) -> str:
+    # As imagens são extraídas à parte. Legendas não são parágrafos da reportagem.
+    return re.sub(r'<(figure|figcaption)\b[^>]*>.*?</\1>', ' ', raw, flags=re.I | re.S)
+
+
+def article_source_text(raw: str, title: str = '') -> str:
+    return clean_article_text(strip_html(_without_figures(raw)), title)
+
+
 def unescape_html_loose(text: str, rounds: int = 3) -> str:
     value = str(text or '')
     for _ in range(max(1, rounds)):
@@ -1221,7 +1232,9 @@ def _looks_like_article_paragraph(text: str) -> bool:
         return False
     if low.startswith(('image credit', 'credit:', 'photo credit', 'caption:', 'share this')):
         return False
-    if re.search(r'^(related|read more|more information|watch|listen|subscribe)\b', low):
+    if re.search(r'^(related|read more|more information|watch|listen|subscribe|media contacts?)\b', low):
+        return False
+    if re.search(r'\b[\w.+-]+@[\w.-]+\.\w+\b', text):
         return False
     return True
 
@@ -1237,6 +1250,7 @@ def extract_page_text(url: str) -> str:
     if json_ld_text:
         collected.append(json_ld_text)
 
+    page = _without_figures(page)
     regions = []
     for pattern in (
         r'<article[^>]*>(.*?)</article>',
@@ -1268,9 +1282,9 @@ def extract_page_text(url: str) -> str:
 
     for region in regions:
         for tag_pattern in (
-            r'<p[^>]*>(.*?)</p>',
-            r'<li[^>]*>(.*?)</li>',
-            r'<blockquote[^>]*>(.*?)</blockquote>',
+            r'<p\b[^>]*>(.*?)</p>',
+            r'<li\b[^>]*>(.*?)</li>',
+            r'<blockquote\b[^>]*>(.*?)</blockquote>',
         ):
             for block in re.findall(tag_pattern, region, flags=re.I | re.S):
                 add_candidate(block)
@@ -2821,13 +2835,13 @@ def _near_duplicate_paragraph(text: str, kept: list[str]) -> bool:
     return _near_duplicate_index(text, kept) is not None
 
 
-def strip_formulaic_sentences(body_html: str, lang: str = 'pt') -> str:
+def strip_formulaic_sentences(body_html: str, lang: str = 'pt', title: str = '') -> str:
     """Remove frases de molde e parágrafos duplicados, mantendo o fato."""
     source_html = _extract_source_paragraph_html(body_html)
     paragraphs: list[str] = []
     seen: set[str] = set()
     for raw in re.findall(r'<p\b[^>]*>(.*?)</p>', body_html or '', flags=re.I | re.S):
-        text = collapse_ws(strip_html(raw))
+        text = clean_article_text(strip_html(raw), title)
         if not text or normalize_text(text) in ('fonte', 'source'):
             continue
         sentences = [s.strip() for s in re.split(r'(?<=[.!?])\s+', text) if s.strip()]
@@ -2870,8 +2884,25 @@ def strip_formulaic_sentences_pt(body_html: str) -> str:
 
 def repair_formulaic_pt_post(post: dict) -> bool:
     """Limpa molde formulaico de matéria preservada. Retorna True se mudou."""
+    metadata_fixed = False
+    for lang in ('pt', 'en'):
+        title = post.get(f'title_{lang}', '')
+        for name in ('sub', 'excerpt', 'highlights'):
+            field = f'{name}_{lang}'
+            value = post.get(field)
+            if not value:
+                continue
+            if name == 'highlights':
+                cleaned = list(filter(None, (clean_article_text(line, title) for line in value)))
+            else:
+                cleaned = clean_article_text(value, title)
+            if cleaned != value:
+                post[field] = cleaned
+                if lang == 'pt':
+                    post[name] = cleaned
+                metadata_fixed = True
     before = post.get('body_pt') or ''
-    after = strip_formulaic_sentences_pt(before)
+    after = strip_formulaic_sentences(before, 'pt', post.get('title_pt', ''))
     highlights = build_highlights(post.get('title_pt', ''), post.get('sub_pt', ''),
                                   post.get('highlights_pt') or [], post.get('sourceType', 'news'), 'pt')
     # Resumo e trecho também podem ter nascido do molde.
@@ -2891,10 +2922,11 @@ def repair_formulaic_pt_post(post: dict) -> bool:
         post['sub'] = post.get('sub_pt') or post.get('sub')
         post['excerpt'] = post.get('excerpt_pt') or post.get('excerpt')
     before_en = post.get('body_en') or ''
-    after_en = strip_formulaic_sentences(before_en, 'en') if before_en else ''
-    if after_en and after_en != before_en:
+    after_en = strip_formulaic_sentences(before_en, 'en', post.get('title_en', '')) if before_en else ''
+    if after_en != before_en:
         post['body_en'] = after_en
-    changed = after != before or highlights != (post.get('highlights_pt') or []) or summary_fixed or after_en != before_en
+    changed = (metadata_fixed or after != before or highlights != (post.get('highlights_pt') or [])
+               or summary_fixed or after_en != before_en)
     if not changed:
         return False
     # Matéria que ficaria vazia mantém o resumo como corpo mínimo.
@@ -3230,7 +3262,7 @@ def _valid_review(data: object) -> bool:
         and len(collapse_ws(data['body'])) >= 45
         and isinstance(data.get('facts'), list)
         and all(isinstance(fact, str) and fact.strip() for fact in data['facts'])
-        and not any(_looks_generic_template_paragraph_pt(text)
+        and not any(_looks_generic_template_paragraph_pt(text) or clean_article_text(text) != text
                     for text in (data['title'], data['summary'], data['body'], *data['facts']))
     )
 
@@ -3359,8 +3391,8 @@ def parse_rss(xml_bytes: bytes, source: SourceConfig) -> list[dict]:
                 link = guid
         description_html = item.findtext('description', default='') or ''
         content_html = item.findtext('{http://purl.org/rss/1.0/modules/content/}encoded', default='') or description_html
-        summary = strip_html(description_html or content_html)
-        full_text = truncate(strip_html(content_html or description_html), FULL_TEXT_LIMIT)
+        summary = article_source_text(description_html or content_html, title)
+        full_text = truncate(article_source_text(content_html or description_html, title), FULL_TEXT_LIMIT)
         pub = item.findtext('pubDate', default='') or item.findtext('{http://purl.org/dc/elements/1.1/}date', default='')
         if not title or not link:
             continue
@@ -3385,8 +3417,8 @@ def parse_atom(xml_bytes: bytes, source: SourceConfig) -> list[dict]:
         title = strip_html(entry.findtext('atom:title', default='', namespaces=NS))
         summary_html = entry.findtext('atom:summary', default='', namespaces=NS) or ''
         content_html = entry.findtext('atom:content', default='', namespaces=NS) or summary_html
-        summary = strip_html(summary_html or content_html)
-        full_text = truncate(strip_html(content_html or summary_html), FULL_TEXT_LIMIT)
+        summary = article_source_text(summary_html or content_html, title)
+        full_text = truncate(article_source_text(content_html or summary_html, title), FULL_TEXT_LIMIT)
         published = entry.findtext('atom:published', default='', namespaces=NS) or entry.findtext('atom:updated', default='', namespaces=NS)
         link = ''
         for link_el in entry.findall('atom:link', NS):
@@ -3876,11 +3908,10 @@ def sentence_score(sentence: str) -> tuple[int, int]:
 
 def gather_fact_sentences(item: dict) -> list[str]:
     pool = []
-    pool.extend(split_sentences(item.get('summary', '')))
-    pool.extend(split_sentences(item.get('full_text', '')))
     page_text = extract_page_text(item.get('link', ''))
-    if page_text:
-        pool.extend(split_sentences(page_text))
+    for text in (item.get('summary', ''), item.get('full_text', ''), page_text):
+        if text:
+            pool.extend(split_sentences(clean_article_text(text, item.get('title', ''))))
 
     scored = []
     seen = set()
