@@ -6,7 +6,10 @@ from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
 from xml.etree import ElementTree
 import json
+import re
 import sys
+
+from article_text import clean_article_text
 
 ROOT = Path(__file__).resolve().parents[1]
 IGNORED = {'.git', '.github', 'node_modules', '__pycache__', 'dist', 'work'}
@@ -73,6 +76,17 @@ def main():
             slugs = [p['slug'] for p in posts]
             if len(slugs) != len(set(slugs)):
                 raise ValueError('slugs duplicados')
+            if len(slugs) > 100:
+                errors.append(f'{name}: {len(slugs)} matérias, acima do limite de 100')
+            for post in posts:
+                for key, value in post.items():
+                    if key.split('_')[0] not in {'title', 'body', 'sub', 'excerpt', 'highlights'}:
+                        continue
+                    for line in value if isinstance(value, list) else [value]:
+                        plain = re.sub(r'<[^>]+>', '\n', line or '')
+                        if clean_article_text(plain) != plain:
+                            errors.append(f'{name}: tempo de leitura em {post["slug"]} ({key})')
+                            break
             data[name] = set(slugs)
             for slug in slugs:
                 for prefix in ['noticia', 'en/news']:
@@ -85,6 +99,9 @@ def main():
     for source, output in [('posts.json', 'assets/data/posts-index.json'), ('all_posts.json', 'assets/data/archive-index.json')]:
         if data.get(source) != data.get(output):
             errors.append(f'{output}: índice não corresponde à base {source}')
+
+    if not data.get('posts.json', set()) <= data.get('all_posts.json', set()):
+        errors.append('A capa contém matérias que não estão no acervo')
 
     pages = 0
     missing = Counter()

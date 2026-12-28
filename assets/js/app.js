@@ -316,6 +316,7 @@ const FULL_ARCHIVE_FEED = '/assets/data/archive-compact.json';
 
   const ARCHIVE_CACHE_KEY = 'cw_archive_cache_v5';
   const ARCHIVE_CACHE_LIMIT = 80;
+  const INVENTORY_LIMIT = 100;
   const FRONT_HISTORY_KEY = 'cw_front_history_v1';
   const FRONT_ROTATION_COUNTER_KEY = 'cw_front_rotation_counter_v1';
   const frontLayoutCache = new Map();
@@ -401,6 +402,25 @@ const FULL_ARCHIVE_FEED = '/assets/data/archive-compact.json';
   }
 
   let DB = hydrateArchive([]);
+  let currentEdition = [];
+
+  function feedPosts(payload) {
+    // Keep loaded article bodies only for slugs still present in the new feed.
+    const slugs = new Set(payload.map(post => post.slug));
+    const hydrated = DB.filter(post => post.body && slugs.has(post.slug));
+    return mergePostCollections(payload, hydrated).slice(0, INVENTORY_LIMIT);
+  }
+
+  function updateInventory(archive) {
+    // The active edition has richer cards and must fit even when feeds update out of sync.
+    const featured = new Set(currentEdition.map(post => post.slug));
+    const historyPosts = archive.filter(post => !featured.has(post.slug))
+      .slice(0, INVENTORY_LIMIT - currentEdition.length);
+    DB = normalizePosts([...currentEdition, ...historyPosts]);
+    frontLayoutCache.clear();
+    persistArchiveCache();
+  }
+
   function feedRequestUrl(base, force = false) {
     if (!force) return base;
     return `${base}${base.includes('?') ? '&' : '?'}cb=${Date.now()}`;
@@ -449,10 +469,10 @@ const FULL_ARCHIVE_FEED = '/assets/data/archive-compact.json';
     summaryFeedPromise = fetchResource(feedRequestUrl(SUMMARY_FEED, force), { force })
       .then(payload => {
         if (!validFeed(payload)) throw new Error('Invalid summary feed');
-        DB = mergePostCollections(payload, DB);
+        currentEdition = feedPosts(payload);
         summaryFeedLoaded = true;
-        frontLayoutCache.clear();
-        persistArchiveCache();
+        updateInventory(fullArchiveLoaded ? DB : []);
+        if (force && fullArchiveLoaded) return ensureFullArchiveLoaded(true);
         return DB;
       })
       .finally(() => { summaryFeedPromise = null; });
@@ -467,13 +487,11 @@ const FULL_ARCHIVE_FEED = '/assets/data/archive-compact.json';
       .then(decodeArchiveFeed)
       .then(payload => {
         if (!validFeed(payload)) throw new Error('Invalid archive feed');
-        DB = mergePostCollections(payload, DB);
+        updateInventory(feedPosts(payload));
         fullArchiveLoaded = true;
-        frontLayoutCache.clear();
-        persistArchiveCache();
         return DB;
       })
-      .catch(() => { archiveLoadFailed = true; return DB; })
+      .catch(() => { fullArchiveLoaded = false; archiveLoadFailed = true; return DB; })
       .finally(() => { fullArchivePromise = null; });
     return fullArchivePromise;
   }
@@ -552,7 +570,8 @@ const FULL_ARCHIVE_FEED = '/assets/data/archive-compact.json';
       .replace(/\s+([,;:.!?])/g, '$1')
       .replace(/([\(\[{])\s+/g, '$1')
       .replace(/\s+([\)\]}])/g, '$1')
-      .replace(/([,;:!?])([^\s"'”’\)\]}])/g, '$1 $2')
+      .replace(/([,;:!?])([^\s"'”’\)\]}])/g, (match, mark, next, index, source) =>
+        /\d/.test(source[index - 1]) && /\d/.test(next) ? match : mark + ' ' + next)
       .replace(/(^|[^\d])\.([^\s\d])/g, '$1. $2')
       .replace(/\s{2,}/g, ' ')
       .trim();
@@ -583,7 +602,12 @@ const FULL_ARCHIVE_FEED = '/assets/data/archive-compact.json';
       : (currentLang === 'pt' && post[`${field}_pt`])
         ? post[`${field}_pt`]
         : (post[field] || []);
-    return Array.isArray(value) ? sanitizeDisplayList(value) : value;
+    const items = sanitizeDisplayList(value);
+    if (field !== 'highlights' || currentLang !== 'pt') return items;
+    // Páginas antigas ainda trazem rótulos e uma nota de fonte repetida nos destaques.
+    return items.filter(item => !/^Leitura editorial\s*:/i.test(item))
+      .map(item => item.replace(/^(Em foco|Detalhe|Ponto central|Dado-chave)\s*:\s*/i, ''))
+      .filter(item => item && !/^resultado provisório, ainda sem revisão por pares formal\.?$/i.test(item));
   }
 
   function normalizarTexto(t = '') {
@@ -810,19 +834,24 @@ const FULL_ARCHIVE_FEED = '/assets/data/archive-compact.json';
     return post.sourceDomain || (() => { try { return new URL(post.srcUrl).hostname; } catch { return ''; } })();
   }
 
+  function editionPosts() {
+    return currentEdition.length ? currentEdition : DB;
+  }
+
   function averageVisibleScore(key, filterFn = null) {
-    const posts = (filterFn ? DB.filter(filterFn) : DB).filter(p => !p.isPreprint || key === 'overall');
+    const edition = editionPosts();
+    const posts = (filterFn ? edition.filter(filterFn) : edition).filter(p => !p.isPreprint || key === 'overall');
     if (!posts.length) return 0;
     const total = posts.reduce((acc, p) => acc + (key === 'overall' ? (p.score||0) : ((p.scoreBreakdown||{})[key]||0)), 0);
     return Math.round(total / posts.length);
   }
 
   function filteredRegularPosts() {
-    return DB.filter(p => !p.isPreprint && (currentCategory === 'all' || p.cat === currentCategory));
+    return editionPosts().filter(p => !p.isPreprint && (currentCategory === 'all' || p.cat === currentCategory));
   }
 
   function filteredPreprints() {
-    return DB.filter(p => p.isPreprint && (currentCategory === 'all' || p.cat === currentCategory));
+    return editionPosts().filter(p => p.isPreprint && (currentCategory === 'all' || p.cat === currentCategory));
   }
 
   // ── Badge row ─────────────────────────────────────────────────────────────
@@ -1431,7 +1460,8 @@ function renderVisualStrip(layout = currentFrontLayout()) {
     const mount = document.getElementById(mountId);
     if (!mount) return;
     const categories = ['Astronomia','Cosmologia','Astrofísica','Exoplanetas','Física','Biologia','Química','Ciências da Terra'];
-    const counts = DB.reduce((acc, post) => {
+    const posts = mountId === 'archiveTopicNav' ? DB : editionPosts();
+    const counts = posts.reduce((acc, post) => {
       if (post?.cat) acc[post.cat] = (acc[post.cat] || 0) + 1;
       return acc;
     }, {});
@@ -1448,7 +1478,7 @@ function renderVisualStrip(layout = currentFrontLayout()) {
         <div class="topic-map-grid">
           ${categories.map(cat => {
             const isAll = cat === 'all';
-            const count = isAll ? DB.length : (counts[cat] || 0);
+            const count = isAll ? posts.length : (counts[cat] || 0);
             const label = isAll ? tr('allCategories') : prettyCategory(cat);
             const active = currentCategory === cat ? ' on' : '';
             const descriptor = dense ? '' : `<span class="topic-map-copy">${sanitizeDisplayText(topicDescriptor(cat))}</span>`;
@@ -1531,7 +1561,8 @@ function renderVisualStrip(layout = currentFrontLayout()) {
   function renderSourceMix() {
     const mount = document.getElementById('sourceMix');
     if (!mount) return;
-    const visible = currentCategory === 'all' ? DB : DB.filter(p => p?.cat === currentCategory);
+    const edition = editionPosts();
+    const visible = currentCategory === 'all' ? edition : edition.filter(p => p?.cat === currentCategory);
     const kindFor = (p) => p.coverageKind || p.sourceType || 'agency';
     const counts = visible.reduce((acc,p) => { const key = kindFor(p); acc[key] = (acc[key]||0)+1; return acc; }, {});
     const rows = [
@@ -1572,8 +1603,8 @@ function renderVisualStrip(layout = currentFrontLayout()) {
       : `${count} matérias disponíveis no tema selecionado.`;
   }
 
-  function renderArchive() {
-    archiveVisibleCount = ARCHIVE_PAGE_SIZE;
+  function renderArchive(visibleCount = ARCHIVE_PAGE_SIZE) {
+    archiveVisibleCount = visibleCount;
     const posts = currentCategory === 'all' ? DB : DB.filter(p => p.cat === currentCategory);
     const hero = posts.slice(0, 4);
     const remaining = posts.slice(4);
@@ -2369,9 +2400,9 @@ function renderVisualStrip(layout = currentFrontLayout()) {
       : (!currentSearchResults.length ? `<p>${tr('noSearch')}</p><p>${tr('trySearch')}</p>` : '');
   }
 
-  function renderSearch(query) {
+  function renderSearch(query, visibleCount = SEARCH_PAGE_SIZE) {
     activeSearchQuery = query.trim();
-    searchVisibleCount = SEARCH_PAGE_SIZE;
+    searchVisibleCount = visibleCount;
     const token = ++searchRequestToken;
     renderSearchResults();
     markNav(''); activatePage('search'); updateMetaStatic('search');
@@ -2449,6 +2480,13 @@ function renderVisualStrip(layout = currentFrontLayout()) {
       cwSlug: currentArticleSlug || '',
       cwScrollY: Math.max(0, Math.round(window.scrollY || 0))
     });
+    if (currentPage === 'search') {
+      state.cwQuery = activeSearchQuery;
+      state.cwSearchCount = searchVisibleCount;
+    } else if (currentPage === 'archive') {
+      state.cwCategory = currentCategory;
+      state.cwArchiveCount = archiveVisibleCount;
+    }
     safeReplaceState(`${location.pathname}${location.search}${location.hash}`, state);
   }
 
@@ -2862,7 +2900,7 @@ function renderVisualStrip(layout = currentFrontLayout()) {
   }
 
   function updateLastUpdatedLabel() {
-    const latest = DB[0];
+    const latest = editionPosts()[0];
     const stamp = latest
       ? `${currentLang==='en'?(latest.date_en||latest.date):(latest.date_pt||latest.date)} · ${currentLang==='en'?(latest.time_en||latest.time):(latest.time_pt||latest.time)}`
       : tr('latestFeed');
@@ -3159,9 +3197,13 @@ function renderVisualStrip(layout = currentFrontLayout()) {
     if (query) {
       const input = document.getElementById('searchInput');
       if (input) input.value = query;
-      renderSearch(query);
-    } else if (page === 'archive') renderArchive();
-    else if (page === 'about') renderAbout();
+      const sameSearch = historyNavigation && state?.cwRoute === 'search' && state.cwQuery === query;
+      renderSearch(query, sameSearch ? state.cwSearchCount : undefined);
+    } else if (page === 'archive') {
+      const saved = historyNavigation && state?.cwRoute === 'archive' ? state : null;
+      currentCategory = saved?.cwCategory || 'all';
+      renderArchive(saved?.cwArchiveCount);
+    } else if (page === 'about') renderAbout();
     else if (page === 'standards') renderStandards();
     else renderHome();
     if (historyNavigation) restoreHistoryScroll(state);
