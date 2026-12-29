@@ -9,6 +9,7 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: read
   contents: read
   pages: write
   id-token: write
@@ -27,6 +28,8 @@ jobs:
     if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      PAGES_ARTIFACT: github-pages-${{ github.run_attempt }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -68,8 +71,27 @@ jobs:
       - name: Preparar artefato do site
         uses: actions/upload-pages-artifact@v4
         with:
+          name: ${{ env.PAGES_ARTIFACT }}
           path: .
+
+      # O upload pode terminar antes de o pacote aparecer na consulta do Pages.
+      - name: Confirmar que o pacote desta tentativa está disponível
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          endpoint="repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=$PAGES_ARTIFACT"
+          for tentativa in {1..20}; do
+            if quantidade=$(gh api "$endpoint" --jq '[.artifacts[] | select(.expired == false and .size_in_bytes > 0)] | length') && [[ "$quantidade" == 1 ]]; then
+              exit 0
+            fi
+            sleep 3
+          done
+          echo "::error::O pacote $PAGES_ARTIFACT não ficou disponível para publicação."
+          exit 1
 
       - name: Publicar
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT }}
