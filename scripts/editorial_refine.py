@@ -235,7 +235,7 @@ def sentence_safe_excerpt(text: str, limit: int, fallback: str = '') -> str:
     # Os textos já passaram pela revisão. Manter intervalos, interrogações
     # e ressalvas intactos quando o trecho cabe no cartão.
     clean = cw.strip_html(text or '') or cw.strip_html(fallback or '')
-    return cw.truncate(clean, limit)
+    return cw.summary_excerpt(clean, limit)
 
 
 def recalc_score_breakdown(post: dict, score: int, kind: str, kind_story: str) -> dict:

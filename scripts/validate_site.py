@@ -79,6 +79,12 @@ def main():
             if len(slugs) > 100:
                 errors.append(f'{name}: {len(slugs)} matérias, acima do limite de 100')
             for post in posts:
+                if name == 'all_posts.json':
+                    for lang, prefix in [('pt', 'noticia'), ('en', 'en/news')]:
+                        page = ROOT / prefix / post['slug'] / 'index.html'
+                        body = post.get('body_' + lang)
+                        if body and page.is_file() and body not in page.read_text(encoding='utf-8'):
+                            errors.append(f'{prefix}/{post["slug"]}: texto da página diverge do acervo')
                 for key, value in post.items():
                     if key.split('_')[0] not in {'title', 'body', 'sub', 'excerpt', 'highlights'}:
                         continue

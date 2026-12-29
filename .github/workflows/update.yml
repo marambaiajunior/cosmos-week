@@ -1,10 +1,6 @@
 name: Atualizar notícias
 
 on:
-  # Atualização única na integração do PR #3. Retirar após a publicação.
-  push:
-    branches: [main]
-    paths: ['scripts/test_reading_labels.py']
   schedule:
     # Atualiza 1× por dia, fora da madrugada em Utah.
     # GitHub Actions usa UTC e pode atrasar/descartar jobs em horários de pico,
@@ -23,7 +19,6 @@ concurrency:
 
 jobs:
   update-news:
-    if: github.event_name != 'push' || github.event.before == '0fc6c451de45ac21cd8925ac44c8cfdd4212ea06'
     runs-on: ubuntu-latest
     timeout-minutes: 40
 

@@ -73,3 +73,29 @@ class ReadingLabelTests(unittest.TestCase):
         self.assertTrue(cw._valid_review(article))
         self.assertFalse(cw._valid_review(dict(article, body=f'5 min de leitura {self.fact_pt}')))
         self.assertFalse(cw._valid_review(dict(article, facts=[f'3 min read {self.fact}'])))
+
+    def test_three_sentences_in_opening_are_not_a_broken_summary(self):
+        intro = 'Em Marte, as hélices geram sustentação. Na Lua, quase não há atmosfera. Por isso, a equipe usa propulsores.'
+        body = f'<p>{intro}</p><p>{self.fact_pt}</p>'
+        self.assertFalse(cw.summary_looks_broken(intro))
+        self.assertEqual(cw.sanitize_body_html(body), body)
+
+    def test_short_complete_sentence_beats_artificial_cut(self):
+        full = self.fact_pt + ' ' + ('Para examinar a região em detalhes, os engenheiros planejam '
+                                    'uma sequência de saltos entre as crateras mais próximas do polo sul.')
+        self.assertEqual(cw.summary_excerpt(full, 180), self.fact_pt)
+        self.assertEqual(cw.summary_excerpt(full, 260), full)
+        self.assertEqual(cw.summary_excerpt('O salto foi de 2.5 km. Outra frase mais longa.', 16),
+                         'O salto foi de 2.5 km.')
+
+    def test_feed_credits_and_abstract_labels_do_not_become_facts(self):
+        for label in ('Full disclaimer', 'Abstract:', 'MEDIA ADVISORY M26-097 NASA Headquarters'):
+            self.assertEqual(cw.article_source_text(f'{label} {self.fact}'), self.fact)
+        with patch.object(cw, 'extract_page_text', return_value='Full disclaimer ' + self.fact):
+            self.assertEqual(cw.gather_fact_sentences({'summary': self.fact}), [self.fact])
+
+    def test_shortened_copy_of_summary_is_not_a_highlight(self):
+        fact = 'O primeiro teste levou dez minutos.'
+        highlights = ['Em foco: ' + self.fact_pt.rsplit(' ', 2)[0], fact,
+                      'Reportagem científica. Quando possível, confira a fonte primária citada.']
+        self.assertEqual(cw.build_highlights('MoonFall', self.fact_pt, highlights, 'news', 'pt'), [fact])
