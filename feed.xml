@@ -5,7 +5,7 @@
     <link>https://www.cosmosweek.com/</link>
     <description>Portal de jornalismo científico com foco em astronomia, astrofísica, cosmologia e ciência de fronteira.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:14:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:25:14 +0000</lastBuildDate>
     <generator>CosmosWeekBot 5.0</generator>
     <item>
               <title>Nanopartículas de ouro organizadas superam limites e ampliam aprimoramento óptico em grandes áreas</title>
@@ -118,16 +118,6 @@
               <source url="https://arxiv.org/abs/2612.41425v1">arXiv Physics Frontiers</source>
               <content:encoded>Os erros coerentes representam um dos principais obstáculos para a computação quântica prática, acumulando-se rapidamente à medida que a complexidade dos circuitos aumenta. A compensação eficaz desses desvios exige decisões complexas sobre quais comportamentos do hardware devem ser mensurados e de que maneira essas observações precisam modificar o circuito alvo. Tradicionalmente, os compiladores conscientes do contexto dependem de diagnósticos escolhidos manualmente e de regras de correção derivadas por humanos, abordagens que exigem redesenho constante sempre que ocorrem alterações no hardware. Para superar essa limitação, pesquisadores desenvolveram um compilador quântico baseado em aprendizado que determina autonomamente o que deve ser medido e como utilizar esses dados na correção. Diante de um determinado circuito, um seletor treinado escolhe um conjunto limitado de testes curtos, e</content:encoded>
             </item><item>
-              <title>Cálculo analítico do bispectro primordial gerado por loops de férmions com potencial químico finito</title>
-              <link>https://www.cosmosweek.com/noticia/analytic-full-shape-primordial-bispectrum-from-fermion-loop-at-finite-chemical-potential/</link>
-              <guid>https://www.cosmosweek.com/noticia/analytic-full-shape-primordial-bispectrum-from-fermion-loop-at-finite-chemical-potential/</guid>
-              <pubDate>Thu, 24 Dec 2026 18:32:53 +0000</pubDate>
-              <author>contato@cosmosweek.com (Cosmos Week)</author>
-              <description>Pesquisadores deduziram uma representação analítica inédita para o bispectro primordial gerado por loops de férmions com potencial químico não nulo.</description>
-              <category>Cosmologia</category><category>arXiv Cosmology</category><category>Cosmos Week</category><category>Analytic Full</category>
-              <source url="https://arxiv.org/abs/2612.41389v1">arXiv Cosmology</source>
-              <content:encoded>Neste estudo recente, os autores derivaram pela primeira vez uma representação analítica do bispectro completo induzido por loops triangulares de férmions de Majorana ou Dirac com potencial químico não nulo. Esse cenário físico abrange partículas como neutrinos destros, que desempenham papéis fundamentais em extensões do modelo padrão da física de partículas. A obtenção de uma fórmula fechada e exata permite avaliar os termos envolvidos sem a necessidade de integração numérica intensiva, o que reduzia a precisão e a eficiência de abordagens anteriores. A fórmula recém-desenvolvida cobre todas as configurações de triângulos de momento com lados não nulos para massas e potenciais químicos arbitrários. Isso inclui casos especiais de grande relevância teórica, como a configuração dobrada e o limite espremido. Com essa ferramenta matemática, a equipe demonstrou analiticamente que o bispectro </content:encoded>
-            </item><item>
               <title>Astrofísicos confirmam estrela companheira distante em sistema estelar com buraco negro inativo</title>
               <link>https://www.cosmosweek.com/noticia/a-bound-tertiary-to-a-dormant-black-hole-relative-astrometry-from-epoch-images-of-gaia-bh42/</link>
               <guid>https://www.cosmosweek.com/noticia/a-bound-tertiary-to-a-dormant-black-hole-relative-astrometry-from-epoch-images-of-gaia-bh42/</guid>
@@ -197,6 +187,16 @@
               <category>Exoplanetas</category><category>EarthSky</category><category>Cosmos Week</category><category>O exoplaneta próximo Proxima c pode realmente existir</category>
               <source url="https://earthsky.org/space/exoplanet-proxima-c-proxima-centauri-gaia/">EarthSky</source>
               <content:encoded>A busca por mundos além do nosso sistema solar ganhou novos capítulos com a análise aprofundada das informações coletadas pelo observatório espacial Gaia. Pesquisadores investigaram os registros obtidos pela missão para esclarecer a real existência de Proxima c, um candidato a exoplaneta que orbita a estrela Proxima Centauri, situada a pouco mais de quatro anos-luz da Terra. A investigação científica revisou a arquitetura desse sistema estelar vizinho, combinando observações astrométricas de alta precisão com dados históricos acumulados ao longo de mais de uma década. A missão Gaia operou até o encerramento de suas atividades em 2025, rastreando com exatidão a posição, o movimento e o brilho de bilhões de corpos celestes para construir um mapa tridimensional sem precedentes da Via Láctea. O quarto conjunto de dados da missão, disponibilizado no início de dezembro de 2026, permitiu que as</content:encoded>
+            </item><item>
+              <title>Como a interação entre áxions e monopolos afeta a energia escura e a formação de estruturas no universo</title>
+              <link>https://www.cosmosweek.com/noticia/linear-perturbations-fifth-force-bounds-and-structure-growth-in-axion-monopole-interacting-dark-/</link>
+              <guid>https://www.cosmosweek.com/noticia/linear-perturbations-fifth-force-bounds-and-structure-growth-in-axion-monopole-interacting-dark-/</guid>
+              <pubDate>Thu, 24 Dec 2026 11:27:03 +0000</pubDate>
+              <author>contato@cosmosweek.com (Cosmos Week)</author>
+              <description>Um modelo que conecta energia escura e matéria escura por meio de áxions e monopolos magnéticos foi testado com dados astronômicos recentes, revelando limites inéditos para forças ocultas.</description>
+              <category>Cosmologia</category><category>arXiv Cosmology</category><category>Cosmos Week</category><category>Como a interação entre áxions e monopolos afeta a energia escura e a formação de estruturas no universo</category>
+              <source url="https://arxiv.org/abs/2612.40811v1">arXiv Cosmology</source>
+              <content:encoded>A energia escura que interage com áxions e monopolos propõe uma conexão natural entre esses elementos físicos por meio do efeito Witten, fazendo com que a massa da matéria escura dependa de um áxion ultraleve. Para entender os reflexos cosmológicos dessa hipótese, pesquisadores conduziram uma análise de perturbação linear e derivaram as equações de perturbação tanto no medidor síncrono quanto no newtoniano conforme, partindo de condições iniciais adiabáticas e equações de crescimento. Os cálculos indicaram que a massa exata do dyon BPS diminui a intensidade máxima de uma quinta força em relação ao que era previsto por aproximações quadráticas. Quando confrontado com dados observacionais das missões Planck 2018, DESI DR2 e Pantheon+, o modelo apresentou um ajuste estatisticamente melhor que o padrão cosmológico Lambda CDM, com uma variação no qui-quadrado de aproximadamente menos 9,4, emb</content:encoded>
             </item><item>
               <title>Telescópio Hubble revela exoplaneta jovem tendo sua atmosfera sugada por estrela hospedeira</title>
               <link>https://www.cosmosweek.com/noticia/science-release-hubble-spots-host-star-stripping-planet-s-atmosphere/</link>
