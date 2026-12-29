@@ -3,6 +3,128 @@
 window.postsData = [
   {
     "id": 1,
+    "slug": "jwst-spies-more-of-the-earliest-stars-in-the-universe",
+    "cat": "Astronomia",
+    "catCls": "astronomia",
+    "img": "https://www.universetoday.com/article_images/STScI-01M4RGRNK1RM91ZMJHWVPRT7C6_20261229_203101.jpg",
+    "inline_images": [],
+    "video": null,
+    "audio": null,
+    "title": "Telescópio James Webb revela pistas sobre as primeiras estrelas do universo",
+    "title_pt": "Telescópio James Webb revela pistas sobre as primeiras estrelas do universo",
+    "title_en": "JWST Spies More of the Earliest Stars in the Universe",
+    "sub": "Novos dados do Telescópio Espacial James Webb revelam pistas sobre as primeiras estrelas do universo em uma galáxia primordial.",
+    "sub_pt": "Novos dados do Telescópio Espacial James Webb revelam pistas sobre as primeiras estrelas do universo em uma galáxia primordial.",
+    "sub_en": "The hunt for the first stars to form in the Universe continues to heat up with new data from the James Webb Space Telescope.",
+    "excerpt": "Novos dados do Telescópio Espacial James Webb revelam pistas sobre as primeiras estrelas do universo em uma galáxia primordial.",
+    "excerpt_pt": "Novos dados do Telescópio Espacial James Webb revelam pistas sobre as primeiras estrelas do universo em uma galáxia primordial.",
+    "excerpt_en": "The hunt for the first stars to form in the Universe continues to heat up with new data from the James Webb Space Telescope.",
+    "body": "<p>A busca pelas primeiras estrelas a se formarem no universo continua a avançar com novos dados do Telescópio Espacial James Webb.</p><p>Esses dados aparecem em um estudo sobre uma antiga galáxia chamada Hebe, registrada como era quando o universo tinha apenas 440 milhões de anos. Hebe é considerada uma galáxia primordial, observada em seus estágios iniciais e embutida no halo de uma galáxia massiva chamada GN-z11.</p><p>O James Webb obteve espectros de Hebe que mostram picos muito claros de hélio e hidrogênio. O sol, por exemplo, é classificado como uma estrela de população I porque contém cerca de 1,4% de elementos metálicos criados em explosões anteriores de supernovas que enriqueceram as nuvens originais da estrela.</p><p>Estrelas de população III geralmente têm menos de 0,0001% de seu material composto por metais, ou seja, elementos mais pesados que o hidrogênio e o hélio. Durante a sua órbita, a atração gravitacional de GN-z11 provavelmente ativou os reservatórios de gás e deu início ao processo de formação estelar.</p><p>O surgimento de Hebe quando o universo tinha cerca de 400 milhões de anos ocorreu enquanto o cosmos ainda estava envolto em um denso nevoeiro durante a Era da Reionização, um período da história cósmica que começou após o Big Bang e durou cerca de 300 milhões de anos.</p><p>Qualquer luz que passasse por esse ambiente era originalmente ultravioleta e, devido à longa viagem através do universo em expansão, agora é detectada pelo James Webb como luz infravermelha.</p><p class=\"art-source\"><a href=\"https://www.universetoday.com/articles/jwst-spies-more-of-the-earliest-stars-in-the-universe\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
+    "body_pt": "<p>A busca pelas primeiras estrelas a se formarem no universo continua a avançar com novos dados do Telescópio Espacial James Webb.</p><p>Esses dados aparecem em um estudo sobre uma antiga galáxia chamada Hebe, registrada como era quando o universo tinha apenas 440 milhões de anos. Hebe é considerada uma galáxia primordial, observada em seus estágios iniciais e embutida no halo de uma galáxia massiva chamada GN-z11.</p><p>O James Webb obteve espectros de Hebe que mostram picos muito claros de hélio e hidrogênio. O sol, por exemplo, é classificado como uma estrela de população I porque contém cerca de 1,4% de elementos metálicos criados em explosões anteriores de supernovas que enriqueceram as nuvens originais da estrela.</p><p>Estrelas de população III geralmente têm menos de 0,0001% de seu material composto por metais, ou seja, elementos mais pesados que o hidrogênio e o hélio. Durante a sua órbita, a atração gravitacional de GN-z11 provavelmente ativou os reservatórios de gás e deu início ao processo de formação estelar.</p><p>O surgimento de Hebe quando o universo tinha cerca de 400 milhões de anos ocorreu enquanto o cosmos ainda estava envolto em um denso nevoeiro durante a Era da Reionização, um período da história cósmica que começou após o Big Bang e durou cerca de 300 milhões de anos.</p><p>Qualquer luz que passasse por esse ambiente era originalmente ultravioleta e, devido à longa viagem através do universo em expansão, agora é detectada pelo James Webb como luz infravermelha.</p><p class=\"art-source\"><a href=\"https://www.universetoday.com/articles/jwst-spies-more-of-the-earliest-stars-in-the-universe\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
+    "body_en": "<p>The hunt for the first stars to form in the Universe continues to heat up with new data from the James Webb Space Telescope (Webb/JWST). They show up in a study of an ancient galaxy named Hebe that appears as it looked when the Universe was a scant 440 million years old.</p><p>Hebe is what&#x27;s known as a &quot;primordial&quot; galaxy, meaning it was observed in its infant stages, embedded in the halo of a massive galaxy called GN-z11. JWST took spectra of Hebe, showing very clear helium and hydrogen peaks.</p><p>Our Sun, for example, is classified as a Population I star because it contains about 1.4 percent &quot;metallic&quot; elements created in earlier supernova explosions that enriched the. Population III stars generally have less than 0.0001% of their material tied up in metals, that is, elements heavier than hydrogen and helium.</p><p>During its orbit, the gravitational pull of GN-z11 likely stirred up the gas reservoirs and kicked off the process of star birth. Zamani Interestingly, Hebe&#x27;s appearance when the Universe was around 400 million years old has an intriguing side note: its earliest existence occurred when the Universe was still.</p><p>That&#x27;s a period of cosmic history that commenced after the Big Bang and lasted around 300 million years. Any light passing through was likely ultraviolet light, and thanks to its lengthy travel through the expanding Universe, we now see it as infrared light, which is easily detected.</p><p class=\"art-source\"><a href=\"https://www.universetoday.com/articles/jwst-spies-more-of-the-earliest-stars-in-the-universe\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
+    "highlights": [
+      "O Telescópio Espacial James Webb obteve espectros da galáxia Hebe com picos claros de hélio e hidrogênio.",
+      "A galáxia Hebe foi observada como era quando o universo tinha apenas 440 milhões de anos.",
+      "A atração gravitacional da galáxia GN-z11 provavelmente estimulou os reservatórios de gás para o nascimento de estrelas em Hebe."
+    ],
+    "highlights_pt": [
+      "O Telescópio Espacial James Webb obteve espectros da galáxia Hebe com picos claros de hélio e hidrogênio.",
+      "A galáxia Hebe foi observada como era quando o universo tinha apenas 440 milhões de anos.",
+      "A atração gravitacional da galáxia GN-z11 provavelmente estimulou os reservatórios de gás para o nascimento de estrelas em Hebe."
+    ],
+    "highlights_en": [
+      "Core point: The hunt for the first stars to form in the Universe continues to heat up with new data from the James Webb Space Telescope.",
+      "Key detail: The hunt for the first stars to form in the Universe continues to heat up with new data from the James Webb Space Telescope (Webb/JWST)."
+    ],
+    "date": "29 dez 2026",
+    "date_pt": "29 dez 2026",
+    "date_en": "29 Dec 2026",
+    "time": "20h38",
+    "time_pt": "20h38",
+    "time_en": "20:38 UTC",
+    "read": "4 min de leitura",
+    "read_pt": "4 min de leitura",
+    "read_en": "4 min read",
+    "publishedIso": "2026-12-29T20:38:59+00:00",
+    "lastModifiedIso": "2026-12-29T22:02:39+00:00",
+    "source": "Universe Today",
+    "sourceDomain": "www. universetoday. com",
+    "sourceType": "news",
+    "sourceTypeLabel": "Jornalismo científico",
+    "sourceTypeLabel_pt": "Jornalismo científico",
+    "sourceTypeLabel_en": "Science journalism",
+    "sourceNote": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
+    "sourceNote_pt": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
+    "sourceNote_en": "Science journalism coverage. When possible, verify the cited paper, technical release or primary source.",
+    "evidenceKey": "journalistic",
+    "evidenceLabel": "Cobertura jornalística",
+    "evidenceLabel_pt": "Cobertura jornalística",
+    "evidenceLabel_en": "Journalistic coverage",
+    "editorialBand": "flagship",
+    "editorialBandLabel": "Prioridade máxima",
+    "editorialBandLabel_pt": "Prioridade máxima",
+    "editorialBandLabel_en": "Top priority",
+    "keywords": [
+      "Astronomia",
+      "Universe Today",
+      "Cosmos Week",
+      "Telescópio James Webb revela pistas sobre as primeiras estrelas do universo"
+    ],
+    "keywords_pt": [
+      "Astronomia",
+      "Universe Today",
+      "Cosmos Week",
+      "Telescópio James Webb revela pistas sobre as primeiras estrelas do universo"
+    ],
+    "keywords_en": [
+      "Astronomy",
+      "Universe Today",
+      "Cosmos Week",
+      "JWST spies more of the universe's first stars"
+    ],
+    "srcUrl": "https://www.universetoday.com/articles/jwst-spies-more-of-the-earliest-stars-in-the-universe",
+    "realUrl": "https://www.cosmosweek.com/?article=jwst-spies-more-of-the-earliest-stars-in-the-universe",
+    "realUrl_pt": "https://www.cosmosweek.com/?article=jwst-spies-more-of-the-earliest-stars-in-the-universe",
+    "realUrl_en": "https://www.cosmosweek.com/?article=jwst-spies-more-of-the-earliest-stars-in-the-universe&lang=en",
+    "shareUrl": "https://www.cosmosweek.com/noticia/jwst-spies-more-of-the-earliest-stars-in-the-universe/",
+    "shareUrl_pt": "https://www.cosmosweek.com/noticia/jwst-spies-more-of-the-earliest-stars-in-the-universe/",
+    "shareUrl_en": "https://www.cosmosweek.com/en/news/jwst-spies-more-of-the-earliest-stars-in-the-universe/",
+    "canonicalUrl": "https://www.cosmosweek.com/noticia/jwst-spies-more-of-the-earliest-stars-in-the-universe/",
+    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/jwst-spies-more-of-the-earliest-stars-in-the-universe/",
+    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/jwst-spies-more-of-the-earliest-stars-in-the-universe/",
+    "defaultLanguage": "pt-BR",
+    "availableLanguages": [
+      "pt-BR",
+      "en-US"
+    ],
+    "featured": false,
+    "trending": true,
+    "isPreprint": false,
+    "geminiReviewed": true,
+    "geminiModel": "gemini-3.5-flash-lite",
+    "reviewStatus": "success",
+    "reviewProvider": "gemini",
+    "score": 92,
+    "scoreBreakdown": {
+      "source": 78,
+      "evidence": 54,
+      "relevance": 100,
+      "accessibility": 60,
+      "novelty": 55
+    },
+    "reviewModel": "gemini-3.5-flash-lite",
+    "ptLanguageStatus": "pt",
+    "imageAlt": "Telescópio James Webb revela pistas sobre as primeiras estrelas do universo",
+    "imageAlt_pt": "Telescópio James Webb revela pistas sobre as primeiras estrelas do universo",
+    "imageAlt_en": "JWST Spies More of the Earliest Stars in the Universe",
+    "coverageKind": "news",
+    "coverageKindLabel": "Jornalismo científico",
+    "coverageKindLabel_pt": "Jornalismo científico",
+    "coverageKindLabel_en": "Science journalism",
+    "storyKind": "science"
+  },
+  {
+    "id": 2,
     "slug": "why-e-t-might-use-galactic-stellar-beacons-to-attract-attention",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -147,7 +269,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 2,
+    "id": 3,
     "slug": "researchers-develop-4d-polarization-holography-redefining-ecological-risk-assessment-of-nanoplas",
     "cat": "Física",
     "catCls": "fisica",
@@ -272,7 +394,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 3,
+    "id": 4,
     "slug": "nasa-s-new-fleet-of-rocket-drones-and-mars-helicopters-will-scout-ahead-for-future-astronauts",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -426,7 +548,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 4,
+    "id": 5,
     "slug": "o-ano-pelas-capas-de-pesquisa-fapesp",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -576,7 +698,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 5,
+    "id": 6,
     "slug": "counting-down-to-2027-three",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -756,7 +878,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 6,
+    "id": 7,
     "slug": "astronomers-just-doubled-the-number-of-known-transiting-exocomet-systems",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -928,7 +1050,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 7,
+    "id": 8,
     "slug": "how-white-dwarf-magnetism-could-power-alien-habitability",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -1050,7 +1172,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 8,
+    "id": 9,
     "slug": "ordered-gold-nanoparticles-spread-optical-enhancement-beyond-isolated-hot-spots",
     "cat": "Física",
     "catCls": "fisica",
@@ -1079,7 +1201,8 @@ window.postsData = [
       "Na camada que a equipe montou, a distância entre partículas vizinhas ficou em torno de 0,8 nanômetro."
     ],
     "highlights_en": [
-      "Core point: A single layer of closely spaced gold nanoparticles amplified the optical field across a broad area, extending an effect usually limited to isolated."
+      "Core point: A single layer of closely spaced gold nanoparticles amplified the optical field across a broad area, extending an effect usually limited to isolated.",
+      "Key detail: A single layer of closely spaced gold nanoparticles amplified the optical field across a broad area, extending an effect usually limited to."
     ],
     "date": "28 dez 2026",
     "date_pt": "28 dez 2026",
@@ -1169,7 +1292,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 9,
+    "id": 10,
     "slug": "nasa-selects-the-hybrid-observatory-for-earthlike-exoplanets-for-phase-ii-development",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -1311,7 +1434,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 10,
+    "id": 11,
     "slug": "the-double-cluster-in-perseus-isn-t-a-true-binary-after-all",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1441,7 +1564,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 11,
+    "id": 12,
     "slug": "the-moon-and-sun-team-up-for-another-banner-year-of-space-spectaculars-in-2027",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1570,7 +1693,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 12,
+    "id": 13,
     "slug": "alert-driven-triggering-in-multiplexed-spectroscopic-surveys-for-type-ia-supernova-cosmology",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -1692,7 +1815,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 13,
+    "id": 14,
     "slug": "a-standard-candle-two-billion-years-after-the-big-bang",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -1814,7 +1937,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 14,
+    "id": 15,
     "slug": "from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1969,7 +2092,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 15,
+    "id": 16,
     "slug": "scotogenic-dark-matter-under-kination-muon-collider-signatures",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -2094,7 +2217,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 16,
+    "id": 17,
     "slug": "chex-mate-characterisation-of-galaxy-clusters-dynamical-state-with-zernike-polynomials-on-x-ray-",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -2220,7 +2343,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 17,
+    "id": 18,
     "slug": "magnetic-flux-tubes-in-black-hole-accretion-flows-and-their-role-in-powering-sgr-a-flares",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -2342,7 +2465,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 18,
+    "id": 19,
     "slug": "alien-rings-could-be-brighter-than-their-own-planets",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -2472,7 +2595,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 19,
+    "id": 20,
     "slug": "anatomy-of-a-mission-concept-i-venus-phantom",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -2527,7 +2650,8 @@ window.postsData = [
     "highlights": [],
     "highlights_pt": [],
     "highlights_en": [
-      "Core point: Universe Today takes great pride in showcasing the latest under-the-radar research and proposed missions that could challenge our understanding of."
+      "Core point: Universe Today takes great pride in showcasing the latest under-the-radar research and proposed missions that could challenge our understanding of.",
+      "Key detail: Universe Today takes great pride in showcasing the latest under-the-radar research and proposed missions that could challenge our understanding."
     ],
     "date": "27 dez 2026",
     "date_pt": "27 dez 2026",
@@ -2614,7 +2738,7 @@ window.postsData = [
     "imageAlt_en": "Anatomy of a Mission Concept I: Venus Phantom"
   },
   {
-    "id": 20,
+    "id": 21,
     "slug": "astronauts-to-take-second-spacewalk-to-replace-iss-cooling-pump",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -2637,7 +2761,8 @@ window.postsData = [
     "highlights": [],
     "highlights_pt": [],
     "highlights_en": [
-      "Core point: Two astronauts aboard the International Space Station will take a second spacewalk on Sunday to continue the replacement of a failed cooling pump on."
+      "Core point: Two astronauts aboard the International Space Station will take a second spacewalk on Sunday to continue the replacement of a failed cooling pump on.",
+      "Key detail: Two astronauts aboard the International Space Station will take a second spacewalk on Sunday to continue the replacement of a failed cooling."
     ],
     "date": "26 dez 2026",
     "date_pt": "26 dez 2026",
@@ -2721,7 +2846,7 @@ window.postsData = [
     "imageAlt_en": "Astronauts to take second spacewalk to replace ISS cooling pump"
   },
   {
-    "id": 21,
+    "id": 22,
     "slug": "early-uv-follow-up-of-gravitational-wave-events-with-the-ultraviolet-transient-astronomy-satelli",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -2843,7 +2968,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 22,
+    "id": 23,
     "slug": "computer-simulations-challenge-the-idea-that-the-womb-is-completely-dark",
     "cat": "Física",
     "catCls": "fisica",
@@ -2960,7 +3085,7 @@ window.postsData = [
     "imageAlt_en": "Computer simulations challenge the idea that the womb is completely dark"
   },
   {
-    "id": 23,
+    "id": 24,
     "slug": "robustness-of-cislunar-transfers-using-sequences-of-lobe-dynamics",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -3080,7 +3205,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 24,
+    "id": 25,
     "slug": "automating-coherent-error-compensation-with-a-learned-quantum-compiler",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -3104,7 +3229,7 @@ window.postsData = [
     "highlights_pt": [],
     "highlights_en": [
       "Core point: Coherent errors can accumulate rapidly in quantum circuits. effective compensation requires deciding what hardware behavior to measure and how those.",
-      "Key detail: Coherent errors can accumulate rapidly in quantum circuits"
+      "Key detail: Coherent errors can accumulate rapidly in quantum circuits. effective compensation requires deciding what hardware behavior to measure and how."
     ],
     "date": "24 dez 2026",
     "date_pt": "24 dez 2026",
@@ -3196,7 +3321,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 25,
+    "id": 26,
     "slug": "calendar-of-space-events-2027",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -3310,7 +3435,8 @@ window.postsData = [
     "highlights": [],
     "highlights_pt": [],
     "highlights_en": [
-      "Core point: The Planetary Society is the largest and most effective nonprofit organization that promotes the exploration of space through education, advocacy."
+      "Core point: The Planetary Society is the largest and most effective nonprofit organization that promotes the exploration of space through education, advocacy.",
+      "Key detail: The Planetary Society is the largest and most effective nonprofit organization that promotes the exploration of space through education."
     ],
     "date": "24 dez 2026",
     "date_pt": "24 dez 2026",
@@ -3399,7 +3525,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 26,
+    "id": 27,
     "slug": "nearby-exoplanet-proxima-c-might-really-exist-gaia-data-shows",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -3526,7 +3652,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 27,
+    "id": 28,
     "slug": "science-release-hubble-spots-host-star-stripping-planet-s-atmosphere",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -3671,7 +3797,7 @@ window.postsData = [
     "storyKind": "science"
   },
   {
-    "id": 28,
+    "id": 29,
     "slug": "a-dark-matter-dominated-galaxy-could-explain-why-those-around-it-have-little-to-none",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -3707,7 +3833,8 @@ window.postsData = [
     "highlights": [],
     "highlights_pt": [],
     "highlights_en": [
-      "Core point: Astronomers using the W. M. Keck Observatory have discovered a Dark Matter-dominated galaxy at the end of a trail of galaxies previously found to be."
+      "Core point: Astronomers using the W. M. Keck Observatory have discovered a Dark Matter-dominated galaxy at the end of a trail of galaxies previously found to be.",
+      "Key detail: Astronomers using the W. M. Keck Observatory have discovered a Dark Matter-dominated galaxy at the end of a trail of galaxies previously found."
     ],
     "date": "24 dez 2026",
     "date_pt": "24 dez 2026",
@@ -3794,113 +3921,6 @@ window.postsData = [
     "coverageKindLabel_pt": "Jornalismo científico",
     "coverageKindLabel_en": "Science journalism",
     "storyKind": "science"
-  },
-  {
-    "id": 29,
-    "slug": "could-life-have-ever-existed-on-venus",
-    "cat": "Exoplanetas",
-    "catCls": "exoplanetas",
-    "img": "https://www.universetoday.com/article_images/PIA00271large_20261223_221409.jpg",
-    "inline_images": [],
-    "video": null,
-    "audio": null,
-    "title": "Vênus já teve condições para abrigar vida no início de sua história",
-    "title_pt": "Vênus já teve condições para abrigar vida no início de sua história",
-    "title_en": "Could Life Have Ever Existed on Venus?",
-    "sub": "Novas pesquisas indicam que Vênus pode ter sido habitável por cerca de 300 milhões de anos em seu passado remoto, antes de sofrer uma drástica transformação climática.",
-    "sub_pt": "Novas pesquisas indicam que Vênus pode ter sido habitável por cerca de 300 milhões de anos em seu passado remoto, antes de sofrer uma drástica transformação climática.",
-    "sub_en": "The three most likely places in the inner solar system for life to have formed are Venus, Earth, and Mars. Of the three, only Earth won the life sweepstakes.",
-    "excerpt": "Novas pesquisas indicam que Vênus pode ter sido habitável por cerca de 300 milhões de anos em seu passado remoto, antes de sofrer uma drástica transformação climática.",
-    "excerpt_pt": "Novas pesquisas indicam que Vênus pode ter sido habitável por cerca de 300 milhões de anos em seu passado remoto, antes de sofrer uma drástica transformação climática.",
-    "excerpt_en": "The three most likely places in the inner solar system for life to have formed are Venus, Earth, and Mars. Of the three, only Earth won the life sweepstakes.",
-    "body": "<p>Pesquisadores da área de ciências planetárias avaliam que, caso Vênus tenha sustentado organismos vivos, esse período de habitabilidade encerrou-se há pelo menos 500 milhões de anos. O cálculo indica que a janela favorável à vida durou aproximadamente 300 milhões de anos, concentrada na etapa mais precoce da formação do astro.</p><p>Historicamente, acreditava-se que Vênus mantinha sua rotação lenta desde a origem, completando uma volta sobre o próprio eixo a cada 243 dias terrestres, um intervalo superior ao seu próprio ano de 224,6 dias. Contudo, interações complexas entre a atmosfera densa e a dinâmica de rotação sugerem que o passado climático do planeta seguiu caminhos distintos dos observados hoje.</p><p>A espessa camada de nuvens que envolve Vênus, frequentemente registrada por missões espaciais como a Pioneer Venus Orbiter da NASA, oculta uma geologia profundamente alterada ao longo de 4,5 bilhões de anos. Essa atividade tectônica e vulcânica intensa apagou quase todas as marcas diretas de eras anteriores.</p><p>Diante da completa remodelação da superfície venusiana, encontrar vestígios fósseis ou químicos de uma biosfera ancestral torna-se uma tarefa inviável para a ciência atual. Os modelos teóricos continuam sendo a principal ferramenta para entender como um mundo vizinho à Terra passou de um estado potencialmente ameno para o atual inferno térmico.</p>",
-    "body_pt": "<p>Pesquisadores da área de ciências planetárias avaliam que, caso Vênus tenha sustentado organismos vivos, esse período de habitabilidade encerrou-se há pelo menos 500 milhões de anos. O cálculo indica que a janela favorável à vida durou aproximadamente 300 milhões de anos, concentrada na etapa mais precoce da formação do astro.</p><p>Historicamente, acreditava-se que Vênus mantinha sua rotação lenta desde a origem, completando uma volta sobre o próprio eixo a cada 243 dias terrestres, um intervalo superior ao seu próprio ano de 224,6 dias. Contudo, interações complexas entre a atmosfera densa e a dinâmica de rotação sugerem que o passado climático do planeta seguiu caminhos distintos dos observados hoje.</p><p>A espessa camada de nuvens que envolve Vênus, frequentemente registrada por missões espaciais como a Pioneer Venus Orbiter da NASA, oculta uma geologia profundamente alterada ao longo de 4,5 bilhões de anos. Essa atividade tectônica e vulcânica intensa apagou quase todas as marcas diretas de eras anteriores.</p><p>Diante da completa remodelação da superfície venusiana, encontrar vestígios fósseis ou químicos de uma biosfera ancestral torna-se uma tarefa inviável para a ciência atual. Os modelos teóricos continuam sendo a principal ferramenta para entender como um mundo vizinho à Terra passou de um estado potencialmente ameno para o atual inferno térmico.</p>",
-    "body_en": "<p>Venus takes 243 Earth days to turn once on its axis, longer than the 224.6 Earth days it takes to orbit the Sun. How quickly it spun in the past could help explain whether the planet ever had conditions suitable for life.</p><p>Some reconstructions of the planet’s climate assume that Venus has always rotated at its present rate. Researchers who examined how rotation and climate influence one another estimate that any habitable period may have lasted only about 300 million years, very early in the planet’s history.</p><p>That estimate concerns the conditions life would have needed. Whether organisms ever appeared on Venus remains unknown. The surface has changed so much over the past 4.5 billion years that little evidence of such an early period is likely to survive.</p><p class=\"art-source\"><a href=\"https://www.universetoday.com/articles/could-life-have-ever-existed-on-venus\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
-    "highlights": [],
-    "highlights_pt": [],
-    "highlights_en": [
-      "Core point: The three most likely places in the inner solar system for life to have formed are Venus, Earth, and Mars."
-    ],
-    "date": "23 dez 2026",
-    "date_pt": "23 dez 2026",
-    "date_en": "23 Dec 2026",
-    "time": "22h22",
-    "time_pt": "22h22",
-    "time_en": "22: 22 UTC",
-    "read": "4 min de leitura",
-    "read_pt": "4 min de leitura",
-    "read_en": "4 min read",
-    "publishedIso": "2026-12-23T22:22:50+00:00",
-    "lastModifiedIso": "2026-12-23T22:22:50+00:00",
-    "source": "Universe Today",
-    "sourceDomain": "www. universetoday. com",
-    "sourceType": "news",
-    "sourceTypeLabel": "Jornalismo científico",
-    "sourceTypeLabel_pt": "Jornalismo científico",
-    "sourceTypeLabel_en": "Science journalism",
-    "sourceNote": "Cobertura de jornalismo científico. Útil para contexto, mas recebe peso menor que fonte primária ou periódico.",
-    "sourceNote_pt": "Cobertura de jornalismo científico. Útil para contexto, mas recebe peso menor que fonte primária ou periódico.",
-    "sourceNote_en": "Science journalism coverage. Useful for context, but weighted below primary sources and journals.",
-    "evidenceKey": "journalistic",
-    "evidenceLabel": "Cobertura jornalística",
-    "evidenceLabel_pt": "Cobertura jornalística",
-    "evidenceLabel_en": "Journalistic coverage",
-    "editorialBand": "standard",
-    "editorialBandLabel": "Prioridade editorial",
-    "editorialBandLabel_pt": "Prioridade editorial",
-    "editorialBandLabel_en": "Editorial priority",
-    "keywords": [
-      "Exoplanetas",
-      "Universe Today",
-      "Cosmos Week",
-      "Poderia ter existido vida em Vênus?"
-    ],
-    "keywords_pt": [
-      "Exoplanetas",
-      "Universe Today",
-      "Cosmos Week",
-      "Poderia ter existido vida em Vênus?"
-    ],
-    "keywords_en": [
-      "Exoplanets",
-      "Universe Today",
-      "Cosmos Week",
-      "Could there have been life on Venus?"
-    ],
-    "srcUrl": "https://www.universetoday.com/articles/could-life-have-ever-existed-on-venus",
-    "realUrl": "https://www.cosmosweek.com/?article=could-life-have-ever-existed-on-venus",
-    "realUrl_pt": "https://www.cosmosweek.com/?article=could-life-have-ever-existed-on-venus",
-    "realUrl_en": "https://www.cosmosweek.com/?article=could-life-have-ever-existed-on-venus&lang=en",
-    "shareUrl": "https://www.cosmosweek.com/noticia/could-life-have-ever-existed-on-venus/",
-    "shareUrl_pt": "https://www.cosmosweek.com/noticia/could-life-have-ever-existed-on-venus/",
-    "shareUrl_en": "https://www.cosmosweek.com/en/news/could-life-have-ever-existed-on-venus/",
-    "canonicalUrl": "https://www.cosmosweek.com/noticia/could-life-have-ever-existed-on-venus/",
-    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/could-life-have-ever-existed-on-venus/",
-    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/could-life-have-ever-existed-on-venus/",
-    "defaultLanguage": "pt-BR",
-    "availableLanguages": [
-      "pt-BR",
-      "en-US"
-    ],
-    "featured": false,
-    "trending": true,
-    "isPreprint": false,
-    "geminiReviewed": false,
-    "geminiModel": "gemini-2.5-flash",
-    "reviewStatus": "success",
-    "reviewProvider": "gemini",
-    "score": 73,
-    "scoreBreakdown": {
-      "source": 78,
-      "evidence": 72,
-      "relevance": 86,
-      "accessibility": 60,
-      "novelty": 52
-    },
-    "ptLanguageStatus": "pt",
-    "imageAlt": "Vênus já teve condições para abrigar vida no início de sua história",
-    "imageAlt_pt": "Vênus já teve condições para abrigar vida no início de sua história",
-    "imageAlt_en": "Could Life Have Ever Existed on Venus?"
   },
   {
     "id": 30,
