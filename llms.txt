@@ -18,6 +18,7 @@ Portal bilíngue de jornalismo científico (português brasileiro e inglês), co
 
 ## Matérias recentes em português
 
+- [Dicas da NASA para a observação do céu em janeiro de 2027](https://www.cosmosweek.com/noticia/what-s-up-january-2027-skywatching-tips-from-nasa/): Janeiro traz Vênus perto da lua crescente, a chuva de meteoros Quadrântidas, uma superlua e a passagem do cometa Encke.
 - [Experimento encontra primeira evidência de absorção de neutrinos solares no argônio](https://www.cosmosweek.com/noticia/experiment-finds-first-evidence-of-solar-neutrino-absorption-on-argon/): Neutrinos são partículas elementares sem carga elétrica que interagem muito fracamente com outras matérias.
 - [Galáxia gigante no amanhecer cósmico está construindo estrelas em um anel inesperado](https://www.cosmosweek.com/noticia/giant-galaxy-at-cosmic-dawn-is-building-stars-in-an-unexpected-ring/): Os astrônomos encontraram uma estrutura incomum em forma de anel em RUBIES-166691, uma galáxia massiva e obscurecida por poeira vista quando o Universo tinha cerca de 1,5 mil milhões de anos.
 - [As reportagens mais lidas de cada edição](https://www.cosmosweek.com/noticia/as-reportagens-mais-lidas-de-cada-edicao/): Carro voador, super El Niño, sinais precoces do Alzheimer e a matemática diante da IA estão entre os destaques do ano
@@ -47,10 +48,10 @@ Portal bilíngue de jornalismo científico (português brasileiro e inglês), co
 - [NASA financia estudo de um anteparo espacial para procurar planetas parecidos com a Terra](https://www.cosmosweek.com/noticia/nasa-selects-the-hybrid-observatory-for-earthlike-exoplanets-for-phase-ii-development/): Um anteparo de 100 metros no espaço poderia bloquear a luz das estrelas e ajudar telescópios em terra a fotografar planetas semelhantes à Terra. A NASA vai financiar os testes.
 - [Aglomerados de estrelas em Perseu parecem formar um par, mas a gravidade não os mantém unidos](https://www.cosmosweek.com/noticia/the-double-cluster-in-perseus-isn-t-a-true-binary-after-all/): Os dois aglomerados de estrelas aparecem lado a lado no céu de Perseu, mas as simulações indicam que a gravidade é insuficiente para mantê-los juntos.
 - [Com a adesão do Cazaquistão, Acordos Artemis chegam a 79 países](https://www.cosmosweek.com/noticia/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/): Em 2026, mais 20 países aderiram aos Acordos Artemis. Com a assinatura do Cazaquistão em dezembro, chegou a 79 o número de signatários.
-- [Agosto de 2027 terá eclipse total do Sol e passagem de um asteroide perto da Terra](https://www.cosmosweek.com/noticia/the-moon-and-sun-team-up-for-another-banner-year-of-space-spectaculars-in-2027/): Em 2027, a NASA planeja testar dois módulos lunares em órbita da Terra. O ano terá ainda um eclipse solar total e a passagem do asteroide 1999 AN10.
 
 ## Recent stories in English
 
+- [What’s Up: January 2027 Skywatching Tips from NASA](https://www.cosmosweek.com/en/news/what-s-up-january-2027-skywatching-tips-from-nasa/): A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke!
 - [Experiment finds first evidence of solar neutrino absorption on argon](https://www.cosmosweek.com/en/news/experiment-finds-first-evidence-of-solar-neutrino-absorption-on-argon/): Neutrinos are elementary particles with no electric charge that interact very weakly with other matter.
 - [Giant galaxy at cosmic dawn is building stars in an unexpected ring](https://www.cosmosweek.com/en/news/giant-galaxy-at-cosmic-dawn-is-building-stars-in-an-unexpected-ring/): Astronomers have found an unusual ring-like structure in RUBIES-166691, a massive, dust-obscured galaxy seen when the universe was about 1.5 billion years old.
 - [As reportagens mais lidas de cada edição](https://www.cosmosweek.com/en/news/as-reportagens-mais-lidas-de-cada-edicao/): Carro voador, super El Niño, sinais precoces do Alzheimer e a matemática diante da IA estão entre os destaques do ano
@@ -80,7 +81,6 @@ Portal bilíngue de jornalismo científico (português brasileiro e inglês), co
 - [NASA Selects The Hybrid Observatory for Earthlike Exoplanets For Phase II Development](https://www.cosmosweek.com/en/news/nasa-selects-the-hybrid-observatory-for-earthlike-exoplanets-for-phase-ii-development/): NASA has selected a proposal to pair a space-based starshade with large telescopes on the ground for a second phase of development.
 - [The Double Cluster in Perseus isn't a true binary after all](https://www.cosmosweek.com/en/news/the-double-cluster-in-perseus-isn-t-a-true-binary-after-all/): The two star clusters in Perseus look like a pair, but their estimated masses fall short of what they would need to stay gravitationally bound.
 - [NASA, Artemis Accords Partners Build Momentum for Lunar Exploration](https://www.cosmosweek.com/en/news/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/): Kazakhstan joined the Artemis Accords in December, bringing the total to 79 countries. Twenty countries signed in 2026.
-- [The moon and sun team up for another banner year of space spectaculars in 2027](https://www.cosmosweek.com/en/news/the-moon-and-sun-team-up-for-another-banner-year-of-space-spectaculars-in-2027/): A total solar eclipse will cross parts of Europe and Africa on August 2, 2027. Five days later, an asteroid will pass Earth at about the distance of the Moon.
 
 ## Feeds e índices
 
