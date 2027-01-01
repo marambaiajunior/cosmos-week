@@ -1992,12 +1992,12 @@ window.postsData = [
     "inline_images": [
       {
         "src": "https://www.universetoday.com/assets/patreon-plus-thumb.jpg?v=db554c2a4c",
-        "caption": "",
-        "caption_pt": "",
-        "caption_en": "",
         "alt": "",
         "alt_pt": "",
-        "alt_en": ""
+        "alt_en": "",
+        "caption": "",
+        "caption_pt": "",
+        "caption_en": ""
       }
     ],
     "video": null,
@@ -2370,6 +2370,15 @@ window.postsData = [
         "caption": "",
         "caption_pt": "",
         "caption_en": ""
+      },
+      {
+        "src": "https://scx2.b-cdn.net/gfx/news/hires/2024/dark-matter-1.jpg",
+        "caption": "",
+        "caption_pt": "",
+        "caption_en": "",
+        "alt": "",
+        "alt_pt": "",
+        "alt_en": ""
       }
     ],
     "video": null,
