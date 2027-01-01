@@ -1204,12 +1204,27 @@ const FULL_ARCHIVE_FEED = '/assets/data/archive-compact.json';
     return `${base.replace(/[.,;:!?-]+$/, '')}…`;
   }
 
+  function renderAuthorLead(mount, pool) {
+    const sides = pool.slice(0, 2).map(post => {
+      const meta = formatMeta(post);
+      return '<a class="hero-side-card" href="' + getShareURLForArticle(post) + '">' +
+        '<img ' + imageAttrs(post) + '><div class="hero-overlay"></div><div class="hero-content">' +
+        renderBadgeRow(post) + '<h2 class="headline-lg">' + escapeAttr(textFor(post, 'title')) +
+        '</h2><div class="meta-row"><span>' + escapeAttr(meta.date) + '</span><span>' + escapeAttr(meta.read) + '</span></div></div></a>';
+    }).join('');
+    mount.innerHTML = '<section class="featured-package"><div class="section-head"><div>' +
+      '<div class="section-title">Edição em destaque</div><div class="section-kicker">Reportagem autoral em destaque</div>' +
+      '</div></div><div class="hero-grid featured-hero-grid cw-lead-layout">' +
+      "<a class=\"hero-primary cw-author-lead\" href=\"/analises/antes-do-proximo-clique/\"><img src=\"/assets/img/autorais/antes-do-proximo-clique.svg\" alt=\"\" decoding=\"async\" fetchpriority=\"high\"><div class=\"hero-overlay\"></div><div class=\"hero-content\"><div class=\"label-row\"><span class=\"cw-author-label\">Reportagem autoral · Análise</span></div><h2 class=\"headline-xl\">Antes do próximo clique: por que a inteligência artificial pode tornar o software que conhecemos dispensável</h2><p class=\"deck\">Dos primeiros programas de computador aos assistentes de IA, uma reflexão sobre a história das ferramentas e o valor do raciocínio humano.</p><div class=\"cw-byline\"><img src=\"/assets/img/livro/humberto-marambaia-junior.webp\" alt=\"\" width=\"36\" height=\"36\"><span>Humberto Marambaia Junior · Escritor</span></div></div></a>" + '<div class="hero-side">' + sides + '</div></div></section>';
+  }
+
   function renderHero(layout = currentFrontLayout()) {
     const mount = document.getElementById('heroMount');
     if (!mount) return;
     const pool = layout.hero || heroPostsForCurrentCategory();
     if (!pool.length) { mount.innerHTML = ''; return; }
 
+    if (currentCategory === 'all' && currentLang === 'pt') { renderAuthorLead(mount, pool); return; }
     const lead = pool[0];
     const sides = pool.slice(1, 3);
     const supplemental = dedupePostsBySlug([
@@ -1604,6 +1619,8 @@ function renderVisualStrip(layout = currentFrontLayout()) {
   }
 
   function renderArchive(visibleCount = ARCHIVE_PAGE_SIZE) {
+    const authorArchive = document.getElementById('cwAuthorArchive');
+    if (authorArchive) authorArchive.hidden = currentCategory !== 'all' || currentLang !== 'pt';
     archiveVisibleCount = visibleCount;
     const posts = currentCategory === 'all' ? DB : DB.filter(p => p.cat === currentCategory);
     const hero = posts.slice(0, 4);
@@ -2376,11 +2393,14 @@ function renderVisualStrip(layout = currentFrontLayout()) {
   function renderSearchResults() {
     const q = normalizarTexto(activeSearchQuery);
     currentSearchResults = DB.filter(post => searchableText(post).includes(q));
+    const authorTerms = normalizarTexto("Antes do próximo clique: por que a inteligência artificial pode tornar o software que conhecemos dispensável Humberto Marambaia Junior escritor IA inteligência artificial Skydive Excel Word software trabalho").split(/\s+/);
+    const authorMatch = !!q && q.split(/\s+/).every(word => authorTerms.some(term => term.includes(word)));
+    const authorResult = authorMatch ? "<a class=\"cw-search-author\" href=\"/analises/antes-do-proximo-clique/\"><span>Reportagem autoral · Humberto Marambaia Junior</span><strong>Antes do próximo clique: por que a inteligência artificial pode tornar o software que conhecemos dispensável</strong></a>" : '';
     const info = document.getElementById('searchInfo');
     info.setAttribute('role', 'status');
-    info.textContent = `${currentSearchResults.length} ${tr('resultsFor')} "${activeSearchQuery}"`;
+    info.textContent = `${currentSearchResults.length + (authorMatch ? 1 : 0)} ${tr('resultsFor')} "${activeSearchQuery}"`;
     const grid = document.getElementById('searchGrid');
-    grid.innerHTML = currentSearchResults.slice(0, searchVisibleCount).map(cardMarkup).join('');
+    grid.innerHTML = authorResult + currentSearchResults.slice(0, searchVisibleCount).map(cardMarkup).join('');
     let more = document.getElementById('searchLoadMore');
     if (!more) {
       more = document.createElement('button');
@@ -2395,9 +2415,9 @@ function renderVisualStrip(layout = currentFrontLayout()) {
     more.textContent = `${currentLang === 'en' ? 'Load more results' : 'Carregar mais resultados'} (${remaining})`;
     const empty = document.getElementById('searchEmpty');
     const incomplete = !fullArchiveLoaded || archiveLoadFailed;
-    empty.classList.toggle('hidden', currentSearchResults.length > 0 && !incomplete);
+    empty.classList.toggle('hidden', (currentSearchResults.length > 0 || authorMatch) && !incomplete);
     empty.innerHTML = incomplete ? archiveStatusMarkup()
-      : (!currentSearchResults.length ? `<p>${tr('noSearch')}</p><p>${tr('trySearch')}</p>` : '');
+      : (!currentSearchResults.length && !authorMatch ? `<p>${tr('noSearch')}</p><p>${tr('trySearch')}</p>` : '');
   }
 
   function renderSearch(query, visibleCount = SEARCH_PAGE_SIZE) {

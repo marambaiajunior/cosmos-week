@@ -15,6 +15,26 @@
 
   /* Link ativo conforme a rota atual */
   var path = window.location.pathname;
+  // A coleção autoral é editorial própria, não parte do feed de notícias.
+  var categories = document.getElementById('catbarInner');
+  if (categories && !categories.querySelector('.editorial-tab')) {
+    var all = categories.querySelector('[data-cat="all"]');
+    if (all) {
+      var originalTab = document.createElement('a');
+      originalTab.className = 'editorial-tab';
+      originalTab.href = '/autorais/';
+      originalTab.textContent = document.documentElement.lang.indexOf('en') === 0 ? 'Originals (PT)' : 'Autorais';
+      originalTab.setAttribute('aria-label', 'Matérias autorais');
+      all.insertAdjacentElement('afterend', originalTab);
+    }
+  }
+  if (categories && !document.querySelector('link[href="/assets/css/author-editorial.css"]')) {
+    var authorStyles = document.createElement('link');
+    authorStyles.rel = 'stylesheet';
+    authorStyles.href = '/assets/css/author-editorial.css';
+    document.head.appendChild(authorStyles);
+  }
+
   document.querySelectorAll('.main-nav .nav-link[href]').forEach(function (link) {
     var href = link.getAttribute('href');
     if (!href || href.charAt(0) !== '/') return;
