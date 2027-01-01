@@ -1,5 +1,5 @@
-.editorial-tab{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
-.editorial-tab:hover,.editorial-tab:focus-visible{text-decoration:none}
+
+
 .cw-lead-layout{min-height:320px}.cw-author-lead{position:relative;overflow:hidden;min-height:320px;background:#101d34!important;color:#fff!important;border:1px solid #35557b}
 .cw-author-lead>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .cw-author-lead .hero-overlay{background:linear-gradient(90deg,rgba(8,17,33,.97) 0%,rgba(8,17,33,.84) 48%,rgba(8,17,33,.2) 100%)!important}
@@ -13,3 +13,5 @@
 .cw-author-archive[hidden]{display:none!important}.cw-author-archive h2{font:700 1.25rem/1.3 Georgia,serif;margin:5px 0}.cw-author-archive a,.cw-text-link{color:#a9d5ff}.cw-author-archive p{margin:0;color:#c1d0e3}
 .cw-search-author{display:flex;flex-direction:column;gap:5px;border:1px solid #35557b;border-radius:12px;padding:18px;background:#10233b;color:#e4f1ff;text-decoration:none}.cw-search-author span{color:#a9d5ff;font-size:.8rem}.cw-search-author strong{font:700 1.2rem/1.3 Georgia,serif}
 @media(max-width:720px){.cw-author-lead{min-height:300px}.cw-author-archive{display:block}.cw-author-archive .cw-text-link{display:inline-block;margin-top:10px}}
+/* Use exactly the portal's cat-pill rules for the Autorais link. */
+.catbar .editorial-tab,.catbar .editorial-tab:hover,.catbar .editorial-tab:focus-visible{text-decoration:none!important}

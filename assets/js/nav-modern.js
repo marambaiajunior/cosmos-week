@@ -28,10 +28,10 @@
       all.insertAdjacentElement('afterend', originalTab);
     }
   }
-  if (categories && !document.querySelector('link[href="/assets/css/author-editorial.css"]')) {
+  if (categories && !document.querySelector('link[href*="/assets/css/author-editorial.css"]')) {
     var authorStyles = document.createElement('link');
     authorStyles.rel = 'stylesheet';
-    authorStyles.href = '/assets/css/author-editorial.css';
+    authorStyles.href = '/assets/css/author-editorial.css?v=20270101-4';
     document.head.appendChild(authorStyles);
   }
 
