@@ -21,7 +21,7 @@
     var all = categories.querySelector('[data-cat="all"]');
     if (all) {
       var originalTab = document.createElement('a');
-      originalTab.className = 'editorial-tab';
+      originalTab.className = 'cat-pill editorial-tab';
       originalTab.href = '/autorais/';
       originalTab.textContent = document.documentElement.lang.indexOf('en') === 0 ? 'Originals (PT)' : 'Autorais';
       originalTab.setAttribute('aria-label', 'Matérias autorais');

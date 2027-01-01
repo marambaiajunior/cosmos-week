@@ -2468,7 +2468,7 @@ function renderVisualStrip(layout = currentFrontLayout()) {
   }
 
   function syncCategoryButtons(activeBtn) {
-    document.querySelectorAll('.cat-pill').forEach(btn => {
+    document.querySelectorAll('.cat-pill[data-cat]').forEach(btn => {
       btn.classList.remove('on');
       btn.setAttribute('aria-pressed', 'false');
     });
@@ -2790,7 +2790,7 @@ function renderVisualStrip(layout = currentFrontLayout()) {
     const denyBtn = document.getElementById('cookieDenyBtn'); if (denyBtn) denyBtn.textContent = tr('cookieDeny');
     const analyticsBtn = document.getElementById('cookieAnalyticsBtn'); if (analyticsBtn) analyticsBtn.textContent = tr('cookieAnalytics');
     const acceptBtn = document.getElementById('cookieAcceptBtn'); if (acceptBtn) acceptBtn.textContent = tr('cookieAccept');
-    document.querySelectorAll('.cat-pill').forEach(btn => {
+    document.querySelectorAll('.cat-pill[data-cat]').forEach(btn => {
       const cat = btn.dataset.cat;
       btn.textContent = cat === 'all' ? tr('allCategories') : prettyCategory(cat);
     });
