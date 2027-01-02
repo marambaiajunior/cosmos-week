@@ -20,9 +20,10 @@
   if (categories && !categories.querySelector('.editorial-tab')) {
     var all = categories.querySelector('[data-cat="all"]');
     if (all) {
-      var originalTab = document.createElement('a');
+      var originalTab = document.createElement('button');
       originalTab.className = 'cat-pill editorial-tab';
-      originalTab.href = '/autorais/';
+      originalTab.type = 'button';
+      originalTab.addEventListener('click', function () { window.location.href = '/autorais/'; });
       originalTab.textContent = document.documentElement.lang.indexOf('en') === 0 ? 'Originals (PT)' : 'Autorais';
       originalTab.setAttribute('aria-label', 'Matérias autorais');
       all.insertAdjacentElement('afterend', originalTab);
