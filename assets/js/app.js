@@ -852,7 +852,7 @@ const FULL_ARCHIVE_FEED = '/assets/data/archive-compact.json';
       slug: 'antes-do-proximo-clique', cat: 'Autorais', source: 'Cosmos Week',
       title: 'Antes do próximo clique: por que a inteligência artificial pode tornar o software que conhecemos dispensável',
       excerpt: 'Dos primeiros programas de computador aos assistentes de IA, uma reflexão sobre a história das ferramentas e o valor do raciocínio humano.',
-      img: '/assets/img/autorais/antes-do-proximo-clique.svg',
+      img: '/assets/img/autorais/antes-do-proximo-clique-v2.webp',
       canonicalUrl_pt: '/analises/antes-do-proximo-clique/', canonicalUrl_en: '/analises/antes-do-proximo-clique/',
       publishedIso: '2027-01-01T00:00:00Z', date_pt: '01 jan 2027', date_en: 'Jan 1, 2027',
       read_pt: '12 min de leitura', read_en: '12 min read', featured: true
@@ -1229,7 +1229,7 @@ const FULL_ARCHIVE_FEED = '/assets/data/archive-compact.json';
     mount.innerHTML = '<section class="featured-package"><div class="section-head"><div>' +
       '<div class="section-title">Edição em destaque</div><div class="section-kicker">Reportagem autoral em destaque</div>' +
       '</div></div><div class="hero-grid featured-hero-grid cw-lead-layout">' +
-      "<a class=\"hero-primary cw-author-lead\" href=\"/analises/antes-do-proximo-clique/\"><img src=\"/assets/img/autorais/antes-do-proximo-clique.svg\" alt=\"\" decoding=\"async\" fetchpriority=\"high\"><div class=\"hero-overlay\"></div><div class=\"hero-content\"><div class=\"label-row\"><span class=\"cw-author-label\">Reportagem autoral · Análise</span></div><h2 class=\"headline-xl\">Antes do próximo clique: por que a inteligência artificial pode tornar o software que conhecemos dispensável</h2><p class=\"deck\">Dos primeiros programas de computador aos assistentes de IA, uma reflexão sobre a história das ferramentas e o valor do raciocínio humano.</p><div class=\"cw-byline\"><img src=\"/assets/img/livro/humberto-marambaia-junior.webp\" alt=\"\" width=\"36\" height=\"36\"><span>Humberto Marambaia Junior · Escritor</span></div></div></a>" + '<div class="hero-side">' + sides + '</div></div></section>';
+      "<a class=\"hero-primary cw-author-lead\" href=\"/analises/antes-do-proximo-clique/\"><img src=\"/assets/img/autorais/antes-do-proximo-clique-v2.webp\" alt=\"\" decoding=\"async\" fetchpriority=\"high\"><div class=\"hero-overlay\"></div><div class=\"hero-content\"><div class=\"label-row\"><span class=\"cw-author-label\">Reportagem autoral · Análise</span></div><h2 class=\"headline-xl\">Antes do próximo clique: por que a inteligência artificial pode tornar o software que conhecemos dispensável</h2><p class=\"deck\">Dos primeiros programas de computador aos assistentes de IA, uma reflexão sobre a história das ferramentas e o valor do raciocínio humano.</p><div class=\"cw-byline\"><img src=\"/assets/img/livro/humberto-marambaia-junior.webp\" alt=\"\" width=\"36\" height=\"36\"><span>Humberto Marambaia Junior · Escritor</span></div></div></a>" + '<div class="hero-side">' + sides + '</div></div></section>';
   }
 
   function renderHero(layout = currentFrontLayout()) {
@@ -1257,13 +1257,14 @@ const FULL_ARCHIVE_FEED = '/assets/data/archive-compact.json';
           </div>
         </div>
         <div class="hero-grid featured-hero-grid">
-          <a class="hero-primary" href="${getShareURLForArticle(lead)}">
+          <a class="hero-primary${lead.cat === 'Autorais' ? ' cw-author-lead' : ''}" href="${getShareURLForArticle(lead)}">
             <img ${imageAttrs(lead,'eager')}>
             <div class="hero-overlay"></div>
             <div class="hero-content">
               ${renderBadgeRow(lead, `<span class="meta-chip">${escapeAttr(lead.source)}</span>`)}
             <h2 class="headline-xl" style="margin-bottom:12px;">${escapeAttr(textFor(lead,'title'))}</h2>
               <p class="deck" style="max-width:700px;">${escapeAttr(textFor(lead,'excerpt'))}</p>
+              ${lead.cat === 'Autorais' ? '<div class="cw-byline"><img src="/assets/img/livro/humberto-marambaia-junior.webp" alt="Retrato de Humberto Marambaia Junior" width="44" height="44"><span>Humberto Marambaia Junior · Escritor</span></div>' : ''}
               <div class="meta-row" style="margin-top:18px;"><span>${escapeAttr(leadMeta.date)}</span><span>${escapeAttr(leadMeta.read)}</span><span>${tr('clickToRead')}</span></div>
             </div>
           </a>

@@ -15,3 +15,6 @@
 @media(max-width:720px){.cw-author-lead{min-height:300px}.cw-author-archive{display:block}.cw-author-archive .cw-text-link{display:inline-block;margin-top:10px}}
 /* Use exactly the portal's cat-pill rules for the Autorais link. */
 .catbar .editorial-tab,.catbar .editorial-tab:hover,.catbar .editorial-tab:focus-visible{text-decoration:none!important}
+
+/* Author cover: keep portrait and credit readable on feature cards. */
+.cw-author-lead .cw-byline{margin-top:16px;gap:12px}.cw-author-lead .cw-byline img{width:44px;height:44px;flex:0 0 44px;object-fit:cover}.cw-author-lead>img{object-position:center center}
