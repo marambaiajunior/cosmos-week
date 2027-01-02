@@ -184,7 +184,7 @@ const FULL_ARCHIVE_FEED = '/assets/data/archive-compact.json';
       footerNavTitle: 'Navegação', footerSourcesTitle: 'Transparência',
       footerFeed: 'RSS do portal', footerSitemap: 'Sitemap',
       footerCorrections: 'Correções e metodologia', footerContact: 'Contato',
-      footerBottomLeft: '© 2026 Cosmos Week',
+      footerBottomLeft: '© 2027 Cosmos Week',
       footerBottomCenter: 'Notícias científicas com contexto e compromisso com a evidência.',
       footerBottomRight: '',
       newsletterTitle: 'Acompanhe por RSS', newsletterLabel: 'Feed RSS',
@@ -256,7 +256,7 @@ const FULL_ARCHIVE_FEED = '/assets/data/archive-compact.json';
       footerNavTitle: 'Navigation', footerSourcesTitle: 'Transparency',
       footerFeed: 'Portal RSS', footerSitemap: 'Sitemap',
       footerCorrections: 'Corrections and methodology', footerContact: 'Contact',
-      footerBottomLeft: '© 2026 Cosmos Week',
+      footerBottomLeft: '© 2027 Cosmos Week',
       footerBottomCenter: 'Science reporting built around context, hierarchy of information and evidence.',
       footerBottomRight: '',
       newsletterTitle: 'Follow via RSS', newsletterLabel: 'RSS feed',
@@ -850,12 +850,12 @@ const FULL_ARCHIVE_FEED = '/assets/data/archive-compact.json';
   const AUTHORIAL_POSTS = [
     {
       slug: 'antes-do-proximo-clique', cat: 'Autorais', source: 'Cosmos Week',
-      title: 'Antes do próximo clique: por que a inteligência artificial pode tornar o software que conhecemos dispensável',
+      title: 'Antes do próximo clique: e se você não precisasse começar escolhendo um software',
       excerpt: 'Dos primeiros programas de computador aos assistentes de IA, uma reflexão sobre a história das ferramentas e o valor do raciocínio humano.',
       img: '/assets/img/autorais/antes-do-proximo-clique-v3.webp',
       canonicalUrl_pt: '/analises/antes-do-proximo-clique/', canonicalUrl_en: '/analises/antes-do-proximo-clique/',
       publishedIso: '2027-01-01T00:00:00Z', date_pt: '01 jan 2027', date_en: 'Jan 1, 2027',
-      read_pt: '12 min de leitura', read_en: '12 min read', featured: true
+      read_pt: '10 min de leitura', read_en: '10 min read', featured: true
     }
   ];
   function filteredRegularPosts() {
@@ -1170,7 +1170,7 @@ const FULL_ARCHIVE_FEED = '/assets/data/archive-compact.json';
     const latestSource = regular
       .filter(post => !used.has(post.slug))
       .sort((a, b) => {
-        const stampDiff = postTimestamp(b) - postTimestamp(a);
+        const stampDiff = (Date.parse(b.publishedIso || '') || postTimestamp(b)) - (Date.parse(a.publishedIso || '') || postTimestamp(a));
         if (stampDiff) return stampDiff;
         return String(b.slug || '').localeCompare(String(a.slug || ''));
       });
@@ -1227,9 +1227,9 @@ const FULL_ARCHIVE_FEED = '/assets/data/archive-compact.json';
         '</h2><div class="meta-row"><span>' + escapeAttr(meta.date) + '</span><span>' + escapeAttr(meta.read) + '</span></div></div></a>';
     }).join('');
     mount.innerHTML = '<section class="featured-package"><div class="section-head"><div>' +
-      '<div class="section-title">Edição em destaque</div><div class="section-kicker">Reportagem autoral em destaque</div>' +
+      '<div class="section-title">Edição em destaque</div><div class="section-kicker">Análise autoral em destaque</div>' +
       '</div></div><div class="hero-grid featured-hero-grid cw-lead-layout">' +
-      "<a class=\"hero-primary cw-author-lead\" href=\"/analises/antes-do-proximo-clique/\"><img src=\"/assets/img/autorais/antes-do-proximo-clique-v3.webp\" alt=\"\" decoding=\"async\" fetchpriority=\"high\"><div class=\"hero-overlay\"></div><div class=\"hero-content\"><div class=\"label-row\"><span class=\"cw-author-label\">Reportagem autoral · Análise</span></div><h2 class=\"headline-xl\">Antes do próximo clique: por que a inteligência artificial pode tornar o software que conhecemos dispensável</h2><p class=\"deck\">Dos primeiros programas de computador aos assistentes de IA, uma reflexão sobre a história das ferramentas e o valor do raciocínio humano.</p><div class=\"cw-byline\"><img src=\"/assets/img/livro/humberto-marambaia-junior.webp\" alt=\"\" width=\"36\" height=\"36\"><span>Humberto Marambaia Junior · Escritor</span></div></div></a>" + '<div class="hero-side">' + sides + '</div></div></section>';
+      "<a class=\"hero-primary cw-author-lead\" href=\"/analises/antes-do-proximo-clique/\"><img src=\"/assets/img/autorais/antes-do-proximo-clique-v3.webp\" alt=\"\" decoding=\"async\" fetchpriority=\"high\"><div class=\"hero-overlay\"></div><div class=\"hero-content\"><div class=\"label-row\"><span class=\"cw-author-label\">Análise autoral</span></div><h2 class=\"headline-xl\">Antes do próximo clique: e se você não precisasse começar escolhendo um software</h2><p class=\"deck\">Dos primeiros programas de computador aos assistentes de IA, uma reflexão sobre a história das ferramentas e o valor do raciocínio humano.</p><div class=\"cw-byline\"><img src=\"/assets/img/livro/humberto-marambaia-junior.webp\" alt=\"\" width=\"36\" height=\"36\"><span>Humberto Marambaia Junior · Escritor</span></div></div></a>" + '<div class="hero-side">' + sides + '</div></div></section>';
   }
 
   function renderHero(layout = currentFrontLayout()) {
@@ -2408,9 +2408,9 @@ function renderVisualStrip(layout = currentFrontLayout()) {
   function renderSearchResults() {
     const q = normalizarTexto(activeSearchQuery);
     currentSearchResults = DB.filter(post => searchableText(post).includes(q));
-    const authorTerms = normalizarTexto("Antes do próximo clique: por que a inteligência artificial pode tornar o software que conhecemos dispensável Humberto Marambaia Junior escritor IA inteligência artificial Skydive Excel Word software trabalho").split(/\s+/);
+    const authorTerms = normalizarTexto("Antes do próximo clique: e se você não precisasse começar escolhendo um software Humberto Marambaia Junior escritor IA inteligência artificial Skydive Excel Word software trabalho").split(/\s+/);
     const authorMatch = !!q && q.split(/\s+/).every(word => authorTerms.some(term => term.includes(word)));
-    const authorResult = authorMatch ? "<a class=\"cw-search-author\" href=\"/analises/antes-do-proximo-clique/\"><span>Reportagem autoral · Humberto Marambaia Junior</span><strong>Antes do próximo clique: por que a inteligência artificial pode tornar o software que conhecemos dispensável</strong></a>" : '';
+    const authorResult = authorMatch ? "<a class=\"cw-search-author\" href=\"/analises/antes-do-proximo-clique/\"><span>Análise autoral · Humberto Marambaia Junior</span><strong>Antes do próximo clique: e se você não precisasse começar escolhendo um software</strong></a>" : '';
     const info = document.getElementById('searchInfo');
     info.setAttribute('role', 'status');
     info.textContent = `${currentSearchResults.length + (authorMatch ? 1 : 0)} ${tr('resultsFor')} "${activeSearchQuery}"`;

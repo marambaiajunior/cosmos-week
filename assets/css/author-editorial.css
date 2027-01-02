@@ -27,3 +27,18 @@
 .cw-author-lead .cw-byline{position:relative;display:flex;align-items:center;gap:14px;max-width:100%;margin:18px 0 0;isolation:isolate}
 .cw-author-lead .cw-byline img{position:static!important;inset:auto!important;flex:0 0 44px!important;width:44px!important;height:44px!important;border:0!important;outline:0!important;box-shadow:none!important;border-radius:50%!important;object-fit:cover!important}
 .cw-author-lead .cw-byline span{display:block;min-width:0;line-height:1.4;overflow-wrap:anywhere}
+
+
+/* Revisão autoral 2027-01-01: legibilidade e consistência. */
+.featured-package .section-head{position:relative;z-index:2}
+.hero-side-card>img,.story-card .card-cover img,.hero-primary>img{opacity:1!important;filter:none!important}
+.cw-inline-figure{max-width:100%}
+.cw-inline-figure svg{max-width:100%}
+body:has(.cw-author-archive) .cw-author-archive{margin-top:24px}
+
+body.cw-autorais-page{background:#07111f!important;color:#edf4ff}
+body.cw-autorais-page .card{background:#0d1c33!important;color:#edf4ff;border:1px solid #35557b}
+body.cw-autorais-page h1,body.cw-autorais-page h2,body.cw-autorais-page h2 a{color:#fff!important}
+body.cw-autorais-page .dek,body.cw-autorais-page .breadcrumbs,body.cw-autorais-page small{color:#c1d0e3!important}
+body.cw-autorais-page a{color:#a9d5ff}
+body.cw-autorais-page .brand{color:#fff}
