@@ -852,7 +852,7 @@ const FULL_ARCHIVE_FEED = '/assets/data/archive-compact.json';
       slug: 'antes-do-proximo-clique', cat: 'Autorais', source: 'Cosmos Week',
       title: 'Antes do próximo clique: e se você não precisasse começar escolhendo um software',
       excerpt: 'Dos primeiros programas de computador aos assistentes de IA, uma reflexão sobre a história das ferramentas e o valor do raciocínio humano.',
-      img: '/assets/img/autorais/antes-do-proximo-clique-v3.webp',
+      img: '/assets/img/autorais/antes-do-proximo-clique-v4.webp',
       canonicalUrl_pt: '/analises/antes-do-proximo-clique/', canonicalUrl_en: '/analises/antes-do-proximo-clique/',
       publishedIso: '2027-01-01T00:00:00Z', date_pt: '01 jan 2027', date_en: 'Jan 1, 2027',
       read_pt: '10 min de leitura', read_en: '10 min read', featured: true
@@ -1229,7 +1229,7 @@ const FULL_ARCHIVE_FEED = '/assets/data/archive-compact.json';
     mount.innerHTML = '<section class="featured-package"><div class="section-head"><div>' +
       '<div class="section-title">Edição em destaque</div><div class="section-kicker">Análise autoral em destaque</div>' +
       '</div></div><div class="hero-grid featured-hero-grid cw-lead-layout">' +
-      "<a class=\"hero-primary cw-author-lead\" href=\"/analises/antes-do-proximo-clique/\"><img src=\"/assets/img/autorais/antes-do-proximo-clique-v3.webp\" alt=\"\" decoding=\"async\" fetchpriority=\"high\"><div class=\"hero-overlay\"></div><div class=\"hero-content\"><div class=\"label-row\"><span class=\"cw-author-label\">Análise autoral</span></div><h2 class=\"headline-xl\">Antes do próximo clique: e se você não precisasse começar escolhendo um software</h2><p class=\"deck\">Dos primeiros programas de computador aos assistentes de IA, uma reflexão sobre a história das ferramentas e o valor do raciocínio humano.</p><div class=\"cw-byline\"><img src=\"/assets/img/livro/humberto-marambaia-junior.webp\" alt=\"\" width=\"36\" height=\"36\"><span>Humberto Marambaia Junior · Escritor</span></div></div></a>" + '<div class="hero-side">' + sides + '</div></div></section>';
+      "<a class=\"hero-primary cw-author-lead\" href=\"/analises/antes-do-proximo-clique/\"><img src=\"/assets/img/autorais/antes-do-proximo-clique-v4.webp\" alt=\"\" decoding=\"async\" fetchpriority=\"high\"><div class=\"hero-overlay\"></div><div class=\"hero-content\"><div class=\"label-row\"><span class=\"cw-author-label\">Análise autoral</span></div><h2 class=\"headline-xl\">Antes do próximo clique: e se você não precisasse começar escolhendo um software</h2><p class=\"deck\">Dos primeiros programas de computador aos assistentes de IA, uma reflexão sobre a história das ferramentas e o valor do raciocínio humano.</p><div class=\"cw-byline\"><img src=\"/assets/img/livro/humberto-marambaia-junior.webp\" alt=\"\" width=\"36\" height=\"36\"><span>Humberto Marambaia Junior · Escritor</span></div></div></a>" + '<div class="hero-side">' + sides + '</div></div></section>';
   }
 
   function renderHero(layout = currentFrontLayout()) {
