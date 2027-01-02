@@ -1256,7 +1256,7 @@ const FULL_ARCHIVE_FEED = '/assets/data/archive-compact.json';
             <div class="section-kicker">${extraTr('visualLeadKicker')}</div>
           </div>
         </div>
-        <div class="hero-grid featured-hero-grid">
+        <div class="hero-grid featured-hero-grid ${lead.cat === 'Autorais' && !sides.length ? 'cw-solo-feature' : ''}">
           <a class="hero-primary${lead.cat === 'Autorais' ? ' cw-author-lead' : ''}" href="${getShareURLForArticle(lead)}">
             <img ${imageAttrs(lead,'eager')}>
             <div class="hero-overlay"></div>

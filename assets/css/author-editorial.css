@@ -18,3 +18,7 @@
 
 /* Author cover: keep portrait and credit readable on feature cards. */
 .cw-author-lead .cw-byline{margin-top:16px;gap:12px}.cw-author-lead .cw-byline img{width:44px;height:44px;flex:0 0 44px;object-fit:cover}.cw-author-lead>img{object-position:center center}
+
+/* Keep author portraits in the byline, not positioned like the cover. */
+.cw-author-lead .cw-byline img{position:static!important;inset:auto!important;display:block!important;width:44px!important;height:44px!important;flex:0 0 44px!important;object-fit:cover!important}
+.cw-solo-feature{grid-template-columns:minmax(0,1fr)!important}.cw-solo-feature>.hero-side{display:none!important}.cw-solo-feature>.cw-author-lead{width:100%;min-width:0}
