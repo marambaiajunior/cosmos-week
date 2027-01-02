@@ -846,11 +846,25 @@ const FULL_ARCHIVE_FEED = '/assets/data/archive-compact.json';
     return Math.round(total / posts.length);
   }
 
+  // Editorial original collection. Add future authored articles here, not to the external news feed.
+  const AUTHORIAL_POSTS = [
+    {
+      slug: 'antes-do-proximo-clique', cat: 'Autorais', source: 'Cosmos Week',
+      title: 'Antes do próximo clique: por que a inteligência artificial pode tornar o software que conhecemos dispensável',
+      excerpt: 'Dos primeiros programas de computador aos assistentes de IA, uma reflexão sobre a história das ferramentas e o valor do raciocínio humano.',
+      img: '/assets/img/autorais/antes-do-proximo-clique.svg',
+      canonicalUrl_pt: '/analises/antes-do-proximo-clique/', canonicalUrl_en: '/analises/antes-do-proximo-clique/',
+      publishedIso: '2027-01-01T00:00:00Z', date_pt: '01 jan 2027', date_en: 'Jan 1, 2027',
+      read_pt: '12 min de leitura', read_en: '12 min read', featured: true
+    }
+  ];
   function filteredRegularPosts() {
+    if (currentCategory === 'Autorais') return [...AUTHORIAL_POSTS];
     return editionPosts().filter(p => !p.isPreprint && (currentCategory === 'all' || p.cat === currentCategory));
   }
 
   function filteredPreprints() {
+    if (currentCategory === 'Autorais') return [];
     return editionPosts().filter(p => p.isPreprint && (currentCategory === 'all' || p.cat === currentCategory));
   }
 
@@ -1114,7 +1128,7 @@ const FULL_ARCHIVE_FEED = '/assets/data/archive-compact.json';
 
   function buildFrontLayout() {
     const regular = frontRegularPostsForCurrentCategory();
-    const preprints = filteredPreprints();
+    const preprints = currentCategory === 'Autorais' ? [] : filteredPreprints();
     const heroSource = regular.length ? regular : [...preprints].sort((a, b) => postTimestamp(b) - postTimestamp(a));
     let hero = currentCategory === 'all'
       ? buildFeaturedFiveForAll(heroSource)
@@ -2462,7 +2476,8 @@ function renderVisualStrip(layout = currentFrontLayout()) {
   function setCategory(category, btn) {
     currentCategory = category || 'all';
     if (btn) syncCategoryButtons(btn);
-    if (currentPage === 'archive') renderArchive();
+    if (currentPage === 'archive' && currentCategory === 'Autorais') goHome(currentCategory);
+    else if (currentPage === 'archive') renderArchive();
     else if (currentPage === 'home') renderHome();
     else goHome(currentCategory);
   }
