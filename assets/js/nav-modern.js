@@ -23,7 +23,9 @@
       var originalTab = document.createElement('button');
       originalTab.className = 'cat-pill editorial-tab';
       originalTab.type = 'button';
-      originalTab.addEventListener('click', function () { window.location.href = '/autorais/'; });
+      originalTab.dataset.cat = 'Autorais';
+      originalTab.setAttribute('aria-pressed', 'false');
+      originalTab.addEventListener('click', function () { setCategory('Autorais', originalTab); });
       originalTab.textContent = document.documentElement.lang.indexOf('en') === 0 ? 'Originals (PT)' : 'Autorais';
       originalTab.setAttribute('aria-label', 'Matérias autorais');
       all.insertAdjacentElement('afterend', originalTab);
