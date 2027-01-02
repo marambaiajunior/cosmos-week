@@ -5,9 +5,19 @@
     <link>https://www.cosmosweek.com/</link>
     <description>Portal de jornalismo científico com foco em astronomia, astrofísica, cosmologia e ciência de fronteira.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 01 Jan 2027 21:53:44 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 17:40:06 +0000</lastBuildDate>
     <generator>CosmosWeekBot 5.0</generator>
     <item>
+              <title>Mapas atômicos revelam pareamento de elétrons em supercondutor</title>
+              <link>https://www.cosmosweek.com/noticia/atom-scale-maps-reveal-how-electrons-pair-up-in-a-superconductor/</link>
+              <guid>https://www.cosmosweek.com/noticia/atom-scale-maps-reveal-how-electrons-pair-up-in-a-superconductor/</guid>
+              <pubDate>Sat, 02 Jan 2027 15:40:01 +0000</pubDate>
+              <author>contato@cosmosweek.com (Cosmos Week)</author>
+              <description>Estudo mapeia pares de elétrons quase átomo por átomo em filme supercondutor ultrafino.</description>
+              <category>Física</category><category>Phys. org Physics</category><category>Cosmos Week</category><category>Mapas atômicos revelam pareamento de elétrons em supercondutor</category>
+              <source url="https://phys.org/news/2026-12-atom-scale-reveal-electrons-pair.html">Phys. org Physics</source>
+              <content:encoded>Um cabo de energia comum perde parte da eletricidade que transporta em forma de calor. Os supercondutores conduzem corrente sem essa perda porque seus elétrons se movem em pares, mas eles funcionam apenas quando mantidos muito frios. Um novo estudo mapeou os pares em um material desse tipo, um filme à base de ferro com a espessura de uma camada cristalina, quase átomo por átomo. Os mapas apontam para um pareamento do tipo onda d com inversão de sinal. A pesquisa, publicada na revista Science, foi liderada pelo professor Wang Jian, da Escola de Física da Universidade de Pequim, com a participação de Wang Ziqiang, do Boston College, e de Liu Yanzhao, do Centro de Ciência Quântica da Grande Área da Baía de Guangdong, Hong Kong e Macau em Shenzhen. Testes anteriores exigiam dispositivos maiores que são difíceis de fabricar a partir de filmes tão finos e não conseguiam mostrar o que acontece </content:encoded>
+            </item><item>
               <title>NASA celebra sanção de lei de autorização bipartidária pelo presidente Trump</title>
               <link>https://www.cosmosweek.com/noticia/nasa-applauds-president-trump-signing-bipartisan-2026-authorization-act/</link>
               <guid>https://www.cosmosweek.com/noticia/nasa-applauds-president-trump-signing-bipartisan-2026-authorization-act/</guid>
@@ -37,6 +47,16 @@
               <category>Astronomia</category><category>Universe Today</category><category>Cosmos Week</category><category>Curiosity bate recorde de permanência na superfície de Marte ao atingir 5.112 sóis</category>
               <source url="https://www.universetoday.com/articles/curiosity-hits-5112-sols-breaks-mars-surface-record">Universe Today</source>
               <content:encoded>Chegando a Marte em agosto de 2012, o rover Curiosity da NASA passou mais de 14 anos explorando a bacia de impacto e o leito seco do lago, a Cratera Gale, ao mesmo tempo que fornece aos cientistas novas e emocionantes informações sobre o passado antigo e aquático de Marte. Este marco histórico foi alcançado em 23 de dezembro de 2026, quando o Curiosity registrou 5.112 sóis, sendo um sol um único dia marciano com 24 horas e 39 minutos. Além de ultrapassar o recordista anterior, o rover Opportunity da NASA, por um único sol, o Curiosity comemorou essa conquista tirando uma selfie, que consistia em um mosaico de duas imagens separadas obtidas em 11 e 17 de dezembro, correspondentes aos sóis 5.101 e 5.106. O autorretrato do rover é um conjunto de imagens icônico e inspirador, conforme afirmou Joseph Carsten, engenheiro de robótica e motorista de rover no Laboratório de Propulsão Jato da NASA</content:encoded>
+            </item><item>
+              <title>Missão MAGGIE da NASA avança para a fase de desenvolvimento</title>
+              <link>https://www.cosmosweek.com/noticia/nasa-s-maggie-mission-enters-phase-ii-development/</link>
+              <guid>https://www.cosmosweek.com/noticia/nasa-s-maggie-mission-enters-phase-ii-development/</guid>
+              <pubDate>Thu, 31 Dec 2026 22:00:34 +0000</pubDate>
+              <author>contato@cosmosweek.com (Cosmos Week)</author>
+              <description>O conceito de aeronave elétrica e solar MAGGIE para Marte entrou na fase dois de desenvolvimento do programa NAIC para 2026.</description>
+              <category>Astronomia</category><category>Universe Today</category><category>Cosmos Week</category><category>Missão MAGGIE da NASA avança para a fase de desenvolvimento</category>
+              <source url="https://www.universetoday.com/articles/nasas-maggie-mission-enters-phase-ii-development">Universe Today</source>
+              <content:encoded>O conceito de aeronave elétrica e solar MAGGIE, que possui asa fixa e capacidade de pouso e decolagem verticais, entrou na fase dois de desenvolvimento do programa NAIC de 2026. A nova etapa consiste em três tarefas principais, incluindo a realização de um estudo detalhado de viabilidade do sistema MAGGIE com hélices individuais integradas e microcompressores para controle e desempenho de voo, além do refinamento da missão científica representativa e da integração das operações. Explorar Marte é um desafio tão complexo que engenheiros e planejadores de missões batizaram a situação de maldição de Marte, termo que remete ao alto índice histórico de falhas em missões enviadas ao planeta. O projeto se chama Mars Aerial and Ground Global Intelligent Explorer, conhecido como MAGGIE, e integra as seleções da fase dois do programa de Conceitos Avançados Inovadores da NASA de 2026. O potencial pa</content:encoded>
             </item><item>
               <title>Explosão em galáxia ativa revela supernova próxima ao núcleo em dados do satélite Gaia</title>
               <link>https://www.cosmosweek.com/noticia/not-the-black-hole-gaia-resolves-a-flare-in-an-active-galaxy-into-a-likely-supernova-beside-the-/</link>
@@ -187,26 +207,6 @@
               <category>Exoplanetas</category><category>arXiv Earth &amp; Planetary</category><category>Cosmos Week</category><category>Testando cenários de bioassinatura falsos positivos com o Observatório de Mundos Habitáveis</category>
               <source url="https://arxiv.org/abs/2612.48967v1">arXiv Earth &amp; Planetary</source>
               <content:encoded>A busca pela vida é um dos principais casos científicos do Observatório de Mundos Habitáveis. Bioassinaturas potenciais importantes incluem o oxigênio molecular (O$_2$) e seu proxy fotoquímico ozônio (O$_3$), o que poderia significar a presença de uma biosfera global alimentada pela fotossíntese oxigenada, como é o caso da Terra. No entanto, alguns processos planetários propostos, como uma estufa descontrolada juntamente com uma fuga massiva de hidrogénio, poderiam levar à acumulação abiótica de O$_2$ livres substanciais. Não se sabe quão comuns são esses processos. Propomos coletar uma valiosa amostra de controle para interpretar bioassinaturas baseadas em oxigênio em planetas temperados e potencialmente habitáveis, procurando por O$_2$ e/ou O$_3$ em planetas não habitáveis. Esses planetas não habitáveis ​​incluirão aqueles que recebem muita radiação (ou seja, localizados na "Zona de Vê</content:encoded>
-            </item><item>
-              <title>Anomalia nuclear em alta energia sugere a existência de uma nova força fundamental</title>
-              <link>https://www.cosmosweek.com/noticia/unusual-high-energy-nuclear-recoil-leads-to-a-theory-that-proposes-a-new-fundamental-force/</link>
-              <guid>https://www.cosmosweek.com/noticia/unusual-high-energy-nuclear-recoil-leads-to-a-theory-that-proposes-a-new-fundamental-force/</guid>
-              <pubDate>Wed, 30 Dec 2026 17:00:01 +0000</pubDate>
-              <author>contato@cosmosweek.com (Cosmos Week)</author>
-              <description>Um recuo nuclear incomum levanta a hipótese de uma nova força fundamental para explicar a matéria escura.</description>
-              <category>Cosmologia</category><category>Phys. org Physics</category><category>Cosmos Week</category><category>Anomalia nuclear em alta energia sugere a existência de uma nova força fundamental</category>
-              <source url="https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html">Phys. org Physics</source>
-              <content:encoded>A matéria escura tem sido principalmente uma explicação para o excesso de gravidade do universo, que não pode ser explicado pela matéria comum observada. Até agora, nenhum experimento encontrou partículas de matéria escura. Fonte</content:encoded>
-            </item><item>
-              <title>As entrevistas de Pesquisa FAPESP</title>
-              <link>https://www.cosmosweek.com/noticia/as-entrevistas-de-pesquisa-fapesp/</link>
-              <guid>https://www.cosmosweek.com/noticia/as-entrevistas-de-pesquisa-fapesp/</guid>
-              <pubDate>Wed, 30 Dec 2026 15:15:39 +0000</pubDate>
-              <author>contato@cosmosweek.com (Cosmos Week)</author>
-              <description>Amir Caldeira, Henrique Toma, Denise Duarte, Antoine Petit e outros: relembre as principais entrevistas com cientistas publicadas em 2026</description>
-              <category>Astronomia</category><category>Pesquisa FAPESP Online</category><category>Cosmos Week</category><category>As entrevistas de Pesquisa FAPESP</category>
-              <source url="https://revistapesquisa.fapesp.br/as-entrevistas-de-pesquisa-fapesp/">Pesquisa FAPESP Online</source>
-              <content:encoded>Amir Caldeira, Henrique Toma, Denise Duarte, Antoine Petit e outros: relembre as principais entrevistas com cientistas publicadas em 2026. Em 2026, as entrevistas da Revista Pesquisa FAPESP deram voz a pesquisadores e gestores que ajudam a construir a ciência no Brasil e no mundo. O físico Amir Caldeira falou do trabalho teórico ligado ao Nobel de 2025. Reginaldo Prandi e Beatriz Góis Dantas contaram suas pesquisas sobre religiões afro-brasileiras e povos indígenas. Henrique Toma explicou sua técnica para separar terras-raras, e Denise Duarte mostrou como o calor extremo revela desigualdades sociais. Nesta retrospectiva, veja também as conversas com dirigentes da USP, do CNPq e do Confap sobre os rumos da política científica. Fonte</content:encoded>
             </item>
   </channel>
 </rss>

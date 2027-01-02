@@ -4,11 +4,11 @@
     <loc>https://www.cosmosweek.com/</loc>
   </url>
   <url>
-    <loc>https://www.cosmosweek.com/analises/helio-vento-solar-rotacao-27-dias/</loc>
+    <loc>https://www.cosmosweek.com/analises/antes-do-proximo-clique/</loc>
     <lastmod>2027-01-01</lastmod>
   </url>
   <url>
-    <loc>https://www.cosmosweek.com/analises/antes-do-proximo-clique/</loc>
+    <loc>https://www.cosmosweek.com/analises/helio-vento-solar-rotacao-27-dias/</loc>
     <lastmod>2027-01-01</lastmod>
   </url>
   <url>
@@ -16,6 +16,9 @@
   </url>
   <url>
     <loc>https://www.cosmosweek.com/arquivo/</loc>
+  </url>
+  <url>
+    <loc>https://www.cosmosweek.com/autorais/</loc>
   </url>
   <url>
     <loc>https://www.cosmosweek.com/contato/</loc>
@@ -183,16 +186,16 @@
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
+    <loc>https://www.cosmosweek.com/noticia/nasa-s-maggie-mission-enters-phase-ii-development/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
     <loc>https://www.cosmosweek.com/noticia/nasa-s-new-fleet-of-rocket-drones-and-mars-helicopters-will-scout-ahead-for-future-astronauts/</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://www.cosmosweek.com/noticia/nasa-selects-the-hybrid-observatory-for-earthlike-exoplanets-for-phase-ii-development/</loc>
     <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://www.cosmosweek.com/noticia/neat-endings/</loc>
-    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://www.cosmosweek.com/noticia/not-the-black-hole-gaia-resolves-a-flare-in-an-active-galaxy-into-a-likely-supernova-beside-the-/</loc>
@@ -265,9 +268,5 @@
   </url>
   <url>
     <loc>https://www.cosmosweek.com/termos-de-uso.html</loc>
-  </url>
-  <url>
-    <loc>https://www.cosmosweek.com/autorais/</loc>
-    <lastmod>2027-01-01</lastmod>
   </url>
 </urlset>

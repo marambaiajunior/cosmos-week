@@ -1,6 +1,129 @@
 [
   {
     "id": 1,
+    "slug": "atom-scale-maps-reveal-how-electrons-pair-up-in-a-superconductor",
+    "cat": "Física",
+    "catCls": "fisica",
+    "img": "https://scx2.b-cdn.net/gfx/news/2026/atom-scale-maps-reveal.jpg",
+    "inline_images": [],
+    "video": null,
+    "audio": null,
+    "title": "Mapas atômicos revelam pareamento de elétrons em supercondutor",
+    "title_pt": "Mapas atômicos revelam pareamento de elétrons em supercondutor",
+    "title_en": "Atom-scale maps reveal how electrons pair up in a superconductor",
+    "sub": "Estudo mapeia pares de elétrons quase átomo por átomo em filme supercondutor ultrafino.",
+    "sub_pt": "Estudo mapeia pares de elétrons quase átomo por átomo em filme supercondutor ultrafino.",
+    "sub_en": "An ordinary power cable loses some of the electricity it carries as heat.",
+    "excerpt": "Estudo mapeia pares de elétrons quase átomo por átomo em filme supercondutor ultrafino.",
+    "excerpt_pt": "Estudo mapeia pares de elétrons quase átomo por átomo em filme supercondutor ultrafino.",
+    "excerpt_en": "An ordinary power cable loses some of the electricity it carries as heat. Superconductors carry current without that loss because their electrons move in pairs, but they work only when kept very cold.",
+    "body": "<p>Um cabo de energia comum perde parte da eletricidade que transporta em forma de calor. Os supercondutores conduzem corrente sem essa perda porque seus elétrons se movem em pares, mas eles funcionam apenas quando mantidos muito frios.</p><p>Um novo estudo mapeou os pares em um material desse tipo, um filme à base de ferro com a espessura de uma camada cristalina, quase átomo por átomo. Os mapas apontam para um pareamento do tipo onda d com inversão de sinal.</p><p>A pesquisa, publicada na revista Science, foi liderada pelo professor Wang Jian, da Escola de Física da Universidade de Pequim, com a participação de Wang Ziqiang, do Boston College, e de Liu Yanzhao, do Centro de Ciência Quântica da Grande Área da Baía de Guangdong, Hong Kong e Macau em Shenzhen. Testes anteriores exigiam dispositivos maiores que são difíceis de fabricar a partir de filmes tão finos e não conseguiam mostrar o que acontece de um átomo para o seguinte.</p><p>Para o chumbo, um supercondutor convencional, a corrente de tunelamento medida foi aproximadamente uniforme em toda a área escaneada. O filme continua supercondutor ao longo dessas linhas, mas os sinais dos pares de elétrons nesses locais se anulam mutuamente.</p><p>Os sinais dos pares no chumbo não se anulam dessa forma, de modo que as linhas de corrente de tunelamento quase zero são um sinal de que os elétrons no filme se pareiam de maneira diferente. A equipe observou um padrão de sinal zero semelhante em um supercondutor à base de cobre já conhecido por seu pareamento incomum.</p><p>Cada novo mapa pode aproximar os pesquisadores de explicar por que alguns materiais entram em supercondutividade a temperaturas mais altas do que outros.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-atom-scale-reveal-electrons-pair.html\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
+    "body_pt": "<p>Um cabo de energia comum perde parte da eletricidade que transporta em forma de calor. Os supercondutores conduzem corrente sem essa perda porque seus elétrons se movem em pares, mas eles funcionam apenas quando mantidos muito frios.</p><p>Um novo estudo mapeou os pares em um material desse tipo, um filme à base de ferro com a espessura de uma camada cristalina, quase átomo por átomo. Os mapas apontam para um pareamento do tipo onda d com inversão de sinal.</p><p>A pesquisa, publicada na revista Science, foi liderada pelo professor Wang Jian, da Escola de Física da Universidade de Pequim, com a participação de Wang Ziqiang, do Boston College, e de Liu Yanzhao, do Centro de Ciência Quântica da Grande Área da Baía de Guangdong, Hong Kong e Macau em Shenzhen. Testes anteriores exigiam dispositivos maiores que são difíceis de fabricar a partir de filmes tão finos e não conseguiam mostrar o que acontece de um átomo para o seguinte.</p><p>Para o chumbo, um supercondutor convencional, a corrente de tunelamento medida foi aproximadamente uniforme em toda a área escaneada. O filme continua supercondutor ao longo dessas linhas, mas os sinais dos pares de elétrons nesses locais se anulam mutuamente.</p><p>Os sinais dos pares no chumbo não se anulam dessa forma, de modo que as linhas de corrente de tunelamento quase zero são um sinal de que os elétrons no filme se pareiam de maneira diferente. A equipe observou um padrão de sinal zero semelhante em um supercondutor à base de cobre já conhecido por seu pareamento incomum.</p><p>Cada novo mapa pode aproximar os pesquisadores de explicar por que alguns materiais entram em supercondutividade a temperaturas mais altas do que outros.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-atom-scale-reveal-electrons-pair.html\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
+    "body_en": "<p>An ordinary power cable loses some of the electricity it carries as heat. Superconductors carry current without that loss because their electrons move in pairs, but they work only when kept very cold.</p><p>A new study has mapped the pairs in one such material, an iron-based film one crystal layer thick, almost atom by atom. The maps point to d-wave, sign-reversing pairing.</p><p>The research, published in Science, was led by Professor Wang Jian of Peking University&#x27;s School of Physics, with Wang Ziqiang of Boston College and Liu Yanzhao at the Quantum. Earlier tests needed larger devices that are hard to make from such thin films, and they could not show what happens from one atom to the next.</p><p>For lead, a conventional superconductor, the measured tunneling current was roughly uniform across the scanned area. The film is still superconducting along those lines, but the signals from the electron pairs there cancel each other out.</p><p>The signals from the pairs in lead do not cancel like this, so the lines of nearly zero tunneling current are a sign that electrons in the film pair up differently. The team observed a similar zero-signal pattern in a copper-based superconductor already known for its unusual pairing.</p><p>Each new map could bring them closer to explaining why some materials superconduct at higher temperatures than others. Tianheng Wei et al, Direct real-space imaging of sign-reversal superconducting state by scanning Josephson tunneling, Science (2026).</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-atom-scale-reveal-electrons-pair.html\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
+    "highlights": [
+      "A nova pesquisa mapeou o pareamento em um filme à base de ferro com a espessura de uma camada cristalina.",
+      "Os mapas apontam para um pareamento do tipo onda d com inversão de sinal.",
+      "O estudo foi publicado na revista Science e liderado por cientistas da Universidade de Pequim, do Boston College e do Centro de Ciência Quântica de Shenzhen."
+    ],
+    "highlights_pt": [
+      "A nova pesquisa mapeou o pareamento em um filme à base de ferro com a espessura de uma camada cristalina.",
+      "Os mapas apontam para um pareamento do tipo onda d com inversão de sinal.",
+      "O estudo foi publicado na revista Science e liderado por cientistas da Universidade de Pequim, do Boston College e do Centro de Ciência Quântica de Shenzhen."
+    ],
+    "highlights_en": [
+      "Core point: An ordinary power cable loses some of the electricity it carries as heat.",
+      "Key detail: A new study has mapped the pairs in one such material, an iron-based film one crystal layer thick, almost atom by atom."
+    ],
+    "date": "02 jan 2027",
+    "date_pt": "02 jan 2027",
+    "date_en": "02 Jan 2027",
+    "time": "15h40",
+    "time_pt": "15h40",
+    "time_en": "15:40 UTC",
+    "read": "4 min de leitura",
+    "read_pt": "4 min de leitura",
+    "read_en": "4 min read",
+    "publishedIso": "2027-01-02T15:40:01+00:00",
+    "lastModifiedIso": "2027-01-02T17:39:32+00:00",
+    "source": "Phys. org Physics",
+    "sourceDomain": "phys. org",
+    "sourceType": "news",
+    "sourceTypeLabel": "Jornalismo científico",
+    "sourceTypeLabel_pt": "Jornalismo científico",
+    "sourceTypeLabel_en": "Science journalism",
+    "sourceNote": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
+    "sourceNote_pt": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
+    "sourceNote_en": "Science journalism coverage. When possible, verify the cited paper, technical release or primary source.",
+    "evidenceKey": "journalistic",
+    "evidenceLabel": "Cobertura jornalística",
+    "evidenceLabel_pt": "Cobertura jornalística",
+    "evidenceLabel_en": "Journalistic coverage",
+    "editorialBand": "standard",
+    "editorialBandLabel": "Prioridade editorial",
+    "editorialBandLabel_pt": "Prioridade editorial",
+    "editorialBandLabel_en": "Editorial priority",
+    "keywords": [
+      "Física",
+      "Phys. org Physics",
+      "Cosmos Week",
+      "Mapas atômicos revelam pareamento de elétrons em supercondutor"
+    ],
+    "keywords_pt": [
+      "Física",
+      "Phys. org Physics",
+      "Cosmos Week",
+      "Mapas atômicos revelam pareamento de elétrons em supercondutor"
+    ],
+    "keywords_en": [
+      "Física",
+      "Phys. org Physics",
+      "Cosmos Week",
+      "Atom",
+      "scale maps reveal how electrons pair up in a superconductor"
+    ],
+    "srcUrl": "https://phys.org/news/2026-12-atom-scale-reveal-electrons-pair.html",
+    "realUrl": "https://www.cosmosweek.com/?article=atom-scale-maps-reveal-how-electrons-pair-up-in-a-superconductor",
+    "realUrl_pt": "https://www.cosmosweek.com/?article=atom-scale-maps-reveal-how-electrons-pair-up-in-a-superconductor",
+    "realUrl_en": "https://www.cosmosweek.com/?article=atom-scale-maps-reveal-how-electrons-pair-up-in-a-superconductor&lang=en",
+    "shareUrl": "https://www.cosmosweek.com/noticia/atom-scale-maps-reveal-how-electrons-pair-up-in-a-superconductor/",
+    "shareUrl_pt": "https://www.cosmosweek.com/noticia/atom-scale-maps-reveal-how-electrons-pair-up-in-a-superconductor/",
+    "shareUrl_en": "https://www.cosmosweek.com/en/news/atom-scale-maps-reveal-how-electrons-pair-up-in-a-superconductor/",
+    "canonicalUrl": "https://www.cosmosweek.com/noticia/atom-scale-maps-reveal-how-electrons-pair-up-in-a-superconductor/",
+    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/atom-scale-maps-reveal-how-electrons-pair-up-in-a-superconductor/",
+    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/atom-scale-maps-reveal-how-electrons-pair-up-in-a-superconductor/",
+    "defaultLanguage": "pt-BR",
+    "availableLanguages": [
+      "pt-BR",
+      "en-US"
+    ],
+    "featured": false,
+    "trending": true,
+    "isPreprint": false,
+    "geminiReviewed": true,
+    "geminiModel": "gemini-3.5-flash-lite",
+    "reviewStatus": "success",
+    "reviewProvider": "gemini",
+    "score": 68,
+    "scoreBreakdown": {
+      "source": 62,
+      "evidence": 60,
+      "relevance": 70,
+      "accessibility": 52,
+      "novelty": 55
+    },
+    "reviewModel": "gemini-3.5-flash-lite",
+    "ptLanguageStatus": "pt",
+    "imageAlt": "Mapas atômicos revelam pareamento de elétrons em supercondutor",
+    "imageAlt_pt": "Mapas atômicos revelam pareamento de elétrons em supercondutor",
+    "imageAlt_en": "Atom-scale maps reveal how electrons pair up in a superconductor",
+    "coverageKind": "news",
+    "coverageKindLabel": "Jornalismo científico",
+    "coverageKindLabel_pt": "Jornalismo científico",
+    "coverageKindLabel_en": "Science journalism",
+    "storyKind": "science"
+  },
+  {
+    "id": 2,
     "slug": "nasa-applauds-president-trump-signing-bipartisan-2026-authorization-act",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -122,7 +245,7 @@
     "storyKind": "science"
   },
   {
-    "id": 2,
+    "id": 3,
     "slug": "voyager-1-sends-science-data-again-after-33-day-blackout",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -257,7 +380,7 @@
     "storyKind": "science"
   },
   {
-    "id": 3,
+    "id": 4,
     "slug": "curiosity-hits-5-112-sols-breaks-mars-surface-record",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -392,7 +515,142 @@
     "storyKind": "science"
   },
   {
-    "id": 4,
+    "id": 5,
+    "slug": "nasa-s-maggie-mission-enters-phase-ii-development",
+    "cat": "Astronomia",
+    "catCls": "astronomia",
+    "img": "https://www.universetoday.com/article_images/niac-2026-phase-2-zha-1_20261231_003735.png",
+    "inline_images": [],
+    "video": {
+      "kind": "embed",
+      "platform": "youtube",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/wMnOo2zcjXA?rel=0&modestbranding=1",
+      "fileUrl": "",
+      "poster": "",
+      "title": "",
+      "title_pt": "",
+      "title_en": "",
+      "caption": "",
+      "caption_pt": "",
+      "caption_en": "",
+      "sourcePage": "https://www.universetoday.com/articles/nasas-maggie-mission-enters-phase-ii-development"
+    },
+    "audio": null,
+    "title": "Missão MAGGIE da NASA avança para a fase de desenvolvimento",
+    "title_pt": "Missão MAGGIE da NASA avança para a fase de desenvolvimento",
+    "title_en": "NASA's MAGGIE Mission Enters Phase II Development",
+    "sub": "O conceito de aeronave elétrica e solar MAGGIE para Marte entrou na fase dois de desenvolvimento do programa NAIC para 2026.",
+    "sub_pt": "O conceito de aeronave elétrica e solar MAGGIE para Marte entrou na fase dois de desenvolvimento do programa NAIC para 2026.",
+    "sub_en": "The Mars Aerial and Ground Global Intelligent Explorer concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft, has entered 2026 NAIC Phase II development.",
+    "excerpt": "O conceito de aeronave elétrica e solar MAGGIE para Marte entrou na fase dois de desenvolvimento do programa NAIC para 2026.",
+    "excerpt_pt": "O conceito de aeronave elétrica e solar MAGGIE para Marte entrou na fase dois de desenvolvimento do programa NAIC para 2026.",
+    "excerpt_en": "The Mars Aerial and Ground Global Intelligent Explorer concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft, has entered 2026 NAIC Phase II development.",
+    "body": "<p>O conceito de aeronave elétrica e solar MAGGIE, que possui asa fixa e capacidade de pouso e decolagem verticais, entrou na fase dois de desenvolvimento do programa NAIC de 2026.</p><p>A nova etapa consiste em três tarefas principais, incluindo a realização de um estudo detalhado de viabilidade do sistema MAGGIE com hélices individuais integradas e microcompressores para controle e desempenho de voo, além do refinamento da missão científica representativa e da integração das operações. Explorar Marte é um desafio tão complexo que engenheiros e planejadores de missões batizaram a situação de maldição de Marte, termo que remete ao alto índice histórico de falhas em missões enviadas ao planeta.</p><p>O projeto se chama Mars Aerial and Ground Global Intelligent Explorer, conhecido como MAGGIE, e integra as seleções da fase dois do programa de Conceitos Avançados Inovadores da NASA de 2026. O potencial para missões aéreas em Marte já foi demonstrado pelo helicóptero Ingenuity.</p><p>Desde que pousou no planeta vermelho junto com o rover Perseverance, o Ingenuity completou 72 voos históricos que comprovaram a viabilidade do voo motorizado no local. Como a densidade atmosférica marciana equivale a cerca de 0,635% da terrestre, o projeto MAGGIE terá um alcance considerável.</p><p>A partir dos dados da primeira fase, a equipe calculou uma autonomia total de 16.048 quilômetros durante uma missão padrão de um ano. Os dados estão alinhados ao tema científico de Marte Dinâmico estabelecido pelo Programa de Exploração de Marte da NASA, que atua em paralelo com estudos de astrobiologia e habitabilidade, bem como com os preparativos para missões humanas.</p><p class=\"art-source\"><a href=\"https://www.universetoday.com/articles/nasas-maggie-mission-enters-phase-ii-development\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
+    "body_pt": "<p>O conceito de aeronave elétrica e solar MAGGIE, que possui asa fixa e capacidade de pouso e decolagem verticais, entrou na fase dois de desenvolvimento do programa NAIC de 2026.</p><p>A nova etapa consiste em três tarefas principais, incluindo a realização de um estudo detalhado de viabilidade do sistema MAGGIE com hélices individuais integradas e microcompressores para controle e desempenho de voo, além do refinamento da missão científica representativa e da integração das operações. Explorar Marte é um desafio tão complexo que engenheiros e planejadores de missões batizaram a situação de maldição de Marte, termo que remete ao alto índice histórico de falhas em missões enviadas ao planeta.</p><p>O projeto se chama Mars Aerial and Ground Global Intelligent Explorer, conhecido como MAGGIE, e integra as seleções da fase dois do programa de Conceitos Avançados Inovadores da NASA de 2026. O potencial para missões aéreas em Marte já foi demonstrado pelo helicóptero Ingenuity.</p><p>Desde que pousou no planeta vermelho junto com o rover Perseverance, o Ingenuity completou 72 voos históricos que comprovaram a viabilidade do voo motorizado no local. Como a densidade atmosférica marciana equivale a cerca de 0,635% da terrestre, o projeto MAGGIE terá um alcance considerável.</p><p>A partir dos dados da primeira fase, a equipe calculou uma autonomia total de 16.048 quilômetros durante uma missão padrão de um ano. Os dados estão alinhados ao tema científico de Marte Dinâmico estabelecido pelo Programa de Exploração de Marte da NASA, que atua em paralelo com estudos de astrobiologia e habitabilidade, bem como com os preparativos para missões humanas.</p><p class=\"art-source\"><a href=\"https://www.universetoday.com/articles/nasas-maggie-mission-enters-phase-ii-development\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
+    "body_en": "<p>The Mars Aerial and Ground Global Intelligent Explorer concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft, has entered 2026 NAIC Phase II development.</p><p>The Mars Aerial and Ground Global Intelligent Explorer (MAGGIE) concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft, has entered 2026 NAIC. As they explain, this will consist of three tasks: Conduct a detailed feasibility study of the MAGGIE system with integrated individual propellers and micro-compressors for flight.</p><p>Exploring Mars is a challenging endeavor, to the point that engineers and mission planners have a nickname for it: the &quot;Mars Curse. It&#x27;s known as the Mars Aerial and Ground Global Intelligent Explorer (MAGGIE), another Phase II selection for this year&#x27;s NASA Innovative Advanced Concepts (2026 NIAC) program.</p><p>Ge-Cheng Zha/2026 NAIC The potential for airborne missions on Mars has already been demonstrated by the Ingenuity helicopter. Since it landed on the Red Planet with the Perseverance rover, Ingenuity has completed 72 historic flights, demonstrating the feasibility of powered flight on Mars.</p><p>Because Mars&#x27; atmospheric density is about 0.635% of Earth&#x27;s, the MAGGIE concept will have considerable range. Based on its Phase I findings, the team estimated a total range of 16,048 km (9,972 mi) for a one-year nominal mission.</p><p>Combined with its lightweight frame and low air resistance, MAGGIE can cruise at about 210 km/h (135 mph) at &quot;sea level. These align with the &quot;Dynamic Mars&quot; science theme established within NASA&#x27;s Mars Exploration Program (MEP), which exists alongside astrobiology/habitability studies and.</p><p class=\"art-source\"><a href=\"https://www.universetoday.com/articles/nasas-maggie-mission-enters-phase-ii-development\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
+    "highlights": [
+      "O conceito MAGGIE consiste em uma aeronave compacta de asa fixa, movida a energia solar e com capacidade de pouso e decolagem verticais.",
+      "A equipe estimou um alcance total de 16.048 quilômetros para uma missão nominal de um ano com base nos resultados da primeira fase.",
+      "O helicóptero Ingenuity completou 72 voos históricos e demonstrou a viabilidade de voo motorizado em Marte."
+    ],
+    "highlights_pt": [
+      "O conceito MAGGIE consiste em uma aeronave compacta de asa fixa, movida a energia solar e com capacidade de pouso e decolagem verticais.",
+      "A equipe estimou um alcance total de 16.048 quilômetros para uma missão nominal de um ano com base nos resultados da primeira fase.",
+      "O helicóptero Ingenuity completou 72 voos históricos e demonstrou a viabilidade de voo motorizado em Marte."
+    ],
+    "highlights_en": [
+      "Core point: The Mars Aerial and Ground Global Intelligent Explorer concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft.",
+      "Key detail: The Mars Aerial and Ground Global Intelligent Explorer concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing."
+    ],
+    "date": "31 dez 2026",
+    "date_pt": "31 dez 2026",
+    "date_en": "31 Dec 2026",
+    "time": "22h00",
+    "time_pt": "22h00",
+    "time_en": "22:00 UTC",
+    "read": "4 min de leitura",
+    "read_pt": "4 min de leitura",
+    "read_en": "4 min read",
+    "publishedIso": "2026-12-31T22:00:34+00:00",
+    "lastModifiedIso": "2027-01-02T17:39:32+00:00",
+    "source": "Universe Today",
+    "sourceDomain": "www. universetoday. com",
+    "sourceType": "news",
+    "sourceTypeLabel": "Jornalismo científico",
+    "sourceTypeLabel_pt": "Jornalismo científico",
+    "sourceTypeLabel_en": "Science journalism",
+    "sourceNote": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
+    "sourceNote_pt": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
+    "sourceNote_en": "Science journalism coverage. When possible, verify the cited paper, technical release or primary source.",
+    "evidenceKey": "journalistic",
+    "evidenceLabel": "Cobertura jornalística",
+    "evidenceLabel_pt": "Cobertura jornalística",
+    "evidenceLabel_en": "Journalistic coverage",
+    "editorialBand": "flagship",
+    "editorialBandLabel": "Prioridade máxima",
+    "editorialBandLabel_pt": "Prioridade máxima",
+    "editorialBandLabel_en": "Top priority",
+    "keywords": [
+      "Astronomia",
+      "Universe Today",
+      "Cosmos Week",
+      "Missão MAGGIE da NASA avança para a fase de desenvolvimento"
+    ],
+    "keywords_pt": [
+      "Astronomia",
+      "Universe Today",
+      "Cosmos Week",
+      "Missão MAGGIE da NASA avança para a fase de desenvolvimento"
+    ],
+    "keywords_en": [
+      "Astronomia",
+      "Universe Today",
+      "Cosmos Week",
+      "NASA's MAGGIE Mission Enters Phase II Development"
+    ],
+    "srcUrl": "https://www.universetoday.com/articles/nasas-maggie-mission-enters-phase-ii-development",
+    "realUrl": "https://www.cosmosweek.com/?article=nasa-s-maggie-mission-enters-phase-ii-development",
+    "realUrl_pt": "https://www.cosmosweek.com/?article=nasa-s-maggie-mission-enters-phase-ii-development",
+    "realUrl_en": "https://www.cosmosweek.com/?article=nasa-s-maggie-mission-enters-phase-ii-development&lang=en",
+    "shareUrl": "https://www.cosmosweek.com/noticia/nasa-s-maggie-mission-enters-phase-ii-development/",
+    "shareUrl_pt": "https://www.cosmosweek.com/noticia/nasa-s-maggie-mission-enters-phase-ii-development/",
+    "shareUrl_en": "https://www.cosmosweek.com/en/news/nasa-s-maggie-mission-enters-phase-ii-development/",
+    "canonicalUrl": "https://www.cosmosweek.com/noticia/nasa-s-maggie-mission-enters-phase-ii-development/",
+    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/nasa-s-maggie-mission-enters-phase-ii-development/",
+    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/nasa-s-maggie-mission-enters-phase-ii-development/",
+    "defaultLanguage": "pt-BR",
+    "availableLanguages": [
+      "pt-BR",
+      "en-US"
+    ],
+    "featured": false,
+    "trending": false,
+    "isPreprint": false,
+    "geminiReviewed": true,
+    "geminiModel": "gemini-3.5-flash-lite",
+    "reviewStatus": "success",
+    "reviewProvider": "gemini",
+    "score": 92,
+    "scoreBreakdown": {
+      "source": 78,
+      "evidence": 54,
+      "relevance": 100,
+      "accessibility": 60,
+      "novelty": 52
+    },
+    "reviewModel": "gemini-3.5-flash-lite",
+    "ptLanguageStatus": "pt",
+    "imageAlt": "Missão MAGGIE da NASA avança para a fase de desenvolvimento",
+    "imageAlt_pt": "Missão MAGGIE da NASA avança para a fase de desenvolvimento",
+    "imageAlt_en": "NASA's MAGGIE Mission Enters Phase II Development",
+    "coverageKind": "news",
+    "coverageKindLabel": "Jornalismo científico",
+    "coverageKindLabel_pt": "Jornalismo científico",
+    "coverageKindLabel_en": "Science journalism",
+    "storyKind": "science"
+  },
+  {
+    "id": 6,
     "slug": "not-the-black-hole-gaia-resolves-a-flare-in-an-active-galaxy-into-a-likely-supernova-beside-the-",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -515,7 +773,7 @@
     "storyKind": "science"
   },
   {
-    "id": 5,
+    "id": 7,
     "slug": "a-search-for-little-red-dots-at-cosmic-noon-in-the-jwst-nexus-field-with-roman-commissioning-dat",
     "cat": "Física",
     "catCls": "fisica",
@@ -641,7 +899,7 @@
     "storyKind": "science"
   },
   {
-    "id": 6,
+    "id": 8,
     "slug": "primordial-magnetic-fields-through-the-reheating-conductivity-gap",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -763,7 +1021,7 @@
     "storyKind": "science"
   },
   {
-    "id": 7,
+    "id": 9,
     "slug": "stable-time-evolution-of-perturbations-of-rapidly-rotating-neutron-stars-in-full-general-relativ",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -885,7 +1143,7 @@
     "storyKind": "science"
   },
   {
-    "id": 8,
+    "id": 10,
     "slug": "what-s-up-january-2027-skywatching-tips-from-nasa",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1058,7 +1316,7 @@
     "storyKind": "science"
   },
   {
-    "id": 9,
+    "id": 11,
     "slug": "a-non-parametric-test-of-the-cosmic-distance-duality-relation-at-high-redshift-using-artificial-",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -1180,7 +1438,7 @@
     "storyKind": "science"
   },
   {
-    "id": 10,
+    "id": 12,
     "slug": "experiment-finds-first-evidence-of-solar-neutrino-absorption-on-argon",
     "cat": "Física",
     "catCls": "fisica",
@@ -1312,7 +1570,7 @@
     "storyKind": "science"
   },
   {
-    "id": 11,
+    "id": 13,
     "slug": "giant-galaxy-at-cosmic-dawn-is-building-stars-in-an-unexpected-ring",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1444,7 +1702,7 @@
     "storyKind": "science"
   },
   {
-    "id": 12,
+    "id": 14,
     "slug": "as-reportagens-mais-lidas-de-cada-edicao",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1566,7 +1824,7 @@
     "storyKind": "science"
   },
   {
-    "id": 13,
+    "id": 15,
     "slug": "a-puzzling-luminous-red-nova-remnant-is-dimming-once-again",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1701,7 +1959,7 @@
     "storyKind": "science"
   },
   {
-    "id": 14,
+    "id": 16,
     "slug": "counting-down-to-2027-one",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -1860,7 +2118,7 @@
     "storyKind": "science"
   },
   {
-    "id": 15,
+    "id": 17,
     "slug": "testing-gravitational-wave-driven-chirp-from-smbh-binaries-using-ptf-observations",
     "cat": "Astrofísica",
     "catCls": "astrofisica",
@@ -1982,7 +2240,7 @@
     "storyKind": "science"
   },
   {
-    "id": 16,
+    "id": 18,
     "slug": "hubble-manages-to-take-an-indirect-peek-inside-haumea",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -2114,7 +2372,7 @@
     "storyKind": "science"
   },
   {
-    "id": 17,
+    "id": 19,
     "slug": "accelerating-neural-quantum-states-learning-with-hamiltonian-geometry",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -2232,7 +2490,7 @@
     "storyKind": "science"
   },
   {
-    "id": 18,
+    "id": 20,
     "slug": "testing-false-positive-biosignature-scenarios-with-the-habitable-worlds-observatory",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -2354,7 +2612,7 @@
     "storyKind": "science"
   },
   {
-    "id": 19,
+    "id": 21,
     "slug": "unusual-high-energy-nuclear-recoil-leads-to-a-theory-that-proposes-a-new-fundamental-force",
     "cat": "Cosmologia",
     "catCls": "cosmologia",
@@ -2493,7 +2751,7 @@
     "storyKind": "science"
   },
   {
-    "id": 20,
+    "id": 22,
     "slug": "as-entrevistas-de-pesquisa-fapesp",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -2643,7 +2901,7 @@
     "storyKind": "science"
   },
   {
-    "id": 21,
+    "id": 23,
     "slug": "counting-down-to-2027-two",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -2805,7 +3063,7 @@
     "storyKind": "science"
   },
   {
-    "id": 22,
+    "id": 24,
     "slug": "forming-planet-wispit-2b-shows-moderately-eccentric-orbit",
     "cat": "Exoplanetas",
     "catCls": "exoplanetas",
@@ -2925,7 +3183,7 @@
     "storyKind": "science"
   },
   {
-    "id": 23,
+    "id": 25,
     "slug": "jwst-spies-more-of-the-earliest-stars-in-the-universe",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -3047,7 +3305,7 @@
     "storyKind": "science"
   },
   {
-    "id": 24,
+    "id": 26,
     "slug": "why-e-t-might-use-galactic-stellar-beacons-to-attract-attention",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -3192,7 +3450,7 @@
     "storyKind": "science"
   },
   {
-    "id": 25,
+    "id": 27,
     "slug": "researchers-develop-4d-polarization-holography-redefining-ecological-risk-assessment-of-nanoplas",
     "cat": "Física",
     "catCls": "fisica",
@@ -3317,7 +3575,7 @@
     "storyKind": "science"
   },
   {
-    "id": 26,
+    "id": 28,
     "slug": "nasa-s-new-fleet-of-rocket-drones-and-mars-helicopters-will-scout-ahead-for-future-astronauts",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -3471,7 +3729,7 @@
     "storyKind": "science"
   },
   {
-    "id": 27,
+    "id": 29,
     "slug": "o-ano-pelas-capas-de-pesquisa-fapesp",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -3621,7 +3879,7 @@
     "storyKind": "science"
   },
   {
-    "id": 28,
+    "id": 30,
     "slug": "counting-down-to-2027-three",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -3801,7 +4059,7 @@
     "storyKind": "science"
   },
   {
-    "id": 29,
+    "id": 31,
     "slug": "astronomers-just-doubled-the-number-of-known-transiting-exocomet-systems",
     "cat": "Astronomia",
     "catCls": "astronomia",
@@ -3973,129 +4231,7 @@
     "storyKind": "science"
   },
   {
-    "id": 30,
-    "slug": "how-white-dwarf-magnetism-could-power-alien-habitability",
-    "cat": "Exoplanetas",
-    "catCls": "exoplanetas",
-    "img": "https://www.universetoday.com/article_images/TinyWD-A-stars.jpg_750_20261229_025134.jpg",
-    "inline_images": [],
-    "video": null,
-    "audio": null,
-    "title": "Como o magnetismo das anãs brancas poderia impulsionar a habitabilidade alienígena",
-    "title_pt": "Como o magnetismo das anãs brancas poderia impulsionar a habitabilidade alienígena",
-    "title_en": "How White Dwarf Magnetism Could Power Alien Habitability",
-    "sub": "Os critérios de habitabilidade planetária mudaram consideravelmente nas últimas décadas.",
-    "sub_pt": "Os critérios de habitabilidade planetária mudaram consideravelmente nas últimas décadas.",
-    "sub_en": "The criteria for planetary habitability have considerably shifted in the last few decades.",
-    "excerpt": "Os critérios de habitabilidade planetária mudaram consideravelmente nas últimas décadas.",
-    "excerpt_pt": "Os critérios de habitabilidade planetária mudaram consideravelmente nas últimas décadas.",
-    "excerpt_en": "The criteria for planetary habitability have considerably shifted in the last few decades.",
-    "body": "<p>Os critérios de habitabilidade planetária mudaram consideravelmente nas últimas décadas. Durante muito tempo, os cientistas teorizaram que um planeta orbitando dentro da zona habitável de uma estrela, aquela região onde as temperaturas são ideais para a existência de água líquida, seria suficiente para o surgimento da vida.</p><p>No entanto, as últimas décadas desafiaram a nossa compreensão do que torna um planeta potencialmente habitável para a vida tal como o conhecemos, e possivelmente como não o conhecemos. Isto inclui potencialmente a atividade de uma estrela e a sua interação com a atmosfera de um planeta.</p><p>Mas embora isto tenha sido limitado a estrelas semelhantes ao Sol e a estrelas ainda mais pequenas, o que dizer das estrelas que podem não ser consideradas? .</p><p class=\"art-source\"><a href=\"https://www.universetoday.com/articles/how-white-dwarf-magnetism-could-power-alien-habitability\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
-    "body_pt": "<p>Os critérios de habitabilidade planetária mudaram consideravelmente nas últimas décadas. Durante muito tempo, os cientistas teorizaram que um planeta orbitando dentro da zona habitável de uma estrela, aquela região onde as temperaturas são ideais para a existência de água líquida, seria suficiente para o surgimento da vida.</p><p>No entanto, as últimas décadas desafiaram a nossa compreensão do que torna um planeta potencialmente habitável para a vida tal como o conhecemos, e possivelmente como não o conhecemos. Isto inclui potencialmente a atividade de uma estrela e a sua interação com a atmosfera de um planeta.</p><p>Mas embora isto tenha sido limitado a estrelas semelhantes ao Sol e a estrelas ainda mais pequenas, o que dizer das estrelas que podem não ser consideradas? .</p><p class=\"art-source\"><a href=\"https://www.universetoday.com/articles/how-white-dwarf-magnetism-could-power-alien-habitability\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
-    "body_en": "<p>The criteria for planetary habitability have considerably shifted in the last few decades.</p><p>For the longest time, scientists theorized that a planet orbiting within a star’s habitable zone, that region where temperatures are just right for liquid water to exist, was. However, recent decades have challenged our understanding of what makes a planet potentially habitable for life as we know it, and possibly as we don’t know it.</p><p>This potentially includes a star’s activity and its interaction with a planet’s atmosphere. But while this has been limited to Sun-like stars and even smaller stars, what about stars that might not be considered.</p><p class=\"art-source\"><a href=\"https://www.universetoday.com/articles/how-white-dwarf-magnetism-could-power-alien-habitability\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
-    "highlights": [
-      "Durante muito tempo, os cientistas teorizaram que um planeta orbitando dentro da zona habitável de uma estrela, aquela região onde as temperaturas são ideais para a existência de água líquida, seria suficiente para o surgimento da vida.",
-      "No entanto, as últimas décadas desafiaram a nossa compreensão do que torna um planeta potencialmente habitável para a vida tal como o conhecemos, e possivelmente como não o conhecemos.",
-      "Isto inclui potencialmente a atividade de uma estrela e a sua interação com a atmosfera de um planeta."
-    ],
-    "highlights_pt": [
-      "Durante muito tempo, os cientistas teorizaram que um planeta orbitando dentro da zona habitável de uma estrela, aquela região onde as temperaturas são ideais para a existência de água líquida, seria suficiente para o surgimento da vida.",
-      "No entanto, as últimas décadas desafiaram a nossa compreensão do que torna um planeta potencialmente habitável para a vida tal como o conhecemos, e possivelmente como não o conhecemos.",
-      "Isto inclui potencialmente a atividade de uma estrela e a sua interação com a atmosfera de um planeta."
-    ],
-    "highlights_en": [
-      "Core point: The criteria for planetary habitability have considerably shifted in the last few decades.",
-      "Key detail: For the longest time, scientists theorized that a planet orbiting within a star’s habitable zone, that region where temperatures are just right."
-    ],
-    "date": "29 dez 2026",
-    "date_pt": "29 dez 2026",
-    "date_en": "29 Dec 2026",
-    "time": "02h55",
-    "time_pt": "02h55",
-    "time_en": "02:55 UTC",
-    "read": "4 min de leitura",
-    "read_pt": "4 min de leitura",
-    "read_en": "4 min read",
-    "publishedIso": "2026-12-29T02:55:43+00:00",
-    "lastModifiedIso": "2026-12-29T20:40:00+00:00",
-    "source": "Universe Today",
-    "sourceDomain": "www. universetoday. com",
-    "sourceType": "news",
-    "sourceTypeLabel": "Jornalismo científico",
-    "sourceTypeLabel_pt": "Jornalismo científico",
-    "sourceTypeLabel_en": "Science journalism",
-    "sourceNote": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
-    "sourceNote_pt": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
-    "sourceNote_en": "Science journalism coverage. When possible, verify the cited paper, technical release or primary source.",
-    "evidenceKey": "journalistic",
-    "evidenceLabel": "Cobertura jornalística",
-    "evidenceLabel_pt": "Cobertura jornalística",
-    "evidenceLabel_en": "Journalistic coverage",
-    "editorialBand": "high",
-    "editorialBandLabel": "Alta prioridade",
-    "editorialBandLabel_pt": "Alta prioridade",
-    "editorialBandLabel_en": "High priority",
-    "keywords": [
-      "Exoplanetas",
-      "Universe Today",
-      "Cosmos Week",
-      "Como o magnetismo das anãs brancas poderia impulsionar a habitabilidade alienígena"
-    ],
-    "keywords_pt": [
-      "Exoplanetas",
-      "Universe Today",
-      "Cosmos Week",
-      "Como o magnetismo das anãs brancas poderia impulsionar a habitabilidade alienígena"
-    ],
-    "keywords_en": [
-      "Exoplanets",
-      "Universe Today",
-      "Cosmos Week",
-      "How White Dwarf Magnetism Could Boost Alien Habitability"
-    ],
-    "srcUrl": "https://www.universetoday.com/articles/how-white-dwarf-magnetism-could-power-alien-habitability",
-    "realUrl": "https://www.cosmosweek.com/?article=how-white-dwarf-magnetism-could-power-alien-habitability",
-    "realUrl_pt": "https://www.cosmosweek.com/?article=how-white-dwarf-magnetism-could-power-alien-habitability",
-    "realUrl_en": "https://www.cosmosweek.com/?article=how-white-dwarf-magnetism-could-power-alien-habitability&lang=en",
-    "shareUrl": "https://www.cosmosweek.com/noticia/how-white-dwarf-magnetism-could-power-alien-habitability/",
-    "shareUrl_pt": "https://www.cosmosweek.com/noticia/how-white-dwarf-magnetism-could-power-alien-habitability/",
-    "shareUrl_en": "https://www.cosmosweek.com/en/news/how-white-dwarf-magnetism-could-power-alien-habitability/",
-    "canonicalUrl": "https://www.cosmosweek.com/noticia/how-white-dwarf-magnetism-could-power-alien-habitability/",
-    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/how-white-dwarf-magnetism-could-power-alien-habitability/",
-    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/how-white-dwarf-magnetism-could-power-alien-habitability/",
-    "defaultLanguage": "pt-BR",
-    "availableLanguages": [
-      "pt-BR",
-      "en-US"
-    ],
-    "featured": false,
-    "trending": false,
-    "isPreprint": false,
-    "geminiReviewed": false,
-    "geminiModel": "",
-    "reviewStatus": "fallback",
-    "reviewProvider": "",
-    "score": 87,
-    "scoreBreakdown": {
-      "source": 78,
-      "evidence": 54,
-      "relevance": 100,
-      "accessibility": 60,
-      "novelty": 55
-    },
-    "reviewModel": "",
-    "ptLanguageStatus": "pt",
-    "imageAlt": "Como o magnetismo das anãs brancas poderia impulsionar a habitabilidade alienígena",
-    "imageAlt_pt": "Como o magnetismo das anãs brancas poderia impulsionar a habitabilidade alienígena",
-    "imageAlt_en": "How White Dwarf Magnetism Could Power Alien Habitability",
-    "coverageKind": "news",
-    "coverageKindLabel": "Jornalismo científico",
-    "coverageKindLabel_pt": "Jornalismo científico",
-    "coverageKindLabel_en": "Science journalism",
-    "storyKind": "science"
-  },
-  {
-    "id": 31,
+    "id": 32,
     "slug": "ordered-gold-nanoparticles-spread-optical-enhancement-beyond-isolated-hot-spots",
     "cat": "Física",
     "catCls": "fisica",
@@ -4208,136 +4344,6 @@
     "imageAlt": "Nanopartículas de ouro em uma só camada ampliam o efeito da luz sobre uma superfície",
     "imageAlt_pt": "Nanopartículas de ouro em uma só camada ampliam o efeito da luz sobre uma superfície",
     "imageAlt_en": "Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots",
-    "coverageKind": "news",
-    "coverageKindLabel": "Jornalismo científico",
-    "coverageKindLabel_pt": "Jornalismo científico",
-    "coverageKindLabel_en": "Science journalism",
-    "storyKind": "science"
-  },
-  {
-    "id": 32,
-    "slug": "the-double-cluster-in-perseus-isn-t-a-true-binary-after-all",
-    "cat": "Astronomia",
-    "catCls": "astronomia",
-    "img": "https://scx2.b-cdn.net/gfx/news/hires/2026/the-double-cluster-in.jpg",
-    "inline_images": [
-      {
-        "src": "https://scx2.b-cdn.net/gfx/news/2026/the-double-cluster-in.jpg",
-        "alt": "",
-        "alt_pt": "",
-        "alt_en": "",
-        "caption": "",
-        "caption_pt": "",
-        "caption_en": ""
-      }
-    ],
-    "video": null,
-    "audio": null,
-    "title": "Aglomerados de estrelas em Perseu parecem formar um par, mas a gravidade não os mantém unidos",
-    "title_pt": "Aglomerados de estrelas em Perseu parecem formar um par, mas a gravidade não os mantém unidos",
-    "title_en": "The Double Cluster in Perseus isn't a true binary after all",
-    "sub": "Os dois aglomerados de estrelas aparecem lado a lado no céu de Perseu, mas as simulações indicam que a gravidade é insuficiente para mantê-los juntos.",
-    "sub_pt": "Os dois aglomerados de estrelas aparecem lado a lado no céu de Perseu, mas as simulações indicam que a gravidade é insuficiente para mantê-los juntos.",
-    "sub_en": "The two star clusters in Perseus look like a pair, but their estimated masses fall short of what they would need to stay gravitationally bound.",
-    "excerpt": "Os dois aglomerados de estrelas aparecem lado a lado no céu de Perseu, mas as simulações indicam que a gravidade é insuficiente para mantê-los juntos.",
-    "excerpt_pt": "Os dois aglomerados de estrelas aparecem lado a lado no céu de Perseu, mas as simulações indicam que a gravidade é insuficiente para mantê-los juntos.",
-    "excerpt_en": "The two star clusters in Perseus look like a pair, but their estimated masses fall short of what they would need to stay gravitationally bound.",
-    "body": "<p>Em uma noite escura e sem nuvens, é possível ver dois grupos de estrelas lado a lado entre as constelações de Perseu e Cassiopeia. Durante décadas, os astrônomos pensaram que a gravidade mantinha unidos os dois componentes do Aglomerado Duplo de Perseu. Novas simulações indicam que eles estão se afastando.</p><p>Os aglomerados NGC 869 e NGC 884 têm cerca de 12 milhões de anos e ficam a distâncias quase idênticas da Terra, em torno de 2,29 quiloparsecs, ou 7.500 anos-luz. Essas semelhanças sugerem que os dois podem ter se formado juntos.</p><p>Para descobrir se a atração gravitacional seria suficiente para manter o par unido, os pesquisadores estimaram a massa de cada grupo. O NGC 869 tem o equivalente a 6.409 vezes a massa do Sol. No NGC 884, a estimativa é de 4.547 massas solares.</p><p>Ao projetar o movimento dos aglomerados, a equipe calculou que a distância entre eles deve crescer mais de 3.200 anos-luz nos próximos 100 milhões de anos. O NGC 884 também mostrou sinais mais claros de expansão interna, ou seja, de que suas próprias estrelas se afastam umas das outras.</p><p>Para verificar se a conclusão dependia das estimativas de massa, os autores repetiram os cálculos com os valores observados antes das correções e com os de estudos anteriores. O trabalho foi publicado na revista Monthly Notices of the Royal Astronomical Society.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-cluster-perseus-isnt-true-binary.html\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
-    "body_pt": "<p>Em uma noite escura e sem nuvens, é possível ver dois grupos de estrelas lado a lado entre as constelações de Perseu e Cassiopeia. Durante décadas, os astrônomos pensaram que a gravidade mantinha unidos os dois componentes do Aglomerado Duplo de Perseu. Novas simulações indicam que eles estão se afastando.</p><p>Os aglomerados NGC 869 e NGC 884 têm cerca de 12 milhões de anos e ficam a distâncias quase idênticas da Terra, em torno de 2,29 quiloparsecs, ou 7.500 anos-luz. Essas semelhanças sugerem que os dois podem ter se formado juntos.</p><p>Para descobrir se a atração gravitacional seria suficiente para manter o par unido, os pesquisadores estimaram a massa de cada grupo. O NGC 869 tem o equivalente a 6.409 vezes a massa do Sol. No NGC 884, a estimativa é de 4.547 massas solares.</p><p>Ao projetar o movimento dos aglomerados, a equipe calculou que a distância entre eles deve crescer mais de 3.200 anos-luz nos próximos 100 milhões de anos. O NGC 884 também mostrou sinais mais claros de expansão interna, ou seja, de que suas próprias estrelas se afastam umas das outras.</p><p>Para verificar se a conclusão dependia das estimativas de massa, os autores repetiram os cálculos com os valores observados antes das correções e com os de estudos anteriores. O trabalho foi publicado na revista Monthly Notices of the Royal Astronomical Society.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-cluster-perseus-isnt-true-binary.html\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte</a></p>",
-    "body_en": "<p>On a dark night, two clusters of stars appear side by side between Perseus and Cassiopeia. For decades, astronomers regarded the pair as a classic example of two open clusters bound together by gravity. New simulations suggest the two are drifting apart.</p><p>The clusters, known as h and χ Persei or NGC 869 and NGC 884, have much in common. Both are about 12 million years old and lie roughly 2.29 kiloparsecs from Earth. Their similar ages and distances suggest they may have formed together.</p><p>After accounting for stars missing from the observations, the researchers estimated that NGC 869 contains about 6,409 solar masses and NGC 884 about 4,547. They then modeled how the clusters would move under gravity.</p><p>The simulations showed a clearer pattern of internal expansion in NGC 884. Over the next 100 million years, the distance between the two clusters grew by more than a kiloparsec. The team tested other mass estimates and reached the same conclusion. The results appear in Monthly Notices of the Royal Astronomical Society.</p><p class=\"art-source\"><a href=\"https://phys.org/news/2026-12-cluster-perseus-isnt-true-binary.html\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a></p>",
-    "highlights": [
-      "Os dois aglomerados têm cerca de 12 milhões de anos.",
-      "A equipe estimou a massa do NGC 869 em 6.409 vezes a do Sol e a do NGC 884 em 4.547 vezes a do Sol."
-    ],
-    "highlights_pt": [
-      "Os dois aglomerados têm cerca de 12 milhões de anos.",
-      "A equipe estimou a massa do NGC 869 em 6.409 vezes a do Sol e a do NGC 884 em 4.547 vezes a do Sol."
-    ],
-    "highlights_en": [
-      "Core point: The two star clusters in Perseus look like a pair, but their estimated masses fall short of what they would need to stay gravitationally bound."
-    ],
-    "date": "28 dez 2026",
-    "date_pt": "28 dez 2026",
-    "date_en": "28 Dec 2026",
-    "time": "22h40",
-    "time_pt": "22h40",
-    "time_en": "22:40 UTC",
-    "read": "4 min de leitura",
-    "read_pt": "4 min de leitura",
-    "read_en": "4 min read",
-    "publishedIso": "2026-12-28T22:40:01+00:00",
-    "lastModifiedIso": "2026-12-29T00:13:30+00:00",
-    "source": "Phys. org Space",
-    "sourceDomain": "phys. org",
-    "sourceType": "news",
-    "sourceTypeLabel": "Jornalismo científico",
-    "sourceTypeLabel_pt": "Jornalismo científico",
-    "sourceTypeLabel_en": "Science journalism",
-    "sourceNote": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
-    "sourceNote_pt": "Cobertura jornalística de ciência. Sempre que possível, vale conferir o paper, o release técnico ou a fonte primária citada.",
-    "sourceNote_en": "Science journalism coverage. When possible, verify the cited paper, technical release or primary source.",
-    "evidenceKey": "journalistic",
-    "evidenceLabel": "Cobertura jornalística",
-    "evidenceLabel_pt": "Cobertura jornalística",
-    "evidenceLabel_en": "Journalistic coverage",
-    "editorialBand": "watch",
-    "editorialBandLabel": "Leitura monitorada",
-    "editorialBandLabel_pt": "Leitura monitorada",
-    "editorialBandLabel_en": "Watchlist",
-    "keywords": [
-      "Astronomia",
-      "Phys. org Space",
-      "Cosmos Week",
-      "Aglomerados de estrelas em Perseu parecem formar um par, mas a gravidade não os mantém unidos"
-    ],
-    "keywords_pt": [
-      "Astronomia",
-      "Phys. org Space",
-      "Cosmos Week",
-      "Aglomerados de estrelas em Perseu parecem formar um par, mas a gravidade não os mantém unidos"
-    ],
-    "keywords_en": [
-      "Astronomy",
-      "Phys. org Space",
-      "Cosmos Week",
-      "In the end",
-      "the Double Cluster in Perseus is not a true binary"
-    ],
-    "srcUrl": "https://phys.org/news/2026-12-cluster-perseus-isnt-true-binary.html",
-    "realUrl": "https://www.cosmosweek.com/?article=the-double-cluster-in-perseus-isn-t-a-true-binary-after-all",
-    "realUrl_pt": "https://www.cosmosweek.com/?article=the-double-cluster-in-perseus-isn-t-a-true-binary-after-all",
-    "realUrl_en": "https://www.cosmosweek.com/?article=the-double-cluster-in-perseus-isn-t-a-true-binary-after-all&lang=en",
-    "shareUrl": "https://www.cosmosweek.com/noticia/the-double-cluster-in-perseus-isn-t-a-true-binary-after-all/",
-    "shareUrl_pt": "https://www.cosmosweek.com/noticia/the-double-cluster-in-perseus-isn-t-a-true-binary-after-all/",
-    "shareUrl_en": "https://www.cosmosweek.com/en/news/the-double-cluster-in-perseus-isn-t-a-true-binary-after-all/",
-    "canonicalUrl": "https://www.cosmosweek.com/noticia/the-double-cluster-in-perseus-isn-t-a-true-binary-after-all/",
-    "canonicalUrl_pt": "https://www.cosmosweek.com/noticia/the-double-cluster-in-perseus-isn-t-a-true-binary-after-all/",
-    "canonicalUrl_en": "https://www.cosmosweek.com/en/news/the-double-cluster-in-perseus-isn-t-a-true-binary-after-all/",
-    "defaultLanguage": "pt-BR",
-    "availableLanguages": [
-      "pt-BR",
-      "en-US"
-    ],
-    "featured": false,
-    "trending": true,
-    "isPreprint": false,
-    "geminiReviewed": true,
-    "geminiModel": "gemini-3.5-flash-lite",
-    "reviewStatus": "success",
-    "reviewProvider": "gemini",
-    "score": 59,
-    "scoreBreakdown": {
-      "source": 66,
-      "evidence": 54,
-      "relevance": 68,
-      "accessibility": 52,
-      "novelty": 55
-    },
-    "reviewModel": "gemini-3.5-flash-lite",
-    "ptLanguageStatus": "pt",
-    "imageAlt": "Aglomerados de estrelas em Perseu parecem formar um par, mas a gravidade não os mantém unidos",
-    "imageAlt_pt": "Aglomerados de estrelas em Perseu parecem formar um par, mas a gravidade não os mantém unidos",
-    "imageAlt_en": "The Double Cluster in Perseus isn't a true binary after all",
     "coverageKind": "news",
     "coverageKindLabel": "Jornalismo científico",
     "coverageKindLabel_pt": "Jornalismo científico",
